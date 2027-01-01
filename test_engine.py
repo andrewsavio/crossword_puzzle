@@ -420,17 +420,17 @@ class Evaluation(unittest.TestCase):
                 for d in run.TEST_DAYS for n in (1, 2) for c, got in (("untrained", untrained), ("trained", trained))]
 
     def test_luck(self):
-        self.assertEqual(run.luck(self.rows([8] * 6, [5] * 6)), 1 / 32)  # only the true labels do this well
+        self.assertEqual(run.luck(self.rows([8] * 6, [5] * 6)), 1 / 256)  # only the true labels do this well
         self.assertEqual(run.luck(self.rows([5] * 6, [5] * 6)), 1)       # no gain at all
         mixed = self.rows([8] * 6, [5] * 6)
         for r in mixed[:4]:  # on the first day the untrained creator did better
             r["scores"] = [5] * 6 if r["creator"] == "untrained" else [8] * 6
-        self.assertEqual(run.luck(mixed), 6 / 32)  # 4 or 5 good days out of 5, if each were a coin toss
+        self.assertEqual(run.luck(mixed), 9 / 256)  # 7 or 8 good days out of 8, if each were a coin toss
 
     def test_report_counts(self):
         text = run.report(self.rows([4, 8, 5, 4, 8, 6], [5, 6, 7, 5, 6, 6]))
         for part in ("| **33%** | **83%** |", "| 1.00 | 0.17 |", "| 5.8 | 5.8 |", "sports fan | 0% | 100% |",
-                     "current affairs fan | 100% | 50% |", "10 puzzles each", "the lowest possible figure is 3.1%"):
+                     "current affairs fan | 100% | 50% |", "16 puzzles each", "the lowest possible figure is 0.4%"):
             self.assertIn(part, text)
 
     def test_same_days_for_both_and_the_brain_is_left_alone(self):
@@ -450,16 +450,16 @@ class Evaluation(unittest.TestCase):
             run.step(brain, lambda: [trained, "why"])
             before = brain.read_bytes()
             rows = run.evaluate(Path(d))
-            self.assertEqual((len(rows), len(brains_seen), before), (20, 20, brain.read_bytes()))
+            self.assertEqual((len(rows), len(brains_seen), before), (32, 32, brain.read_bytes()))
             self.assertEqual(run.evaluate(Path(d)), rows)  # reads the saved results back
-            self.assertEqual(len(brains_seen), 20)
-        self.assertEqual(sorted(rules_seen), [()] * 5 + [("a lesson",)] * 5)
+            self.assertEqual(len(brains_seen), 32)
+        self.assertEqual(sorted(rules_seen), [()] * 8 + [("a lesson",)] * 8)
         self.assertEqual({b: sum(x == b for x in brains_seen) for b in brains_seen},
                          {(day, t, False): 2 for day in run.TEST_DAYS for t in (True, False)})
         self.assertFalse(set(run.TEST_DAYS) & set(run.TRAIN_DAYS))
 
     def test_days_are_unused(self):
-        used = {p.name[:10] for old in ("runs-v2", "runs-v4") for p in (HERE / old / "evaluate").iterdir()} | set(run.TRAIN_DAYS)
+        used = {p.name[:10] for old in ("runs-v2", "runs-v3", "runs-v4") for p in (HERE / old / "evaluate").iterdir()} | set(run.TRAIN_DAYS)
         practice = {"2026-12-08", "2026-12-10"}
         self.assertFalse(set(run.TEST_DAYS) & (used | practice | set(run.FINAL_DAYS) | {"2026-12-05"}))
 

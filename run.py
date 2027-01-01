@@ -17,7 +17,7 @@ import check_puzzle, creator, learn, llm, news, player
 
 HERE = Path(__file__).parent
 TRAIN_DAYS = ("2026-12-18", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28")
-TEST_DAYS = ("2026-11-29", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-06")
+TEST_DAYS = ("2026-10-31", "2026-11-01", "2026-11-03", "2026-11-05", "2026-11-08", "2026-11-13", "2026-11-17", "2026-11-19")
 FINAL_DAYS = ("2026-12-30", "2027-01-01", "2027-01-02")  # the last one must be the day before submission
 TEST_PUZZLES = 2  # per creator and day
 
