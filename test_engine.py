@@ -459,7 +459,7 @@ class Evaluation(unittest.TestCase):
         self.assertFalse(set(run.TEST_DAYS) & set(run.TRAIN_DAYS))
 
     def test_days_are_unused(self):
-        used = {p.name[:10] for old in ("runs-v2", "runs-v3", "runs-v4") for p in (HERE / old / "evaluate").iterdir()} | set(run.TRAIN_DAYS)
+        used = {p.name[:10] for old in ("v2", "v3", "v4") for p in (HERE / "history" / old / "evaluate").iterdir()} | set(run.TRAIN_DAYS)
         practice = {"2026-12-08", "2026-12-10"}
         self.assertFalse(set(run.TEST_DAYS) & (used | practice | set(run.FINAL_DAYS) | {"2026-12-05"}))
 

@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+   "####M####",
+   "CLIMATE#Q",
+   "H###Q###U",
+   "E#C#B#P#E",
+   "S#O#O#I#U",
+   "S#W#O#N#E",
+   "#RAILWAYS",
+   "##R###K##",
+   "##DARGAH#"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "MAQBOOL",
+    "clue": "Vishal Bhardwaj film starring Irrfan, in which Nimmi loves the title character",
+    "topic": "entertainment",
+    "source": {
+     "title": "How Tabu’s Nimmi in Vishal Bhardwaj’s Maqbool’ subverts Lady Macbeth",
+     "url": "https://scroll.in/reel/1098065/how-tabus-nimmi-in-vishal-bhardwajs-maqbool-subverts-lady-macbeth",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "CLIMATE",
+    "clue": "Its change is making small loans harder to repay, says a 104-country study",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Climate risks weaken financial efficiency of microfinance institutions: Study",
+     "url": "https://newsonair.gov.in/climate-risks-weaken-financial-efficiency-of-microfinance-institutions-study/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 1,
+    "answer": "CHESS",
+    "clue": "Battle of kings and queens that brought Indians joy in Istanbul",
+    "topic": "sports",
+    "source": {
+     "title": "Indian Grandmaster Praggnanandhaa defeats world No. 1 Carlsen at World Blitz Championship",
+     "url": "https://newsonair.gov.in/indian-grandmaster-praggnanandhaa-defeats-world-no-1-carlsen-at-world-blitz-championship/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "QUEUES",
+    "clue": "Ten years of BHIM have helped these bank lines lose their standing",
+    "topic": "current_affairs",
+    "source": {
+     "title": "BHIM app completes 10 years of transforming India’s digital payments",
+     "url": "https://newsonair.gov.in/bhim-app-completes-10-years-of-transforming-indias-digital-payments/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 3,
+    "answer": "COWARD",
+    "clue": "Person lacking courage, as Nimmi calls her lover while challenging him",
+    "topic": "entertainment",
+    "source": {
+     "title": "How Tabu’s Nimmi in Vishal Bhardwaj’s Maqbool’ subverts Lady Macbeth",
+     "url": "https://scroll.in/reel/1098065/how-tabus-nimmi-in-vishal-bhardwajs-maqbool-subverts-lady-macbeth",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 7,
+    "answer": "PINAKA",
+    "clue": "Indian rocket system whose advanced long-range guided version DRDO has successfully tested",
+    "topic": "current_affairs",
+    "source": {
+     "title": "DRDO successfully tests advanced Pinaka long-range guided rocket",
+     "url": "https://newsonair.gov.in/drdo-successfully-tests-advanced-pinaka-long-range-guided-rocket/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 7,
+    "col": 2,
+    "answer": "RAILWAYS",
+    "clue": "Train network whose 1989 Act is amended by a Bill Parliament just passed",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Parliament passes Railways (Amendment) Bill, 2026",
+     "url": "https://newsonair.gov.in/parliament-passes-railways-amendment-bill-2026/",
+     "published_date": "2026-12-30"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 3,
+    "answer": "DARGAH",
+    "clue": "Sufi shrine Nimmi arranges to visit so she can meet her lover alone",
+    "topic": "entertainment",
+    "source": {
+     "title": "How Tabu’s Nimmi in Vishal Bhardwaj’s Maqbool’ subverts Lady Macbeth",
+     "url": "https://scroll.in/reel/1098065/how-tabus-nimmi-in-vishal-bhardwajs-maqbool-subverts-lady-macbeth",
+     "published_date": "2026-12-30"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "PINAKA": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "RAILWAYS": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "MAQBOOL": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "CLIMATE": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "DARGAH": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "QUEUES": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "CHESS": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  },
+  "COWARD": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  }
+ }
+]
