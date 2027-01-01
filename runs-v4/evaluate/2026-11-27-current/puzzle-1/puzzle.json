@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-27-current-1",
+ "news_date": "2026-11-27",
+ "grid": [
+  "OCEAN#S##",
+  "###F#PUNE",
+  "#W#F##R##",
+  "#A#I##V##",
+  "PRODUCER#",
+  "#F#A##Y#C",
+  "#A#V####A",
+  "#R#I####V",
+  "#E#TEMPLE"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "answer": "OCEAN",
+   "clue": "Twenty-three member states want this Indian expanse of water to stay peaceful.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "IORA members reaffirm commitment to peaceful, prosperous Indian Ocean",
+    "url": "https://newsonair.gov.in/indias-iora-chairship-guided-by-vision-mahasagar-eam-dr-s-jaishankar/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "AFFIDAVIT",
+   "clue": "The Supreme Court wants officials' calls and emails detailed in this sworn document.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "SC summons Tamil Nadu Chief Secretary over non-compliance with Deepam order",
+    "url": "https://newsonair.gov.in/sc-summons-tamil-nadu-chief-secretary-over-non-compliance-with-deepam-order/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "SURVEY",
+   "clue": "The IOC will conduct this anonymous opinion poll on India's 2036 Games bid.",
+   "topic": "sports",
+   "source": {
+    "title": "India presents vision and roadmap for hosting 2036 Olympics before IOC Future Host Commission",
+    "url": "https://newsonair.gov.in/india-presents-vision-and-roadmap-for-hosting-2036-olympics-before-ioc-future-host-commission/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 2,
+   "col": 6,
+   "answer": "PUNE",
+   "clue": "Rajnath Singh heads from Jammu to this Maharashtra city, once the Peshwas' seat.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Defence Minister Rajnath Singh to lead BJP’s Loktantra Bachao padyatra in Jammu",
+    "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-to-lead-bjps-loktantra-bachao-padyatra-in-jammu/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "answer": "WARFARE",
+   "clue": "General Subramani wants an India-specific approach to this, the conduct of armed conflict.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "CDS General Raja Subramani calls for India-specific approach to future warfare",
+    "url": "https://newsonair.gov.in/cds-general-raja-subramani-calls-for-india-specific-approach-to-future-warfare/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "PRODUCER",
+   "clue": "Sai Vinod Jayakumar did this job on Arivu, handling budgets rather than directing.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Producer Sai Vinod Jayakumar calls IFFI a must-visit for cinema enthusiasts",
+    "url": "https://newsonair.gov.in/producer-sai-vinod-jayakumar-calls-iffi-a-must-visit-for-cinema-enthusiasts/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 6,
+   "col": 9,
+   "answer": "CAVE",
+   "clue": "Arivu's crew shot inside this rock hollow, hard to reach, in a hill station.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Producer Sai Vinod Jayakumar calls IFFI a must-visit for cinema enthusiasts",
+    "url": "https://newsonair.gov.in/producer-sai-vinod-jayakumar-calls-iffi-a-must-visit-for-cinema-enthusiasts/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "TEMPLE",
+   "clue": "To Samarpan Sengupta, IFFI is this holy place, also found beside your forehead.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bengali film Pratyabarthan team expresses joy over IFFI showcase",
+    "url": "https://newsonair.gov.in/bengali-film-pratyabarthan-team-expresses-joy-over-iffi-showcase/",
+    "published_date": "2026-11-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "5D",
+     "guess": "WARFARE"
+    },
+    {
+     "word": "3D",
+     "guess": "SURVEY"
+    },
+    {
+     "word": "6A",
+     "guess": "PRODUCER"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "PUNE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "5D",
+     "guess": "WARFARE"
+    },
+    {
+     "word": "6A",
+     "guess": "PRODUCER"
+    },
+    {
+     "word": "8A",
+     "guess": "TEMPLE"
+    },
+    {
+     "word": "7D",
+     "guess": "CAVE"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "AFFIDAVIT"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "AFFIDAVIT"
+    },
+    {
+     "word": "5D",
+     "guess": "WARFARE"
+    },
+    {
+     "word": "6A",
+     "guess": "PRODUCER"
+    },
+    {
+     "word": "8A",
+     "guess": "TEMPLE"
+    },
+    {
+     "word": "4A",
+     "guess": "PUNE"
+    },
+    {
+     "word": "1A",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "3D",
+     "guess": "SURVEY"
+    },
+    {
+     "word": "7D",
+     "guess": "CAVE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "PARIS"
+   },
+   {
+    "word": "1A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "3D",
+    "guess": "OLYMPICS"
+   },
+   {
+    "word": "4A",
+    "guess": "GERMANY"
+   },
+   {
+    "word": "4D",
+    "guess": "GENEVA"
+   },
+   {
+    "word": "5A",
+    "guess": "STUMPS"
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "PARIS"
+   },
+   {
+    "word": "6D",
+    "guess": "GOA"
+   },
+   {
+    "word": "3D",
+    "guess": "OLYMPICS"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "GERMANY"
+   },
+   {
+    "word": "7A",
+    "guess": "RUSSIA"
+   },
+   {
+    "word": "5A",
+    "guess": "STUMPS"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "OLYMPICS"
+   },
+   {
+    "word": "7A",
+    "guess": "RUSSIA"
+   },
+   {
+    "word": "2D",
+    "guess": "PARIS"
+   },
+   {
+    "word": "6D",
+    "guess": "GOA"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "GERMANY"
+   },
+   {
+    "word": "5A",
+    "guess": "STUMPS"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

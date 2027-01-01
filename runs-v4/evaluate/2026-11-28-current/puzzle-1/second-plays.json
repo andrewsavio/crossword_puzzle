@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "JUTE"
+   },
+   {
+    "word": "6A",
+    "guess": "GOA"
+   },
+   {
+    "word": "7A",
+    "guess": "SWEEP"
+   },
+   {
+    "word": "2D",
+    "guess": "STUMPS"
+   },
+   {
+    "word": "3D",
+    "guess": "DEBUT"
+   },
+   {
+    "word": "4D",
+    "guess": "KASHI"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "HANDLES"
+   },
+   {
+    "word": "2D",
+    "guess": "STUMPS"
+   },
+   {
+    "word": "5A",
+    "guess": "JUTE"
+   },
+   {
+    "word": "6A",
+    "guess": "GOA"
+   },
+   {
+    "word": "7A",
+    "guess": "SWEEP"
+   },
+   {
+    "word": "8A",
+    "guess": "KNIGHT"
+   },
+   {
+    "word": "4D",
+    "guess": "KASHI"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "SWEEP"
+   },
+   {
+    "word": "5A",
+    "guess": "JUTE"
+   },
+   {
+    "word": "6A",
+    "guess": "GOA"
+   },
+   {
+    "word": "4D",
+    "guess": "KASHI"
+   },
+   {
+    "word": "2D",
+    "guess": "STUMPS"
+   },
+   {
+    "word": "1A",
+    "guess": "HANDLES"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

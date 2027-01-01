@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-22-current-1",
+  "news_date": "2026-11-22",
+  "grid": [
+   "#########",
+   "####NEPAL",
+   "P##D##A#U",
+   "A##R##N#C",
+   "N#TOPPO#K",
+   "A##N##R#N",
+   "JUTE##A#O",
+   "I#####M#W",
+   "#ADMIRAL#"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 2,
+    "col": 5,
+    "answer": "NEPAL",
+    "clue": "Balendra Shah, Prime Minister of this Himalayan neighbour, arrived in New Delhi.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Nepal PM Balendra Shah arrives in New Delhi on two-day visit to India",
+     "url": "https://newsonair.gov.in/india-nepal-to-exchange-mous-during-nepal-pm-balendra-shahs-visit/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "answer": "PANORAMA",
+    "clue": "Urum is the first Nyishi film in IFFI's section named after a wide view.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Nyishi-language film ‘Urum’ becomes first from its community to enter IFFI’s Indian Panorama section",
+     "url": "https://newsonair.gov.in/nyishi-language-film-urum-becomes-first-from-its-community-to-enter-iffis-indian-panorama-section/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "LUCKNOW",
+    "clue": "PM Modi spoke about falling gold prices in this Uttar Pradesh capital.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi says public response to gold-buying appeal helped curb prices",
+     "url": "https://newsonair.gov.in/pm-modi-says-public-response-to-gold-buying-appeal-helped-curb-prices/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 1,
+    "answer": "PANAJI",
+    "clue": "New Home's team faced reporters in the city the Portuguese once called Nova Goa.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Russian film ‘New Home’ team interacts with media at IFFI 2026",
+     "url": "https://newsonair.gov.in/russian-film-new-home-team-interacts-with-media-at-iffi-2026/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "answer": "DRONE",
+    "clue": "India Cine Hub will soon offer permissions for filming with this remote-controlled flying machine.",
+    "topic": "entertainment",
+    "source": {
+     "title": "IFFI holds panel discussion on India’s growing role as a global film-making destination",
+     "url": "https://newsonair.gov.in/iffi-holds-panel-discussion-on-indias-growing-role-as-a-global-film-making-destination/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 3,
+    "answer": "TOPPO",
+    "clue": "Sunelita, who captained India's 7-0 hockey win over Thailand, has this surname.",
+    "topic": "sports",
+    "source": {
+     "title": "India thrash Thailand 7-0 to register third consecutive win in Women’s Asian Champions Trophy",
+     "url": "https://newsonair.gov.in/india-thrash-thailand-7-0-to-register-third-consecutive-win-in-womens-asian-champions-trophy/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 1,
+    "answer": "JUTE",
+    "clue": "Bengal's gunny bags had a stake in Giriraj Singh's Pune review, through this fibre.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Centre aims to expand India’s textile market to 350 billion dollars by 2030-31, says Union Minister Giriraj Singh",
+     "url": "https://newsonair.gov.in/centre-aims-to-expand-indias-textile-market-to-350-billion-dollars-by-2030-31-says-union-minister-giriraj-singh/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 2,
+    "answer": "ADMIRAL",
+    "clue": "Navy chief Krishna Swaminathan, who holds this top rank, ran 21 km in Mumbai.",
+    "topic": "sports",
+    "source": {
+     "title": "Over 22,500 runners participate in ninth Indian Oil WNC Navy Half Marathon 2026 in Mumbai",
+     "url": "https://newsonair.gov.in/over-22500-runners-participate-in-ninth-indian-oil-wnc-navy-half-marathon-2026-in-mumbai/",
+     "published_date": "2026-11-22"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "PANORAMA": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "TOPPO": {
+   "where": "body",
+   "level": "direct"
+  },
+  "DRONE": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "ADMIRAL": {
+   "where": "body",
+   "level": "direct"
+  },
+  "JUTE": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "NEPAL": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "LUCKNOW": {
+   "where": "body",
+   "level": "direct"
+  },
+  "PANAJI": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]

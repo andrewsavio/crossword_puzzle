@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "test-2026-11-23-improved-2",
+ "news_date": "2026-11-23",
+ "grid": [
+  "P########",
+  "A####D###",
+  "R###DEBUT",
+  "I#T##L###",
+  "SQUASH##A",
+  "##R##IRON",
+  "##K#####I",
+  "OPENER##M",
+  "##Y#####E"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "PARIS",
+   "clue": "Eiffel Tower city, home to the film council behind IFFI's peace award",
+   "topic": "entertainment",
+   "source": {
+    "title": "4th Day of IFFI highlights films exploring peace and intercultural understanding",
+    "url": "https://newsonair.gov.in/4th-day-of-iffi-highlights-films-exploring-peace-and-intercultural-understanding/",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "answer": "DELHI",
+   "clue": "Qutub Minar's city, whose CRPF side lost 1-0 at the Surjit hockey",
+   "topic": "sports",
+   "source": {
+    "title": "Punjab Police beat CAG Delhi 3-1 in Pool-C match at 43rd Indian Oil Servo Surjit Hockey Tournament",
+    "url": "https://newsonair.gov.in/punjab-police-beat-cag-delhi-3-1-in-pool-c-match-at-43rd-indian-oil-servo-surjit-hockey-tournament/",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "answer": "DEBUT",
+   "clue": "Test cap day for cricketers; Surjyamukhi day for director Antara Choudhury",
+   "topic": "entertainment",
+   "source": {
+    "title": "Assamese filmmaker Antara G.G. Choudhury expresses gratitude over ‘Surjyamukhi’ selection at IFFI",
+    "url": "https://newsonair.gov.in/assamese-filmmaker-antara-g-g-choudhury-expresses-gratitude-over-surjyamukhi-selection-at-iffi/",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "answer": "TURKEY",
+   "clue": "Sounds like a roasting bird, but Emin Alper's clan drama is set there",
+   "topic": "entertainment",
+   "source": {
+    "title": "Seen at IFFI: Nostalgia Pedro Almodovar-style and a bitter Turkish delight",
+    "url": "https://scroll.in/reel/1097170/seen-at-iffi-nostalgia-pedro-almodovar-style-and-a-bitter-turkish-delight",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "SQUASH",
+   "clue": "Abhay Singh and Akanksha Salunkhe's racket sport, with national titles won in Mumbai",
+   "topic": "sports",
+   "source": {
+    "title": "Abhay Singh & Akanksha Salunkhe clinch singles titles at National Squash Championships 2026",
+    "url": "https://newsonair.gov.in/abhay-singh-akanksha-salunkhe-clinch-singles-titles-at-national-squash-championships-2026/",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "ANIME",
+   "clue": "Screen style of Naruto and Spirited Away, featured in new IICT-Wacom masterclasses",
+   "topic": "current_affairs",
+   "source": {
+    "title": "IICT signs MoU with Wacom India to strengthen India-Japan cooperation in creative technologies and skill development",
+    "url": "https://newsonair.gov.in/iict-signs-mou-with-wacom-india-to-strengthen-india-japan-cooperation-in-creative-technologies-and-skill-development/",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 6,
+   "answer": "IRON",
+   "clue": "Metal that gym-goers 'pump', and a nutrient checked in ICMR's SAMPADA survey",
+   "topic": "current_affairs",
+   "source": {
+    "title": "ICMR’s survey finds lower anaemia prevalence across age groups compared to previous surveys",
+    "url": "https://newsonair.gov.in/icmrs-survey-finds-lower-anaemia-prevalence-across-age-groups-compared-to-previous-surveys/",
+    "published_date": "2026-11-23"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "answer": "OPENER",
+   "clue": "Bottle gadget that names Rahul's job in his four-country century record",
+   "topic": "sports",
+   "source": {
+    "title": "India-New Zealand first Test ends in a draw",
+    "url": "https://newsonair.gov.in/india-new-zealand-first-test-ends-in-a-draw/",
+    "published_date": "2026-11-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "SQUASH"
+    },
+    {
+     "word": "8A",
+     "guess": "OPENER"
+    },
+    {
+     "word": "2D",
+     "guess": "DELHI"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "TURKEY"
+    },
+    {
+     "word": "7A",
+     "guess": "IRON"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "SQUASH"
+    },
+    {
+     "word": "4D",
+     "guess": "TURKEY"
+    },
+    {
+     "word": "1D",
+     "guess": "PARIS"
+    },
+    {
+     "word": "2D",
+     "guess": "DELHI"
+    },
+    {
+     "word": "3A",
+     "guess": "DEBUT"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "IRON"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "SQUASH"
+    },
+    {
+     "word": "1D",
+     "guess": "PARIS"
+    },
+    {
+     "word": "2D",
+     "guess": "DELHI"
+    },
+    {
+     "word": "7A",
+     "guess": "IRON"
+    },
+    {
+     "word": "6D",
+     "guess": "ANIME"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

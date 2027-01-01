@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-25-improved-2",
+  "news_date": "2026-11-25",
+  "grid": [
+   "B########",
+   "H##NAGPUR",
+   "O####O###",
+   "PLAYBACK#",
+   "A#S#U####",
+   "L#S#MODI#",
+   "##A#R####",
+   "##M#A####",
+   "####HINDI"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "BHOPAL",
+    "clue": "City of Lakes where India's women topped their Asian hockey group",
+    "topic": "sports",
+    "source": {
+     "title": "Indian women’s hockey team reaches highest-ever fourth position in FIH rankings",
+     "url": "https://newsonair.gov.in/indian-womens-hockey-team-reaches-highest-ever-fourth-position-in-fih-rankings/",
+     "published_date": "2026-11-25"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 2,
+    "col": 4,
+    "answer": "NAGPUR",
+    "clue": "Maharashtra's Orange City, where the Vice-President opened the Swayamsiddha women's conference",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Vice President inaugurates Swayamsiddha National Conference 2026 in Nagpur",
+     "url": "https://newsonair.gov.in/vice-president-inaugurates-swayamsiddha-national-conference-2026-in-nagpur/",
+     "published_date": "2026-11-25"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 6,
+    "answer": "GOA",
+    "clue": "Beach state with capital Panaji, hosting the 57th IFFI",
+    "topic": "entertainment",
+    "source": {
+     "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+     "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+     "published_date": "2026-11-25"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "PLAYBACK",
+    "clue": "Singer category at the Filmfare Awards; Chithra represented it at IFFI's Lata Mangeshkar Talk",
+    "topic": "entertainment",
+    "source": {
+     "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+     "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+     "published_date": "2026-11-25"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 3,
+    "answer": "ASSAM",
+    "clue": "Tea-growing state famed for Kaziranga's rhinos; Silchar there gets a new greenfield airport",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Union Cabinet approves ₹11,000 crore scheme to boost domestic construction equipment manufacturing",
+     "url": "https://newsonair.gov.in/cabinet-approves-%e2%82%b911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
+     "published_date": "2026-11-25"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 4,
+    "col": 5,
+    "answer": "BUMRAH",
+    "clue": "Mumbai Indians' yorker ace, level with Ollie Robinson in the Test list",
+    "topic": "sports",
+    "source": {
+     "title": "Jasprit Bumrah rises to joint second in ICC Test bowling rankings",
+     "url": "https://newsonair.gov.in/jasprit-bumrah-rises-to-joint-second-in-icc-test-bowling-rankings/",
+     "published_date": "2026-11-25"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 5,
+    "answer": "MODI",
+    "clue": "Former Gujarat chief minister whose three Cs are classroom, company and career",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi chairs 55th PRAGATI meeting, reviews key projects",
+     "url": "https://newsonair.gov.in/pm-modi-chairs-55th-pragati-meeting-reviews-key-projects/",
+     "published_date": "2026-11-25"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 5,
+    "answer": "HINDI",
+    "clue": "Its Diwas is 14 September; C.I.D. and Kabhi Kabhie speak it at IFFI",
+    "topic": "entertainment",
+    "source": {
+     "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+     "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+     "published_date": "2026-11-25"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "PLAYBACK": {
+   "where": "body",
+   "level": "medium"
+  },
+  "BHOPAL": {
+   "where": "body",
+   "level": "medium"
+  },
+  "ASSAM": {
+   "where": "body",
+   "level": "direct"
+  },
+  "BUMRAH": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "MODI": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "HINDI": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "GOA": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "NAGPUR": {
+   "where": "headline",
+   "level": "direct"
+  }
+ }
+]

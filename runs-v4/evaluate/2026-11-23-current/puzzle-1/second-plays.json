@@ -1,0 +1,115 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "POULTRY"
+   },
+   {
+    "word": "3D",
+    "guess": "NORTHEAST"
+   },
+   {
+    "word": "6A",
+    "guess": "CHAND"
+   },
+   {
+    "word": "4D",
+    "guess": "GUNN"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 4
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "POULTRY"
+   },
+   {
+    "word": "4D",
+    "guess": "GUNN"
+   },
+   {
+    "word": "7A",
+    "guess": "PANORAMA"
+   },
+   {
+    "word": "8A",
+    "guess": "DETECTIVE"
+   },
+   {
+    "word": "3D",
+    "guess": "NORTHEAST"
+   },
+   {
+    "word": "1D",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "MANGA"
+   },
+   {
+    "word": "3D",
+    "guess": "NORTHEAST"
+   },
+   {
+    "word": "5A",
+    "guess": "POULTRY"
+   },
+   {
+    "word": "1D",
+    "guess": "RUPEE"
+   },
+   {
+    "word": "4D",
+    "guess": "GUNN"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+ }
+]

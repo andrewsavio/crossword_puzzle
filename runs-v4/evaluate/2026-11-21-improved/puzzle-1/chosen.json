@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-21-improved-1",
+  "news_date": "2026-11-21",
+  "grid": [
+   "###ROUNDS",
+   "########P",
+   "TRUMP#GOA",
+   "####U#U#N",
+   "####N#J#I",
+   "###MEDALS",
+   "######R#H",
+   "##BHOPAL#",
+   "######T##"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 4,
+    "answer": "ROUNDS",
+    "clue": "Bell to bell, 358 film entries faced two or three of these",
+    "topic": "entertainment",
+    "source": {
+     "title": "IFFI 2026: Non-Feature Film Jury highlights cinema’s power to transcend boundaries",
+     "url": "https://newsonair.gov.in/iffi-2026-non-feature-film-jury-highlights-cinemas-power-to-transcend-boundaries/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "SPANISH",
+    "clue": "Language of Madrid and Messi; also describes Juana Macías's IFFI premiere Looking for Michael",
+    "topic": "entertainment",
+    "source": {
+     "title": "Spanish film ‘Looking for Michael’ premieres at 57th IFFI",
+     "url": "https://newsonair.gov.in/spanish-film-looking-for-michael-premieres-at-57th-iffi/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "answer": "TRUMP",
+    "clue": "His name suits a winning card; he played India's against the Federal Reserve",
+    "topic": "current_affairs",
+    "source": {
+     "title": "US President praises India’s economic growth & low interest rates",
+     "url": "https://newsonair.gov.in/us-president-praises-indias-economic-growth-low-interest-rates/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 5,
+    "answer": "PUNE",
+    "clue": "Peshwas once held court here; lately C. P. Radhakrishnan addressed the graduates",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Vice President calls on graduates to use their knowledge & skills for benefit of society",
+     "url": "https://newsonair.gov.in/vice-president-to-visit-maharashtra-tamil-nadu/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 7,
+    "answer": "GOA",
+    "clue": "Baga Beach's state, whose beauty charmed first-time IFFI visitor Ambuj Anand",
+    "topic": "entertainment",
+    "source": {
+     "title": "Prasar Bharati initiative ‘Page Se Pitch Tak’ aims to bridge gap between writers and film industry at 57th IFFI",
+     "url": "https://newsonair.gov.in/prasar-bharati-initiative-page-se-pitch-tak-aims-to-bridge-gap-between-writers-and-film-industry-at-57th-iffi/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "GUJARAT",
+    "clue": "Gir's lions have company: over 1,150 police players are competing in this state",
+    "topic": "sports",
+    "source": {
+     "title": "3rd All India Police Badminton Cluster 2026-27 underway at Veer Savarkar Sports Complex in Gujarat",
+     "url": "https://newsonair.gov.in/3rd-all-india-police-badminton-cluster-2026-27-underway-at-veer-savarkar-sports-complex-in-gujarat/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 6,
+    "col": 4,
+    "answer": "MEDALS",
+    "clue": "No race was run, yet JIPMER's young doctors took these home from Nadda",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Health Minister J. P. Nadda urges young doctors to adopt electronic prescriptions & help digitise patients’ medical records under ABHA system",
+     "url": "https://newsonair.gov.in/health-minister-j-p-nadda-urges-young-doctors-to-adopt-electronic-prescriptions-help-digitise-patients-medical-records-under-abha-system/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 8,
+    "col": 3,
+    "answer": "BHOPAL",
+    "clue": "Madhya Pradesh's lake city, where South Korean hopes sank 2-1",
+    "topic": "sports",
+    "source": {
+     "title": "India defeat South Korea 2-1 in Women’s Asian Champions Trophy",
+     "url": "https://newsonair.gov.in/india-defeat-south-korea-2-1-in-womens-asian-champions-trophy/",
+     "published_date": "2026-11-21"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "GOA": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "SPANISH": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "GUJARAT": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "MEDALS": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "BHOPAL": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "ROUNDS": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "PUNE": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "TRUMP": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]

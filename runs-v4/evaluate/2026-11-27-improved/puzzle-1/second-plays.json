@@ -1,0 +1,127 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "4D",
+    "guess": "BENGAL"
+   },
+   {
+    "word": "1D",
+    "guess": "KERALAM"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "GOA"
+   },
+   {
+    "word": "6A",
+    "guess": "CHESS"
+   },
+   {
+    "word": "8A",
+    "guess": "MUMBAI"
+   },
+   {
+    "word": "3A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "GOA"
+   },
+   {
+    "word": "8A",
+    "guess": "MUMBAI"
+   },
+   {
+    "word": "4D",
+    "guess": "BENGAL"
+   },
+   {
+    "word": "1D",
+    "guess": "KERALAM"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "3A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 4
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "GOA"
+   },
+   {
+    "word": "4D",
+    "guess": "BENGAL"
+   },
+   {
+    "word": "2D",
+    "guess": "RUSSIA"
+   },
+   {
+    "word": "8A",
+    "guess": "MUMBAI"
+   },
+   {
+    "word": "1D",
+    "guess": "KERALAM"
+   },
+   {
+    "word": "6A",
+    "guess": "CHESS"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "3A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

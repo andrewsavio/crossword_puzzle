@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-20-current-2",
+  "news_date": "2026-11-20",
+  "grid": [
+   "A#C#M##A#",
+   "Y#AWAS#N#",
+   "U#N#N##I#",
+   "SEN#D##M#",
+   "H#E#O##A#",
+   "M#S#V##T#",
+   "A##JIJAI#",
+   "N######O#",
+   "#KOWLOON#"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "AYUSHMAN",
+    "clue": "This word, meaning long-lived, names the 1.75 lakh Arogya Mandirs President Murmu praised.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "President says govt initiatives have expanded healthcare services and medical education across country",
+     "url": "https://newsonair.gov.in/president-says-govt-initiatives-have-expanded-healthcare-services-and-medical-education-across-country/",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "CANNES",
+    "clue": "French Riviera town whose famous film festival screened Fatherland before it opened IFFI.",
+    "topic": "entertainment",
+    "source": {
+     "title": "57th IFFI opens with house-full film “Fatherland”",
+     "url": "https://newsonair.gov.in/57th-iffi-opens-with-house-full-film-fatherland/",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "MANDOVI",
+    "clue": "Goan river whose waterfront has bird-themed installations for the 57th IFFI.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Panaji, Goa all set for 57th International Film Festival of India",
+     "url": "https://newsonair.gov.in/panaji-goa-all-set-for-57th-international-film-festival-of-india/",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 1,
+    "col": 8,
+    "answer": "ANIMATION",
+    "clue": "Japan, France and China bring drawings to life in this new IFFI section.",
+    "topic": "entertainment",
+    "source": {
+     "title": "57th International Film Festival of India to begin in Goa with grand opening ceremony",
+     "url": "https://newsonair.gov.in/57th-international-film-festival-of-india-to-begin-today-in-goa-with-grand-opening-ceremony/",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 2,
+    "col": 3,
+    "answer": "AWAS",
+    "clue": "The PM's urban Yojana with this 'dwelling' name has sanctioned 1.75 lakh more homes.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Govt sanctions 1.75 lakh houses under Pradhan Mantri Awas Yojana – Urban 2.0",
+     "url": "https://newsonair.gov.in/govt-sanctions-1-75-lakh-houses-under-pradhan-mantri-awas-yojana-urban-2-0/",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "SEN",
+    "clue": "This is the surname of Lakshya, who beat Loh Kean Yew in Hong Kong.",
+    "topic": "sports",
+    "source": {
+     "title": "Badminton: Lakshya Sen enters Men’s Singles Semifinals of Hong Kong Open",
+     "url": "https://newsonair.gov.in/badminton-lakshya-sen-enters-mens-singles-semifinals-of-hong-kong-open/",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 4,
+    "answer": "JIJAI",
+    "clue": "Marathi film starring Rinku Rajguru, named in honour of Shivaji's mother.",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Jijai’ review: A reckless response to the sexual assault of women",
+     "url": "https://scroll.in/reel/1097126/jijai-review-a-reckless-response-to-the-sexual-assault-of-women",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 2,
+    "answer": "KOWLOON",
+    "clue": "This Hong Kong peninsula, facing the main island, hosted Lakshya's quarterfinal win.",
+    "topic": "sports",
+    "source": {
+     "title": "Badminton: Lakshya Sen enters Men’s Singles Semifinals of Hong Kong Open",
+     "url": "https://newsonair.gov.in/badminton-lakshya-sen-enters-mens-singles-semifinals-of-hong-kong-open/",
+     "published_date": "2026-11-20"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "JIJAI": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "ANIMATION": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "MANDOVI": {
+   "where": "body",
+   "level": "direct"
+  },
+  "AWAS": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "KOWLOON": {
+   "where": "body",
+   "level": "direct"
+  },
+  "CANNES": {
+   "where": "body",
+   "level": "direct"
+  },
+  "SEN": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "AYUSHMAN": {
+   "where": "body",
+   "level": "direct"
+  }
+ }
+]

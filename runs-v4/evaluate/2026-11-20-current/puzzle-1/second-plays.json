@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "8A",
+    "guess": "AWAS"
+   },
+   {
+    "word": "7A",
+    "guess": "BANK"
+   },
+   {
+    "word": "5A",
+    "guess": "JAISWAL"
+   },
+   {
+    "word": "3A",
+    "guess": "INNINGS"
+   },
+   {
+    "word": "6A",
+    "guess": "KOWLOON"
+   },
+   {
+    "word": "2D",
+    "guess": "LIVESTOCK"
+   },
+   {
+    "word": "1D",
+    "guess": "TIANJIN"
+   },
+   {
+    "word": "4D",
+    "guess": "CANNES"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 8
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "3A",
+    "guess": "INNINGS"
+   },
+   {
+    "word": "8A",
+    "guess": "AWAS"
+   },
+   {
+    "word": "7A",
+    "guess": "BANK"
+   },
+   {
+    "word": "2D",
+    "guess": "LIVESTOCK"
+   },
+   {
+    "word": "4D",
+    "guess": "CANNES"
+   },
+   {
+    "word": "6A",
+    "guess": "KOWLOON"
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "8A",
+    "guess": "AWAS"
+   },
+   {
+    "word": "7A",
+    "guess": "BANK"
+   },
+   {
+    "word": "3A",
+    "guess": "INNINGS"
+   },
+   {
+    "word": "5A",
+    "guess": "JAISWAL"
+   },
+   {
+    "word": "1D",
+    "guess": "TIANJIN"
+   },
+   {
+    "word": "2D",
+    "guess": "LIVESTOCK"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

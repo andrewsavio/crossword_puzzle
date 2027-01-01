@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-23-current-1",
+  "news_date": "2026-11-23",
+  "grid": [
+   "N##MANGA#",
+   "E#G##O###",
+   "POULTRY##",
+   "A#N##T###",
+   "L#N#CHAND",
+   "#####E###",
+   "PANORAMA#",
+   "#####S###",
+   "DETECTIVE"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "NEPAL",
+    "clue": "India promised 24,000 crore rupees in this neighbour's own currency for its development.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India, Nepal ink 8 agreements in key projects including hydropower, health and infrastructure",
+     "url": "https://newsonair.gov.in/india-nepal-ink-8-agreements-in-key-projects-including-hydropower-health-and-infrastructure/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 1,
+    "col": 4,
+    "answer": "MANGA",
+    "clue": "These Japanese comics feature in quarterly masterclasses under IICT's new partnership.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "IICT signs MoU with Wacom India to strengthen India-Japan cooperation in creative technologies and skill development",
+     "url": "https://newsonair.gov.in/iict-signs-mou-with-wacom-india-to-strengthen-india-japan-cooperation-in-creative-technologies-and-skill-development/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "NORTHEAST",
+    "clue": "Amit Shah's development compass points here, midway between two of its main directions.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "HM Amit Shah says, development of Northeast & employment generation for young people remains top priority for Govt",
+     "url": "https://newsonair.gov.in/hm-amit-shah-says-development-of-northeast-employment-generation-for-young-people-remains-top-priority-for-govt/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 3,
+    "answer": "GUNN",
+    "clue": "Private eye Raymond in Brad Bird's film shares this surname with Guardians director James.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Director Brad Bird brings animated sci-fi film ‘Ray Gunn’ to IFFI 2026",
+     "url": "https://newsonair.gov.in/director-brad-bird-brings-animated-sci-fi-film-ray-gunn-to-iffi-2026/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "answer": "POULTRY",
+    "clue": "Chickens, ducks and turkeys, collectively, name the farm in Mohammadreza Ardalan's Iranian film title.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Iranian film ‘Poultry Farm’ explores challenges faced by undocumented children at 57th IFFI",
+     "url": "https://newsonair.gov.in/iranian-film-poultry-farm-explores-challenges-faced-by-undocumented-children-at-57th-iffi/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 5,
+    "answer": "CHAND",
+    "clue": "Major Dhyan, the legend who toured New Zealand in 1926, had this surname.",
+    "topic": "sports",
+    "source": {
+     "title": "India win three-match hockey series against New Zealand 1-0",
+     "url": "https://newsonair.gov.in/india-win-three-match-hockey-series-against-new-zealand-1-0/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 1,
+    "answer": "PANORAMA",
+    "clue": "Choudhury's Surjyamukhi joins IFFI's 'Indian' section, named like a phone camera's wide mode.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Assamese filmmaker Antara G.G. Choudhury expresses gratitude over ‘Surjyamukhi’ selection at IFFI",
+     "url": "https://newsonair.gov.in/assamese-filmmaker-antara-g-g-choudhury-expresses-gratitude-over-surjyamukhi-selection-at-iffi/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "DETECTIVE",
+    "clue": "Brad Bird's new animated hero has this crime-solving job, like Byomkesh Bakshi.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Director Brad Bird brings animated sci-fi film ‘Ray Gunn’ to IFFI 2026",
+     "url": "https://newsonair.gov.in/director-brad-bird-brings-animated-sci-fi-film-ray-gunn-to-iffi-2026/",
+     "published_date": "2026-11-23"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "NORTHEAST": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "POULTRY": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "GUNN": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "PANORAMA": {
+   "where": "body",
+   "level": "medium"
+  },
+  "MANGA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "DETECTIVE": {
+   "where": "body",
+   "level": "direct"
+  },
+  "NEPAL": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "CHAND": {
+   "where": "body",
+   "level": "direct"
+  }
+ }
+]

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-25-current-1",
+ "news_date": "2026-11-25",
+ "grid": [
+  "L#JAPAN##",
+  "E###A####",
+  "G###D#J##",
+  "A#R#M#U##",
+  "CHINA#B##",
+  "Y#Y###I##",
+  "#NANGAL##",
+  "##D###E##",
+  "##H#UREA#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "LEGACY",
+   "clue": "IFFI is honouring what Lata, Asha and Janaki handed down to later generations.",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+    "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "JAPAN",
+   "clue": "Tokyo is the capital of this country, beaten 4-0 by India in Bhopal.",
+   "topic": "sports",
+   "source": {
+    "title": "Indian women’s hockey team reaches highest-ever fourth position in FIH rankings",
+    "url": "https://newsonair.gov.in/indian-womens-hockey-team-reaches-highest-ever-fourth-position-in-fih-rankings/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "PADMA",
+   "clue": "Mohan Bhagwat opened a festival named after this family of civilian honours.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "RSS Chief calls upon youth to lead India’s development journey",
+    "url": "https://newsonair.gov.in/rss-chief-calls-upon-youth-to-lead-indias-development-journey/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "answer": "JUBILEE",
+   "clue": "Yash Chopra's Kabhi Kabhie has reached its golden one, and IFFI is celebrating.",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+    "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "answer": "RIYADH",
+   "clue": "Its name means gardens in Arabic, and its Financial Center houses the PIF tower.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Saudi Arabia, Houthis trade threat warnings for Red Sea Ports; 2 Indians injured in attack on Riyadh skyscrape",
+    "url": "https://newsonair.gov.in/saudi-arabia-houthis-trade-threat-warnings-for-red-sea-ports-2-indians-injured-in-attack-on-riyadh-skyscrape/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "CHINA",
+   "clue": "Chen Tong scored for this Asian giant in its 6-2 defeat by India.",
+   "topic": "sports",
+   "source": {
+    "title": "Hockey: India beat China 6-2 in league-stage match of Women’s Asian Champions Trophy",
+    "url": "https://newsonair.gov.in/hockey-india-beat-china-6-2-in-league-stage-match-of-womens-asian-champions-trophy/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "answer": "NANGAL",
+   "clue": "NFL will replace its ageing fertiliser plant in this Punjab town on the Sutlej.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Government approves six brownfield urea plants with ₹54,000 crore investment",
+    "url": "https://newsonair.gov.in/government-approves-six-brownfield-urea-plants-with-%e2%82%b954000-crore-investment/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "answer": "UREA",
+   "clue": "This nitrogen fertiliser will be made at six newly approved brownfield plants.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Government approves six brownfield urea plants with ₹54,000 crore investment",
+    "url": "https://newsonair.gov.in/government-approves-six-brownfield-urea-plants-with-%e2%82%b954000-crore-investment/",
+    "published_date": "2026-11-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "UREA"
+    },
+    {
+     "word": "2A",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "6A",
+     "guess": "CHINA"
+    },
+    {
+     "word": "1D",
+     "guess": "LEGACY"
+    },
+    {
+     "word": "5D",
+     "guess": "RIYADH"
+    },
+    {
+     "word": "3D",
+     "guess": "PADMA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "UREA"
+    },
+    {
+     "word": "6A",
+     "guess": "CHINA"
+    },
+    {
+     "word": "4D",
+     "guess": "JUBILEE"
+    },
+    {
+     "word": "5D",
+     "guess": "RIYADH"
+    },
+    {
+     "word": "1D",
+     "guess": "LEGACY"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "NANGAL"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "CHINA"
+    },
+    {
+     "word": "8A",
+     "guess": "UREA"
+    },
+    {
+     "word": "7A",
+     "guess": "NANGAL"
+    },
+    {
+     "word": "3D",
+     "guess": "PADMA"
+    },
+    {
+     "word": "1D",
+     "guess": "LEGACY"
+    },
+    {
+     "word": "4D",
+     "guess": "JUBILEE"
+    },
+    {
+     "word": "5D",
+     "guess": "RIYADH"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

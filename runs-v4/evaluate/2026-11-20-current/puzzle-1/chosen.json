@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-20-current-1",
+  "news_date": "2026-11-20",
+  "grid": [
+   "T##L#####",
+   "INNINGS##",
+   "A##V#####",
+   "N##E####C",
+   "JAISWAL#A",
+   "I##T####N",
+   "N#KOWLOON",
+   "###C####E",
+   "BANK#AWAS"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "TIANJIN",
+    "clue": "This Chinese port city hosted the 2025 summit where Modi proposed a civilisational forum.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi calls on SCO Nations to utilise digital opportunities for cultural collaboration",
+     "url": "https://newsonair.gov.in/pm-modi-says-sco-creates-fresh-opportunities-for-cultural-cooperation-to-bring-world-together/",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 4,
+    "answer": "LIVESTOCK",
+    "clue": "It moos, not trades, yet Chouhan says its good health makes farmers prosper.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Agriculture Minister Shivraj Singh highlights importance of healthy livestock in prosperity of farmers in country",
+     "url": "https://newsonair.gov.in/agriculture-minister-shivraj-singh-chouhan-highlights-importance-of-healthy-livestock-in-prosperity-of-farmers-in-country/",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "INNINGS",
+    "clue": "This is a team's turn to bat; New Zealand's first in Wellington brought 368.",
+    "topic": "sports",
+    "source": {
+     "title": "1st Test match, Wellington: India reaches 159/1 at stumps in reply to New Zealand’s 1st innings of 368",
+     "url": "https://newsonair.gov.in/1st-test-match-between-india-and-new-zealand-underway-at-wellington/",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "CANNES",
+    "clue": "Fatherland walked this Riviera red carpet before landing on Goa's sunny shore.",
+    "topic": "entertainment",
+    "source": {
+     "title": "57th IFFI opens with house-full film “Fatherland”",
+     "url": "https://newsonair.gov.in/57th-iffi-opens-with-house-full-film-fatherland/",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "JAISWAL",
+    "clue": "External Affairs spokesperson Randhir, who addressed ties with Bangladesh, has this surname.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India reiterates to have positive, constructive and forward-looking relationship with Bangladesh",
+     "url": "https://newsonair.gov.in/india-reiterates-to-have-positive-constructive-and-forward-looking-relationship-with-bangladesh/",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 7,
+    "col": 3,
+    "answer": "KOWLOON",
+    "clue": "This Hong Kong peninsula, facing the main island, hosted Lakshya's quarterfinal win.",
+    "topic": "sports",
+    "source": {
+     "title": "Badminton: Lakshya Sen enters Men’s Singles Semifinals of Hong Kong Open",
+     "url": "https://newsonair.gov.in/badminton-lakshya-sen-enters-mens-singles-semifinals-of-hong-kong-open/",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "BANK",
+    "clue": "Nicholas Hoult's masked gang raids this kind of financial institution in a new thriller.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: A boomer uncle salvages the eat-the-rich ‘How To Rob A Bank’",
+     "url": "https://scroll.in/reel/1097144/review-a-boomer-uncle-salvages-the-eat-the-rich-how-to-rob-a-bank",
+     "published_date": "2026-11-20"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 6,
+    "answer": "AWAS",
+    "clue": "This Hindi word for housing names the PM's scheme that sanctioned 1.75 lakh homes.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Govt sanctions 1.75 lakh houses under Pradhan Mantri Awas Yojana – Urban 2.0",
+     "url": "https://newsonair.gov.in/govt-sanctions-1-75-lakh-houses-under-pradhan-mantri-awas-yojana-urban-2-0/",
+     "published_date": "2026-11-20"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "LIVESTOCK": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "JAISWAL": {
+   "where": "body",
+   "level": "direct"
+  },
+  "INNINGS": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "TIANJIN": {
+   "where": "body",
+   "level": "direct"
+  },
+  "BANK": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "KOWLOON": {
+   "where": "body",
+   "level": "direct"
+  },
+  "CANNES": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "AWAS": {
+   "where": "headline",
+   "level": "direct"
+  }
+ }
+]

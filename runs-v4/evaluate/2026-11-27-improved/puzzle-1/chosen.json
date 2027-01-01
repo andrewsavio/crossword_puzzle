@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-27-improved-1",
+  "news_date": "2026-11-27",
+  "grid": [
+   "##K#####R",
+   "OPENER##U",
+   "##R###B#S",
+   "L#A#CHESS",
+   "A#L###N#I",
+   "GOA###G#A",
+   "A#MUMBAI#",
+   "A#####L##",
+   "N########"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "KERALAM",
+    "clue": "God's Own Country, the southern state President Murmu is visiting for two days",
+    "topic": "current_affairs",
+    "source": {
+     "title": "President Murmu visits Keralam, highlights state’s Ayurvedic heritage",
+     "url": "https://newsonair.gov.in/president-murmu-calls-for-scientific-research-to-strengthen-traditional-medicine/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "RUSSIA",
+    "clue": "Tolstoy's homeland, whose modern conflict gives India's defence chief lessons to study",
+    "topic": "current_affairs",
+    "source": {
+     "title": "CDS General Raja Subramani calls for India-specific approach to future warfare",
+     "url": "https://newsonair.gov.in/cds-general-raja-subramani-calls-for-india-specific-approach-to-future-warfare/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "OPENER",
+    "clue": "First in, Sineth made sure India A's 317 was not safe",
+    "topic": "sports",
+    "source": {
+     "title": "Sri Lanka A defeat India A by 8 wickets to enter Asia Cup Rising Stars final",
+     "url": "https://newsonair.gov.in/sri-lanka-a-defeat-india-a-by-8-wickets-to-enter-asia-cup-rising-stars-final/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "BENGAL",
+    "clue": "Durga Puja land, after 'West', whose actor-MLA Rudranil Ghosh felt proud at IFFI",
+    "topic": "entertainment",
+    "source": {
+     "title": "Bengali film Pratyabarthan team expresses joy over IFFI showcase",
+     "url": "https://newsonair.gov.in/bengali-film-pratyabarthan-team-expresses-joy-over-iffi-showcase/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "LAGAAN",
+    "clue": "Bhuvan's team is 25 not out, as Gowariker told an IFFI audience",
+    "topic": "entertainment",
+    "source": {
+     "title": "Iconic films, masterclasses mark eighth day of IFFI 2026",
+     "url": "https://newsonair.gov.in/iffi-day-eight-features-star-studded-panel-film-screenings/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 4,
+    "col": 5,
+    "answer": "CHESS",
+    "clue": "Sixty-four squares, two rivals, and still nothing between Gukesh and Sindarov",
+    "topic": "sports",
+    "source": {
+     "title": "FIDE World Chess Championship: Gukesh and Sindarov level at 1.5 points after three games",
+     "url": "https://newsonair.gov.in/fide-world-chess-championship-gukesh-and-sindarov-level-at-1-5-points-after-three-games/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "GOA",
+    "clue": "India's smallest state, where actor Gordhan Singh has attended IFFI for four years",
+    "topic": "entertainment",
+    "source": {
+     "title": "Actor Gordhan Singh highlights IFFI’s role in connecting global film fraternity",
+     "url": "https://newsonair.gov.in/actor-gordhan-singh-highlights-iffis-role-in-connecting-global-film-fraternity/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 7,
+    "col": 3,
+    "answer": "MUMBAI",
+    "clue": "Marine Drive city where Ayushmann's Prem becomes a ghar jamai",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: In ‘Yeh Prem Mol Liya’, love is tested, as is tradition",
+     "url": "https://scroll.in/reel/1097321/review-in-yeh-prem-mol-liya-love-is-tested-as-is-tradition",
+     "published_date": "2026-11-27"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "MUMBAI": {
+   "where": "body",
+   "level": "medium"
+  },
+  "KERALAM": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "OPENER": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "BENGAL": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "GOA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "LAGAAN": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "CHESS": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "RUSSIA": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]

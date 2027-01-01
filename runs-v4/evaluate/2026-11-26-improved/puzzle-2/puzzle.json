@@ -1,0 +1,260 @@
+{
+ "puzzle_id": "test-2026-11-26-improved-2",
+ "news_date": "2026-11-26",
+ "grid": [
+  "#AMBEDKAR",
+  "B##H#####",
+  "U#GOA##G#",
+  "M##P###E#",
+  "ROMANIAN#",
+  "A##L#N#E#",
+  "H####D#V#",
+  "#####I#A#",
+  "PATEKAR##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "answer": "AMBEDKAR",
+   "clue": "Babasaheb, whose drafting work still earns him praise in Modi's newspaper piece",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi calls for strengthening constitutional values and placing India First in national endeavours",
+    "url": "https://newsonair.gov.in/pm-modi-calls-for-strengthening-constitutional-values-and-placing-india-first-in-national-endeavours/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "BHOPAL",
+   "clue": "Madhya Pradesh's City of Lakes, where Deepika struck twice against Japan",
+   "topic": "sports",
+   "source": {
+    "title": "India thrash Japan 4-0 to enter Women’s Asian Champions Trophy semi-finals",
+    "url": "https://newsonair.gov.in/india-thrash-japan-4-0-to-enter-womens-asian-champions-trophy-semi-finals/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "BUMRAH",
+   "clue": "Yorker specialist who rose three places to joint-second in the Test bowling rankings",
+   "topic": "sports",
+   "source": {
+    "title": "ICC Test rankings: Pant, Gill, Jaiswal break into top 10",
+    "url": "https://newsonair.gov.in/icc-test-rankings-pant-gill-jaiswal-break-into-top-10/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "answer": "GOA",
+   "clue": "Sun, sand, susegad, and lately a parade of film festival floats",
+   "topic": "entertainment",
+   "source": {
+    "title": "WAVES Film Bazaar at IFFI in Goa attracts 2,288 delegates from 54 countries",
+    "url": "https://newsonair.gov.in/waves-film-bazaar-at-iffi-in-goa-attracts-2288-delegates-from-54-countries/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "answer": "GENEVA",
+   "clue": "Red Cross headquarters city where Gukesh drew his second game with Sindarov",
+   "topic": "sports",
+   "source": {
+    "title": "D Gukesh settles for draw in second game at FIDE World Chess Championship in Geneva",
+    "url": "https://newsonair.gov.in/d-gukesh-settles-for-draw-in-second-game-at-fide-world-chess-championship-in-geneva/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "ROMANIAN",
+   "clue": "Nationality of gymnast Nadia Comaneci and of I Matter director Alina Șerban",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI 2026 showcases growing contribution of women to cinema",
+    "url": "https://newsonair.gov.in/iffi-2026-showcases-growing-contribution-of-women-to-cinema/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "answer": "INDIA",
+   "clue": "Awoke to freedom at midnight; lately its roots stirred visiting filmmaker Alina Șerban",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI 2026 showcases growing contribution of women to cinema",
+    "url": "https://newsonair.gov.in/iffi-2026-showcases-growing-contribution-of-women-to-cinema/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "PATEKAR",
+   "clue": "Nana, but nobody's grandfather here: IFFI's Homage section screened his Diksha",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tributes to cinema legends, masterclasses, special film screenings mark seventh day of IFFI",
+    "url": "https://newsonair.gov.in/iffi-day-7-features-kantara-a-legend-chapter-1/",
+    "published_date": "2026-11-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "GOA"
+    },
+    {
+     "word": "2D",
+     "guess": "BHOPAL"
+    },
+    {
+     "word": "3D",
+     "guess": "BUMRAH"
+    },
+    {
+     "word": "5D",
+     "guess": "GENEVA"
+    },
+    {
+     "word": "7D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "6A",
+     "guess": "ROMANIAN"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "GOA"
+    },
+    {
+     "word": "5D",
+     "guess": "GENEVA"
+    },
+    {
+     "word": "6A",
+     "guess": "ROMANIAN"
+    },
+    {
+     "word": "8A",
+     "guess": "PATEKAR"
+    },
+    {
+     "word": "7D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "BHOPAL"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "GOA"
+    },
+    {
+     "word": "5D",
+     "guess": "GENEVA"
+    },
+    {
+     "word": "7D",
+     "guess": "INDIA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "ROMANIAN"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "BHOPAL"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

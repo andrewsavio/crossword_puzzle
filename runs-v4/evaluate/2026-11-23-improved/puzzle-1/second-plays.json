@@ -1,0 +1,115 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "CENTURY"
+   },
+   {
+    "word": "4A",
+    "guess": "KASHMIR"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "TEHRAN"
+   },
+   {
+    "word": "4A",
+    "guess": "KASHMIR"
+   },
+   {
+    "word": "5D",
+    "guess": "ALIENS"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": "IRON"
+   },
+   {
+    "word": "8A",
+    "guess": "SPAIN"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "NAVY"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "6D",
+    "guess": "IRON"
+   },
+   {
+    "word": "4A",
+    "guess": "KASHMIR"
+   },
+   {
+    "word": "3D",
+    "guess": "AYODHYA"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "NAVY"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+ }
+]

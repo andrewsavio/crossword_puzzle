@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "GUJARAT"
+   },
+   {
+    "word": "8A",
+    "guess": "BIHAR"
+   },
+   {
+    "word": "7A",
+    "guess": "SEED"
+   },
+   {
+    "word": "1A",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "2D",
+    "guess": "ROUNDS"
+   },
+   {
+    "word": "6D",
+    "guess": "THEATRE"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "GUJARAT"
+   },
+   {
+    "word": "8A",
+    "guess": "BIHAR"
+   },
+   {
+    "word": "4D",
+    "guess": "KASHMIR"
+   },
+   {
+    "word": "6D",
+    "guess": "THEATRE"
+   },
+   {
+    "word": "7A",
+    "guess": "SEED"
+   },
+   {
+    "word": "2D",
+    "guess": "ROUNDS"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "8A",
+    "guess": "BIHAR"
+   },
+   {
+    "word": "5A",
+    "guess": "GUJARAT"
+   },
+   {
+    "word": "4D",
+    "guess": "KASHMIR"
+   },
+   {
+    "word": "7A",
+    "guess": "SEED"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "ROUNDS"
+   },
+   {
+    "word": "6D",
+    "guess": "THEATRE"
+   },
+   {
+    "word": "3D",
+    "guess": "TRUMP"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

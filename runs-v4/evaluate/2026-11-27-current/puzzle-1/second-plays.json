@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "OCEAN"
+   },
+   {
+    "word": "3D",
+    "guess": "SURVEY"
+   },
+   {
+    "word": "5D",
+    "guess": "WARFARE"
+   },
+   {
+    "word": "6A",
+    "guess": "PRODUCER"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "7D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "PUNE"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "OCEAN"
+   },
+   {
+    "word": "5D",
+    "guess": "WARFARE"
+   },
+   {
+    "word": "6A",
+    "guess": "PRODUCER"
+   },
+   {
+    "word": "8A",
+    "guess": "TEMPLE"
+   },
+   {
+    "word": "7D",
+    "guess": "CAVE"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "AFFIDAVIT"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "PUNE"
+   },
+   {
+    "word": "1A",
+    "guess": "OCEAN"
+   },
+   {
+    "word": "2D",
+    "guess": "AFFIDAVIT"
+   },
+   {
+    "word": "5D",
+    "guess": "WARFARE"
+   },
+   {
+    "word": "6A",
+    "guess": "PRODUCER"
+   },
+   {
+    "word": "8A",
+    "guess": "TEMPLE"
+   },
+   {
+    "word": "3D",
+    "guess": "SURVEY"
+   },
+   {
+    "word": "7D",
+    "guess": "CAVE"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 8
+ }
+]

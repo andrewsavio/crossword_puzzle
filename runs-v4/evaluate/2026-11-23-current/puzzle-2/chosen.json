@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-23-current-2",
+  "news_date": "2026-11-23",
+  "grid": [
+   "########C",
+   "##S#P#T#Y",
+   "##A#U#E#P",
+   "JALANDHAR",
+   "A#U#J#R#U",
+   "MANGA#A#S",
+   "U#K#B#N##",
+   "N#H######",
+   "#CENTURY#"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "CYPRUS",
+    "clue": "This Mediterranean island nation joined India for a maritime business forum in Mumbai.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India steps up efforts to strengthen shipbuilding industry with ₹69,725 crore package",
+     "url": "https://newsonair.gov.in/india-cyprus-maritime-business-forum-explores-opportunities-for-maritime-cooperation-and-investment/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 3,
+    "answer": "SALUNKHE",
+    "clue": "This is the surname of Akanksha, who won the women's national title in Mumbai.",
+    "topic": "sports",
+    "source": {
+     "title": "Abhay Singh & Akanksha Salunkhe clinch singles titles at National Squash Championships 2026",
+     "url": "https://newsonair.gov.in/abhay-singh-akanksha-salunkhe-clinch-singles-titles-at-national-squash-championships-2026/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 5,
+    "answer": "PUNJAB",
+    "clue": "Police from this state, whose capital is Chandigarh, beat CAG Delhi 3-1.",
+    "topic": "sports",
+    "source": {
+     "title": "Punjab Police beat CAG Delhi 3-1 in Pool-C match at 43rd Indian Oil Servo Surjit Hockey Tournament",
+     "url": "https://newsonair.gov.in/punjab-police-beat-cag-delhi-3-1-in-pool-c-match-at-43rd-indian-oil-servo-surjit-hockey-tournament/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "answer": "TEHRAN",
+    "clue": "Film hero Havar's job hunt ends near a capital whose letters rearrange into 'anther'.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Iranian film ‘Poultry Farm’ explores challenges faced by undocumented children at 57th IFFI",
+     "url": "https://newsonair.gov.in/iranian-film-poultry-farm-explores-challenges-faced-by-undocumented-children-at-57th-iffi/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "JALANDHAR",
+    "clue": "Water, 'jal', begins this city where Indian Oil and BSF could not be separated.",
+    "topic": "sports",
+    "source": {
+     "title": "43rd IndianOil SERVO Surjit Hockey Tournament: Indian Oil Mumbai & BSF Jalandhar match ends in 1- 1 draw",
+     "url": "https://newsonair.gov.in/43rd-indianoil-servo-surjit-hockey-tournament-indian-oil-mumbai-bsf-jalandhar-match-ends-in-1-1-draw/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "JAMUN",
+    "clue": "Ottanjaavalmaram, a Malayalam film at IFFI, means a lone tree of this purple fruit.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Seen at IFFI: The many faces of dementia in ‘A Fading Man’, ‘Ottanjaavalmaram’ and ‘Queen at Sea’",
+     "url": "https://scroll.in/reel/1097171/seen-at-iffi-the-many-faces-of-dementia-in-a-fading-man-ottanjaavalmaram-and-queen-at-sea",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "MANGA",
+    "clue": "These Japanese comics feature in quarterly masterclasses under IICT's new partnership.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "IICT signs MoU with Wacom India to strengthen India-Japan cooperation in creative technologies and skill development",
+     "url": "https://newsonair.gov.in/iict-signs-mou-with-wacom-india-to-strengthen-india-japan-cooperation-in-creative-technologies-and-skill-development/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 2,
+    "answer": "CENTURY",
+    "clue": "KL Rahul has now made this score of 100-plus in all four SENA countries.",
+    "topic": "sports",
+    "source": {
+     "title": "India-New Zealand first Test ends in a draw",
+     "url": "https://newsonair.gov.in/india-new-zealand-first-test-ends-in-a-draw/",
+     "published_date": "2026-11-23"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "JALANDHAR": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "SALUNKHE": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "CYPRUS": {
+   "where": "body",
+   "level": "direct"
+  },
+  "JAMUN": {
+   "where": "body",
+   "level": "medium"
+  },
+  "TEHRAN": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "PUNJAB": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "CENTURY": {
+   "where": "body",
+   "level": "direct"
+  },
+  "MANGA": {
+   "where": "body",
+   "level": "direct"
+  }
+ }
+]

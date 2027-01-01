@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "MODI"
+   },
+   {
+    "word": "4D",
+    "guess": "FRANCE"
+   },
+   {
+    "word": "1D",
+    "guess": "DELHI"
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": "OMAN"
+   },
+   {
+    "word": "5A",
+    "guess": "SHIVAJI"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "MODI"
+   },
+   {
+    "word": "4D",
+    "guess": "FRANCE"
+   },
+   {
+    "word": "5A",
+    "guess": "SHIVAJI"
+   },
+   {
+    "word": "7A",
+    "guess": "SECRETARY"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": "OMAN"
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "MODI"
+   },
+   {
+    "word": "4D",
+    "guess": "FRANCE"
+   },
+   {
+    "word": "6D",
+    "guess": "EGYPT"
+   },
+   {
+    "word": "2A",
+    "guess": "OMAN"
+   },
+   {
+    "word": "1D",
+    "guess": "DELHI"
+   },
+   {
+    "word": "7A",
+    "guess": "SECRETARY"
+   },
+   {
+    "word": "5A",
+    "guess": "SHIVAJI"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

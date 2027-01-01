@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "4D",
+    "guess": "CHINA"
+   },
+   {
+    "word": "6A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "5D",
+    "guess": "GOA"
+   },
+   {
+    "word": "1D",
+    "guess": "AMERICAN"
+   },
+   {
+    "word": "3A",
+    "guess": "MODI"
+   },
+   {
+    "word": "5A",
+    "guess": "GOWARIKER"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "5D",
+    "guess": "GOA"
+   },
+   {
+    "word": "4D",
+    "guess": "CHINA"
+   },
+   {
+    "word": "1D",
+    "guess": "AMERICAN"
+   },
+   {
+    "word": "3A",
+    "guess": "MODI"
+   },
+   {
+    "word": "5A",
+    "guess": "GOWARIKER"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "5D",
+    "guess": "GOA"
+   },
+   {
+    "word": "4D",
+    "guess": "CHINA"
+   },
+   {
+    "word": "1D",
+    "guess": "AMERICAN"
+   },
+   {
+    "word": "1A",
+    "guess": "ASSAM"
+   },
+   {
+    "word": "5A",
+    "guess": "GOWARIKER"
+   },
+   {
+    "word": "3A",
+    "guess": "MODI"
+   },
+   {
+    "word": "2A",
+    "guess": "MEDALS"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

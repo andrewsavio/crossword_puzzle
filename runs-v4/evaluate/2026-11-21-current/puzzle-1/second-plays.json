@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "SAVARKAR"
+   },
+   {
+    "word": "1A",
+    "guess": "SPANISH"
+   },
+   {
+    "word": "3D",
+    "guess": "BASIN"
+   },
+   {
+    "word": "7A",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "ATESHGAH"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "SPANISH"
+   },
+   {
+    "word": "1D",
+    "guess": "SAVARKAR"
+   },
+   {
+    "word": "7A",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "6A",
+    "guess": "MANGA"
+   },
+   {
+    "word": "5D",
+    "guess": "LYARI"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "SPANISH"
+   },
+   {
+    "word": "1D",
+    "guess": "SAVARKAR"
+   },
+   {
+    "word": "2D",
+    "guess": "GENOMIC"
+   },
+   {
+    "word": "4A",
+    "guess": "ATESHGAH"
+   },
+   {
+    "word": "7A",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

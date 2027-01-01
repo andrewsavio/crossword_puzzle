@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-28-current-2",
+ "news_date": "2026-11-28",
+ "grid": [
+  "######O#D",
+  "##M#LOCKE",
+  "GOA###E#B",
+  "##R###A#U",
+  "FOREMAN#T",
+  "##I######",
+  "#PANORAMA",
+  "##G######",
+  "#GENOMICS"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "OCEAN",
+   "clue": "Ministers meeting in Delhi sought stability across this vast water body named after India.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India announces $500000 grant for Indian Ocean Rim Association institution’s capacity-building; adopts Delhi Communiqué 2026 for peaceful and stable Indian Ocean",
+    "url": "https://newsonair.gov.in/india-announces-500000-grant-for-indian-ocean-rim-association-institutions-capacity-building-adopts-delhi-communique-2026-for-peaceful-and-stable-indian-ocean/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "DEBUT",
+   "clue": "Gurnoor Brar made this first Test appearance for India in Christchurch.",
+   "topic": "sports",
+   "source": {
+    "title": "IND vs NZ 2nd Test: India trails by 240 runs in their first innings at stumps on Day 2",
+    "url": "https://newsonair.gov.in/ind-vs-nz-2nd-test-five-wicket-haul-for-akash-deep-in-first-innings-on-day-two/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "answer": "MARRIAGE",
+   "clue": "Annpurna Devi wants no child entering this knot-tying institution by 2030.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Union Minister Annpurna Devi calls upon all citizens to actively participate in achieving goal of child marriage-free India by 2030",
+    "url": "https://newsonair.gov.in/union-minister-annpurna-devi-calls-upon-all-citizens-to-actively-participate-in-achieving-goal-of-child-marriage-free-india-by-2030/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "answer": "LOCKE",
+   "clue": "Sounds like something securing a door, but it's Ivan's 85-minute car ride.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Weekend Watch: ‘Locke’ is a treat for Tom Hardy fans",
+    "url": "https://scroll.in/reel/1097386/weekend-watch-locke-is-a-treat-for-tom-hardy-fans",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "GOA",
+   "clue": "Coastal Indian state where the 57th IFFI wraps up after nine days.",
+   "topic": "entertainment",
+   "source": {
+    "title": "57th International Film Festival of India to conclude in Goa today after nine days of cinematic celebration",
+    "url": "https://newsonair.gov.in/iffi-to-draw-its-curtains-today-in-goa-bringing-9-days-of-cinematic-brilliance-artistic-expression-to-close/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "FOREMAN",
+   "clue": "Worksite supervisor, the job held by BMW-driving Ivan in a 2013 film.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Weekend Watch: ‘Locke’ is a treat for Tom Hardy fans",
+    "url": "https://scroll.in/reel/1097386/weekend-watch-locke-is-a-treat-for-tom-hardy-fans",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "answer": "PANORAMA",
+   "clue": "Phone cameras offer this wide mode; IFFI's \"Indian\" one includes Hanuman Ansh.",
+   "topic": "entertainment",
+   "source": {
+    "title": "57th International Film Festival of India to conclude in Goa today after nine days of cinematic celebration",
+    "url": "https://newsonair.gov.in/iffi-to-draw-its-curtains-today-in-goa-bringing-9-days-of-cinematic-brilliance-artistic-expression-to-close/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "GENOMICS",
+   "clue": "This study of an organism's complete DNA is joining AI in personalised treatment.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Indigenous research and affordable treatment transforming India’s healthcare, says Dr Jitendra Singh",
+    "url": "https://newsonair.gov.in/indigenous-research-and-affordable-treatment-transforming-indias-healthcare-says-dr-jitendra-singh/",
+    "published_date": "2026-11-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "GOA"
+    },
+    {
+     "word": "4A",
+     "guess": "LOCKE"
+    },
+    {
+     "word": "1D",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "2D",
+     "guess": "DEBUT"
+    },
+    {
+     "word": "3D",
+     "guess": "MARRIAGE"
+    },
+    {
+     "word": "6A",
+     "guess": "FOREMAN"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "GOA"
+    },
+    {
+     "word": "3D",
+     "guess": "MARRIAGE"
+    },
+    {
+     "word": "1D",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "4A",
+     "guess": "LOCKE"
+    },
+    {
+     "word": "6A",
+     "guess": "FOREMAN"
+    },
+    {
+     "word": "7A",
+     "guess": "PANORAMA"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "GOA"
+    },
+    {
+     "word": "4A",
+     "guess": "LOCKE"
+    },
+    {
+     "word": "1D",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "3D",
+     "guess": "MARRIAGE"
+    },
+    {
+     "word": "8A",
+     "guess": "GENOMICS"
+    },
+    {
+     "word": "6A",
+     "guess": "FOREMAN"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

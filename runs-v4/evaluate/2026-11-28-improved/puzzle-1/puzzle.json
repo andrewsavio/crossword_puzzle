@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-28-improved-1",
+ "news_date": "2026-11-28",
+ "grid": [
+  "B#JUTE##W",
+  "O###R###H",
+  "N###A#S#A",
+  "DELHI#T#T",
+  "####N#A#S",
+  "####INDIA",
+  "JAPAN#I#P",
+  "####G#U#P",
+  "######M##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "BOND",
+   "clue": "Agent 007, now in the hands of Peaky Blinders writer Steven Knight",
+   "topic": "entertainment",
+   "source": {
+    "title": "Weekend Watch: ‘Locke’ is a treat for Tom Hardy fans",
+    "url": "https://scroll.in/reel/1097386/weekend-watch-locke-is-a-treat-for-tom-hardy-fans",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "JUTE",
+   "clue": "It's in the bag, literally, but traders can't hoard much of it now",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Govt limits jute stock for balers, stockists and traders to ensure availability",
+    "url": "https://newsonair.gov.in/govt-limits-jute-stock-for-balers-stockists-and-traders-to-ensure-availability/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "TRAINING",
+   "clue": "Net sessions for cricketers; Navya brings the workplace kind to 100 districts",
+   "topic": "current_affairs",
+   "source": {
+    "title": "MWCD and MSDE to jointly launch NAVYA 2.0 in Uttarakhand",
+    "url": "https://newsonair.gov.in/mwcd-and-msde-to-jointly-launch-navya-2-0-in-uttarakhand-today/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "WHATSAPP",
+   "clue": "Two blue ticks don't make a stock tip genuine, SEBI's chief might say",
+   "topic": "current_affairs",
+   "source": {
+    "title": "SEBI plans to develop dedicated AI model for data confidentiality and reliability",
+    "url": "https://newsonair.gov.in/sebi-plans-to-develop-dedicated-ai-model-for-data-confidentiality-and-reliability/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "answer": "STADIUM",
+   "clue": "Cricket crowds fill one; this evening in Goa, film folk do",
+   "topic": "entertainment",
+   "source": {
+    "title": "57th International Film Festival of India to conclude in Goa today after nine days of cinematic celebration",
+    "url": "https://newsonair.gov.in/iffi-to-draw-its-curtains-today-in-goa-bringing-9-days-of-cinematic-brilliance-artistic-expression-to-close/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "DELHI",
+   "clue": "Red Fort city whose Chief Minister Rekha Gupta backed ending child marriage",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Union Minister Annpurna Devi calls upon all citizens to actively participate in achieving goal of child marriage-free India by 2030",
+    "url": "https://newsonair.gov.in/union-minister-annpurna-devi-calls-upon-all-citizens-to-actively-participate-in-achieving-goal-of-child-marriage-free-india-by-2030/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "INDIA",
+   "clue": "Taj Mahal's country, which won both world junior chess titles in Caracas",
+   "topic": "sports",
+   "source": {
+    "title": "Ethan Vaz and B. Savitha make India sweep both U20 World Chess Championship Titles",
+    "url": "https://newsonair.gov.in/ethan-vaz-and-b-savitha-make-india-sweep-both-u20-world-chess-championship-titles/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "JAPAN",
+   "clue": "Land of Mount Fuji that took hockey bronze by beating Malaysia 5-2",
+   "topic": "sports",
+   "source": {
+    "title": "Hockey: Indian Women creat history by winning Champions Trophy for fourth time",
+    "url": "https://newsonair.gov.in/womens-hockey-india-defeat-china-to-lift-trophy-for-fourth-time/",
+    "published_date": "2026-11-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "JUTE"
+    },
+    {
+     "word": "7A",
+     "guess": "INDIA"
+    },
+    {
+     "word": "6A",
+     "guess": "DELHI"
+    },
+    {
+     "word": "8A",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "3D",
+     "guess": "TRAINING"
+    },
+    {
+     "word": "1D",
+     "guess": "BOND"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "DELHI"
+    },
+    {
+     "word": "7A",
+     "guess": "INDIA"
+    },
+    {
+     "word": "2A",
+     "guess": "JUTE"
+    },
+    {
+     "word": "1D",
+     "guess": "BOND"
+    },
+    {
+     "word": "3D",
+     "guess": "TRAINING"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "DELHI"
+    },
+    {
+     "word": "7A",
+     "guess": "INDIA"
+    },
+    {
+     "word": "2A",
+     "guess": "JUTE"
+    },
+    {
+     "word": "3D",
+     "guess": "TRAINING"
+    },
+    {
+     "word": "1D",
+     "guess": "BOND"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

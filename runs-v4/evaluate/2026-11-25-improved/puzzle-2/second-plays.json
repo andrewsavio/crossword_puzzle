@@ -1,0 +1,127 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "GOA"
+   },
+   {
+    "word": "1D",
+    "guess": "BHOPAL"
+   },
+   {
+    "word": "2A",
+    "guess": "NAGPUR"
+   },
+   {
+    "word": "6D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "7A",
+    "guess": "MODI"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "PLAYBACK"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "GOA"
+   },
+   {
+    "word": "2A",
+    "guess": "NAGPUR"
+   },
+   {
+    "word": "8A",
+    "guess": "HINDI"
+   },
+   {
+    "word": "6D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "4A",
+    "guess": "PLAYBACK"
+   },
+   {
+    "word": "7A",
+    "guess": "MODI"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "NAGPUR"
+   },
+   {
+    "word": "5D",
+    "guess": "ASSAM"
+   },
+   {
+    "word": "6D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "7A",
+    "guess": "MODI"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "GOA"
+   },
+   {
+    "word": "4A",
+    "guess": "PLAYBACK"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

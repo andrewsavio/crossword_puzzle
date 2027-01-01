@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "MALAYSIA"
+   },
+   {
+    "word": "5A",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "1D",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "4D",
+    "guess": "MUMBAI"
+   },
+   {
+    "word": "3D",
+    "guess": "BIRLA"
+   },
+   {
+    "word": "1A",
+    "guess": "NAVY"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "CHILE"
+   },
+   {
+    "word": "1D",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "4D",
+    "guess": "MUMBAI"
+   },
+   {
+    "word": "3D",
+    "guess": "BIRLA"
+   },
+   {
+    "word": "1A",
+    "guess": "NAVY"
+   },
+   {
+    "word": "4A",
+    "guess": "MALAYSIA"
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "BIRLA"
+   },
+   {
+    "word": "1D",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "4A",
+    "guess": "MALAYSIA"
+   },
+   {
+    "word": "6A",
+    "guess": "SINGAPORE"
+   },
+   {
+    "word": "4D",
+    "guess": "MUMBAI"
+   },
+   {
+    "word": "1A",
+    "guess": "NAVY"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

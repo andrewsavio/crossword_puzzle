@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-26-improved-1",
+ "news_date": "2026-11-26",
+ "grid": [
+  "####NAVY#",
+  "CHILE####",
+  "####P##B#",
+  "#MALAYSIA",
+  "#U##L##R#",
+  "#M#####L#",
+  "#B#BUMRAH",
+  "#A#######",
+  "SINGAPORE"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "answer": "NAVY",
+   "clue": "Force with warships and submarines, beaten 4-1 by Punjab Police in Jalandhar",
+   "topic": "sports",
+   "source": {
+    "title": "Surjit Hockey Tournament: Punjab Police, Rail Coach Factory register wins; Eight teams qualify for QFs",
+    "url": "https://newsonair.gov.in/surjit-hockey-tournament-punjab-police-rail-coach-factory-register-wins-eight-teams-qualify-for-qfs/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "NEPAL",
+   "clue": "Kathmandu's country, setting for an Un Certain Regard winner about a hijra community",
+   "topic": "entertainment",
+   "source": {
+    "title": "Seen at IFFI: ‘Elephants in the Fog’ is a tender and ferocious tale of prejudice towards hijras",
+    "url": "https://scroll.in/reel/1097322/seen-at-iffi-elephants-in-the-fog-is-a-tender-and-ferocious-tale-of-prejudice-towards-hijras",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "CHILE",
+   "clue": "Sounds cold or spicy, but this Andean nation is warming to Indian co-productions",
+   "topic": "entertainment",
+   "source": {
+    "title": "WAVES Film Bazaar at IFFI in Goa attracts 2,288 delegates from 54 countries",
+    "url": "https://newsonair.gov.in/waves-film-bazaar-at-iffi-in-goa-attracts-2288-delegates-from-54-countries/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "answer": "BIRLA",
+   "clue": "Lok Sabha Speaker who addressed young people at Central Hall on Samvidhan Diwas",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Constitution guided world’s largest democracy through phases of transformation amidst diversity, says Om Birla",
+    "url": "https://newsonair.gov.in/constitution-guided-worlds-largest-democracy-through-phases-of-transformation-amidst-diversity-says-om-birla/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "answer": "MALAYSIA",
+   "clue": "Kuala Lumpur's country, which beat Thailand 4-0 before facing India's women",
+   "topic": "sports",
+   "source": {
+    "title": "India thrash Japan 4-0 to enter Women’s Asian Champions Trophy semi-finals",
+    "url": "https://newsonair.gov.in/india-thrash-japan-4-0-to-enter-womens-asian-champions-trophy-semi-finals/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "answer": "MUMBAI",
+   "clue": "Marine Drive city that Indian Oil's Surjit hockey quarter-finalists call home",
+   "topic": "sports",
+   "source": {
+    "title": "Surjit Hockey Tournament: Punjab Police, Rail Coach Factory register wins; Eight teams qualify for QFs",
+    "url": "https://newsonair.gov.in/surjit-hockey-tournament-punjab-police-rail-coach-factory-register-wins-eight-teams-qualify-for-qfs/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "BUMRAH",
+   "clue": "India's pace spearhead Jasprit, now joint-second among Test bowlers",
+   "topic": "sports",
+   "source": {
+    "title": "ICC Test rankings: Pant, Gill, Jaiswal break into top 10",
+    "url": "https://newsonair.gov.in/icc-test-rankings-pant-gill-jaiswal-break-into-top-10/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "SINGAPORE",
+   "clue": "The Lion City hears a tariff roar from Washington, with 13 other economies",
+   "topic": "current_affairs",
+   "source": {
+    "title": "US proposes fresh tariffs on imports from 14 economies, including India",
+    "url": "https://newsonair.gov.in/us-proposes-fresh-tariffs-on-imports-from-14-economies-including-india/",
+    "published_date": "2026-11-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "MALAYSIA"
+    },
+    {
+     "word": "1D",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "5A",
+     "guess": "BUMRAH"
+    },
+    {
+     "word": "3D",
+     "guess": "BIRLA"
+    },
+    {
+     "word": "1A",
+     "guess": "NAVY"
+    },
+    {
+     "word": "4D",
+     "guess": "MUMBAI"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "4D",
+     "guess": "MUMBAI"
+    },
+    {
+     "word": "3D",
+     "guess": "BIRLA"
+    },
+    {
+     "word": "2A",
+     "guess": "CHILE"
+    },
+    {
+     "word": "4A",
+     "guess": "MALAYSIA"
+    },
+    {
+     "word": "1A",
+     "guess": "NAVY"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "MALAYSIA"
+    },
+    {
+     "word": "6A",
+     "guess": "SINGAPORE"
+    },
+    {
+     "word": "1D",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "3D",
+     "guess": "BIRLA"
+    },
+    {
+     "word": "4D",
+     "guess": "MUMBAI"
+    },
+    {
+     "word": "1A",
+     "guess": "NAVY"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

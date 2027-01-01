@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-21-improved-2",
+  "news_date": "2026-11-21",
+  "grid": [
+   "BUMRAH###",
+   "###O##T##",
+   "K#GUJARAT",
+   "A##N##U#H",
+   "SEED##M#E",
+   "H##S##P#A",
+   "M#######T",
+   "I###BIHAR",
+   "R#######E"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "BUMRAH",
+    "clue": "Yorker king Jasprit, who led India's pace attack against New Zealand in Wellington",
+    "topic": "sports",
+    "source": {
+     "title": "KL Rahul becomes first Indian opener to score Test centuries in all SENA countries",
+     "url": "https://newsonair.gov.in/kl-rahul-becomes-first-indian-opener-to-score-test-centuries-in-all-sena-countries/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 4,
+    "answer": "ROUNDS",
+    "clue": "Boxers fight through these; Khatua's jury needed two to three to pick films",
+    "topic": "entertainment",
+    "source": {
+     "title": "IFFI 2026: Non-Feature Film Jury highlights cinema’s power to transcend boundaries",
+     "url": "https://newsonair.gov.in/iffi-2026-non-feature-film-jury-highlights-cinemas-power-to-transcend-boundaries/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "answer": "TRUMP",
+    "clue": "His name suits a winning card; he played India's against the Federal Reserve",
+    "topic": "current_affairs",
+    "source": {
+     "title": "US President praises India’s economic growth & low interest rates",
+     "url": "https://newsonair.gov.in/us-president-praises-indias-economic-growth-low-interest-rates/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 1,
+    "answer": "KASHMIR",
+    "clue": "Heaven on earth with houseboats; its flower bud blooms again, restored, for IFFI",
+    "topic": "entertainment",
+    "source": {
+     "title": "IFFI pays tribute to seven Indian cinema stalwarts on birth centenaries",
+     "url": "https://newsonair.gov.in/iffi-pays-tribute-to-seven-indian-cinema-stalwarts-on-birth-centenaries/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 3,
+    "answer": "GUJARAT",
+    "clue": "Garba's home state, whose police are hosting 38 teams",
+    "topic": "sports",
+    "source": {
+     "title": "3rd All India Police Badminton Cluster 2026-27 underway at Veer Savarkar Sports Complex in Gujarat",
+     "url": "https://newsonair.gov.in/3rd-all-india-police-badminton-cluster-2026-27-underway-at-veer-savarkar-sports-complex-in-gujarat/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 3,
+    "col": 9,
+    "answer": "THEATRE",
+    "clue": "Art form of Mumbai's Prithvi that helped Rakesh Bedi become Jameel Jamali",
+    "topic": "entertainment",
+    "source": {
+     "title": "IFFI: Aditya Dhar’s ‘Dhurandhar’ selected as opening film of Indian Panorama",
+     "url": "https://newsonair.gov.in/iffi-aditya-dhars-dhurandhar-selected-as-opening-film-of-indian-panorama/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "SEED",
+    "clue": "Many a crop starts as this small thing, whose exports earned India 3,000 crore",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Country’s total seed exports register 30% growth: Agriculture & Farmers Welfare Ministry",
+     "url": "https://newsonair.gov.in/countrys-total-seed-exports-register-30-growth-agriculture-farmers-welfare-ministry/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 8,
+    "col": 5,
+    "answer": "BIHAR",
+    "clue": "State with Patna as capital, where PM Modi opened the six-lane Nitish Setu",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi launches several development projects worth ₹34 470 crore in Vaishali; Reiterates commitment to build Bihar that is stronger, more prosperous & full of opportunities",
+     "url": "https://newsonair.gov.in/pm-modi-launches-several-development-projects-worth-%e2%82%b934-470-crore-in-vaishali-reiterates-commitment-to-build-bihar-that-is-stronger-more-prosperous-full-of-opportunities/",
+     "published_date": "2026-11-21"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "GUJARAT": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "ROUNDS": {
+   "where": "body",
+   "level": "medium"
+  },
+  "BUMRAH": {
+   "where": "body",
+   "level": "direct"
+  },
+  "THEATRE": {
+   "where": "body",
+   "level": "medium"
+  },
+  "BIHAR": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "SEED": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "KASHMIR": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "TRUMP": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]

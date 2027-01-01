@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "INDIA"
+   },
+   {
+    "word": "8A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "6A",
+    "guess": "DELHI"
+   },
+   {
+    "word": "2A",
+    "guess": "JUTE"
+   },
+   {
+    "word": "3D",
+    "guess": "TRAINING"
+   },
+   {
+    "word": "1D",
+    "guess": "BOND"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "INDIA"
+   },
+   {
+    "word": "6A",
+    "guess": "DELHI"
+   },
+   {
+    "word": "1D",
+    "guess": "BOND"
+   },
+   {
+    "word": "2A",
+    "guess": "JUTE"
+   },
+   {
+    "word": "3D",
+    "guess": "TRAINING"
+   },
+   {
+    "word": "5D",
+    "guess": "STADIUM"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "INDIA"
+   },
+   {
+    "word": "6A",
+    "guess": "DELHI"
+   },
+   {
+    "word": "2A",
+    "guess": "JUTE"
+   },
+   {
+    "word": "3D",
+    "guess": "TRAINING"
+   },
+   {
+    "word": "1D",
+    "guess": "BOND"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

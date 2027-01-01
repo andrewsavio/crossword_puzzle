@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "test-2026-11-22-current-2",
+ "news_date": "2026-11-22",
+ "grid": [
+  "##FRANCE#",
+  "######O##",
+  "#FINLAND#",
+  "##N###D##",
+  "##D##GOLD",
+  "##O#J#R#R",
+  "##R#U###O",
+  "##E#T###N",
+  "###VENICE"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "FRANCE",
+   "clue": "This European country, capital Paris, beat India's under-19 girls 3-0 at table tennis.",
+   "topic": "sports",
+   "source": {
+    "title": "India’s Boys’ Under-19 team enters semifinals at ITTF World Youth Championships in Istanbul",
+    "url": "https://newsonair.gov.in/indias-boys-under-19-team-enters-semifinals-at-ittf-world-youth-championships-in-istanbul/",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "CONDOR",
+   "clue": "A Bolivia-Peru film at IFFI names this giant Andean bird in its title.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Nitesh Tiwari’s ‘Ramayana’ opens BRICS film showcase at IFFI 2026",
+    "url": "https://newsonair.gov.in/nitesh-tiwaris-ramayana-rise-of-a-legend-to-open-films-from-brics-section/",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "answer": "FINLAND",
+   "clue": "The Sparta II was in the gulf named after this country, capital Helsinki.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Russian cargo vessel catches fire after drone attack in Gulf of Finland",
+    "url": "https://newsonair.gov.in/russian-cargo-vessel-catches-fire-after-drone-attack-in-gulf-of-finland/",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "INDORE",
+   "clue": "Madhya Pradesh's largest city hosted Anupama Ramachandran's world final win over So Man Yan.",
+   "topic": "sports",
+   "source": {
+    "title": "Anupama Ramachandran retains IBSF World Women’s Snooker title",
+    "url": "https://newsonair.gov.in/anupama-ramachandran-retains-ibsf-world-womens-snooker-title/",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 6,
+   "answer": "GOLD",
+   "clue": "Modi says his appeal to buy less of this helped lower its price.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi says public response to gold-buying appeal helped curb prices",
+    "url": "https://newsonair.gov.in/pm-modi-says-public-response-to-gold-buying-appeal-helped-curb-prices/",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "DRONE",
+   "clue": "This male bee's namesake will soon get its shooting permits through India Cine Hub.",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI holds panel discussion on India’s growing role as a global film-making destination",
+    "url": "https://newsonair.gov.in/iffi-holds-panel-discussion-on-indias-growing-role-as-a-global-film-making-destination/",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 6,
+   "col": 5,
+   "answer": "JUTE",
+   "clue": "Bengal's gunny bags had a stake in Giriraj Singh's Pune review, through this fibre.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Centre aims to expand India’s textile market to 350 billion dollars by 2030-31, says Union Minister Giriraj Singh",
+    "url": "https://newsonair.gov.in/centre-aims-to-expand-indias-textile-market-to-350-billion-dollars-by-2030-31-says-union-minister-giriraj-singh/",
+    "published_date": "2026-11-22"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "VENICE",
+   "clue": "Before Goa's beaches, Alina Serban's film charmed audiences where taxis are boats.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Behind Romani director’s film ‘I Matter’: ‘To be 100 per cent myself is an act of resistance’",
+    "url": "https://scroll.in/reel/1097166/behind-romani-directors-film-i-matter-to-be-100-per-cent-myself-is-an-act-of-resistance",
+    "published_date": "2026-11-22"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "FRANCE"
+    },
+    {
+     "word": "3A",
+     "guess": "FINLAND"
+    },
+    {
+     "word": "5A",
+     "guess": "GOLD"
+    },
+    {
+     "word": "4D",
+     "guess": "INDORE"
+    },
+    {
+     "word": "6D",
+     "guess": "DRONE"
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "CONDOR"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "FINLAND"
+    },
+    {
+     "word": "8A",
+     "guess": "VENICE"
+    },
+    {
+     "word": "5A",
+     "guess": "GOLD"
+    },
+    {
+     "word": "6D",
+     "guess": "DRONE"
+    },
+    {
+     "word": "2D",
+     "guess": "CONDOR"
+    },
+    {
+     "word": "7D",
+     "guess": "JUTE"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "FINLAND"
+    },
+    {
+     "word": "5A",
+     "guess": "GOLD"
+    },
+    {
+     "word": "7D",
+     "guess": "JUTE"
+    },
+    {
+     "word": "6D",
+     "guess": "DRONE"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "CONDOR"
+    },
+    {
+     "word": "8A",
+     "guess": "VENICE"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

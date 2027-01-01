@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-28-current-1",
+ "news_date": "2026-11-28",
+ "grid": [
+  "HANDLES##",
+  "######T#D",
+  "##K##JUTE",
+  "GOA###M#B",
+  "##SWEEP#U",
+  "##H###S#T",
+  "KNIGHT###",
+  "#########",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "answer": "HANDLES",
+   "clue": "SEBI introduced validated UPI ones, the payment IDs that help investors avoid fraudsters.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "SEBI plans to develop dedicated AI model for data confidentiality and reliability",
+    "url": "https://newsonair.gov.in/sebi-plans-to-develop-dedicated-ai-model-for-data-confidentiality-and-reliability/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "STUMPS",
+   "clue": "Bails sit on these, yet they ended India's Day 2 in Christchurch.",
+   "topic": "sports",
+   "source": {
+    "title": "IND vs NZ 2nd Test: India trails by 240 runs in their first innings at stumps on Day 2",
+    "url": "https://newsonair.gov.in/ind-vs-nz-2nd-test-five-wicket-haul-for-akash-deep-in-first-innings-on-day-two/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "answer": "DEBUT",
+   "clue": "Gurnoor Brar made this first Test appearance for India in Christchurch.",
+   "topic": "sports",
+   "source": {
+    "title": "IND vs NZ 2nd Test: India trails by 240 runs in their first innings at stumps on Day 2",
+    "url": "https://newsonair.gov.in/ind-vs-nz-2nd-test-five-wicket-haul-for-akash-deep-in-first-innings-on-day-two/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "KASHI",
+   "clue": "Shiva's five-letter city welcomed southern guests and a Tamil classic in 50 languages.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "VP Radhakrishnan highlights timeless civilisational bonds between Kashi and Tamil Nadu",
+    "url": "https://newsonair.gov.in/vice-prez-c-p-radhakrishnan-to-inaugurate-5th-edition-of-kashi-tamil-sangamam-in-varanasi-today/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "answer": "JUTE",
+   "clue": "Balers may hold only limited raw stocks of this gunny-bag fibre.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Govt limits jute stock for balers, stockists and traders to ensure availability",
+    "url": "https://newsonair.gov.in/govt-limits-jute-stock-for-balers-stockists-and-traders-to-ensure-availability/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "GOA",
+   "clue": "Beach-lovers' state bidding farewell to IFFI's visiting filmmakers after nine days.",
+   "topic": "entertainment",
+   "source": {
+    "title": "57th International Film Festival of India to conclude in Goa today after nine days of cinematic celebration",
+    "url": "https://newsonair.gov.in/iffi-to-draw-its-curtains-today-in-goa-bringing-9-days-of-cinematic-brilliance-artistic-expression-to-close/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "SWEEP",
+   "clue": "A broom can do this, and so did India with both world junior titles.",
+   "topic": "sports",
+   "source": {
+    "title": "Ethan Vaz and B. Savitha make India sweep both U20 World Chess Championship Titles",
+    "url": "https://newsonair.gov.in/ethan-vaz-and-b-savitha-make-india-sweep-both-u20-world-chess-championship-titles/",
+    "published_date": "2026-11-28"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "KNIGHT",
+   "clue": "Sounds like darkness, but this Steven is writing Bond's next adventure.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Weekend Watch: ‘Locke’ is a treat for Tom Hardy fans",
+    "url": "https://scroll.in/reel/1097386/weekend-watch-locke-is-a-treat-for-tom-hardy-fans",
+    "published_date": "2026-11-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "GOA"
+    },
+    {
+     "word": "5A",
+     "guess": "JUTE"
+    },
+    {
+     "word": "7A",
+     "guess": "SWEEP"
+    },
+    {
+     "word": "3D",
+     "guess": "DEBUT"
+    },
+    {
+     "word": "2D",
+     "guess": "STUMPS"
+    },
+    {
+     "word": "4D",
+     "guess": "KASHI"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "GOA"
+    },
+    {
+     "word": "5A",
+     "guess": "JUTE"
+    },
+    {
+     "word": "2D",
+     "guess": "STUMPS"
+    },
+    {
+     "word": "4D",
+     "guess": "KASHI"
+    },
+    {
+     "word": "7A",
+     "guess": "SWEEP"
+    },
+    {
+     "word": "8A",
+     "guess": "KNIGHT"
+    },
+    {
+     "word": "1A",
+     "guess": "HANDLES"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "GOA"
+    },
+    {
+     "word": "5A",
+     "guess": "JUTE"
+    },
+    {
+     "word": "2D",
+     "guess": "STUMPS"
+    },
+    {
+     "word": "7A",
+     "guess": "SWEEP"
+    },
+    {
+     "word": "4D",
+     "guess": "KASHI"
+    },
+    {
+     "word": "1A",
+     "guess": "HANDLES"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

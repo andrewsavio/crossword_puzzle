@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "AWAS"
+   },
+   {
+    "word": "6A",
+    "guess": "SEN"
+   },
+   {
+    "word": "7A",
+    "guess": "JIJAI"
+   },
+   {
+    "word": "8A",
+    "guess": "KOWLOON"
+   },
+   {
+    "word": "2D",
+    "guess": "CANNES"
+   },
+   {
+    "word": "3D",
+    "guess": "MANDOVI"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "CANNES"
+   },
+   {
+    "word": "6A",
+    "guess": "SEN"
+   },
+   {
+    "word": "5A",
+    "guess": "AWAS"
+   },
+   {
+    "word": "7A",
+    "guess": "JIJAI"
+   },
+   {
+    "word": "3D",
+    "guess": "MANDOVI"
+   },
+   {
+    "word": "4D",
+    "guess": "ANIMATION"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "6A",
+    "guess": "SEN"
+   },
+   {
+    "word": "5A",
+    "guess": "AWAS"
+   },
+   {
+    "word": "7A",
+    "guess": "JIJAI"
+   },
+   {
+    "word": "4D",
+    "guess": "ANIMATION"
+   },
+   {
+    "word": "1D",
+    "guess": "AYUSHMAN"
+   },
+   {
+    "word": "2D",
+    "guess": "CANNES"
+   },
+   {
+    "word": "3D",
+    "guess": "MANDOVI"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

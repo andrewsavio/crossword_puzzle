@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-20-improved-1",
+ "news_date": "2026-11-20",
+ "grid": [
+  "#D###OMAN",
+  "#E##F#O##",
+  "#L##R#D##",
+  "SHIVAJI##",
+  "#I##N###E",
+  "####C###G",
+  "SECRETARY",
+  "########P",
+  "##CRICKET"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "answer": "DELHI",
+   "clue": "Chandni Chowk's city talked TURF, with business rather than grass on the agenda",
+   "topic": "sports",
+   "source": {
+    "title": "Sports Minister Mansukh Mandaviya highlights India’s sporting ecosystem over past 12 years",
+    "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-highlights-indias-sporting-ecosystem-over-past-12-years/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 1,
+   "col": 6,
+   "answer": "OMAN",
+   "clue": "Sultanate whose gulf, east of Hormuz, is watched by India's seafarer-tracking module",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Union Minister Sarbananda Sonowal condemns repeated attacks on commercial vessels involving Indian seafarers",
+    "url": "https://newsonair.gov.in/union-minister-sarbananda-sonowal-condemns-repeated-attacks-on-commercial-vessels-involving-indian-seafarers/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "MODI",
+   "clue": "Mann Ki Baat host whose 12 years in charge were praised at TURF-2026",
+   "topic": "sports",
+   "source": {
+    "title": "Sports Minister Mansukh Mandaviya highlights India’s sporting ecosystem over past 12 years",
+    "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-highlights-indias-sporting-ecosystem-over-past-12-years/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "answer": "FRANCE",
+   "clue": "Home of the Louvre, linked with India by a new sports MoU",
+   "topic": "sports",
+   "source": {
+    "title": "Sports Minister Mansukh Mandaviya highlights India’s sporting ecosystem over past 12 years",
+    "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-highlights-indias-sporting-ecosystem-over-past-12-years/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "SHIVAJI",
+   "clue": "Mumbai's airport bears his name; a new Marathi film's title evokes his mother",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Jijai’ review: A reckless response to the sexual assault of women",
+    "url": "https://scroll.in/reel/1097126/jijai-review-a-reckless-response-to-the-sexual-assault-of-women",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "EGYPT",
+   "clue": "Country of the Giza pyramids, recently visited by Goyal, exploring an Indian trade pact",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Union Minister Piyush Goyal urges Indian businesses to utilise opportunities opened by recent FTAs",
+    "url": "https://newsonair.gov.in/union-minister-piyush-goyal-urges-indian-businesses-to-utilise-opportunities-opened-by-recent-ftas/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "SECRETARY",
+   "clue": "Top civil servant in a ministry, like I&B's Chanchal Kumar at IFFI's opening",
+   "topic": "entertainment",
+   "source": {
+    "title": "57th IFFI opens in Goa to celebrate diverse cinema and storytelling traditions from across the world",
+    "url": "https://newsonair.gov.in/57th-iffi-opens-in-goa-to-celebrate-diverse-cinema-and-storytelling-traditions-from-across-the-world/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "CRICKET",
+   "clue": "Lord's is its home; Nicholls made an unbeaten 140 at it in Wellington",
+   "topic": "sports",
+   "source": {
+    "title": "1st Test match, Wellington: India reaches 159/1 at stumps in reply to New Zealand’s 1st innings of 368",
+    "url": "https://newsonair.gov.in/1st-test-match-between-india-and-new-zealand-underway-at-wellington/",
+    "published_date": "2026-11-20"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "MODI"
+    },
+    {
+     "word": "4D",
+     "guess": "FRANCE"
+    },
+    {
+     "word": "1D",
+     "guess": "DELHI"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": "OMAN"
+    },
+    {
+     "word": "5A",
+     "guess": "SHIVAJI"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "MODI"
+    },
+    {
+     "word": "4D",
+     "guess": "FRANCE"
+    },
+    {
+     "word": "5A",
+     "guess": "SHIVAJI"
+    },
+    {
+     "word": "7A",
+     "guess": "SECRETARY"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": "OMAN"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "MODI"
+    },
+    {
+     "word": "2A",
+     "guess": "OMAN"
+    },
+    {
+     "word": "4D",
+     "guess": "FRANCE"
+    },
+    {
+     "word": "6D",
+     "guess": "EGYPT"
+    },
+    {
+     "word": "1D",
+     "guess": "DELHI"
+    },
+    {
+     "word": "7A",
+     "guess": "SECRETARY"
+    },
+    {
+     "word": "5A",
+     "guess": "SHIVAJI"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

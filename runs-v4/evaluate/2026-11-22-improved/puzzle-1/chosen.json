@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-22-improved-1",
+  "news_date": "2026-11-22",
+  "grid": [
+   "##JAPAN#R",
+   "#I#S####I",
+   "#S#SYDNEY",
+   "#T#A##E#A",
+   "#A#M##P#D",
+   "#N####A#H",
+   "#BHOPAL##",
+   "#U#######",
+   "#LUCKNOW#"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "answer": "JAPAN",
+    "clue": "The Rising Sun shone on Thailand's goal three times in women's hockey",
+    "topic": "sports",
+    "source": {
+     "title": "Women’s Asian Champions Trophy: India beat South Korea 2-1 in Bhopal",
+     "url": "https://newsonair.gov.in/womens-asian-champions-trophy-india-beat-south-korea-2-1-in-bhopal/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 4,
+    "answer": "ASSAM",
+    "clue": "One-horned rhinos roam here; its filmmaker Aimee Boruah rolled out 'Red Carpet'",
+    "topic": "entertainment",
+    "source": {
+     "title": "Two films from Northeast bring the region’s culture, stories and scenic landscapes to the global stage at IFFI",
+     "url": "https://newsonair.gov.in/two-films-from-northeast-bring-the-regions-culture-stories-and-scenic-landscapes-to-the-global-stage-at-iffi/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "RIYADH",
+    "clue": "King Salman's capital, guarded from above as Makkah received an early-hours alert",
+    "topic": "current_affairs",
+    "source": {
+     "title": "US denies F-16 attack claim; Saudi Arabia issues alert for Makkah",
+     "url": "https://newsonair.gov.in/iran-claims-missile-drone-strikes-on-us-patriot-radars-in-bahrain/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 2,
+    "answer": "ISTANBUL",
+    "clue": "Former Constantinople, where India's under-19 boys reached the table tennis semifinals",
+    "topic": "sports",
+    "source": {
+     "title": "India’s Boys’ Under-19 team enters semifinals at ITTF World Youth Championships in Istanbul",
+     "url": "https://newsonair.gov.in/indias-boys-under-19-team-enters-semifinals-at-ittf-world-youth-championships-in-istanbul/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 4,
+    "answer": "SYDNEY",
+    "clue": "Sails on its Opera House; its actor Saroni Roy sails into Waves Film Bazaar",
+    "topic": "entertainment",
+    "source": {
+     "title": "Sydney-based actor and producer Saroni Roy describes IFFI and Waves Film Bazaar as platforms for international collaborations",
+     "url": "https://newsonair.gov.in/sydney-based-actor-and-producer-saroni-roy-describes-iffi-and-waves-film-bazaar-as-platforms-for-international-collaborations/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "NEPAL",
+    "clue": "Himalayan home of Sherpas; its kabaddi hosts won by six points",
+    "topic": "sports",
+    "source": {
+     "title": "India thrash Bangladesh 76-21 in Under-20 Four-Nation Kabaddi Cup",
+     "url": "https://newsonair.gov.in/india-thrash-bangladesh-76-21-in-under-20-four-nation-kabaddi-cup/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 2,
+    "answer": "BHOPAL",
+    "clue": "Lakes made this city famous; India's hockey women made waves with seven goals",
+    "topic": "sports",
+    "source": {
+     "title": "India thrash Thailand 7-0 to register third consecutive win in Women’s Asian Champions Trophy",
+     "url": "https://newsonair.gov.in/india-thrash-thailand-7-0-to-register-third-consecutive-win-in-womens-asian-champions-trophy/",
+     "published_date": "2026-11-22"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 2,
+    "answer": "LUCKNOW",
+    "clue": "Famous for kebabs, yet here Modi recalled a call to skip a meal",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi says public response to gold-buying appeal helped curb prices",
+     "url": "https://newsonair.gov.in/pm-modi-says-public-response-to-gold-buying-appeal-helped-curb-prices/",
+     "published_date": "2026-11-22"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "NEPAL": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "BHOPAL": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "ISTANBUL": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "SYDNEY": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "LUCKNOW": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "RIYADH": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "ASSAM": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "JAPAN": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]

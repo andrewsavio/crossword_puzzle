@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-21-current-1",
+  "news_date": "2026-11-21",
+  "grid": [
+   "SPANISH##",
+   "A########",
+   "V#G###B##",
+   "ATESHGAH#",
+   "R#N###S#L",
+   "K#O###I#Y",
+   "A#M#MANGA",
+   "R#I#####R",
+   "##C#DUBAI"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "SPANISH",
+    "clue": "This nationality, shared by Picasso, describes IFFI premiere 'Looking for Michael'.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Spanish film ‘Looking for Michael’ premieres at 57th IFFI",
+     "url": "https://newsonair.gov.in/spanish-film-looking-for-michael-premieres-at-57th-iffi/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "SAVARKAR",
+    "clue": "Ahmedabad's police badminton venue honours this freedom fighter and Hindutva ideologue, called Veer.",
+    "topic": "sports",
+    "source": {
+     "title": "3rd All India Police Badminton Cluster 2026-27 underway at Veer Savarkar Sports Complex in Gujarat",
+     "url": "https://newsonair.gov.in/3rd-all-india-police-badminton-cluster-2026-27-underway-at-veer-savarkar-sports-complex-in-gujarat/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 3,
+    "col": 3,
+    "answer": "GENOMIC",
+    "clue": "This adjective, meaning 'of an organism's complete DNA', describes selection urged for Indian seeds.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Country’s total seed exports register 30% growth: Agriculture & Farmers Welfare Ministry",
+     "url": "https://newsonair.gov.in/countrys-total-seed-exports-register-30-growth-agriculture-farmers-welfare-ministry/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "BASIN",
+    "clue": "India's Wellington Test is at this 'Reserve', named like a bowl-shaped washing vessel.",
+    "topic": "sports",
+    "source": {
+     "title": "KL Rahul becomes first Indian opener to score Test centuries in all SENA countries",
+     "url": "https://newsonair.gov.in/kl-rahul-becomes-first-indian-opener-to-score-test-centuries-in-all-sena-countries/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "ATESHGAH",
+    "clue": "This fire temple near Baku carries Devanagari and Gurmukhi inscriptions, Minister Shekhawat noted.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Culture Minister Gajendra Shekhawat holds bilateral talks with Azerbaijani delegation",
+     "url": "https://newsonair.gov.in/culture-minister-gajendra-shekhawat-holds-bilateral-talks-with-azerbaijani-delegation/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 5,
+    "col": 9,
+    "answer": "LYARI",
+    "clue": "'Dhurandhar' went to Karachi without leaving the set, by rebuilding this football-mad area.",
+    "topic": "entertainment",
+    "source": {
+     "title": "IFFI: Aditya Dhar’s ‘Dhurandhar’ selected as opening film of Indian Panorama",
+     "url": "https://newsonair.gov.in/iffi-aditya-dhars-dhurandhar-selected-as-opening-film-of-indian-panorama/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 7,
+    "col": 5,
+    "answer": "MANGA",
+    "clue": "Swap a mango's last letter to find what the 'Look Back' girls draw.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Japanese film ‘Look Back’ premieres at 57th International Film Festival of India",
+     "url": "https://newsonair.gov.in/japanese-film-look-back-premieres-at-57th-international-film-festival-of-india/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 5,
+    "answer": "DUBAI",
+    "clue": "CBSE's first foreign address shares its city with the world's tallest tower.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Education Minister Pralhad Joshi interacts with CBSE School Principals in UAE; Says, Dubai Regional Office will be strengthened",
+     "url": "https://newsonair.gov.in/education-minister-pralhad-joshi-interacts-with-cbse-school-principals-in-uae-says-dubai-regional-office-will-be-strengthened/",
+     "published_date": "2026-11-21"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "ATESHGAH": {
+   "where": "body",
+   "level": "direct"
+  },
+  "SAVARKAR": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "SPANISH": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "BASIN": {
+   "where": "body",
+   "level": "direct"
+  },
+  "GENOMIC": {
+   "where": "body",
+   "level": "direct"
+  },
+  "MANGA": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "LYARI": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "DUBAI": {
+   "where": "headline",
+   "level": "oblique"
+  }
+ }
+]

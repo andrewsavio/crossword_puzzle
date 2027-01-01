@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-28-improved-2",
+  "news_date": "2026-11-28",
+  "grid": [
+   "MEDALS###",
+   "#####TOSS",
+   "###D#U##T",
+   "JUTE#M##A",
+   "A##L#P##D",
+   "P#CHESS#I",
+   "A##I####U",
+   "N#######M",
+   "#########"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "MEDALS",
+    "clue": "Olympic podium prizes like Neeraj Chopra's; President Murmu gave some to naval trainees",
+    "topic": "current_affairs",
+    "source": {
+     "title": "President Droupadi Murmu says India is making rapid progress in strengthening its maritime capabilitie",
+     "url": "https://newsonair.gov.in/president-droupadi-murmu-attends-passing-out-parade-of-autumn-term-2026-at-indian-naval-academy-in-kerala/",
+     "published_date": "2026-11-28"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "STUMPS",
+    "clue": "Close of a Test day; India trailed New Zealand by 240 runs then",
+    "topic": "sports",
+    "source": {
+     "title": "IND vs NZ 2nd Test: India trails by 240 runs in their first innings at stumps on Day 2",
+     "url": "https://newsonair.gov.in/ind-vs-nz-2nd-test-five-wicket-haul-for-akash-deep-in-first-innings-on-day-two/",
+     "published_date": "2026-11-28"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 2,
+    "col": 6,
+    "answer": "TOSS",
+    "clue": "Coin flip that Shubman Gill won before choosing to bowl in Christchurch",
+    "topic": "sports",
+    "source": {
+     "title": "IND vs NZ 2nd Test: India trails by 240 runs in their first innings at stumps on Day 2",
+     "url": "https://newsonair.gov.in/ind-vs-nz-2nd-test-five-wicket-haul-for-akash-deep-in-first-innings-on-day-two/",
+     "published_date": "2026-11-28"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "STADIUM",
+    "clue": "Cricket crowds fill one; this evening in Goa, film folk do",
+    "topic": "entertainment",
+    "source": {
+     "title": "57th International Film Festival of India to conclude in Goa today after nine days of cinematic celebration",
+     "url": "https://newsonair.gov.in/iffi-to-draw-its-curtains-today-in-goa-bringing-9-days-of-cinematic-brilliance-artistic-expression-to-close/",
+     "published_date": "2026-11-28"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "answer": "DELHI",
+    "clue": "Qutub Minar's home; its Chief Minister called ending child marriage a collective commitment",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Union Minister Annpurna Devi calls upon all citizens to actively participate in achieving goal of child marriage-free India by 2030",
+     "url": "https://newsonair.gov.in/union-minister-annpurna-devi-calls-upon-all-citizens-to-actively-participate-in-achieving-goal-of-child-marriage-free-india-by-2030/",
+     "published_date": "2026-11-28"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "JUTE",
+    "clue": "It's in the bag, literally, but traders can't hoard much of it now",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Govt limits jute stock for balers, stockists and traders to ensure availability",
+     "url": "https://newsonair.gov.in/govt-limits-jute-stock-for-balers-stockists-and-traders-to-ensure-availability/",
+     "published_date": "2026-11-28"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "JAPAN",
+    "clue": "Sushi's homeland, third in Bhopal after scoring five against Malaysia",
+    "topic": "sports",
+    "source": {
+     "title": "Hockey: Indian Women creat history by winning Champions Trophy for fourth time",
+     "url": "https://newsonair.gov.in/womens-hockey-india-defeat-china-to-lift-trophy-for-fourth-time/",
+     "published_date": "2026-11-28"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 3,
+    "answer": "CHESS",
+    "clue": "Game of kings and queens that crowned Savitha Shri in Caracas",
+    "topic": "sports",
+    "source": {
+     "title": "Ethan Vaz and B. Savitha make India sweep both U20 World Chess Championship Titles",
+     "url": "https://newsonair.gov.in/ethan-vaz-and-b-savitha-make-india-sweep-both-u20-world-chess-championship-titles/",
+     "published_date": "2026-11-28"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "DELHI": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "CHESS": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "STUMPS": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "TOSS": {
+   "where": "body",
+   "level": "direct"
+  },
+  "JUTE": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "JAPAN": {
+   "where": "body",
+   "level": "medium"
+  },
+  "STADIUM": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "MEDALS": {
+   "where": "body",
+   "level": "direct"
+  }
+ }
+]

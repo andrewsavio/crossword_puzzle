@@ -1,0 +1,643 @@
+[
+ {
+  "answer": "JAPAN",
+  "clues": {
+   "direct": "Land of the Rising Sun, beaten 4-nil by India's women at hockey",
+   "medium": "Mount Fuji's country, which failed to score against India in Bhopal",
+   "oblique": "Sushi and bullet trains, yes; goals against India's hockey women, no"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Indian women’s hockey team reaches highest-ever fourth position in FIH rankings",
+   "url": "https://newsonair.gov.in/indian-womens-hockey-team-reaches-highest-ever-fourth-position-in-fih-rankings/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "MALAYSIA",
+  "clues": {
+   "direct": "Kuala Lumpur's country, beaten 4-1 by India's women at hockey",
+   "medium": "Petronas Towers nation that lost 3-1 to Japan in women's hockey",
+   "oblique": "Its twin towers stand tall, but India put four past its hockey women"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Hockey: India beat China 6-2 in league-stage match of Women’s Asian Champions Trophy",
+   "url": "https://newsonair.gov.in/hockey-india-beat-china-6-2-in-league-stage-match-of-womens-asian-champions-trophy/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "THAILAND",
+  "clues": {
+   "direct": "Bangkok's country, beaten 7-0 by India's women at hockey",
+   "medium": "Phuket's beaches are here; its hockey women lost 1-0 to South Korea",
+   "oblique": "Bangkok's country of smiles had little to grin about after India's seven goals"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Hockey: India beat China 6-2 in league-stage match of Women’s Asian Champions Trophy",
+   "url": "https://newsonair.gov.in/hockey-india-beat-china-6-2-in-league-stage-match-of-womens-asian-champions-trophy/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "AUSTRALIA",
+  "clues": {
+   "direct": "Kangaroo country of Mitchell Starc, the top-ranked Test bowler",
+   "medium": "Sydney Opera House nation whose left-arm quick leads Bumrah by 25 points",
+   "oblique": "Kangaroos hop here, but its bowler Starc stays put at number one"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Jasprit Bumrah rises to joint second in ICC Test bowling rankings",
+   "url": "https://newsonair.gov.in/jasprit-bumrah-rises-to-joint-second-in-icc-test-bowling-rankings/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "ENGLAND",
+  "clues": {
+   "direct": "London's country, home of top-ranked Test batters Harry Brook and Joe Root",
+   "medium": "Big Ben's home, with both of the top two Test batters",
+   "oblique": "Where Big Ben strikes, and a Brook and a Root rule Test batting"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Jasprit Bumrah rises to joint second in ICC Test bowling rankings",
+   "url": "https://newsonair.gov.in/jasprit-bumrah-rises-to-joint-second-in-icc-test-bowling-rankings/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "BHOPAL",
+  "clues": {
+   "direct": "Madhya Pradesh's capital, where India's hockey women beat Japan 4-nil",
+   "medium": "City of Lakes where India's women topped their Asian hockey group"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Indian women’s hockey team reaches highest-ever fourth position in FIH rankings",
+   "url": "https://newsonair.gov.in/indian-womens-hockey-team-reaches-highest-ever-fourth-position-in-fih-rankings/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "HOCKEY",
+  "clues": {
+   "direct": "Dhyan Chand's sport, in which India's women are now ranked fourth",
+   "medium": "Chak De! India game that took India's women to a best-ever fourth",
+   "oblique": "Shah Rukh coached it on screen; India's real women just hit fourth"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Indian women’s hockey team reaches highest-ever fourth position in FIH rankings",
+   "url": "https://newsonair.gov.in/indian-womens-hockey-team-reaches-highest-ever-fourth-position-in-fih-rankings/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "CRICKET",
+  "clues": {
+   "direct": "Sachin Tendulkar's sport, in which Starc is the top-ranked Test bowler",
+   "medium": "Virat Kohli's game, where Pant, Gill and Jaiswal are top-ten Test batters",
+   "oblique": "Chirping insect's namesake game, where India's top pacer just leapt three places"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Jasprit Bumrah rises to joint second in ICC Test bowling rankings",
+   "url": "https://newsonair.gov.in/jasprit-bumrah-rises-to-joint-second-in-icc-test-bowling-rankings/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "BUMRAH",
+  "clues": {
+   "direct": "India's yorker king Jasprit, now joint second among Test bowlers",
+   "medium": "Mumbai Indians' yorker ace, level with Ollie Robinson in the Test list",
+   "oblique": "Yorker king with the odd action, now just 25 points behind Starc"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Jasprit Bumrah rises to joint second in ICC Test bowling rankings",
+   "url": "https://newsonair.gov.in/jasprit-bumrah-rises-to-joint-second-in-icc-test-bowling-rankings/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "WICKETS",
+  "clues": {
+   "direct": "Bowlers' dismissals; Bumrah took five in the drawn New Zealand Test",
+   "medium": "Bumrah picked up five of these against New Zealand",
+   "oblique": "A handful of these against New Zealand lifted Bumrah three places"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Jasprit Bumrah rises to joint second in ICC Test bowling rankings",
+   "url": "https://newsonair.gov.in/jasprit-bumrah-rises-to-joint-second-in-icc-test-bowling-rankings/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "TROPHY",
+  "clues": {
+   "direct": "Winner's cup; the Asian Champions one drew women's hockey teams to Bhopal",
+   "medium": "Asian Champions ___, the event where Deepika hit a hat-trick against China"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Hockey: India beat China 6-2 in league-stage match of Women’s Asian Champions Trophy",
+   "url": "https://newsonair.gov.in/hockey-india-beat-china-6-2-in-league-stage-match-of-womens-asian-champions-trophy/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "GILL",
+  "clues": {
+   "direct": "India batter Shubman, up three spots to seventh in the Test rankings",
+   "medium": "Shubman's surname, now sitting between Pant and Jaiswal in the Test top ten",
+   "oblique": "Fish breathe through one; this India batter breezed up three spots to seventh"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Jasprit Bumrah rises to joint second in ICC Test bowling rankings",
+   "url": "https://newsonair.gov.in/jasprit-bumrah-rises-to-joint-second-in-icc-test-bowling-rankings/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "PANT",
+  "clues": {
+   "direct": "India wicketkeeper-batter Rishabh, up one place to sixth in Test rankings",
+   "oblique": "Sounds out of breath, but climbed just one spot to sixth among batters"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Jasprit Bumrah rises to joint second in ICC Test bowling rankings",
+   "url": "https://newsonair.gov.in/jasprit-bumrah-rises-to-joint-second-in-icc-test-bowling-rankings/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "INDIA",
+  "clues": {
+   "direct": "Taj Mahal country whose women's hockey team is now ranked a record fourth",
+   "medium": "Home of the Taj Mahal, and of hockey's new world number four women",
+   "oblique": "Tiger and tricolour nation whose hockey women have never stood higher than now"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Indian women’s hockey team reaches highest-ever fourth position in FIH rankings",
+   "url": "https://newsonair.gov.in/indian-womens-hockey-team-reaches-highest-ever-fourth-position-in-fih-rankings/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "CHENNAI",
+  "clues": {
+   "direct": "Marina Beach city, once Madras, home to IFFI masterclass subtitlist Rekhs",
+   "medium": "Super Kings' home city, also the base of IFFI masterclass speaker Rekhs",
+   "oblique": "Madras no more: its own Rekhs carries words across borders at IFFI"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+   "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "AMERICAN",
+  "clues": {
+   "direct": "Like Hollywood and the Statue of Liberty, the nationality of IFFI film Josephine",
+   "medium": "Like the Stars and Stripes, or Beth de Araújo's film Josephine at IFFI",
+   "oblique": "Kind of 'dream' or 'pie'; also describes Josephine, a 121-minute visitor to Goa"
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "American film Josephine explores childhood trauma and search for justice at IFFI",
+   "url": "https://newsonair.gov.in/american-film-josephine-explores-childhood-trauma-and-search-for-justice-at-iffi/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "FRANCISCO",
+  "clues": {
+   "direct": "San ___, Golden Gate Bridge city where the film Josephine is set",
+   "medium": "San's partner in the Golden Gate city, setting of IFFI film Josephine",
+   "oblique": "It follows San by the Golden Gate, and Josephine lives there on screen"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "American film Josephine explores childhood trauma and search for justice at IFFI",
+   "url": "https://newsonair.gov.in/american-film-josephine-explores-childhood-trauma-and-search-for-justice-at-iffi/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "GUJARATI",
+  "clues": {
+   "direct": "Language of Ahmedabad and Surat, heard in Manish Saini's IFFI gala film Bhai Band",
+   "medium": "Gandhi's mother tongue, also that of IFFI gala film Bhai Band",
+   "oblique": "Kem cho? Bhai Band greets IFFI's gala crowd in this tongue"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+   "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "HINDI",
+  "clues": {
+   "direct": "Bollywood's main language, that of IFFI classics C.I.D. and Kabhi Kabhie",
+   "medium": "Sholay's language, shared by Khosla and Chopra classics revisited at IFFI",
+   "oblique": "Its Diwas is 14 September; C.I.D. and Kabhi Kabhie speak it at IFFI"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+   "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "CHOPRA",
+  "clues": {
+   "direct": "Surname of Deewaar director Yash, whose Kabhi Kabhie returned at IFFI",
+   "medium": "Priyanka's surname, shared by the director of IFFI golden classic Kabhi Kabhie",
+   "oblique": "Name for javelin's Neeraj and the man behind IFFI's 50-year-old romance"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+   "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "SINDHU",
+  "clues": {
+   "direct": "Badminton star P. V., whose name begins a film title Chithra sang from",
+   "medium": "Olympic shuttler's name, also found before Bhairavi in Chithra's IFFI song choice",
+   "oblique": "P. V. smashes; Chithra's IFFI finale came from a film starting with her name"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+   "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "CHITHRA",
+  "clues": {
+   "direct": "K. S., singer of Kannalane, who shared memories of three legends at IFFI",
+   "medium": "Kehna Hi Kya singer who recalled imitating S. Janaki as a child",
+   "oblique": "She once copied Janaki; at IFFI, the Kehna Hi Kya voice remembered her"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+   "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "PLAYBACK",
+  "clues": {
+   "direct": "Type of singing actors lip-sync to; Chithra, its star, spoke at IFFI",
+   "medium": "Singer category at the Filmfare Awards; Chithra represented it at IFFI's Lata Mangeshkar Talk",
+   "oblique": "Heard while others mouth the words: the craft Chithra discussed in Goa"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+   "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "SUBTITLES",
+  "clues": {
+   "direct": "On-screen translated lines, the subject of Rekhs's IFFI masterclass",
+   "medium": "Parasite viewers read them; Rekhs explains how they carry regional films worldwide",
+   "oblique": "Bottom of the screen, top of the bill at Rekhs's IFFI masterclass"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+   "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "GHAZAL",
+  "clues": {
+   "direct": "Jagjit Singh's poetic song form; Chithra sang an Asha Bhosle one at IFFI",
+   "medium": "Umrao Jaan's musical form, a favourite of which Chithra sang at IFFI",
+   "oblique": "Couplets set to music: Chithra borrowed one of Asha's in Goa"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+   "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "JUBILEE",
+  "clues": {
+   "direct": "Silver, golden or diamond film milestone; Kabhi Kabhie marks its golden one at IFFI",
+   "medium": "Rajendra Kumar's hit-making nickname had it; Kabhi Kabhie has a golden one at IFFI",
+   "oblique": "Fifty years on, Kabhi Kabhie strikes gold with this at IFFI"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+   "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "PREMIERE",
+  "clues": {
+   "direct": "First public screening, such as Josephine's Indian one at IFFI in Goa",
+   "medium": "Red-carpet opening night; Beth de Araújo's Josephine had its Indian one in Goa",
+   "oblique": "Stars dress up for a film's first; Josephine had its Indian one at IFFI"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "American film Josephine explores childhood trauma and search for justice at IFFI",
+   "url": "https://newsonair.gov.in/american-film-josephine-explores-childhood-trauma-and-search-for-justice-at-iffi/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "ASSAM",
+  "clues": {
+   "direct": "Tea-growing state famed for Kaziranga's rhinos; Silchar there gets a new greenfield airport",
+   "medium": "Land of Bihu, where the Cabinet cleared a ₹2,014-crore airport at Doloo",
+   "oblique": "One-horned rhinos roam here; soon 800 peak-hour flyers may pass through Doloo too"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Union Cabinet approves ₹11,000 crore scheme to boost domestic construction equipment manufacturing",
+   "url": "https://newsonair.gov.in/cabinet-approves-%e2%82%b911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "BENGALURU",
+  "clues": {
+   "direct": "Karnataka's capital and IT hub, whose cargo Kamarajar Port's new terminal will draw",
+   "medium": "India's Silicon Valley, an industrial cluster to be served by Kamarajar Port's second terminal",
+   "oblique": "Techies' Garden City whose goods may soon sail via Kamarajar Port's second terminal"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Union Cabinet approves ₹11,000 crore scheme to boost domestic construction equipment manufacturing",
+   "url": "https://newsonair.gov.in/cabinet-approves-%e2%82%b911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "NAGPUR",
+  "clues": {
+   "direct": "Maharashtra's Orange City, where the Vice-President opened the Swayamsiddha women's conference",
+   "medium": "City famous for oranges, hosting the two-day Swayamsiddha conference on women's empowerment",
+   "oblique": "Juicy citrus city where Swayamsiddha's new logo was peeled open for all to see"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Vice President inaugurates Swayamsiddha National Conference 2026 in Nagpur",
+   "url": "https://newsonair.gov.in/vice-president-inaugurates-swayamsiddha-national-conference-2026-in-nagpur/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "MEDALS",
+  "clues": {
+   "direct": "Olympic podium prizes; girls increasingly win gold ones at convocations, says the Vice-President",
+   "medium": "Neeraj Chopra has two from the Olympics; girls are collecting them at convocations",
+   "oblique": "Podium neckwear that girls are increasingly taking home from university convocations, Radhakrishnan noted"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Vice President inaugurates Swayamsiddha National Conference 2026 in Nagpur",
+   "url": "https://newsonair.gov.in/vice-president-inaugurates-swayamsiddha-national-conference-2026-in-nagpur/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "DELHI",
+  "clues": {
+   "direct": "Home of the Red Fort and Qutub Minar, where Nayi Chetna 5.0 was launched",
+   "medium": "Red Fort city where Shivraj Singh Chouhan launched the fifth Nayi Chetna campaign",
+   "oblique": "Qutub Minar stands tall here; so did Nayi Chetna's call for women's equality"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Union Minister Shivraj Singh Chouhan launches fifth edition of Nayi Chetna campaign",
+   "url": "https://newsonair.gov.in/union-minister-shivraj-singh-chouhan-launches-fifth-edition-of-nayi-chetna-campaign/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "GOA",
+  "clues": {
+   "direct": "Beach state with capital Panaji, hosting the 57th IFFI",
+   "medium": "Baga and Calangute beaches are here, and so is the 57th IFFI"
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+   "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "GOWARIKER",
+  "clues": {
+   "direct": "Lagaan director Ashutosh, who addressed young filmmakers as IFFI's Festival Director",
+   "medium": "Swades maker who told CMOT participants that no film is made alone",
+   "oblique": "His Lagaan needed eleven players; at IFFI he said films need teamwork too"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "6th Edition of ‘Creative Minds of Tomorrow’ concludes at IFFI in Goa",
+   "url": "https://newsonair.gov.in/iffi-2026-6th-edition-of-creative-minds-of-tomorrow-concludes-movie-one-last-stop-wins-best-film-award/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "BHOSLE",
+  "clues": {
+   "direct": "Asha, singer of Dum Maro Dum, remembered in a special IFFI session",
+   "medium": "Surname of the Piya Tu voice, whose versatility Chithra recalled at IFFI",
+   "oblique": "Dum Maro Dum star who once asked Chithra: why sing so high?"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+   "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "CHINA",
+  "clues": {
+   "direct": "Great Wall country beaten 6-2 by India's women at hockey",
+   "medium": "Beijing's nation, which let in a Deepika hat-trick in Bhopal",
+   "oblique": "Its Great Wall is famous, but its hockey defence let in six"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Hockey: India beat China 6-2 in league-stage match of Women’s Asian Champions Trophy",
+   "url": "https://newsonair.gov.in/hockey-india-beat-china-6-2-in-league-stage-match-of-womens-asian-champions-trophy/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "CHATBOT",
+  "clues": {
+   "direct": "Conversational AI program that answers users' questions; the SAMAVESH portal's is Samajik Sahayak",
+   "medium": "Samajik Sahayak, the AI-powered helper on the new SAMAVESH platform, is one",
+   "oblique": "It never tires of small talk, and SAMAVESH's handles over 22 regional languages"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Union Minister Virendra Kumar launches SAMAVESH and e-Anudan portals to streamline welfare schemes",
+   "url": "https://newsonair.gov.in/union-minister-virendra-kumar-launches-samavesh-and-e-anudan-portals-to-streamline-welfare-schemes/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "PADMA",
+  "clues": {
+   "direct": "Shri, Bhushan and Vibhushan civilian awards' shared name; 13 awardees join a youth festival",
+   "medium": "Word before Shri and Bhushan, and name of a festival Mohan Bhagwat inaugurated",
+   "oblique": "Sanskrit lotus that blooms before Vibhushan, and at a three-day festival of achievers"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "RSS Chief calls upon youth to lead India’s development journey",
+   "url": "https://newsonair.gov.in/rss-chief-calls-upon-youth-to-lead-indias-development-journey/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "MODI",
+  "clues": {
+   "direct": "India's Prime Minister since 2014, who chaired the 55th PRAGATI meeting",
+   "medium": "'Mann Ki Baat' host who advocated a 'Classroom-Company-Career' approach for ITIs",
+   "oblique": "Former Gujarat chief minister whose three Cs are classroom, company and career"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "PM Modi chairs 55th PRAGATI meeting, reviews key projects",
+   "url": "https://newsonair.gov.in/pm-modi-chairs-55th-pragati-meeting-reviews-key-projects/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "GENOMICS",
+  "clues": {
+   "direct": "Study of an organism's complete DNA, subject of CII's 2026 global summit",
+   "medium": "DNA-mapping science in which Jitendra Singh urged startups and investors to participate more",
+   "oblique": "Life's full instruction manual is its reading matter; CII gave it a summit"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "India’s bio-economy projected to reach $300 billion by 2030, says Union Minister Jitendra Singh",
+   "url": "https://newsonair.gov.in/indias-bio-economy-projected-to-reach-300-billion-by-2030-says-union-minister-jitendra-singh/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "PUNJAB",
+  "clues": {
+   "direct": "State of the Golden Temple, where Nangal is getting a new urea plant",
+   "medium": "Land of bhangra, whose decades-old urea plant at Nangal will be replaced",
+   "oblique": "Five rivers gave it its name; its fifty-something Nangal urea plant nears retirement"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Government approves six brownfield urea plants with ₹54,000 crore investment",
+   "url": "https://newsonair.gov.in/government-approves-six-brownfield-urea-plants-with-%e2%82%b954000-crore-investment/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "GADKARI",
+  "clues": {
+   "direct": "Road Transport and Highways Minister Nitin, who urged self-reliance for persons with disabilities",
+   "medium": "Highways minister who said a new bus code makes boarding easier for seniors",
+   "oblique": "Expressways minister seeking a road from charity to self-reliance for persons with disabilities"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Union Minister Nitin Gadkari urges shift from charity-based support to self-reliance for PwDs",
+   "url": "https://newsonair.gov.in/union-minister-nitin-gadkari-urges-shift-from-charity-based-support-to-self-reliance-for-pwds/",
+   "published_date": "2026-11-25"
+  }
+ },
+ {
+  "answer": "RIYADH",
+  "clues": {
+   "direct": "Saudi Arabia's capital, home to the PIF Tower, where two Indians were injured",
+   "medium": "Arab capital where India's embassy is assisting two nationals injured in a tower attack",
+   "oblique": "Capital whose name means 'gardens'; its Public Investment Fund Tower made sombre headlines"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Saudi Arabia, Houthis trade threat warnings for Red Sea Ports; 2 Indians injured in attack on Riyadh skyscrape",
+   "url": "https://newsonair.gov.in/saudi-arabia-houthis-trade-threat-warnings-for-red-sea-ports-2-indians-injured-in-attack-on-riyadh-skyscrape/",
+   "published_date": "2026-11-25"
+  }
+ }
+]

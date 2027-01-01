@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-21-current-2",
+  "news_date": "2026-11-21",
+  "grid": [
+   "MANGA#M#F",
+   "A#####I#R",
+   "L##B##Z#A",
+   "A#KOWLOON",
+   "Y##R##R#C",
+   "SEED##A#E",
+   "I##E##M##",
+   "A##R#####",
+   "###SHETTY"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "MANGA",
+    "clue": "Swap a mango's last letter to find what the 'Look Back' girls draw.",
+    "topic": "entertainment",
+    "source": {
+     "title": "Japanese film ‘Look Back’ premieres at 57th International Film Festival of India",
+     "url": "https://newsonair.gov.in/japanese-film-look-back-premieres-at-57th-international-film-festival-of-india/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "MALAYSIA",
+    "clue": "Satwik and Chirag lost their semifinal to a pair from this Southeast Asian nation.",
+    "topic": "sports",
+    "source": {
+     "title": "Badminton: Lakshya Sen’s 13-match winning streak ends at Hong Kong Open",
+     "url": "https://newsonair.gov.in/badminton-lakshya-sens-13-match-winning-streak-ends-at-hong-kong-open/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "MIZORAM",
+    "clue": "This northeastern state with Aizawl as capital reached 100 percent HPV campaign coverage.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India crosses historic milestone of 1 crore HPV vaccine doses administered in less than 9 months",
+     "url": "https://newsonair.gov.in/india-crosses-historic-milestone-of-1-crore-hpv-vaccine-doses-administered-in-less-than-9-months/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "FRANCE",
+    "clue": "Envoy Olivier Caron represented this Rafale-making nation at counter-terrorism talks in New Delhi.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India & France unequivocally condemn terrorism in all forms",
+     "url": "https://newsonair.gov.in/india-france-unequivocally-condemn-terrorism-in-all-forms/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "answer": "BORDERS",
+    "clue": "Saris often have decorative ones, but stories at this year's IFFI have none.",
+    "topic": "entertainment",
+    "source": {
+     "title": "IFFI 2026: Non-Feature Film Jury highlights cinema’s power to transcend boundaries",
+     "url": "https://newsonair.gov.in/iffi-2026-non-feature-film-jury-highlights-cinemas-power-to-transcend-boundaries/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 4,
+    "col": 3,
+    "answer": "KOWLOON",
+    "clue": "Sen beat Loh Kean Yew in this Hong Kong area across Victoria Harbour.",
+    "topic": "sports",
+    "source": {
+     "title": "Hong Kong Open: Lakshya Sen to take on Denmark’s Anders Antonsen in Men’s Singles’ Semifinal",
+     "url": "https://newsonair.gov.in/hong-kong-open-lakshya-sen-to-take-on-denmarks-anders-antonsen-in-mens-singles-semifinal/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "SEED",
+    "clue": "It starts out buried, yet its exports from India are shooting up.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Country’s total seed exports register 30% growth: Agriculture & Farmers Welfare Ministry",
+     "url": "https://newsonair.gov.in/countrys-total-seed-exports-register-30-growth-agriculture-farmers-welfare-ministry/",
+     "published_date": "2026-11-21"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 4,
+    "answer": "SHETTY",
+    "clue": "Chirag, beaten in Hong Kong's semifinals, shares his surname with Bollywood's Suniel and Shilpa.",
+    "topic": "sports",
+    "source": {
+     "title": "Badminton: Lakshya Sen’s 13-match winning streak ends at Hong Kong Open",
+     "url": "https://newsonair.gov.in/badminton-lakshya-sens-13-match-winning-streak-ends-at-hong-kong-open/",
+     "published_date": "2026-11-21"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "MIZORAM": {
+   "where": "body",
+   "level": "direct"
+  },
+  "KOWLOON": {
+   "where": "body",
+   "level": "direct"
+  },
+  "BORDERS": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "FRANCE": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "SHETTY": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "SEED": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "MALAYSIA": {
+   "where": "body",
+   "level": "medium"
+  },
+  "MANGA": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]

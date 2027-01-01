@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-27-improved-2",
+  "news_date": "2026-11-27",
+  "grid": [
+   "#########",
+   "JAPAN#O##",
+   "##A###L##",
+   "GERMANY##",
+   "E#I###M##",
+   "N#STUMPS#",
+   "E#####I#G",
+   "V#####C#O",
+   "A##RUSSIA"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "JAPAN",
+    "clue": "Land of the rising sun, though it set on Gunji in Lucknow",
+    "topic": "sports",
+    "source": {
+     "title": "Badminton: Tanvi enters women’s singles final; Treesa and Gayatri doubles final",
+     "url": "https://newsonair.gov.in/badminton-tanvi-enters-womens-singles-final-treesa-and-gayatri-doubles-final/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 3,
+    "answer": "PARIS",
+    "clue": "Louvre city, named twice in the title of Isabelle Tollenaere's IFFI film",
+    "topic": "entertainment",
+    "source": {
+     "title": "Belgian filmmaker Isabelle Tollenaere happy with response to ‘Paris Paris’ at IFFI",
+     "url": "https://newsonair.gov.in/belgian-filmmaker-isabelle-tollenaere-happy-with-response-to-paris-paris-at-iffi/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "answer": "OLYMPICS",
+    "clue": "Five-ring sporting event held every four years; India wants to host in 2036",
+    "topic": "sports",
+    "source": {
+     "title": "India presents vision and roadmap for hosting 2036 Olympics before IOC Future Host Commission",
+     "url": "https://newsonair.gov.in/india-presents-vision-and-roadmap-for-hosting-2036-olympics-before-ioc-future-host-commission/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "GERMANY",
+    "clue": "Country whose capital is Berlin, also bidding for the 2036 Games",
+    "topic": "sports",
+    "source": {
+     "title": "India presents vision and roadmap for hosting 2036 Olympics before IOC Future Host Commission",
+     "url": "https://newsonair.gov.in/india-presents-vision-and-roadmap-for-hosting-2036-olympics-before-ioc-future-host-commission/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "GENEVA",
+    "clue": "Lakeside UN city where Gukesh is defending his world crown",
+    "topic": "sports",
+    "source": {
+     "title": "FIDE World Chess Championship: Gukesh and Sindarov level at 1.5 points after three games",
+     "url": "https://newsonair.gov.in/fide-world-chess-championship-gukesh-and-sindarov-level-at-1-5-points-after-three-games/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 6,
+    "col": 3,
+    "answer": "STUMPS",
+    "clue": "Close of play in Christchurch, with New Zealand 246 for five",
+    "topic": "sports",
+    "source": {
+     "title": "India pick five wickets as New Zealand end day one at 246 for 5",
+     "url": "https://newsonair.gov.in/india-pick-five-wickets-as-new-zealand-end-day-one-at-246-for-5/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 7,
+    "col": 9,
+    "answer": "GOA",
+    "clue": "India's smallest state, where actor Gordhan Singh has attended IFFI for four years",
+    "topic": "entertainment",
+    "source": {
+     "title": "Actor Gordhan Singh highlights IFFI’s role in connecting global film fraternity",
+     "url": "https://newsonair.gov.in/actor-gordhan-singh-highlights-iffis-role-in-connecting-global-film-fraternity/",
+     "published_date": "2026-11-27"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 4,
+    "answer": "RUSSIA",
+    "clue": "The Kremlin's country, whose conflict with Ukraine offered lessons cited by the CDS",
+    "topic": "current_affairs",
+    "source": {
+     "title": "CDS General Raja Subramani calls for India-specific approach to future warfare",
+     "url": "https://newsonair.gov.in/cds-general-raja-subramani-calls-for-india-specific-approach-to-future-warfare/",
+     "published_date": "2026-11-27"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "PARIS": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "JAPAN": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "GERMANY": {
+   "where": "body",
+   "level": "direct"
+  },
+  "STUMPS": {
+   "where": "body",
+   "level": "medium"
+  },
+  "GENEVA": {
+   "where": "body",
+   "level": "medium"
+  },
+  "OLYMPICS": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "RUSSIA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "GOA": {
+   "where": "body",
+   "level": "direct"
+  }
+ }
+]

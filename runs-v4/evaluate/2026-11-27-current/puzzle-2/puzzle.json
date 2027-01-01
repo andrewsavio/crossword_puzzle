@@ -1,0 +1,244 @@
+{
+ "puzzle_id": "test-2026-11-27-current-2",
+ "news_date": "2026-11-27",
+ "grid": [
+  "G#B##DOHA",
+  "U#E#G#C##",
+  "I#N#I#E##",
+  "L#G#L#A##",
+  "THAILAND#",
+  "##L######",
+  "MAURITIUS",
+  "##R######",
+  "#LUCKNOW#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "GUILT",
+   "clue": "Subbaraj's non-violent punishment for characters sounds just like a thin layer of gold.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Filmmaker Karthik Subbaraj discusses unconventional storytelling at IFFI",
+    "url": "https://newsonair.gov.in/filmmaker-karthik-subbaraj-discusses-unconventional-storytelling-at-iffi/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "BENGALURU",
+   "clue": "Rajnath Singh opened the BGSGIMS hospital in this capital of Karnataka.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Defence Minister Rajnath Singh highlights role of spirituality in life",
+    "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-highlights-role-of-spirituality-in-life/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 1,
+   "col": 6,
+   "answer": "DOHA",
+   "clue": "Sri Lanka A beat India A in this capital of Qatar.",
+   "topic": "sports",
+   "source": {
+    "title": "Sri Lanka A defeat India A by 8 wickets to enter Asia Cup Rising Stars final",
+    "url": "https://newsonair.gov.in/sri-lanka-a-defeat-india-a-by-8-wickets-to-enter-asia-cup-rising-stars-final/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "OCEAN",
+   "clue": "Twenty-three member states want this Indian expanse of water to stay peaceful.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "IORA members reaffirm commitment to peaceful, prosperous Indian Ocean",
+    "url": "https://newsonair.gov.in/indias-iora-chairship-guided-by-vision-mahasagar-eam-dr-s-jaishankar/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "answer": "GILL",
+   "clue": "India captain Shubman, who won the toss in Christchurch, has this surname.",
+   "topic": "sports",
+   "source": {
+    "title": "India pick five wickets as New Zealand end day one at 246 for 5",
+    "url": "https://newsonair.gov.in/india-pick-five-wickets-as-new-zealand-end-day-one-at-246-for-5/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "THAILAND",
+   "clue": "Tanvi's final opponent, Supanida Katethong, comes from this country whose capital is Bangkok.",
+   "topic": "sports",
+   "source": {
+    "title": "Badminton: Tanvi enters women’s singles final; Treesa and Gayatri doubles final",
+    "url": "https://newsonair.gov.in/badminton-tanvi-enters-womens-singles-final-treesa-and-gayatri-doubles-final/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "MAURITIUS",
+   "clue": "Foreign Minister Dhananjay Ramful's island nation praised India's IORA chairmanship.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India’s IORA chairmanship focuses on innovation, resilience and adaptability",
+    "url": "https://newsonair.gov.in/indias-iora-chairmanship-focuses-on-innovation-resilience-and-adaptability/",
+    "published_date": "2026-11-27"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "LUCKNOW",
+   "clue": "This capital of Uttar Pradesh is hosting the Syed Modi India International.",
+   "topic": "sports",
+   "source": {
+    "title": "Badminton: Tanvi enters women’s singles final; Treesa and Gayatri doubles final",
+    "url": "https://newsonair.gov.in/badminton-tanvi-enters-womens-singles-final-treesa-and-gayatri-doubles-final/",
+    "published_date": "2026-11-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "DOHA"
+    },
+    {
+     "word": "6A",
+     "guess": "THAILAND"
+    },
+    {
+     "word": "8A",
+     "guess": "LUCKNOW"
+    },
+    {
+     "word": "5D",
+     "guess": "GILL"
+    },
+    {
+     "word": "4D",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 1
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "BENGALURU"
+    },
+    {
+     "word": "4D",
+     "guess": "OCEAN"
+    },
+    {
+     "word": "7A",
+     "guess": "MAURITIUS"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "THAILAND"
+    },
+    {
+     "word": "3A",
+     "guess": "DOHA"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "GILL"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

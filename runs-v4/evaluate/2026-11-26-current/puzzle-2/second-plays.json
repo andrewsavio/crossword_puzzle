@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "6A",
+    "guess": "NAVY"
+   },
+   {
+    "word": "7A",
+    "guess": "FOG"
+   },
+   {
+    "word": "2D",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "5A",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "4D",
+    "guess": "LONDON"
+   },
+   {
+    "word": "8A",
+    "guess": "TARIFFS"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "FOG"
+   },
+   {
+    "word": "5A",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "2D",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "8A",
+    "guess": "TARIFFS"
+   },
+   {
+    "word": "3D",
+    "guess": "AUDITIONS"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": "UJJWALA"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "7A",
+    "guess": "FOG"
+   },
+   {
+    "word": "2D",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "1A",
+    "guess": "UJJWALA"
+   },
+   {
+    "word": "8A",
+    "guess": "TARIFFS"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "AUDITIONS"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

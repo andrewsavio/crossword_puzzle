@@ -1,0 +1,667 @@
+[
+ {
+  "answer": "INDIA",
+  "clues": {
+   "direct": "Country of the Taj Mahal, 159 for one in reply at Wellington",
+   "medium": "Its flag bears the Ashoka Chakra; trails New Zealand by 209 runs",
+   "oblique": "Tiger's the national animal; its openers roared with fifties in Wellington"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "1st Test match, Wellington: India reaches 159/1 at stumps in reply to New Zealand’s 1st innings of 368",
+   "url": "https://newsonair.gov.in/1st-test-match-between-india-and-new-zealand-underway-at-wellington/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "DELHI",
+  "clues": {
+   "direct": "Red Fort and Qutub Minar city that hosted the TURF-2026 sports business summit",
+   "medium": "India Gate's home, where FICCI held its global sports summit",
+   "oblique": "Chandni Chowk's city talked TURF, with business rather than grass on the agenda"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Sports Minister Mansukh Mandaviya highlights India’s sporting ecosystem over past 12 years",
+   "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-highlights-indias-sporting-ecosystem-over-past-12-years/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "MODI",
+  "clues": {
+   "direct": "Prime Minister since 2014, credited by the Sports Minister with transforming Indian sport",
+   "medium": "Mann Ki Baat host whose 12 years in charge were praised at TURF-2026",
+   "oblique": "Former Vadnagar tea seller, 12 years on, gets credit for sport's new brew"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Sports Minister Mansukh Mandaviya highlights India’s sporting ecosystem over past 12 years",
+   "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-highlights-indias-sporting-ecosystem-over-past-12-years/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "CRICKET",
+  "clues": {
+   "direct": "Sport of Tendulkar and Kohli, being played by India in a Wellington Test",
+   "medium": "Lord's is its home; Nicholls made an unbeaten 140 at it in Wellington",
+   "oblique": "Chirping insect's namesake that kept Wellington busy as Nicholls reached 140"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "1st Test match, Wellington: India reaches 159/1 at stumps in reply to New Zealand’s 1st innings of 368",
+   "url": "https://newsonair.gov.in/1st-test-match-between-india-and-new-zealand-underway-at-wellington/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "BADMINTON",
+  "clues": {
+   "direct": "P.V. Sindhu's racket sport, in which Lakshya Sen reached Hong Kong's semifinals",
+   "oblique": "Feathers fly over a net as Lakshya Sen reaches Hong Kong's last four"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Badminton: Lakshya Sen enters Men’s Singles Semifinals of Hong Kong Open",
+   "url": "https://newsonair.gov.in/badminton-lakshya-sen-enters-mens-singles-semifinals-of-hong-kong-open/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "SINGAPORE",
+  "clues": {
+   "direct": "Merlion city-state whose Loh Kean Yew lost to Lakshya Sen",
+   "medium": "Changi Airport's home; its former world champion fell to Lakshya Sen",
+   "oblique": "The Lion City's Loh was brought low by Lakshya in three games"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Badminton: Lakshya Sen enters Men’s Singles Semifinals of Hong Kong Open",
+   "url": "https://newsonair.gov.in/badminton-lakshya-sen-enters-mens-singles-semifinals-of-hong-kong-open/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "THAILAND",
+  "clues": {
+   "direct": "Country with Bangkok as capital, whose Kunlavut Vitidsarn beat Kidambi Srikanth",
+   "medium": "Phuket's country; its players knocked out both Srikanth and Rakshitha",
+   "oblique": "Once Siam, it served Srikanth and Rakshitha a spicy Hong Kong exit"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Badminton: Lakshya Sen enters Men’s Singles Semifinals of Hong Kong Open",
+   "url": "https://newsonair.gov.in/badminton-lakshya-sen-enters-mens-singles-semifinals-of-hong-kong-open/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "CHINA",
+  "clues": {
+   "direct": "Great Wall country whose doubles pair lost to Satwik and Chirag",
+   "medium": "Giant pandas' homeland; its Hu and Lin fell to Satwik and Chirag",
+   "oblique": "Beijing's nation, or fine crockery, cracked by Satwik and Chirag in three games"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Badminton: Lakshya Sen enters Men’s Singles Semifinals of Hong Kong Open",
+   "url": "https://newsonair.gov.in/badminton-lakshya-sen-enters-mens-singles-semifinals-of-hong-kong-open/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "BUMRAH",
+  "clues": {
+   "direct": "Yorker king Jasprit, who helped reduce New Zealand to 70/5 in Wellington",
+   "medium": "Mumbai Indians' pace spearhead who helped leave New Zealand 70/5",
+   "oblique": "Boom Boom! Toe-crushing pace ace helped rattle the Kiwis to 70/5 in Wellington"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "1st Test match, Wellington: India reaches 159/1 at stumps in reply to New Zealand’s 1st innings of 368",
+   "url": "https://newsonair.gov.in/1st-test-match-between-india-and-new-zealand-underway-at-wellington/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "STUMPS",
+  "clues": {
+   "direct": "Close of a Test day's play, when India were 159/1 in Wellington",
+   "medium": "Rahul and Padikkal were still batting when this was called in Wellington",
+   "oblique": "Three sticks that sent Rahul and Padikkal off for the night at 159/1"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "1st Test match, Wellington: India reaches 159/1 at stumps in reply to New Zealand’s 1st innings of 368",
+   "url": "https://newsonair.gov.in/1st-test-match-between-india-and-new-zealand-underway-at-wellington/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "SHUTTLER",
+  "clues": {
+   "direct": "Racket-sport player, such as Hong Kong Open semifinalist Lakshya Sen",
+   "oblique": "Lakshya Sen's job sounds like constant back and forth, now into the semifinals"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Badminton: Lakshya Sen enters Men’s Singles Semifinals of Hong Kong Open",
+   "url": "https://newsonair.gov.in/badminton-lakshya-sen-enters-mens-singles-semifinals-of-hong-kong-open/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "SEAMERS",
+  "clues": {
+   "oblique": "They sound like tailors, but they unpicked New Zealand's top order at 70/5"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "1st Test match, Wellington: India reaches 159/1 at stumps in reply to New Zealand’s 1st innings of 368",
+   "url": "https://newsonair.gov.in/1st-test-match-between-india-and-new-zealand-underway-at-wellington/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "MANDAVIYA",
+  "clues": {
+   "direct": "Union Sports Minister who addressed FICCI's TURF-2026 summit",
+   "medium": "Mansukh, who invited global partners to join India's sporting transformation",
+   "oblique": "Khelo India's cabinet captain, talking up the 2036 Olympic dream at TURF-2026"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Sports Minister Mansukh Mandaviya highlights India’s sporting ecosystem over past 12 years",
+   "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-highlights-indias-sporting-ecosystem-over-past-12-years/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "KOWLOON",
+  "clues": {
+   "direct": "Part of Hong Kong where Lakshya Sen beat Loh Kean Yew",
+   "medium": "Peninsula across the harbour from Hong Kong Island; Lakshya Sen won there",
+   "oblique": "Its name means 'nine dragons', but Lakshya Sen breathed the fire there"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Badminton: Lakshya Sen enters Men’s Singles Semifinals of Hong Kong Open",
+   "url": "https://newsonair.gov.in/badminton-lakshya-sen-enters-mens-singles-semifinals-of-hong-kong-open/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "HYDERABAD",
+  "clues": {
+   "direct": "Charminar city where schoolgirls shrieked for Robert Pattinson at a 2005 Harry Potter screening",
+   "medium": "Biryani-famous city where a Class 9 trip meant Harry Potter on IMAX",
+   "oblique": "City of pearls, where Cedric Diggory once dropped from a tree to shrieks"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Team Edward wins: The female fantasies that made Robert Pattinson a teenage heartthrob",
+   "url": "https://scroll.in/reel/1097155/team-edward-wins-the-female-fantasies-that-made-robert-pattinson-a-teenage-heartthrob",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "TWILIGHT",
+  "clues": {
+   "direct": "Vampire romance that made Robert Pattinson an even bigger heartthrob as Edward",
+   "medium": "Bella Swan's saga, once sold in pirated copies at Indian street corners",
+   "oblique": "Team Jacob or Team Edward? Fans mocked this dusky-sounding romance, then rewatched it"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Team Edward wins: The female fantasies that made Robert Pattinson a teenage heartthrob",
+   "url": "https://scroll.in/reel/1097155/team-edward-wins-the-female-fantasies-that-made-robert-pattinson-a-teenage-heartthrob",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "POLAND",
+  "clues": {
+   "direct": "Warsaw's country, chosen as Country of Focus at this year's IFFI in Goa",
+   "medium": "Marie Curie's birth country, whose ambassador applauded IFFI's choice of opening film"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th IFFI opens in Goa to celebrate diverse cinema and storytelling traditions from across the world",
+   "url": "https://newsonair.gov.in/57th-iffi-opens-in-goa-to-celebrate-diverse-cinema-and-storytelling-traditions-from-across-the-world/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "SECRETARY",
+  "clues": {
+   "direct": "Top civil servant in a ministry, like I&B's Chanchal Kumar at IFFI's opening",
+   "medium": "Chanchal Kumar's post at the Information and Broadcasting Ministry, as he addressed IFFI",
+   "oblique": "Not the minister, but the ministry's top babu who praised 'Stories Without Borders'"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th IFFI opens in Goa to celebrate diverse cinema and storytelling traditions from across the world",
+   "url": "https://newsonair.gov.in/57th-iffi-opens-in-goa-to-celebrate-diverse-cinema-and-storytelling-traditions-from-across-the-world/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "RUSSIA",
+  "clues": {
+   "direct": "Moscow's country, named the Partner Country at IFFI 2026",
+   "medium": "World's largest country by area, teaming up with this year's IFFI",
+   "oblique": "Land of Tolstoy and nesting dolls, cast as partner at Goa's film fest"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th International Film Festival of India to begin in Goa with grand opening ceremony",
+   "url": "https://newsonair.gov.in/57th-international-film-festival-of-india-to-begin-today-in-goa-with-grand-opening-ceremony/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "STADIUM",
+  "clues": {
+   "direct": "Sports venue with stands; IFFI's opening ceremony used an indoor one in Taleigao",
+   "medium": "Eden Gardens is one; IFFI's inauguration was held in an indoor one",
+   "oblique": "Where fans usually cheer sixes or goals, Taleigao's indoor one welcomed film folk"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th International Film Festival of India to begin in Goa with grand opening ceremony",
+   "url": "https://newsonair.gov.in/57th-international-film-festival-of-india-to-begin-today-in-goa-with-grand-opening-ceremony/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "AKASHVANI",
+  "clues": {
+   "direct": "India's public radio broadcaster, whose correspondents reported IFFI's red carpet was ready",
+   "medium": "All India Radio's other name; its correspondents said Goa was geared up",
+   "oblique": "Voice from the sky that told listeners Goa's red carpet was ready"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th International Film Festival of India to begin in Goa with grand opening ceremony",
+   "url": "https://newsonair.gov.in/57th-international-film-festival-of-india-to-begin-today-in-goa-with-grand-opening-ceremony/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "DOLLAR",
+  "clues": {
+   "direct": "US currency whose power the robbers celebrate in 'How To Rob A Bank'",
+   "medium": "Greenback that Nicholas Hoult's masked screen gang celebrates while raging against the rich",
+   "oblique": "It carries George Washington's face, and Hollywood's new Robin Hoods celebrate its power"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: A boomer uncle salvages the eat-the-rich ‘How To Rob A Bank’",
+   "url": "https://scroll.in/reel/1097144/review-a-boomer-uncle-salvages-the-eat-the-rich-how-to-rob-a-bank",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "CHASE",
+  "clues": {
+   "direct": "Batting second's run pursuit; also the action scene director David Leitch loves staging",
+   "medium": "Virat Kohli's speciality when batting second; director David Leitch enjoys a fleet one"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: A boomer uncle salvages the eat-the-rich ‘How To Rob A Bank’",
+   "url": "https://scroll.in/reel/1097144/review-a-boomer-uncle-salvages-the-eat-the-rich-how-to-rob-a-bank",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "GODZILLA",
+  "clues": {
+   "direct": "Tokyo-stomping giant movie monster, back in Takashi Yamazaki's sequel 'Minus Zero'",
+   "medium": "King of the Monsters, who faces Ghidorah in a sequel set in 1949",
+   "oblique": "Tokyo's biggest, scaliest troublemaker, who turns up late but perks up the sequel"
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "‘Godzilla Minus Zero’ review: Gigantic warring monsters do the trick",
+   "url": "https://scroll.in/reel/1097191/godzilla-minus-zero-review-gigantic-warring-monsters-do-the-trick",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "JAPAN",
+  "clues": {
+   "direct": "Land of the Rising Sun, home of monster-movie director Takashi Yamazaki",
+   "medium": "Mount Fuji's country, where Takashi Yamazaki's new monster sequel is set in 1949",
+   "oblique": "Land of sushi and sumo, where two far bigger heavyweights now battle on screen"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "‘Godzilla Minus Zero’ review: Gigantic warring monsters do the trick",
+   "url": "https://scroll.in/reel/1097191/godzilla-minus-zero-review-gigantic-warring-monsters-do-the-trick",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "PEACOCK",
+  "clues": {
+   "direct": "India's national bird, whose golden version is the iconic IFFI award",
+   "medium": "National bird whose motifs decorate a grand festival entrance arch in Panaji",
+   "oblique": "Monsoon dancer with a hundred 'eyes', turning gold for Panaji's film festival"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Panaji, Goa all set for 57th International Film Festival of India",
+   "url": "https://newsonair.gov.in/panaji-goa-all-set-for-57th-international-film-festival-of-india/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "SHIVAJI",
+  "clues": {
+   "direct": "Maratha emperor whose mother Jijabai inspired the title of Marathi film 'Jijai'",
+   "medium": "Warrior king crowned at Raigad, whose fierce mother inspired Rinku Rajguru's new film title",
+   "oblique": "Mumbai's airport bears his name; a new Marathi film's title evokes his mother"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "‘Jijai’ review: A reckless response to the sexual assault of women",
+   "url": "https://scroll.in/reel/1097126/jijai-review-a-reckless-response-to-the-sexual-assault-of-women",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "GERMANY",
+  "clues": {
+   "direct": "Berlin's country, to which Thomas Mann returns from exile in 'Fatherland'",
+   "medium": "Country once split by a famous wall; novelist Thomas Mann returns in 'Fatherland'",
+   "oblique": "Oktoberfest's home, but IFFI's opening film finds it divided in 1949"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th IFFI opens with house-full film “Fatherland”",
+   "url": "https://newsonair.gov.in/57th-iffi-opens-with-house-full-film-fatherland/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "CANNES",
+  "clues": {
+   "direct": "French festival awarding the Palme d'Or, where IFFI opener 'Fatherland' was also screened",
+   "medium": "Palme d'Or festival that screened Pawlikowski's 'Fatherland' before it reached Goa",
+   "oblique": "Riviera red carpet that 'Fatherland' visited before Goa; golden palms are given here"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th IFFI opens with house-full film “Fatherland”",
+   "url": "https://newsonair.gov.in/57th-iffi-opens-with-house-full-film-fatherland/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "SHANGHAI",
+  "clues": {
+   "direct": "Chinese city famed for the Bund; its namesake cooperation bloc has turned 25",
+   "medium": "Oriental Pearl Tower city whose namesake bloc met at Delhi's Purana Qila",
+   "oblique": "Disneyland arrived here in 2016; Shekhawat found its 'Spirit' echoing India's philosophy"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi calls on SCO Nations to utilise digital opportunities for cultural collaboration",
+   "url": "https://newsonair.gov.in/pm-modi-says-sco-creates-fresh-opportunities-for-cultural-cooperation-to-bring-world-together/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "TIANJIN",
+  "clues": {
+   "direct": "Chinese port city near Beijing where Modi proposed the SCO civilisation forum in 2025",
+   "medium": "2025 SCO summit host city where India pitched the Civilisational Dialogue Forum",
+   "oblique": "Purana Qila's three-day civilisational gathering began as an idea in this northern port"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi calls on SCO Nations to utilise digital opportunities for cultural collaboration",
+   "url": "https://newsonair.gov.in/pm-modi-says-sco-creates-fresh-opportunities-for-cultural-cooperation-to-bring-world-together/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "MURMU",
+  "clues": {
+   "direct": "India's first tribal President, who addressed the Atal Bihari Vajpayee medical institute's convocation",
+   "medium": "Odisha-born Rashtrapati who told Delhi medical graduates about 1.75 lakh Arogya Mandirs",
+   "oblique": "From Mayurbhanj to Raisina Hill, she now hails healthcare reaching smaller cities"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "President says govt initiatives have expanded healthcare services and medical education across country",
+   "url": "https://newsonair.gov.in/president-says-govt-initiatives-have-expanded-healthcare-services-and-medical-education-across-country/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "MUMBAI",
+  "clues": {
+   "direct": "Gateway of India city where SEBI's chief addressed the CII-DFS Financing Summit",
+   "medium": "Home of Bollywood and Marine Drive, where SEBI's chief promised easier foreign investment",
+   "oblique": "City of dreams and vada pav hears of a five-trillion-dollar market"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Strong economic growth, rising investor participation and regulatory reforms lead to market expansion: SEBI Chairman",
+   "url": "https://newsonair.gov.in/indias-equity-market-capitalization-stands-at-approximately-us5-trillion-sebi-chairman/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "CHENNAI",
+  "clues": {
+   "direct": "Tamil Nadu's capital, near the Kattupalli shipyard repairing a US Navy supply ship",
+   "medium": "Marina Beach city with an American naval visitor docked nearby for repairs",
+   "oblique": "Dhoni's Super Kings call it home; an American ship seeks a nearby tune-up"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Arrival of 5th US Naval vessel at Kattupali shipyard reflects India’s ship-repair infrastructure and technical capabilities: MEA",
+   "url": "https://newsonair.gov.in/arrival-of-5th-us-naval-vessel-at-kattupali-shipyard-reflects-indias-ship-repair-infrastructure-and-technical-capabilities-mea/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "QATAR",
+  "clues": {
+   "direct": "Doha's country, whose authorities India contacted about a hospitalised former Navy commander",
+   "medium": "2022 football World Cup host, now in touch with India over an ex-Navy officer",
+   "oblique": "Messi lifted the World Cup here; New Delhi now seeks a commander's medical details"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "India reiterates to have positive, constructive and forward-looking relationship with Bangladesh",
+   "url": "https://newsonair.gov.in/india-reiterates-to-have-positive-constructive-and-forward-looking-relationship-with-bangladesh/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "GOA",
+  "clues": {
+   "direct": "India's smallest state by area, hosting the 57th International Film Festival of India",
+   "medium": "Former Portuguese colony whose capital is decked with fairy lights for IFFI",
+   "oblique": "Famed for beaches and feni, its capital now has a walk-through film-reel tunnel"
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Panaji, Goa all set for 57th International Film Festival of India",
+   "url": "https://newsonair.gov.in/panaji-goa-all-set-for-57th-international-film-festival-of-india/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "GOWARIKER",
+  "clues": {
+   "direct": "Lagaan and Swades director who is Festival Director of IFFI 2026",
+   "medium": "Jodhaa Akbar's maker, now steering the festival with the theme 'Stories Without Borders'",
+   "oblique": "He sent Bhuvan's village in to bat; now he fronts Goa's film festival"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 theme explores boundaries within families and societies: Festival Director Ashutosh Gowarikar",
+   "url": "https://newsonair.gov.in/iffi-2026-theme-explore-boundaries-within-families-and-societies-festival-director-ashutosh-gowarikar/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "PANORAMA",
+  "clues": {
+   "direct": "IFFI's 'Indian' section for home-grown films, whose interactions Gowariker wants media to attend",
+   "medium": "'Indian ___', IFFI's home-grown film showcase, holding press interactions in Goa this year",
+   "oblique": "Wide, sweeping view that gives an IFFI section its name, with media chats scheduled"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 theme explores boundaries within families and societies: Festival Director Ashutosh Gowarikar",
+   "url": "https://newsonair.gov.in/iffi-2026-theme-explore-boundaries-within-families-and-societies-festival-director-ashutosh-gowarikar/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "EGYPT",
+  "clues": {
+   "direct": "Country of the Giza pyramids, recently visited by Goyal, exploring an Indian trade pact",
+   "medium": "Land of pharaohs where a trade pact with India is being explored"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Union Minister Piyush Goyal urges Indian businesses to utilise opportunities opened by recent FTAs",
+   "url": "https://newsonair.gov.in/union-minister-piyush-goyal-urges-indian-businesses-to-utilise-opportunities-opened-by-recent-ftas/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "PUCCA",
+  "clues": {
+   "direct": "Hindi-derived word for permanent, brick-built houses, supported by PMAY-Urban 2.0",
+   "medium": "Opposite of kutcha; the kind of house PMAY-U 2.0 helps urban families own",
+   "oblique": "Solid sort of home, now sanctioned for 24 lakh-plus under an urban scheme"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Govt sanctions 1.75 lakh houses under Pradhan Mantri Awas Yojana – Urban 2.0",
+   "url": "https://newsonair.gov.in/govt-sanctions-1-75-lakh-houses-under-pradhan-mantri-awas-yojana-urban-2-0/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "OMAN",
+  "clues": {
+   "direct": "Muscat's country, whose namesake gulf has 200-plus vessels tracked by India's E-Navik",
+   "medium": "Sultanate whose gulf, east of Hormuz, is watched by India's seafarer-tracking module",
+   "oblique": "Sultan Qaboos's old realm lends its name to waters E-Navik is watching"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Union Minister Sarbananda Sonowal condemns repeated attacks on commercial vessels involving Indian seafarers",
+   "url": "https://newsonair.gov.in/union-minister-sarbananda-sonowal-condemns-repeated-attacks-on-commercial-vessels-involving-indian-seafarers/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "FRANCE",
+  "clues": {
+   "direct": "Eiffel Tower country that is partner at this year's FICCI sports summit",
+   "medium": "Home of the Louvre, linked with India by a new sports MoU",
+   "oblique": "Land of croissants gets a partner's seat at India's sports business summit"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Sports Minister Mansukh Mandaviya highlights India’s sporting ecosystem over past 12 years",
+   "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-highlights-indias-sporting-ecosystem-over-past-12-years/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "TRAINING",
+  "clues": {
+   "direct": "Athletes' regular practice and workouts; India and France discussed cooperating on it for counter-terrorism"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "India and France unequivocally condemned terrorism during Joint Working Group meeting",
+   "url": "https://newsonair.gov.in/india-and-france-unequivocally-condemned-terrorism-during-joint-working-group-meeting/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "NEPAL",
+  "clues": {
+   "direct": "Mount Everest's country, whose PM Balendra Shah visits India from November 22",
+   "oblique": "Its flag isn't rectangular; its leader meets Modi on November 23"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Nepal PM Balendra Shah to visit India from Nov 22; PM Modi to hold talk with Nepalese counterpart on Nov 23",
+   "url": "https://newsonair.gov.in/nepal-pm-balendra-shah-visits-india-on-nov-22-23-at-invitation-of-pm-narendra-modi/",
+   "published_date": "2026-11-20"
+  }
+ },
+ {
+  "answer": "GOAL",
+  "clues": {
+   "direct": "What Sunil Chhetri scored often; for India, becoming a leading animal vaccine supplier",
+   "medium": "Chhetri's speciality; Chouhan says India's is supplying affordable animal vaccines worldwide",
+   "oblique": "Harmanpreet Singh's drag-flick often yields one; Chouhan's is global animal vaccine leadership"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Agriculture Minister Shivraj Singh highlights importance of healthy livestock in prosperity of farmers in country",
+   "url": "https://newsonair.gov.in/agriculture-minister-shivraj-singh-chouhan-highlights-importance-of-healthy-livestock-in-prosperity-of-farmers-in-country/",
+   "published_date": "2026-11-20"
+  }
+ }
+]

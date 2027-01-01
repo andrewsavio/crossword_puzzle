@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-25-improved-1",
+ "news_date": "2026-11-25",
+ "grid": [
+  "###ASSAM#",
+  "###M#####",
+  "##MEDALS#",
+  "###R#####",
+  "MODI#C###",
+  "###C#H###",
+  "GOWARIKER",
+  "O##N#N###",
+  "A###JAPAN"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "ASSAM",
+   "clue": "One-horned rhinos roam here; soon 800 peak-hour flyers may pass through Doloo too",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Union Cabinet approves ₹11,000 crore scheme to boost domestic construction equipment manufacturing",
+    "url": "https://newsonair.gov.in/cabinet-approves-%e2%82%b911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "AMERICAN",
+   "clue": "Like the Stars and Stripes, or Beth de Araújo's film Josephine at IFFI",
+   "topic": "entertainment",
+   "source": {
+    "title": "American film Josephine explores childhood trauma and search for justice at IFFI",
+    "url": "https://newsonair.gov.in/american-film-josephine-explores-childhood-trauma-and-search-for-justice-at-iffi/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "answer": "MEDALS",
+   "clue": "Podium neckwear that girls are increasingly taking home from university convocations, Radhakrishnan noted",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Vice President inaugurates Swayamsiddha National Conference 2026 in Nagpur",
+    "url": "https://newsonair.gov.in/vice-president-inaugurates-swayamsiddha-national-conference-2026-in-nagpur/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "MODI",
+   "clue": "Former Gujarat chief minister whose three Cs are classroom, company and career",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi chairs 55th PRAGATI meeting, reviews key projects",
+    "url": "https://newsonair.gov.in/pm-modi-chairs-55th-pragati-meeting-reviews-key-projects/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "answer": "CHINA",
+   "clue": "Beijing's nation, which let in a Deepika hat-trick in Bhopal",
+   "topic": "sports",
+   "source": {
+    "title": "Hockey: India beat China 6-2 in league-stage match of Women’s Asian Champions Trophy",
+    "url": "https://newsonair.gov.in/hockey-india-beat-china-6-2-in-league-stage-match-of-womens-asian-champions-trophy/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "GOWARIKER",
+   "clue": "His Lagaan needed eleven players; at IFFI he said films need teamwork too",
+   "topic": "current_affairs",
+   "source": {
+    "title": "6th Edition of ‘Creative Minds of Tomorrow’ concludes at IFFI in Goa",
+    "url": "https://newsonair.gov.in/iffi-2026-6th-edition-of-creative-minds-of-tomorrow-concludes-movie-one-last-stop-wins-best-film-award/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 7,
+   "col": 1,
+   "answer": "GOA",
+   "clue": "Baga and Calangute beaches are here, and so is the 57th IFFI",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+    "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "answer": "JAPAN",
+   "clue": "Land of the Rising Sun, beaten 4-nil by India's women at hockey",
+   "topic": "sports",
+   "source": {
+    "title": "Indian women’s hockey team reaches highest-ever fourth position in FIH rankings",
+    "url": "https://newsonair.gov.in/indian-womens-hockey-team-reaches-highest-ever-fourth-position-in-fih-rankings/",
+    "published_date": "2026-11-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "GOA"
+    },
+    {
+     "word": "6A",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "4D",
+     "guess": "CHINA"
+    },
+    {
+     "word": "1D",
+     "guess": "AMERICAN"
+    },
+    {
+     "word": "3A",
+     "guess": "MODI"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "AMERICAN"
+    },
+    {
+     "word": "5D",
+     "guess": "GOA"
+    },
+    {
+     "word": "4D",
+     "guess": "CHINA"
+    },
+    {
+     "word": "3A",
+     "guess": "MODI"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "GOA"
+    },
+    {
+     "word": "4D",
+     "guess": "CHINA"
+    },
+    {
+     "word": "1A",
+     "guess": "ASSAM"
+    },
+    {
+     "word": "1D",
+     "guess": "AMERICAN"
+    },
+    {
+     "word": "5A",
+     "guess": "GOWARIKER"
+    },
+    {
+     "word": "3A",
+     "guess": "MODI"
+    },
+    {
+     "word": "2A",
+     "guess": "MEDALS"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

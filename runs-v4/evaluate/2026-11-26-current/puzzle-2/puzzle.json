@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-26-current-2",
+ "news_date": "2026-11-26",
+ "grid": [
+  "##UJJWALA",
+  "L##A##U##",
+  "O##P##D##",
+  "NEPAL#I##",
+  "D##N##T##",
+  "O#####I##",
+  "NAVY#FOG#",
+  "######N##",
+  "TARIFFS##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "UJJWALA",
+   "clue": "This LPG-connection scheme was among the welfare programmes Modi listed in his op-ed.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi calls for strengthening constitutional values and placing India First in national endeavours",
+    "url": "https://newsonair.gov.in/pm-modi-calls-for-strengthening-constitutional-values-and-placing-india-first-in-national-endeavours/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "JAPAN",
+   "clue": "India's women hit four unanswered hockey goals against this East Asian island nation.",
+   "topic": "sports",
+   "source": {
+    "title": "India thrash Japan 4-0 to enter Women’s Asian Champions Trophy semi-finals",
+    "url": "https://newsonair.gov.in/india-thrash-japan-4-0-to-enter-womens-asian-champions-trophy-semi-finals/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "AUDITIONS",
+   "clue": "Casting director Mukesh Chhabra's Goa masterclass explained these tests that hopeful actors face.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tributes to cinema legends, masterclasses, special film screenings mark seventh day of IFFI",
+    "url": "https://newsonair.gov.in/iffi-day-7-features-kantara-a-legend-chapter-1/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "LONDON",
+   "clue": "Gukesh opened game two with a chess system named after Britain's capital.",
+   "topic": "sports",
+   "source": {
+    "title": "D Gukesh settles for draw in second game at FIDE World Chess Championship in Geneva",
+    "url": "https://newsonair.gov.in/d-gukesh-settles-for-draw-in-second-game-at-fide-world-chess-championship-in-geneva/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "NEPAL",
+   "clue": "This Himalayan country, capital Kathmandu, is the setting for Abinash Bikram Shah's hijra drama.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Seen at IFFI: ‘Elephants in the Fog’ is a tender and ferocious tale of prejudice towards hijras",
+    "url": "https://scroll.in/reel/1097322/seen-at-iffi-elephants-in-the-fog-is-a-tender-and-ferocious-tale-of-prejudice-towards-hijras",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "NAVY",
+   "clue": "India's maritime armed force lost 4-1 at the Surjit Hockey Tournament.",
+   "topic": "sports",
+   "source": {
+    "title": "Surjit Hockey Tournament: Punjab Police, Rail Coach Factory register wins; Eight teams qualify for QFs",
+    "url": "https://newsonair.gov.in/surjit-hockey-tournament-punjab-police-rail-coach-factory-register-wins-eight-teams-qualify-for-qfs/",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "answer": "FOG",
+   "clue": "Delhi's winter flights dread this weather, found in an Un Certain Regard winner's title.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Seen at IFFI: ‘Elephants in the Fog’ is a tender and ferocious tale of prejudice towards hijras",
+    "url": "https://scroll.in/reel/1097322/seen-at-iffi-elephants-in-the-fog-is-a-tender-and-ferocious-tale-of-prejudice-towards-hijras",
+    "published_date": "2026-11-26"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "TARIFFS",
+   "clue": "Washington wants foreign goods from 14 economies to pay these entry fees.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "US proposes fresh tariffs on imports from 14 economies, including India",
+    "url": "https://newsonair.gov.in/us-proposes-fresh-tariffs-on-imports-from-14-economies-including-india/",
+    "published_date": "2026-11-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "NAVY"
+    },
+    {
+     "word": "5A",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "2D",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "4D",
+     "guess": "LONDON"
+    },
+    {
+     "word": "7A",
+     "guess": "FOG"
+    },
+    {
+     "word": "8A",
+     "guess": "TARIFFS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "FOG"
+    },
+    {
+     "word": "5A",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "2D",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "8A",
+     "guess": "TARIFFS"
+    },
+    {
+     "word": "3D",
+     "guess": "AUDITIONS"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "UJJWALA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "2D",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "7A",
+     "guess": "FOG"
+    },
+    {
+     "word": "8A",
+     "guess": "TARIFFS"
+    },
+    {
+     "word": "1A",
+     "guess": "UJJWALA"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "AUDITIONS"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

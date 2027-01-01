@@ -1,0 +1,244 @@
+{
+ "puzzle_id": "test-2026-11-20-improved-2",
+ "news_date": "2026-11-20",
+ "grid": [
+  "Q#G##OMAN",
+  "A#O###A##",
+  "TRAINING#",
+  "A#####D##",
+  "R#BUMRAH#",
+  "######V##",
+  "CHENNAI##",
+  "######Y##",
+  "###JAPAN#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "QATAR",
+   "clue": "Messi lifted the World Cup here; New Delhi now seeks a commander's medical details",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India reiterates to have positive, constructive and forward-looking relationship with Bangladesh",
+    "url": "https://newsonair.gov.in/india-reiterates-to-have-positive-constructive-and-forward-looking-relationship-with-bangladesh/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "GOA",
+   "clue": "Former Portuguese colony whose capital is decked with fairy lights for IFFI",
+   "topic": "entertainment",
+   "source": {
+    "title": "Panaji, Goa all set for 57th International Film Festival of India",
+    "url": "https://newsonair.gov.in/panaji-goa-all-set-for-57th-international-film-festival-of-india/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 1,
+   "col": 6,
+   "answer": "OMAN",
+   "clue": "Muscat's country, whose namesake gulf has 200-plus vessels tracked by India's E-Navik",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Union Minister Sarbananda Sonowal condemns repeated attacks on commercial vessels involving Indian seafarers",
+    "url": "https://newsonair.gov.in/union-minister-sarbananda-sonowal-condemns-repeated-attacks-on-commercial-vessels-involving-indian-seafarers/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "MANDAVIYA",
+   "clue": "Mansukh, who invited global partners to join India's sporting transformation",
+   "topic": "sports",
+   "source": {
+    "title": "Sports Minister Mansukh Mandaviya highlights India’s sporting ecosystem over past 12 years",
+    "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-highlights-indias-sporting-ecosystem-over-past-12-years/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "TRAINING",
+   "clue": "Athletes' regular practice and workouts; India and France discussed cooperating on it for counter-terrorism",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India and France unequivocally condemned terrorism during Joint Working Group meeting",
+    "url": "https://newsonair.gov.in/india-and-france-unequivocally-condemned-terrorism-during-joint-working-group-meeting/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "BUMRAH",
+   "clue": "Yorker king Jasprit, who helped reduce New Zealand to 70/5 in Wellington",
+   "topic": "sports",
+   "source": {
+    "title": "1st Test match, Wellington: India reaches 159/1 at stumps in reply to New Zealand’s 1st innings of 368",
+    "url": "https://newsonair.gov.in/1st-test-match-between-india-and-new-zealand-underway-at-wellington/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "CHENNAI",
+   "clue": "Tamil Nadu's capital, near the Kattupalli shipyard repairing a US Navy supply ship",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Arrival of 5th US Naval vessel at Kattupali shipyard reflects India’s ship-repair infrastructure and technical capabilities: MEA",
+    "url": "https://newsonair.gov.in/arrival-of-5th-us-naval-vessel-at-kattupali-shipyard-reflects-indias-ship-repair-infrastructure-and-technical-capabilities-mea/",
+    "published_date": "2026-11-20"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "JAPAN",
+   "clue": "Land of sushi and sumo, where two far bigger heavyweights now battle on screen",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Godzilla Minus Zero’ review: Gigantic warring monsters do the trick",
+    "url": "https://scroll.in/reel/1097191/godzilla-minus-zero-review-gigantic-warring-monsters-do-the-trick",
+    "published_date": "2026-11-20"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "BUMRAH"
+    },
+    {
+     "word": "4D",
+     "guess": "MANDAVIYA"
+    },
+    {
+     "word": "2D",
+     "guess": "GOA"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": "OMAN"
+    },
+    {
+     "word": "5A",
+     "guess": "TRAINING"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "2D",
+     "guess": "GOA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 2
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "CHENNAI"
+    },
+    {
+     "word": "3A",
+     "guess": "OMAN"
+    },
+    {
+     "word": "2D",
+     "guess": "GOA"
+    },
+    {
+     "word": "5A",
+     "guess": "TRAINING"
+    },
+    {
+     "word": "1D",
+     "guess": "QATAR"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "LEGACY"
+   },
+   {
+    "word": "8A",
+    "guess": "UREA"
+   },
+   {
+    "word": "2A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "6A",
+    "guess": "CHINA"
+   },
+   {
+    "word": "5D",
+    "guess": "RIYADH"
+   },
+   {
+    "word": "3D",
+    "guess": "PADMA"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "8A",
+    "guess": "UREA"
+   },
+   {
+    "word": "6A",
+    "guess": "CHINA"
+   },
+   {
+    "word": "1D",
+    "guess": "LEGACY"
+   },
+   {
+    "word": "4D",
+    "guess": "JUBILEE"
+   },
+   {
+    "word": "5D",
+    "guess": "RIYADH"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "NANGAL"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "6A",
+    "guess": "CHINA"
+   },
+   {
+    "word": "8A",
+    "guess": "UREA"
+   },
+   {
+    "word": "3D",
+    "guess": "PADMA"
+   },
+   {
+    "word": "5D",
+    "guess": "RIYADH"
+   },
+   {
+    "word": "1D",
+    "guess": "LEGACY"
+   },
+   {
+    "word": "7A",
+    "guess": "NANGAL"
+   },
+   {
+    "word": "4D",
+    "guess": "JUBILEE"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

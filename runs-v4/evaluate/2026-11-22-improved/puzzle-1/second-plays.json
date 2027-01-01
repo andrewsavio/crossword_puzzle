@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "4D",
+    "guess": "ISTANBUL"
+   },
+   {
+    "word": "5A",
+    "guess": "SYDNEY"
+   },
+   {
+    "word": "7A",
+    "guess": "BHOPAL"
+   },
+   {
+    "word": "6D",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "1A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "2D",
+    "guess": "ASSAM"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "4D",
+    "guess": "ISTANBUL"
+   },
+   {
+    "word": "5A",
+    "guess": "SYDNEY"
+   },
+   {
+    "word": "2D",
+    "guess": "ASSAM"
+   },
+   {
+    "word": "6D",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "7A",
+    "guess": "BHOPAL"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "4D",
+    "guess": "ISTANBUL"
+   },
+   {
+    "word": "5A",
+    "guess": "SYDNEY"
+   },
+   {
+    "word": "3D",
+    "guess": "RIYADH"
+   },
+   {
+    "word": "6D",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "7A",
+    "guess": "BHOPAL"
+   },
+   {
+    "word": "8A",
+    "guess": "LUCKNOW"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

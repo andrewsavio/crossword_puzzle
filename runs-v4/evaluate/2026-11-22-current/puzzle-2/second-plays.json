@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "GOLD"
+   },
+   {
+    "word": "1A",
+    "guess": "FRANCE"
+   },
+   {
+    "word": "3A",
+    "guess": "FINLAND"
+   },
+   {
+    "word": "4D",
+    "guess": "INDORE"
+   },
+   {
+    "word": "6D",
+    "guess": "DRONE"
+   },
+   {
+    "word": "7D",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "CONDOR"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "GOLD"
+   },
+   {
+    "word": "8A",
+    "guess": "VENICE"
+   },
+   {
+    "word": "3A",
+    "guess": "FINLAND"
+   },
+   {
+    "word": "6D",
+    "guess": "DRONE"
+   },
+   {
+    "word": "2D",
+    "guess": "CONDOR"
+   },
+   {
+    "word": "7D",
+    "guess": "JUTE"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "GOLD"
+   },
+   {
+    "word": "3A",
+    "guess": "FINLAND"
+   },
+   {
+    "word": "7D",
+    "guess": "JUTE"
+   },
+   {
+    "word": "6D",
+    "guess": "DRONE"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "CONDOR"
+   },
+   {
+    "word": "8A",
+    "guess": "VENICE"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

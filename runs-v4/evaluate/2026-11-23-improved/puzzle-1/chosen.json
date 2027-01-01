@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-23-improved-1",
+  "news_date": "2026-11-23",
+  "grid": [
+   "CENTURY#A",
+   "###E####Y",
+   "KASHMIR#O",
+   "#L#R#R##D",
+   "#I#A#O##H",
+   "#E#N#NAVY",
+   "#N######A",
+   "#SPAIN###",
+   "#########"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "CENTURY",
+    "clue": "Rahul needed four countries, not 400 years, to complete his set of these",
+    "topic": "sports",
+    "source": {
+     "title": "India-New Zealand first Test ends in a draw",
+     "url": "https://newsonair.gov.in/india-new-zealand-first-test-ends-in-a-draw/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 4,
+    "answer": "TEHRAN",
+    "clue": "Azadi Tower city near which young Havar finds work in Poultry Farm",
+    "topic": "entertainment",
+    "source": {
+     "title": "Iranian film ‘Poultry Farm’ explores challenges faced by undocumented children at 57th IFFI",
+     "url": "https://newsonair.gov.in/iranian-film-poultry-farm-explores-challenges-faced-by-undocumented-children-at-57th-iffi/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "AYODHYA",
+    "clue": "Ram Mandir city in Uttar Pradesh, now linked by weekly train to Janakpur",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi & Nepal PM Balendra Shah jointly flag off new weekly train between Uttar Pradesh & Nepal",
+     "url": "https://newsonair.gov.in/pm-modi-nepal-pm-balendra-shah-jointly-flagged-off-new-weekly-train-between-uttar-pradesh-nepal/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "answer": "KASHMIR",
+    "clue": "Valley region of Dal Lake, where Omar Abdullah hoped for harmony this Gurpurab",
+    "topic": "current_affairs",
+    "source": {
+     "title": "President Murmu extends greetings on Guru Nanak Dev’s Prakash Parv",
+     "url": "https://newsonair.gov.in/president-murmu-extends-greetings-on-guru-nanak-devs-prakash-parv/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 2,
+    "answer": "ALIENS",
+    "clue": "Beings from other planets, like E.T., who live alongside humans in Ray Gunn",
+    "topic": "entertainment",
+    "source": {
+     "title": "Director Brad Bird brings animated sci-fi film ‘Ray Gunn’ to IFFI 2026",
+     "url": "https://newsonair.gov.in/director-brad-bird-brings-animated-sci-fi-film-ray-gunn-to-iffi-2026/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 3,
+    "col": 6,
+    "answer": "IRON",
+    "clue": "Gym fans pump it, while ICMR went looking for it in blood samples",
+    "topic": "current_affairs",
+    "source": {
+     "title": "ICMR’s survey finds lower anaemia prevalence across age groups compared to previous surveys",
+     "url": "https://newsonair.gov.in/icmrs-survey-finds-lower-anaemia-prevalence-across-age-groups-compared-to-previous-surveys/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 6,
+    "answer": "NAVY",
+    "clue": "INS Vikrant's people swap sea for turf to face CAG Delhi",
+    "topic": "sports",
+    "source": {
+     "title": "Punjab Police beat CAG Delhi 3-1 in Pool-C match at 43rd Indian Oil Servo Surjit Hockey Tournament",
+     "url": "https://newsonair.gov.in/punjab-police-beat-cag-delhi-3-1-in-pool-c-match-at-43rd-indian-oil-servo-surjit-hockey-tournament/",
+     "published_date": "2026-11-23"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 8,
+    "col": 2,
+    "answer": "SPAIN",
+    "clue": "Flamenco's home packs its bags, with films inside, for a coastal festival",
+    "topic": "entertainment",
+    "source": {
+     "title": "Seen at IFFI: Nostalgia Pedro Almodovar-style and a bitter Turkish delight",
+     "url": "https://scroll.in/reel/1097170/seen-at-iffi-nostalgia-pedro-almodovar-style-and-a-bitter-turkish-delight",
+     "published_date": "2026-11-23"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "IRON": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "KASHMIR": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "ALIENS": {
+   "where": "body",
+   "level": "direct"
+  },
+  "TEHRAN": {
+   "where": "body",
+   "level": "medium"
+  },
+  "NAVY": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "SPAIN": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "CENTURY": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "AYODHYA": {
+   "where": "body",
+   "level": "direct"
+  }
+ }
+]

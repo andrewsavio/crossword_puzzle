@@ -1,0 +1,244 @@
+{
+ "puzzle_id": "test-2026-11-25-current-2",
+ "news_date": "2026-11-25",
+ "grid": [
+  "##C###M##",
+  "#CHATBOT#",
+  "##I###D##",
+  "##L#J#E#K",
+  "PADMA#R#H",
+  "A#H#P#A#O",
+  "N#O#A#T#S",
+  "T#O#N#O#L",
+  "##D##UREA"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "CHILDHOOD",
+   "clue": "Beth de Araújo's heroine, aged eight, has yet to outgrow this.",
+   "topic": "entertainment",
+   "source": {
+    "title": "American film Josephine explores childhood trauma and search for justice at IFFI",
+    "url": "https://newsonair.gov.in/american-film-josephine-explores-childhood-trauma-and-search-for-justice-at-iffi/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "MODERATOR",
+   "clue": "Suhasini Maniratnam's IFFI role was steering the conversation, yet she ended up singing too.",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+    "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 2,
+   "answer": "CHATBOT",
+   "clue": "SAMAVESH's Samajik Sahayak is this tongueless talker, offering help in over 22 languages.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Union Minister Virendra Kumar launches SAMAVESH and e-Anudan portals to streamline welfare schemes",
+    "url": "https://newsonair.gov.in/union-minister-virendra-kumar-launches-samavesh-and-e-anudan-portals-to-streamline-welfare-schemes/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "answer": "JAPAN",
+   "clue": "Tokyo is the capital of this country, beaten 4-0 by India in Bhopal.",
+   "topic": "sports",
+   "source": {
+    "title": "Indian women’s hockey team reaches highest-ever fourth position in FIH rankings",
+    "url": "https://newsonair.gov.in/indian-womens-hockey-team-reaches-highest-ever-fourth-position-in-fih-rankings/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "KHOSLA",
+   "clue": "Raj, director of the Hindi classic C.I.D. being shown at IFFI, had this surname.",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI 2026 celebrates legacy of legendary singers, explores cinema across cultures",
+    "url": "https://newsonair.gov.in/iffi-2026-celebrates-legendary-voices-in-indian-music-and-diversity-of-cinema-on-sixth-day/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "PADMA",
+   "clue": "Thirteen winners of these lotus-named national awards will meet youth at a festival.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "RSS Chief calls upon youth to lead India’s development journey",
+    "url": "https://newsonair.gov.in/rss-chief-calls-upon-youth-to-lead-indias-development-journey/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 1,
+   "answer": "PANT",
+   "clue": "Rishabh, India's wicketkeeper-batter, moved up to sixth in the Test rankings.",
+   "topic": "sports",
+   "source": {
+    "title": "Jasprit Bumrah rises to joint second in ICC Test bowling rankings",
+    "url": "https://newsonair.gov.in/jasprit-bumrah-rises-to-joint-second-in-icc-test-bowling-rankings/",
+    "published_date": "2026-11-25"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 6,
+   "answer": "UREA",
+   "clue": "This nitrogen fertiliser will be made at six newly approved brownfield plants.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Government approves six brownfield urea plants with ₹54,000 crore investment",
+    "url": "https://newsonair.gov.in/government-approves-six-brownfield-urea-plants-with-%e2%82%b954000-crore-investment/",
+    "published_date": "2026-11-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "6D",
+     "guess": "PANT"
+    },
+    {
+     "word": "7A",
+     "guess": "UREA"
+    },
+    {
+     "word": "1D",
+     "guess": "CHILDHOOD"
+    },
+    {
+     "word": "6A",
+     "guess": "PADMA"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "UREA"
+    },
+    {
+     "word": "5D",
+     "guess": "KHOSLA"
+    },
+    {
+     "word": "2D",
+     "guess": "MODERATOR"
+    },
+    {
+     "word": "1D",
+     "guess": "INNOCENCE"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 3
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "PADMA"
+    },
+    {
+     "word": "7A",
+     "guess": "UREA"
+    },
+    {
+     "word": "1D",
+     "guess": "CHILDHOOD"
+    },
+    {
+     "word": "3A",
+     "guess": "CHATBOT"
+    },
+    {
+     "word": "6D",
+     "guess": "PANT"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

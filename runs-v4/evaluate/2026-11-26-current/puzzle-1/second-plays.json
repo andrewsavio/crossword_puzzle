@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "DRAW"
+   },
+   {
+    "word": "1D",
+    "guess": "PANT"
+   },
+   {
+    "word": "2D",
+    "guess": "BUDGET"
+   },
+   {
+    "word": "7A",
+    "guess": "JALANDHAR"
+   },
+   {
+    "word": "1A",
+    "guess": "PREAMBLE"
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "PANT"
+   },
+   {
+    "word": "4A",
+    "guess": "DRAW"
+   },
+   {
+    "word": "2D",
+    "guess": "BUDGET"
+   },
+   {
+    "word": "5A",
+    "guess": "CHILE"
+   },
+   {
+    "word": "3D",
+    "guess": "CHITHRA"
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": "PREAMBLE"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "DRAW"
+   },
+   {
+    "word": "2D",
+    "guess": "BUDGET"
+   },
+   {
+    "word": "1D",
+    "guess": "PANT"
+   },
+   {
+    "word": "6D",
+    "guess": "GREER"
+   },
+   {
+    "word": "1A",
+    "guess": "PREAMBLE"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

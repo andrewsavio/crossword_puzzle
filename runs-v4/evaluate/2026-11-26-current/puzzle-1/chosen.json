@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-26-current-1",
+  "news_date": "2026-11-26",
+  "grid": [
+   "PREAMBLE#",
+   "A####U###",
+   "N##C#DRAW",
+   "T##H#G###",
+   "#CHILE##G",
+   "###T#T##R",
+   "###H####E",
+   "###R####E",
+   "JALANDHAR"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "PREAMBLE",
+    "clue": "This introduction to the Constitution was read online in 23 languages through MyGov.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Nation observes Constitution Day to mark adoption of Constitution in 1949",
+     "url": "https://newsonair.gov.in/nation-observes-constitution-day-to-mark-adoption-of-constitution-in-1949/",
+     "published_date": "2026-11-26"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "PANT",
+    "clue": "Breathe heavily like this wicketkeeper's surname, after his 128 and climb to sixth.",
+    "topic": "sports",
+    "source": {
+     "title": "ICC Test rankings: Pant, Gill, Jaiswal break into top 10",
+     "url": "https://newsonair.gov.in/icc-test-rankings-pant-gill-jaiswal-break-into-top-10/",
+     "published_date": "2026-11-26"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "BUDGET",
+    "clue": "Nirmala Sitharaman finished consultations with youth for this annual government financial plan.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "FM Sitharaman hold final Pre-Budget consultation meeting with youth",
+     "url": "https://newsonair.gov.in/fm-sitharaman-hold-final-pre-budget-consultation-meeting-with-youth/",
+     "published_date": "2026-11-26"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "answer": "CHITHRA",
+    "clue": "One playback great honoured three at IFFI; her name sounds like \"picture\" in Hindi.",
+    "topic": "entertainment",
+    "source": {
+     "title": "WAVES Film Bazaar at IFFI in Goa attracts 2,288 delegates from 54 countries",
+     "url": "https://newsonair.gov.in/waves-film-bazaar-at-iffi-in-goa-attracts-2288-delegates-from-54-countries/",
+     "published_date": "2026-11-26"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 3,
+    "col": 6,
+    "answer": "DRAW",
+    "clue": "Threefold repetition gave Gukesh's second world championship game this result after 20 moves.",
+    "topic": "sports",
+    "source": {
+     "title": "D Gukesh settles for draw in second game at FIDE World Chess Championship in Geneva",
+     "url": "https://newsonair.gov.in/d-gukesh-settles-for-draw-in-second-game-at-fide-world-chess-championship-in-geneva/",
+     "published_date": "2026-11-26"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 2,
+    "answer": "CHILE",
+    "clue": "This long, thin South American country may co-produce films with India after WAVES talks.",
+    "topic": "entertainment",
+    "source": {
+     "title": "WAVES Film Bazaar at IFFI in Goa attracts 2,288 delegates from 54 countries",
+     "url": "https://newsonair.gov.in/waves-film-bazaar-at-iffi-in-goa-attracts-2288-delegates-from-54-countries/",
+     "published_date": "2026-11-26"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 9,
+    "answer": "GREER",
+    "clue": "This US Trade Representative, first name Jamieson, announced proposed duties on 14 economies.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "US proposes fresh tariffs on imports from 14 economies, including India",
+     "url": "https://newsonair.gov.in/us-proposes-fresh-tariffs-on-imports-from-14-economies-including-india/",
+     "published_date": "2026-11-26"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "JALANDHAR",
+    "clue": "This Punjab city famed for sports goods is hosting the Surjit Hockey Tournament.",
+    "topic": "sports",
+    "source": {
+     "title": "Surjit Hockey Tournament: Punjab Police, Rail Coach Factory register wins; Eight teams qualify for QFs",
+     "url": "https://newsonair.gov.in/surjit-hockey-tournament-punjab-police-rail-coach-factory-register-wins-eight-teams-qualify-for-qfs/",
+     "published_date": "2026-11-26"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "CHILE": {
+   "where": "body",
+   "level": "direct"
+  },
+  "BUDGET": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "PREAMBLE": {
+   "where": "body",
+   "level": "direct"
+  },
+  "CHITHRA": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "JALANDHAR": {
+   "where": "body",
+   "level": "direct"
+  },
+  "GREER": {
+   "where": "body",
+   "level": "direct"
+  },
+  "PANT": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "DRAW": {
+   "where": "headline",
+   "level": "medium"
+  }
+ }
+]

@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "GOA"
+   },
+   {
+    "word": "4A",
+    "guess": "LOCKE"
+   },
+   {
+    "word": "3D",
+    "guess": "MARRIAGE"
+   },
+   {
+    "word": "1D",
+    "guess": "OCEAN"
+   },
+   {
+    "word": "2D",
+    "guess": "DEBUT"
+   },
+   {
+    "word": "6A",
+    "guess": "FOREMAN"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "GOA"
+   },
+   {
+    "word": "6A",
+    "guess": "FOREMAN"
+   },
+   {
+    "word": "4A",
+    "guess": "LOCKE"
+   },
+   {
+    "word": "7A",
+    "guess": "PANORAMA"
+   },
+   {
+    "word": "1D",
+    "guess": "OCEAN"
+   },
+   {
+    "word": "3D",
+    "guess": "MARRIAGE"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "LOCKE"
+   },
+   {
+    "word": "3D",
+    "guess": "MARRIAGE"
+   },
+   {
+    "word": "5A",
+    "guess": "GOA"
+   },
+   {
+    "word": "8A",
+    "guess": "GENOMICS"
+   },
+   {
+    "word": "1D",
+    "guess": "OCEAN"
+   },
+   {
+    "word": "6A",
+    "guess": "FOREMAN"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

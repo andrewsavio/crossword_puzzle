@@ -1,0 +1,131 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "GOA"
+   },
+   {
+    "word": "2D",
+    "guess": "BHOPAL"
+   },
+   {
+    "word": "5D",
+    "guess": "GENEVA"
+   },
+   {
+    "word": "3D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "7D",
+    "guess": "INDIA"
+   },
+   {
+    "word": "6A",
+    "guess": "ROMANIAN"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "5D",
+    "guess": "GENEVA"
+   },
+   {
+    "word": "6A",
+    "guess": "ROMANIAN"
+   },
+   {
+    "word": "4A",
+    "guess": "GOA"
+   },
+   {
+    "word": "8A",
+    "guess": "PATEKAR"
+   },
+   {
+    "word": "7D",
+    "guess": "INDIA"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "BHOPAL"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "GOA"
+   },
+   {
+    "word": "5D",
+    "guess": "GENEVA"
+   },
+   {
+    "word": "7D",
+    "guess": "INDIA"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": "ROMANIAN"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "BHOPAL"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": "AMBEDKAR"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]
