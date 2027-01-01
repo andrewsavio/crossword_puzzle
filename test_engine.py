@@ -3,7 +3,7 @@ import json, subprocess, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
-import check_puzzle, llm
+import check_puzzle, llm, news
 
 HERE = Path(__file__).parent
 
@@ -50,6 +50,38 @@ class Ask(unittest.TestCase):
         self.assertEqual(cmd[cmd.index("--tools") + 1], "")
         for flag in ("--safe-mode", "--strict-mcp-config", "--no-session-persistence"):
             self.assertIn(flag, cmd)
+
+
+class News(unittest.TestCase):
+    def story(self, topic, words, title="t"):
+        return {"title": title, "topic": topic, "text": "w " * words}
+
+    def test_scroll_date_is_converted_to_ist(self):
+        page = """{"headline": "A \\"big\\" film &amp; more", "datePublished": "2026-12-30T20:00:00+00:00"}
+            <p>menu</p><div class="scroll-article-content"><p>Body <em>text</em>.</p></div>"""
+        got = news.parse_scroll(page, "u")
+        self.assertEqual((got["published_date"], got["title"], got["text"]),
+                         ("2026-12-31", 'A "big" film & more', "Body text ."))
+
+    def test_plain_removes_leftover_markup(self):
+        self.assertEqual(news.plain("<p>A &amp; B&lt;&gt;</p><script>x</script>"), "A & B")
+
+    def test_topics(self):
+        self.assertEqual(news.topic_of("India win 2nd ODI", [33]), "sports")
+        self.assertEqual(news.topic_of("Hollywood actor dies", [33]), "entertainment")
+        self.assertEqual(news.topic_of("Parliament passes bill", [41706]), "current_affairs")
+        self.assertEqual(news.topic_of("Fog in Punjab", [37]), "other")
+
+    def test_choose_drops_repeats_and_caps(self):
+        many = [self.story("sports", n + 1, f"t{n}") for n in range(20)]
+        self.assertEqual(len(news.choose(many + many)), news.PER_TOPIC)
+
+    def test_enough_needs_all_three_topics(self):
+        base = [self.story("sports", 70)] * 3 + [self.story("current_affairs", 70)] * 3
+        self.assertFalse(news.enough(base)[0])
+        self.assertFalse(news.enough(base + [self.story("entertainment", 100)])[0])
+        self.assertTrue(news.enough(base + [self.story("entertainment", 500)])[0])
+        self.assertFalse(news.enough(base[1:] + [self.story("entertainment", 500)])[0])
 
 
 if __name__ == "__main__":
