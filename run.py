@@ -4,12 +4,14 @@
     python run.py train myrun      # the same from scratch, in another folder
     python run.py evaluate         # untrained against trained creator, on days neither has seen
     python run.py compare myrun    # the creator in use against an improved one trained in myrun, on 8 more unseen days
+    python run.py final            # the 3 puzzles to submit, in final/
 
 Every step is saved as soon as it finishes. If a run stops, the same command carries on from there
 and never repeats a finished step, so no puzzle gets a second, luckier play.
 """
 import itertools, json, os, random, subprocess, sys, time, types
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
 from pathlib import Path
 
 import check_puzzle, creator, learn, llm, news, player
@@ -18,6 +20,7 @@ HERE = Path(__file__).parent
 TRAIN_DAYS = ("2026-12-18", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28")
 TEST_DAYS = ("2026-11-29", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-06")
 COMPARE_DAYS = ("2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28")
+FINAL_DAYS = ("2026-12-30", "2027-01-01", "2027-01-02")  # the last one must be the day before submission
 TEST_PUZZLES = 2  # per creator and day
 IN_USE = "28d56d7"  # the commit with the code of the creator in use; its brain is in runs/
 
@@ -37,6 +40,9 @@ def step(path, make):
 def stories_for(day):
     stories = news.news_for(day)
     if not news.enough(stories)[0]:
+        if day == FINAL_DAYS[-1]:  # the brief fixes this day, so make the best of its news
+            print(f"Warning: {day} has little news in at least one topic. Making its puzzle anyway.", flush=True)
+            return stories
         raise SystemExit(f"{day} does not have enough news in all three topics. Choose another day.")
     return stories
 
@@ -80,6 +86,21 @@ def trained_brain(folder):
     if not last.exists():
         raise SystemExit(f"Run `python run.py train {folder.name}` first.")
     return json.loads(last.read_text("utf-8"))[0]
+
+
+def final(folder):
+    """The puzzles to submit: the trained creator on unseen days. One attempt each, whatever the scores."""
+    brain, out = trained_brain(folder), HERE / "final"
+    for number, day in enumerate(FINAL_DAYS, 1):
+        name = f"final-{number}"
+        if day >= str(datetime.now(news.IST).date()):
+            print(f"{name}  {day} is not over yet in India. Run this again after midnight there.", flush=True)
+            continue
+        used = {w["answer"] for p in out.glob("final-*.json") if p.stem != name for w in json.loads(p.read_text("utf-8"))["words"]}
+        words = [w for w in write_words(out / name / "candidates.json", day, brain) if w["answer"] not in used]
+        puzzle, _ = one_puzzle(out / name, name, day, brain, False, words)
+        step(out / f"{name}.json", lambda: puzzle)
+        print(f"{name}  {day}  {learn.scores(puzzle)}  passes check_puzzle.py", flush=True)
 
 
 def creator_at(commit):
@@ -196,7 +217,7 @@ def report(rows, about=""):
 if __name__ == "__main__":
     command = sys.argv[1] if len(sys.argv) > 1 else ""
     folder = HERE / (sys.argv[2] if len(sys.argv) > 2 else "runs")
-    commands = {"train": train, "evaluate": evaluate, "compare": compare}
+    commands = {"train": train, "evaluate": evaluate, "compare": compare, "final": final}
     if command not in commands:
         raise SystemExit(__doc__)
     try:

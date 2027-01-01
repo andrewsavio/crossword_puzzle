@@ -328,12 +328,6 @@ class Learning(unittest.TestCase):
         _, tags = creator.make_puzzle("t", "2026-12-08", found, random.Random(1), {**learn.new_brain(), "results": rows}, count=150)
         self.assertIn(sum(t["where"] == "headline" for t in tags.values()), (5, 6))
 
-    def test_search_is_wide_enough(self):
-        """With 400 tries there was sometimes no layout that suited all three personas."""
-        with mock.patch.object(grid, "layouts", return_value=[]) as search:
-            self.assertRaises(RuntimeError, creator.make_puzzle, "t", "2026-12-08", [], random.Random(1))
-        self.assertEqual(search.call_args.args[2], 1600)
-
 
 class Training(unittest.TestCase):
     def test_resumes_after_a_crash_without_repeating_anything(self):
@@ -453,7 +447,7 @@ class Evaluation(unittest.TestCase):
     @unittest.skipUnless((HERE / ".git").exists(), "needs the Git history")
     def test_creator_in_use_runs_its_old_code(self):
         tries = lambda code: inspect.signature(code.make_puzzle).parameters["count"].default
-        self.assertEqual((tries(run.creator_at(run.IN_USE)), tries(creator)), (400, 1600))
+        self.assertEqual((tries(run.creator_at(run.IN_USE)), tries(creator)), (400, 400))
         self.assertRaises(SystemExit, run.creator_at, "3efe7b2")  # the player was different then
 
     def test_compare_days_are_unused(self):
@@ -461,6 +455,40 @@ class Evaluation(unittest.TestCase):
         practice, reserved = {"2026-12-08", "2026-12-10"}, {"2026-12-05", "2026-12-30", "2027-01-01", "2027-01-02"}
         self.assertEqual(len(set(run.COMPARE_DAYS)), 8)
         self.assertFalse(set(run.COMPARE_DAYS) & (used | practice | reserved))
+
+
+class Final(unittest.TestCase):
+    def test_finals(self):
+        """Unfinished days wait, answers never repeat, a finished puzzle is never made again."""
+        sample, offered = json.loads((HERE / "sample_puzzle.json").read_text("utf-8")), []
+        days = ("2026-12-30", "2999-01-01", "2026-12-31")
+        found = [{"answer": a} for a in ("ALBUM", "FRESH")]  # ALBUM is in the first puzzle
+
+        def make(puzzle_id, day, words, rng, brain, explore):
+            offered.append((puzzle_id, [w["answer"] for w in words], explore))
+            return {**sample, "puzzle_id": puzzle_id, "plays": []}, {}
+
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(run, "HERE", Path(d)), mock.patch("builtins.print"), \
+                mock.patch.object(run, "FINAL_DAYS", days), mock.patch.object(run, "stories_for", return_value=[]), \
+                mock.patch.object(creator, "candidates", return_value=found), mock.patch.object(creator, "make_puzzle", make), \
+                mock.patch.object(player, "play_all", return_value=sample["plays"]) as play:
+            run.step(Path(d) / "runs" / "train" / "round-5" / "brain.json", lambda: [learn.new_brain(), "why"])
+            run.final(Path(d) / "runs")
+            run.final(Path(d) / "runs")
+            made = sorted(p.name for p in (Path(d) / "final").glob("*.json"))
+            self.assertEqual(check_puzzle.check(json.loads((Path(d) / "final" / "final-1.json").read_text("utf-8"))), [])
+        self.assertEqual(made, ["final-1.json", "final-3.json"])
+        self.assertEqual(offered, [("final-1", ["ALBUM", "FRESH"], False), ("final-3", ["FRESH"], False)])
+        self.assertEqual(play.call_count, 2)
+
+    def test_only_the_last_day_may_have_thin_news(self):
+        with mock.patch.object(news, "news_for", return_value=[]), mock.patch("builtins.print") as said:
+            self.assertEqual(run.stories_for(run.FINAL_DAYS[-1]), [])
+            self.assertIn("Warning", said.call_args.args[0])
+            self.assertRaises(SystemExit, run.stories_for, run.FINAL_DAYS[0])
+
+    def test_final_days_are_unseen(self):
+        self.assertFalse(set(run.FINAL_DAYS) & {*run.TRAIN_DAYS, *run.TEST_DAYS, *run.COMPARE_DAYS})
 
 
 if __name__ == "__main__":

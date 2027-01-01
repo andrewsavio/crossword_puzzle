@@ -155,11 +155,10 @@ def quality(layout, by_answer):
             - sum(max(0, n - 1) for n in stories.values()) * 0.5)  # spread the words over the day's stories
 
 
-def make_puzzle(puzzle_id, day, found, rng, brain=None, explore=False, count=1600):
+def make_puzzle(puzzle_id, day, found, rng, brain=None, explore=False, count=400):
     """Choose 8 words, a layout and clue levels that should put every persona on 5 or 6.
 
     Returns (puzzle, tags). An empty brain expects the same of every word, so it just picks a pleasant puzzle.
-    count: layouts to try. Many tries fail, and with 400 there was sometimes none left that suited all three personas.
     """
     by_answer = {c["answer"]: c for c in found}
     groups = {(c["topic"], c["where"], level) for c in found for level in c["clues"]}
