@@ -117,8 +117,8 @@ def comes_to_mind(guess, pattern, met):
     return guess in met or sum(c != "_" for c in pattern) * JOG_MEMORY >= len(pattern)
 
 
-def look(game, persona, headlines, notes):
-    """One look over the open clues. Returns [(word, guess)], surest first; unanswered clues count as passes."""
+def look(game, persona, headlines, notes, met):
+    """One look over the open clues. Returns [(word, guess)]: real guesses, surest first, then the passes."""
     open_words = game.open_words()
     clues = "\n".join(f"{i}: {game.words[i]['clue']} ({len(game.pattern(i))} letters, {game.pattern(i)})"
                       for i in open_words)
@@ -130,8 +130,10 @@ def look(game, persona, headlines, notes):
     for t in said:
         word, guess = t["word"].strip().upper(), "".join(filter(str.isalpha, t["guess"].upper()))
         if word in open_words and word not in tries:
-            tries[word] = guess if game.can_write(word, guess) else ""
-    return list(tries.items()) + [(i, "") for i in open_words if i not in tries]
+            ok = game.can_write(word, guess) and comes_to_mind(guess, game.pattern(word), met)
+            tries[word] = guess if ok else ""
+    tries.update((i, "") for i in open_words if i not in tries)
+    return sorted(tries.items(), key=lambda t: not t[1])  # a stable sort, so the AI's order is kept
 
 
 def play(puzzle, stories, persona):
@@ -139,11 +141,9 @@ def play(puzzle, stories, persona):
     game = Game(puzzle, PERSONAS[persona][2])
     while not game.over:
         shown = {i: game.pattern(i) for i in game.open_words()}
-        for word, guess in look(game, persona, headlines, notes):
+        for word, guess in look(game, persona, headlines, notes, met):
             if game.over:
                 break
-            if guess and not comes_to_mind(guess, game.pattern(word), met):
-                guess = ""
             # New letters arrived since this look: skip a pass or a guess that no longer fits, and look again.
             if game.pattern(word) != shown[word] and (not guess or not game.can_write(word, guess)):
                 continue

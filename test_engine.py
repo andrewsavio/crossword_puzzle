@@ -230,6 +230,15 @@ class Player(unittest.TestCase):
         self.assertNotIn({"word": "1D", "guess": ""}, plays[0]["attempts"])
         self.assertEqual(check_puzzle.check({**self.sample, "plays": plays}), [])
 
+    def test_known_words_are_tried_before_unknown_ones(self):
+        # The sports fan stops after 3 misses. It met only ALBUM today, and the AI lists three unmet words first.
+        unknown = ["1D", "2D", "5D"]
+        tries = [{"word": i, "guess": self.answers[i]} for i in unknown + ["3A"]]
+        plays, _ = self.run_with(lambda p: tries, "An album.")
+        self.assertEqual(plays[0]["attempts"][0], {"word": "3A", "guess": "ALBUM"})
+        self.assertGreaterEqual(plays[0]["words_solved"], 1)
+        self.assertEqual(check_puzzle.check({**self.sample, "plays": plays}), [])
+
     def test_unmet_words_need_letters(self):
         self.assertTrue(player.comes_to_mind("TRAILER", "_______", {"TRAILER"}))
         self.assertFalse(player.comes_to_mind("TRAILER", "__A____", set()))
