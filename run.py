@@ -15,8 +15,8 @@ import check_puzzle, creator, learn, llm, news, player
 
 HERE = Path(__file__).parent
 TRAIN_DAYS = ("2026-12-18", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28")
-TEST_DAYS = ("2026-12-11", "2026-12-13", "2026-12-17")
-TEST_PUZZLES = 3  # per creator and day
+TEST_DAYS = ("2026-11-29", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-06")
+TEST_PUZZLES = 2  # per creator and day
 
 
 def step(path, make):
@@ -105,17 +105,18 @@ def share_on_target(rows):
 
 
 def luck(rows):
-    """If training made no difference, the labels would be arbitrary. Relabel each day's puzzles in every possible way:
-    how often is the gain at least as big as the real one?"""
-    def gain(trained):
-        return share_on_target([rows[i] for i in trained]) - share_on_target([r for i, r in enumerate(rows) if i not in trained])
-    by_day = {}
-    for i, r in enumerate(rows):
-        by_day.setdefault(r["day"], []).append(i)
-    real = gain({i for i, r in enumerate(rows) if r["creator"] == "trained"})
-    ways = [gain(set(sum(pick, ()))) for pick in itertools.product(
-        *(itertools.combinations(ids, len(ids) // 2) for ids in by_day.values()))]
-    return sum(w >= real - 1e-9 for w in ways) / len(ways)
+    """If training made no difference, the labels would be arbitrary. Swap trained and untrained for whole days at a time,
+    in every possible way: how often is the gain at least as big as the real one? Whole days, because puzzles from one
+    day share a word list and so are not independent."""
+    days = sorted({r["day"] for r in rows})
+
+    def gain(swapped):
+        sides = {True: [], False: []}
+        for r in rows:
+            sides[(r["creator"] == "trained") != (r["day"] in swapped)].append(r)
+        return share_on_target(sides[True]) - share_on_target(sides[False])
+    ways = [gain(swapped) for n in range(len(days) + 1) for swapped in itertools.combinations(days, n)]
+    return sum(w >= ways[0] - 1e-9 for w in ways) / len(ways)  # ways[0] swaps nothing: the real gain
 
 
 def report(rows):
@@ -141,7 +142,8 @@ def report(rows):
         *(line(f"On target: {p.replace('_', ' ')}", lambda s, i=i: f"{mean([low <= n <= high for n in scores_of(s, i)]):.0%}")
           for i, p in enumerate(learn.PEOPLE)), "",
         f"**Could it be luck?** If training made no difference, a gain at least this big would still turn up {luck(rows):.0%} of the time. "
-        "The true figure may be higher, because puzzles for the same day share one list of words.", "",
+        "This swaps whole days at a time, because puzzles for the same day share one list of words. "
+        f"With {len({r['day'] for r in rows})} days, the lowest possible figure is {0.5 ** len({r['day'] for r in rows}):.0%}.", "",
         "## Every puzzle", "",
         "Scores are in the order sports fan, entertainment fan, current affairs fan.", "",
         "| Day | Creator | Puzzle | First play | Second play |", "|---|---|---|---|---|",

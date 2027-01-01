@@ -377,16 +377,20 @@ class Training(unittest.TestCase):
 class Evaluation(unittest.TestCase):
     def rows(self, untrained, trained):
         return [{"creator": c, "day": d, "puzzle": n, "scores": got}
-                for d in run.TEST_DAYS for n in (1, 2, 3) for c, got in (("untrained", untrained), ("trained", trained))]
+                for d in run.TEST_DAYS for n in (1, 2) for c, got in (("untrained", untrained), ("trained", trained))]
 
     def test_luck(self):
-        self.assertEqual(run.luck(self.rows([8] * 6, [5] * 6)), 1 / 8000)  # only the true labels do this well
-        self.assertEqual(run.luck(self.rows([5] * 6, [5] * 6)), 1)         # no gain at all
+        self.assertEqual(run.luck(self.rows([8] * 6, [5] * 6)), 1 / 32)  # only the true labels do this well
+        self.assertEqual(run.luck(self.rows([5] * 6, [5] * 6)), 1)       # no gain at all
+        mixed = self.rows([8] * 6, [5] * 6)
+        for r in mixed[:4]:  # on the first day the untrained creator did better
+            r["scores"] = [5] * 6 if r["creator"] == "untrained" else [8] * 6
+        self.assertEqual(run.luck(mixed), 6 / 32)  # 4 or 5 good days out of 5, if each were a coin toss
 
     def test_report_counts(self):
         text = run.report(self.rows([4, 8, 5, 4, 8, 6], [5, 6, 7, 5, 6, 6]))
         for part in ("| **33%** | **83%** |", "| 1.00 | 0.17 |", "| 5.8 | 5.8 |", "sports fan | 0% | 100% |",
-                     "current affairs fan | 100% | 50% |", "9 puzzles each"):
+                     "current affairs fan | 100% | 50% |", "10 puzzles each", "the lowest possible figure is 3%"):
             self.assertIn(part, text)
 
     def test_same_days_for_both_and_the_brain_is_left_alone(self):
@@ -406,12 +410,12 @@ class Evaluation(unittest.TestCase):
             run.step(brain, lambda: [trained, "why"])
             before = brain.read_bytes()
             rows = run.evaluate(Path(d))
-            self.assertEqual((len(rows), len(brains_seen), before), (18, 18, brain.read_bytes()))
+            self.assertEqual((len(rows), len(brains_seen), before), (20, 20, brain.read_bytes()))
             self.assertEqual(run.evaluate(Path(d)), rows)  # reads the saved results back
-            self.assertEqual(len(brains_seen), 18)
-        self.assertEqual(sorted(rules_seen), [()] * 3 + [("a lesson",)] * 3)
+            self.assertEqual(len(brains_seen), 20)
+        self.assertEqual(sorted(rules_seen), [()] * 5 + [("a lesson",)] * 5)
         self.assertEqual({b: sum(x == b for x in brains_seen) for b in brains_seen},
-                         {(day, t, False): 3 for day in run.TEST_DAYS for t in (True, False)})
+                         {(day, t, False): 2 for day in run.TEST_DAYS for t in (True, False)})
         self.assertFalse(set(run.TEST_DAYS) & set(run.TRAIN_DAYS))
 
 
