@@ -162,7 +162,7 @@ if __name__ == "__main__":
     day, seed = sys.argv[1], int((sys.argv + ["1"])[2])
     cache = Path(__file__).with_name(".cache")
     found = json.loads((cache / f"candidates-{day}.json").read_text("utf-8"))
-    puzzle = creator.make_puzzle(f"dev-{day}-{seed}", day, found, random.Random(seed))
+    puzzle, _ = creator.make_puzzle(f"dev-{day}-{seed}", day, found, random.Random(seed))
     puzzle["plays"] = play_all(puzzle, news.news_for(day))
     (cache / f"dev-{day}-{seed}.json").write_text(json.dumps(puzzle, ensure_ascii=False, indent=1), "utf-8")
     print("\n".join(puzzle["grid"]))

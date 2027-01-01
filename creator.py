@@ -8,7 +8,7 @@ import collections, json, os.path, re, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-import grid, llm, news
+import grid, learn, llm, news
 
 LEVELS = ("direct", "medium", "oblique")
 TOPICS = ("sports", "entertainment", "current_affairs")
@@ -153,18 +153,42 @@ def quality(layout, by_answer):
             - sum(max(0, n - 1) for n in stories.values()) * 0.5)  # spread the words over the day's stories
 
 
-def make_puzzle(puzzle_id, day, found, rng, count=300):
-    """The untrained creator: a pleasant layout, with clue levels chosen at random."""
+def make_puzzle(puzzle_id, day, found, rng, brain=None, explore=False, count=400):
+    """Choose 8 words, a layout and clue levels that should put every persona on 5 or 6.
+
+    Returns (puzzle, tags). An empty brain expects the same of every word, so it just picks a pleasant puzzle.
+    """
     by_answer = {c["answer"]: c for c in found}
-    best = None
-    for layout in grid.layouts(list(by_answer), rng, count):
-        words = {a: {**by_answer[a], "clue": by_answer[a]["clues"][rng.choice(list(by_answer[a]["clues"]))]} for a in layout}
-        score = quality(layout, by_answer)
-        if (best is None or score > best[0]) and not clash(words.values()):
-            best = score, layout, words
-    if best is None:
-        raise RuntimeError(f"no valid puzzle for {day}")
-    return grid.to_puzzle(puzzle_id, day, best[1], best[2])
+    groups = {(c["topic"], c["where"], level) for c in found for level in c["clues"]}
+    table = learn.beliefs(brain or learn.new_brain(), sorted(groups), rng if explore else None)
+
+    def weigh():  # lean each try towards different kinds of word, so there are varied mixes to choose from
+        lean = collections.defaultdict(lambda: rng.expovariate(1) + 0.05)
+        return {a: lean[c["topic"], c["where"]] for a, c in by_answer.items()}
+
+    def score(levels):
+        odds = [learn.on_target([table[p, by_answer[a]["topic"], by_answer[a]["where"], level]
+                                 for a, level in levels.items()]) for p in learn.PEOPLE]
+        return sum(odds) / len(odds) + min(odds)  # good on average, and nobody left behind
+
+    options = []
+    for layout in grid.layouts(list(by_answer), rng, count, weigh):
+        levels = {a: rng.choice(list(by_answer[a]["clues"])) for a in layout}
+        options.append((score(levels) + 0.1 * quality(layout, by_answer), layout, levels))
+    options.sort(key=lambda o: -o[0])
+    polished = []
+    for _, layout, levels in options[:40]:
+        for a in layout:  # try each clue level in turn and keep the best
+            for level in by_answer[a]["clues"]:
+                if score({**levels, a: level}) > score(levels) + 1e-9:
+                    levels = {**levels, a: level}
+        polished.append((score(levels) + 0.1 * quality(layout, by_answer), layout, levels))
+    for _, layout, levels in sorted(polished, key=lambda o: -o[0]):
+        words = {a: {**by_answer[a], "clue": by_answer[a]["clues"][levels[a]]} for a in layout}
+        if not clash(words.values()):
+            tags = {a: {"where": by_answer[a]["where"], "level": levels[a]} for a in layout}
+            return grid.to_puzzle(puzzle_id, day, layout, words), tags
+    raise RuntimeError(f"no valid puzzle for {day}")
 
 
 if __name__ == "__main__":

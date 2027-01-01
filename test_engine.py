@@ -3,7 +3,7 @@ import json, random, re, subprocess, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
-import check_puzzle, creator, grid, llm, news, player
+import check_puzzle, creator, grid, learn, llm, news, player
 
 HERE = Path(__file__).parent
 
@@ -239,6 +239,56 @@ class Player(unittest.TestCase):
         _, prompts = self.run_with(lambda p: [])
         self.assertEqual({label for label, text in prompts if "ZEBRAFACT" in text}, {"read current_affairs_fan"})
         self.assertTrue(all("Dull affair" in text for _, text in prompts))  # everyone sees headlines
+
+
+class Learning(unittest.TestCase):
+    def setUp(self):
+        self.sample = json.loads((HERE / "sample_puzzle.json").read_text("utf-8"))
+        self.tags = {w["answer"]: {"where": "headline", "level": "direct"} for w in self.sample["words"]}
+        self.brain = learn.observe(learn.new_brain(), self.sample, self.tags)
+
+    def test_table_moves_the_right_way(self):
+        new = learn.new_brain()
+        group = {"where": "headline", "topic": "current_affairs"}
+        self.assertEqual(learn.chance(new, "sports_fan", **group), 0.5)
+        self.assertLess(learn.chance(self.brain, "sports_fan", **group), 0.5)           # missed both
+        self.assertGreater(learn.chance(self.brain, "current_affairs_fan", **group), 0.6)  # solved both
+        again = learn.observe(self.brain, self.sample, self.tags)
+        self.assertLess(learn.chance(again, "sports_fan", **group), learn.chance(self.brain, "sports_fan", **group))
+
+    def test_untried_words_are_unknown_not_missed(self):
+        short = json.loads(json.dumps(self.sample))
+        short["plays"][0]["attempts"] = [{"word": i, "guess": ""} for i in ("2D", "5D", "1D")]
+        after = learn.observe(learn.new_brain(), short, self.tags)
+        self.assertEqual(sum(r["person"] == "sports_fan" for r in after["results"]), 3)
+        self.assertIsNone(next(w for w in after["words"] if w["answer"] == "ALBUM")["solved"]["sports_fan"])
+
+    def test_retried_word_counts_once_as_solved(self):
+        play = {"persona": "sports_fan", "attempts": [{"word": "1D", "guess": ""}, {"word": "1D", "guess": "TRAILER"}]}
+        self.assertEqual(learn.outcomes({**self.sample, "plays": [play]}), {"sports_fan": {"1D": True}})
+
+    def test_on_target_odds(self):
+        self.assertAlmostEqual(learn.on_target([1] * 6 + [0] * 2), 1)
+        self.assertAlmostEqual(learn.on_target([1] * 8), 0)
+        self.assertAlmostEqual(learn.on_target([0.5] * 8), (56 + 28) / 256)
+
+    def test_rules_need_real_evidence(self):
+        said = {"why": "w", "rules": [{"rule": "good", "evidence": ["2026-12-30 album (solved by two)", "NOTUSED"]}, {"rule": "made up", "evidence": ["NOTUSED"]}]}
+        with mock.patch.object(llm, "ask", return_value=said):
+            after, why = learn.learn(learn.new_brain(), self.sample, self.tags)
+        self.assertEqual(after["rules"], [{"rule": "good", "evidence": ["ALBUM"]}])
+        entry = learn.log_entry(1, self.sample, self.tags, learn.new_brain(), after, why)
+        for part in ("Round 1", "| sports fan | 5 of 8 | yes |", "Added: good (evidence: ALBUM)", "50% ->"):
+            self.assertIn(part, entry)
+
+    def test_trained_creator_avoids_puzzles_that_are_too_easy(self):
+        """Everyone solves headline words and nobody solves body words: it should learn to mix 5 or 6 with the rest."""
+        found = [{"answer": w, "clues": {"direct": "-"}, "topic": creator.TOPICS[n % 3], "where": ("headline", "body")[n % 2],
+                  "source": {"title": "t", "url": f"u{n}", "published_date": "2026-12-08"}} for n, w in enumerate(Grid.WORDS[:60])]
+        rows = [{"person": p, "topic": t, "where": w, "level": "direct", "solved": w == "headline"}
+                for p in learn.PEOPLE for t in creator.TOPICS for w in ("headline", "body") for _ in range(20)]
+        _, tags = creator.make_puzzle("t", "2026-12-08", found, random.Random(1), {"results": rows}, count=150)
+        self.assertIn(sum(t["where"] == "headline" for t in tags.values()), (5, 6))
 
 
 if __name__ == "__main__":
