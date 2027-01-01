@@ -360,5 +360,46 @@ class Training(unittest.TestCase):
         self.assertEqual(len(brain["words"]), 40)
 
 
+class Evaluation(unittest.TestCase):
+    def rows(self, untrained, trained):
+        return [{"creator": c, "day": d, "puzzle": n, "scores": got}
+                for d in run.TEST_DAYS for n in (1, 2, 3) for c, got in (("untrained", untrained), ("trained", trained))]
+
+    def test_luck(self):
+        self.assertEqual(run.luck(self.rows([8] * 6, [5] * 6)), 1 / 8000)  # only the true labels do this well
+        self.assertEqual(run.luck(self.rows([5] * 6, [5] * 6)), 1)         # no gain at all
+
+    def test_report_counts(self):
+        text = run.report(self.rows([4, 8, 5, 4, 8, 6], [5, 6, 7, 5, 6, 6]))
+        for part in ("| **33%** | **83%** |", "| 1.00 | 0.17 |", "| 5.8 | 5.8 |", "sports fan | 0% | 100% |",
+                     "current affairs fan | 100% | 50% |", "9 puzzles each"):
+            self.assertIn(part, text)
+
+    def test_same_days_for_both_and_the_brain_is_left_alone(self):
+        sample = json.loads((HERE / "sample_puzzle.json").read_text("utf-8"))
+        trained = {**learn.new_brain(), "rules": [{"rule": "a lesson", "evidence": ["ALBUM"]}]}
+        rules_seen, brains_seen = [], []
+
+        def make(puzzle_id, day, words, rng, brain, explore):
+            brains_seen.append((day, bool(brain["rules"]), explore))
+            return {**sample, "plays": []}, {}
+
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(run, "stories_for", return_value=[]), mock.patch("builtins.print"), \
+                mock.patch.object(creator, "candidates", lambda s, rules: rules_seen.append(tuple(rules)) or ["word"]), \
+                mock.patch.object(creator, "make_puzzle", make), mock.patch.object(player, "play_all", return_value=sample["plays"]):
+            self.assertRaises(SystemExit, run.evaluate, Path(d))  # not trained yet
+            brain = Path(d) / "train" / "round-5" / "brain.json"
+            run.step(brain, lambda: [trained, "why"])
+            before = brain.read_bytes()
+            rows = run.evaluate(Path(d))
+            self.assertEqual((len(rows), len(brains_seen), before), (18, 18, brain.read_bytes()))
+            self.assertEqual(run.evaluate(Path(d)), rows)  # reads the saved results back
+            self.assertEqual(len(brains_seen), 18)
+        self.assertEqual(sorted(rules_seen), [()] * 3 + [("a lesson",)] * 3)
+        self.assertEqual({b: sum(x == b for x in brains_seen) for b in brains_seen},
+                         {(day, t, False): 3 for day in run.TEST_DAYS for t in (True, False)})
+        self.assertFalse(set(run.TEST_DAYS) & set(run.TRAIN_DAYS))
+
+
 if __name__ == "__main__":
     unittest.main()
