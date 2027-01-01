@@ -22,7 +22,7 @@ class LimitReached(LLMError):
     """The usage limit is used up. Retrying now is pointless; rerun later."""
 
 
-def ask(prompt, system, model, schema=None, label="", tries=3, timeout=300):
+def ask(prompt, system, model, schema=None, label="", effort=None, tries=3, timeout=300):
     """Return the model's text, or parsed JSON matching `schema` if one is given."""
     exe = shutil.which("claude")
     if not exe:
@@ -30,6 +30,8 @@ def ask(prompt, system, model, schema=None, label="", tries=3, timeout=300):
     cmd = [exe, "-p", "--model", model, "--system-prompt", system + IGNORE_ENV, "--output-format", "json",
            # Isolation: no tools, web, plugins, saved instructions or memory of earlier calls.
            "--tools", "", "--safe-mode", "--strict-mcp-config", "--no-session-persistence"]
+    if effort:
+        cmd += ["--effort", effort]
     if schema:
         cmd += ["--json-schema", json.dumps(schema)]
     error = ""
