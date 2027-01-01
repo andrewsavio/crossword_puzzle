@@ -4,11 +4,11 @@
 
 The AI suggests words and clues. Code, then a second AI call, throw out the bad ones.
 """
-import json, os.path, re, sys
+import collections, json, os.path, re, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-import llm, news
+import grid, llm, news
 
 LEVELS = ("direct", "medium", "oblique")
 TOPICS = ("sports", "entertainment", "current_affairs")
@@ -141,6 +141,30 @@ def candidates(stories, rules=()):
     with ThreadPoolExecutor(len(TOPICS)) as pool:
         found = [c for group in pool.map(one_topic, TOPICS) for c in group]
     return list({c["answer"]: c for c in reversed(found)}.values())[::-1]  # one entry per answer
+
+
+def quality(layout, by_answer):
+    """How pleasant a layout is, whatever its difficulty: a mix of topics and stories, and plenty of crossings."""
+    used = [by_answer[w] for w in layout]
+    topics = collections.Counter(c["topic"] for c in used)
+    stories = collections.Counter(c["source"]["url"] for c in used)
+    return (min(grid.crossings(layout), 9) * 0.5
+            - sum(max(0, 2 - topics[t]) for t in TOPICS)       # at least two words from each topic
+            - sum(max(0, n - 1) for n in stories.values()) * 0.5)  # spread the words over the day's stories
+
+
+def make_puzzle(puzzle_id, day, found, rng, count=300):
+    """The untrained creator: a pleasant layout, with clue levels chosen at random."""
+    by_answer = {c["answer"]: c for c in found}
+    best = None
+    for layout in grid.layouts(list(by_answer), rng, count):
+        words = {a: {**by_answer[a], "clue": by_answer[a]["clues"][rng.choice(list(by_answer[a]["clues"]))]} for a in layout}
+        score = quality(layout, by_answer)
+        if (best is None or score > best[0]) and not clash(words.values()):
+            best = score, layout, words
+    if best is None:
+        raise RuntimeError(f"no valid puzzle for {day}")
+    return grid.to_puzzle(puzzle_id, day, best[1], best[2])
 
 
 if __name__ == "__main__":
