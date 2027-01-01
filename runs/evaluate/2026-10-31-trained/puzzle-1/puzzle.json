@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-10-31-trained-1",
+ "news_date": "2026-10-31",
+ "grid": [
+  "#########",
+  "###CLOCK#",
+  "#J####R##",
+  "JAPAN#E#U",
+  "#Z####D#G",
+  "#B#SILICA",
+  "#A#E##T#N",
+  "PATEL#S#D",
+  "###D####A"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "answer": "CLOCK",
+   "clue": "Timekeeping device; ISRO put its third indigenous atomic one in space aboard NVS-03",
+   "topic": "current_affairs",
+   "source": {
+    "title": "ISRO launches NVS-03 satellite to strengthen indigenous navigation capabilities; Vice President and PM congratulate ISRO",
+    "url": "https://newsonair.gov.in/isro-launches-nvs-03-satellite-strengthening-indias-indigenous-navigation-capabilities/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "answer": "CREDITS",
+   "clue": "Names roll here, and Lulu Wang's admit to \"an actual lie\"",
+   "topic": "entertainment",
+   "source": {
+    "title": "Weekend watch: In ‘The Farewell’, grandma is dying and nobody has the heart to tell her",
+    "url": "https://scroll.in/reel/1096772/weekend-watch-in-the-farewell-grandma-is-dying-and-nobody-has-the-heart-to-tell-her",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "answer": "JAZBAA",
+   "clue": "Film produced by Sanjay Gupta, its Hindi-Urdu title meaning passion or emotion",
+   "topic": "entertainment",
+   "source": {
+    "title": "Filmmaker Sanjay Gupta Passes Away at 59",
+    "url": "https://newsonair.gov.in/filmmaker-sanjay-gupta-passes-away-at-59/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "JAPAN",
+   "clue": "East Asian country beaten 4-1 by India's hockey men in Jalandhar",
+   "topic": "sports",
+   "source": {
+    "title": "India defeat Japan 4-1 to register third consecutive win in Asian Champions Trophy",
+    "url": "https://newsonair.gov.in/india-defeat-japan-4-1-to-register-third-consecutive-win-in-asian-champions-trophy/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "UGANDA",
+   "clue": "Kampala's raiders came up 20 points short against India's women in the final",
+   "topic": "sports",
+   "source": {
+    "title": "Indian Women Win Inaugural Commonwealth Kabaddi Championship Title",
+    "url": "https://newsonair.gov.in/indian-women-win-inaugural-commonwealth-kabaddi-championship-title/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 4,
+   "answer": "SILICA",
+   "clue": "Quartz material that follows 'Pax' in an initiative highlighted by Quad ministers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Quad Ministers Pledge Over $85 Million to Support Trusted AI Across Indo-Pacific",
+    "url": "https://newsonair.gov.in/quad-ministers-pledge-over-85-million-to-support-trusted-ai-across-indo-pacific/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 6,
+   "col": 4,
+   "answer": "SEED",
+   "clue": "Ranked player in a draw, as Unnati Hooda was, sixth, at Hylo Open",
+   "topic": "sports",
+   "source": {
+    "title": "Hylo Open: PV Sindhu to face compatriot Anmol Kharb in women’s singles semi-final",
+    "url": "https://newsonair.gov.in/hylo-open-pv-sindhu-to-face-compatriot-anmol-kharb-in-womens-singles-semi-final/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "answer": "PATEL",
+   "clue": "India's first Home Minister, remembered nationwide with a Run for Unity",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nation pays tribute to Sardar Patel on his 151st birth anniversary; President, Vice President and PM pay tributes",
+    "url": "https://newsonair.gov.in/nation-pays-homage-to-sardar-vallabhbhai-patel-on-151st-birth-anniversary/",
+    "published_date": "2026-10-31"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "7A",
+     "guess": "PATEL"
+    },
+    {
+     "word": "5D",
+     "guess": "UGANDA"
+    },
+    {
+     "word": "6D",
+     "guess": "SEED"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "JAZBAA"
+    },
+    {
+     "word": "6A",
+     "guess": "SILICA"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "7A",
+     "guess": "PATEL"
+    },
+    {
+     "word": "3D",
+     "guess": "JAZBAA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 3
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "CLOCK"
+    },
+    {
+     "word": "4A",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "7A",
+     "guess": "PATEL"
+    },
+    {
+     "word": "6A",
+     "guess": "SILICA"
+    },
+    {
+     "word": "2D",
+     "guess": "CREDITS"
+    },
+    {
+     "word": "3D",
+     "guess": "JAZBAA"
+    },
+    {
+     "word": "6D",
+     "guess": "SEED"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

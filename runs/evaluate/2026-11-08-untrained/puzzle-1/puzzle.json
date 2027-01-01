@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-08-untrained-1",
+ "news_date": "2026-11-08",
+ "grid": [
+  "Y########",
+  "AKKA###B#",
+  "T#E#DUBAI",
+  "R#R#O##G#",
+  "A#A#U##D#",
+  "##L#B##O#",
+  "CHALLENGE",
+  "####E##R#",
+  "#DOGS##A#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "YATRA",
+   "clue": "Modi's tribute hailed Advani's Rath ___ as a moment that changed society",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi credits L K Advani with giving BJP a foundation rooted in the Nation First principle",
+    "url": "https://newsonair.gov.in/pm-modi-credits-l-k-advani-with-giving-bjp-a-foundation-rooted-in-the-nation-first-principle/",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "AKKA",
+   "clue": "Dharmaraj Shetty's Hindi web series about the women who rule fictional Pernuru",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Akka’ creator Dharmaraj Shetty: ‘A celebration of women’ and leadership lessons too",
+    "url": "https://scroll.in/reel/1096951/akka-creator-dharmaraj-shetty-a-celebration-of-women-and-leadership-lessons-too",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "answer": "KERALA",
+   "clue": "God's Own Country lends its scenery to Pernuru's queens",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Akka’ creator Dharmaraj Shetty: ‘A celebration of women’ and leadership lessons too",
+    "url": "https://scroll.in/reel/1096951/akka-creator-dharmaraj-shetty-a-celebration-of-women-and-leadership-lessons-too",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "answer": "BAGDOGRA",
+   "clue": "Where the Defence Minister's Diwali eve had plenty of wings",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Defence Minister Rajnath Singh stresses highest operational readiness amid evolving security threats",
+    "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-stresses-highest-operational-readiness-amid-evolving-security-threats/",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "answer": "DUBAI",
+   "clue": "UAE city where the Burj Khalifa lit up with a Diwali display",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UAE President, Vice President extend Diwali greetings, wish people good health and prosperity",
+    "url": "https://newsonair.gov.in/uae-president-vice-president-extend-diwali-greetings-wish-people-good-health-and-prosperity/",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "answer": "DOUBLES",
+   "clue": "Two-a-side tennis format in which Adkar and Bhosale reached the Chennai final",
+   "topic": "sports",
+   "source": {
+    "title": "Indian pair Vaishnavi Adkar, Rutuja Bhosale lose women’s doubles final at Chennai Open",
+    "url": "https://newsonair.gov.in/indian-pair-vaishnavi-adkar-rutuja-bhosale-lose-womens-doubles-final-at-chennai-open/",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "CHALLENGE",
+   "clue": "Test of ability; it follows 'India International' in Telangana's 2026 badminton event name",
+   "topic": "sports",
+   "source": {
+    "title": "Indian shuttlers clinch men’s and women’s singles titles in Telangana",
+    "url": "https://newsonair.gov.in/indian-shuttlers-clinch-mens-and-womens-singles-titles-in-telangana/",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "DOGS",
+   "clue": "Seen as Yamaraj's messengers, they received red tika and treats in Nepal",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nepal celebrates Kukur Tihar as part of five-day Tihar festival",
+    "url": "https://newsonair.gov.in/nepal-celebrates-kukur-tihar-as-part-of-five-day-tihar-festival/",
+    "published_date": "2026-11-08"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "CHALLENGE"
+    },
+    {
+     "word": "5D",
+     "guess": "DOUBLES"
+    },
+    {
+     "word": "2A",
+     "guess": "AKKA"
+    },
+    {
+     "word": "7A",
+     "guess": "DOGS"
+    },
+    {
+     "word": "3D",
+     "guess": "KERALA"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "AKKA"
+    },
+    {
+     "word": "5D",
+     "guess": "DOUBLES"
+    },
+    {
+     "word": "6A",
+     "guess": "CHALLENGE"
+    },
+    {
+     "word": "3D",
+     "guess": "KERALA"
+    },
+    {
+     "word": "7A",
+     "guess": "DOGS"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "DOUBLES"
+    },
+    {
+     "word": "5A",
+     "guess": "DUBAI"
+    },
+    {
+     "word": "2A",
+     "guess": "AKKA"
+    },
+    {
+     "word": "1D",
+     "guess": "YATRA"
+    },
+    {
+     "word": "7A",
+     "guess": "DOGS"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

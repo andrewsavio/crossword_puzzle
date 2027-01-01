@@ -1,0 +1,893 @@
+[
+ {
+  "answer": "DHAKA",
+  "clues": {
+   "direct": "Bangladesh's capital, hosting the India-Pakistan SAFF Championship final",
+   "medium": "City whose National Stadium stages the SAFF Championship final",
+   "oblique": "Neutral ground for two neighbours, with a SAFF crown at stake"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Defending champions India to face Pakistan in SAFF Championship final in Dhaka today",
+   "url": "https://newsonair.gov.in/defending-champions-india-to-face-pakistan-in-saff-championship-final-in-dhaka-today/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "PAKISTAN",
+  "clues": {
+   "direct": "Neighbouring country facing India in its first-ever SAFF Championship final",
+   "medium": "First-time SAFF finalists, with four wins in 30 meetings with India",
+   "oblique": "Familiar rivals, yet complete newcomers to a SAFF title clash"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Defending champions India to face Pakistan in SAFF Championship final in Dhaka today",
+   "url": "https://newsonair.gov.in/defending-champions-india-to-face-pakistan-in-saff-championship-final-in-dhaka-today/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "BHUTAN",
+  "clues": {
+   "direct": "Himalayan kingdom beaten 2-1 by India in the SAFF semi-final",
+   "medium": "India got past them 2-1 to reach the SAFF final",
+   "oblique": "Mountain side that fell one goal short of India on Saturday"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Defending champions India to face Pakistan in SAFF Championship final in Dhaka today",
+   "url": "https://newsonair.gov.in/defending-champions-india-to-face-pakistan-in-saff-championship-final-in-dhaka-today/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "TIGERS",
+  "clues": {
+   "direct": "Blue big cats in the nickname of India's SAFF finalists",
+   "medium": "Blue ___, the Indian side chasing a third straight SAFF title",
+   "oblique": "Striped hunters, oddly blue, stalking a tenth SAFF crown"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Defending champions India to face Pakistan in SAFF Championship final in Dhaka today",
+   "url": "https://newsonair.gov.in/defending-champions-india-to-face-pakistan-in-saff-championship-final-in-dhaka-today/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "TROPHY",
+  "clues": {
+   "direct": "Silverware that India are favourites to lift at the SAFF Championship",
+   "medium": "India are tipped to raise it after the SAFF final",
+   "oblique": "India's favourite bit of heavy lifting, nine times done in SAFF"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Defending champions India to face Pakistan in SAFF Championship final in Dhaka today",
+   "url": "https://newsonair.gov.in/defending-champions-india-to-face-pakistan-in-saff-championship-final-in-dhaka-today/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "BADMINTON",
+  "clues": {
+   "direct": "Racquet sport of the Hong Kong Super 500 tournament",
+   "medium": "Lakshya Sen's game, being played at a Super 500 event in Hong Kong",
+   "oblique": "Feathers fly in Hong Kong as Indian pairs move ahead"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Badminton: Men’s Doubles pair of S. Rankireddy and Chirag Shetty advance to second round",
+   "url": "https://newsonair.gov.in/badminton-mens-doubles-pair-of-s-rankireddy-and-chirag-shetty-advance-to-second-round/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "SHETTY",
+  "clues": {
+   "direct": "Chirag, who won a Hong Kong opener alongside Satwiksairaj Rankireddy",
+   "medium": "Rankireddy's partner in a three-game win over a Chinese Taipei pair"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Badminton: Men’s Doubles pair of S. Rankireddy and Chirag Shetty advance to second round",
+   "url": "https://newsonair.gov.in/badminton-mens-doubles-pair-of-s-rankireddy-and-chirag-shetty-advance-to-second-round/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "SRIKANTH",
+  "clues": {
+   "direct": "Kidambi, the Indian player starting his Hong Kong singles campaign tomorrow",
+   "medium": "He and Lakshya Sen begin their Hong Kong singles campaigns tomorrow",
+   "oblique": "Kidambi must wait till tomorrow for his Hong Kong bow"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Badminton: Men’s Doubles pair of S. Rankireddy and Chirag Shetty advance to second round",
+   "url": "https://newsonair.gov.in/badminton-mens-doubles-pair-of-s-rankireddy-and-chirag-shetty-advance-to-second-round/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "DOUBLES",
+  "clues": {
+   "direct": "Two-a-side event in which Rankireddy and Chirag Shetty won in Hong Kong",
+   "medium": "Dhruv Kapila and Radhika Sharma reached the main draw in its mixed version",
+   "oblique": "Rankireddy's Hong Kong event, where nobody has to win alone"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Badminton: Men’s Doubles pair of S. Rankireddy and Chirag Shetty advance to second round",
+   "url": "https://newsonair.gov.in/badminton-mens-doubles-pair-of-s-rankireddy-and-chirag-shetty-advance-to-second-round/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "SHUTTLERS",
+  "clues": {
+   "direct": "Badminton players, like Lakshya Sen, competing at the Hong Kong Super 500",
+   "medium": "Sen and Srikanth, for example, who start in Hong Kong tomorrow",
+   "oblique": "Indians in Hong Kong who make a living hitting feathers over a net"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Badminton: Men’s Doubles pair of S. Rankireddy and Chirag Shetty advance to second round",
+   "url": "https://newsonair.gov.in/badminton-mens-doubles-pair-of-s-rankireddy-and-chirag-shetty-advance-to-second-round/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "DHONI",
+  "clues": {
+   "direct": "Former India captain who has ended his IPL playing career",
+   "medium": "Star wicketkeeper-batter who is staying on at Chennai in a guiding role",
+   "oblique": "He leaves Chennai's crease, but not Chennai's camp"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Dhoni retires from IPL; takes charge of CSK as mentor",
+   "url": "https://newsonair.gov.in/dhoni-retires-from-ipl-takes-charge-of-csk-as-mentor/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "MENTOR",
+  "clues": {
+   "direct": "Trusted guide, Dhoni's new role at Chennai Super Kings",
+   "medium": "Dhoni's new job, helping shape the next generation at CSK",
+   "oblique": "Dhoni swaps big hits for helpful hints in this Chennai post"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Dhoni retires from IPL; takes charge of CSK as mentor",
+   "url": "https://newsonair.gov.in/dhoni-retires-from-ipl-takes-charge-of-csk-as-mentor/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "KINGS",
+  "clues": {
+   "direct": "Royal rulers in the name of Dhoni's Chennai IPL team",
+   "medium": "Chennai's Super ___, the team keeping Dhoni on after his playing days",
+   "oblique": "Dhoni stops playing, yet stays among Chennai's crowned heads"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Dhoni retires from IPL; takes charge of CSK as mentor",
+   "url": "https://newsonair.gov.in/dhoni-retires-from-ipl-takes-charge-of-csk-as-mentor/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "FRANCHISE",
+  "clues": {
+   "direct": "IPL team as a business, such as the one Rupa Gurunath co-owns",
+   "medium": "What CSK is to Rupa Gurunath, who revealed Dhoni's wish to stop playing",
+   "oblique": "Dhoni quits playing for it, but its Chennai co-owner still calls him family"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports",
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Dhoni retires from IPL; takes charge of CSK as mentor",
+   "url": "https://newsonair.gov.in/dhoni-retires-from-ipl-takes-charge-of-csk-as-mentor/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "CAPTAIN",
+  "clues": {
+   "direct": "Team leader, a post once held for India by IPL retiree Dhoni",
+   "oblique": "Dhoni's old India job, which involved tossing coins before guiding CSK youngsters"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Dhoni retires from IPL; takes charge of CSK as mentor",
+   "url": "https://newsonair.gov.in/dhoni-retires-from-ipl-takes-charge-of-csk-as-mentor/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "PATTINSON",
+  "clues": {
+   "direct": "British actor Robert, announced as the new James Bond",
+   "medium": "Former screen vampire, 40, who has landed the 007 role",
+   "oblique": "He has traded fangs for a licence to kill"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+   "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "FLEMING",
+  "clues": {
+   "direct": "Ian, the British writer who created James Bond in 1953",
+   "medium": "Author whose 1953 creation is now getting a new leading man",
+   "oblique": "His 1953 brainchild keeps changing faces, and has just done so again"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+   "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "CONNERY",
+  "clues": {
+   "direct": "Sean, who was the first to play James Bond on the big screen",
+   "medium": "Dr No's leading man, first in a line that just grew longer",
+   "oblique": "He opened the 007 batting order in 1962; a new man now pads up"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+   "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "CRUISE",
+  "clues": {
+   "direct": "Tom, whose Mission: Impossible films made Bond productions look stodgy",
+   "medium": "Hollywood star whose frantic Mission: Impossible films outpaced 007's",
+   "oblique": "His impossible jobs made 007's look rather stodgy"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+   "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "BATMAN",
+  "clues": {
+   "direct": "Caped Gotham crimefighter played by the new James Bond in 2022",
+   "medium": "Superhero whose 2022 film turned the new 007 into an action star",
+   "oblique": "The new 007's other night job, with a sequel expected in 2028"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+   "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "DUNE",
+  "clues": {
+   "direct": "Denis Villeneuve's desert sci-fi series, whose Part Three features the new James Bond",
+   "medium": "Well-received sci-fi films from the director of the next Bond movie",
+   "oblique": "Sandy pile that the next 007 film's director has already climbed"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+   "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "SKYFALL",
+  "clues": {
+   "direct": "Daniel Craig Bond film directed by Sam Mendes before he made Spectre",
+   "medium": "Mendes's first go at 007, before Spectre, only slightly tweaked the formula",
+   "oblique": "Mendes's 007 outing that sounds like Chicken Little's worst fear"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+   "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "ODYSSEY",
+  "clues": {
+   "direct": "Homer's epic, in whose film version the new Bond plays a lecherous nobleman",
+   "medium": "Greek epic on screen, with the new 007 as an unsavoury nobleman",
+   "oblique": "Very long trip home on which the new 007 plays a lecher"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+   "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "GOA",
+  "clues": {
+   "direct": "Coastal state hosting the 57th International Film Festival of India",
+   "medium": "Beach destination where four Northeast films will be screened at IFFI",
+   "oblique": "Sun, sand and cinema: where four Northeast films are heading"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Northeast Cinema Finds its Spotlight at 57th IFFI with Four Indian Panorama Selections",
+   "url": "https://newsonair.gov.in/northeast-cinema-finds-its-spotlight-at-57th-iffi-with-four-indian-panorama-selections/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "MIZORAM",
+  "clues": {
+   "direct": "Northeastern state explored by former British MP Eric Ollerenshaw in a documentary",
+   "medium": "Hill state whose high literacy and civic discipline feature in an IFFI documentary",
+   "oblique": "Ex-British MP 'Eric Ji' finds plenty of readers and civic discipline here"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Northeast Cinema Finds its Spotlight at 57th IFFI with Four Indian Panorama Selections",
+   "url": "https://newsonair.gov.in/northeast-cinema-finds-its-spotlight-at-57th-iffi-with-four-indian-panorama-selections/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "ASSAM",
+  "clues": {
+   "direct": "Northeastern state whose Karbi Anglong hills are the setting for Red Carpet",
+   "medium": "Tea-growing state where the documentary Red Carpet begins its journey to France",
+   "oblique": "Famed for its brew, it now has a Karbi artisan's tale at IFFI"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Northeast Cinema Finds its Spotlight at 57th IFFI with Four Indian Panorama Selections",
+   "url": "https://newsonair.gov.in/northeast-cinema-finds-its-spotlight-at-57th-iffi-with-four-indian-panorama-selections/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "CANNES",
+  "clues": {
+   "direct": "French festival city where a Karbi artisan reaches the red carpet on film",
+   "medium": "Riviera destination of a Donkamokam villager in Aimee Baruah's documentary",
+   "oblique": "From Donkamokam to here: a Karbi artisan's very glamorous walk"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Northeast Cinema Finds its Spotlight at 57th IFFI with Four Indian Panorama Selections",
+   "url": "https://newsonair.gov.in/northeast-cinema-finds-its-spotlight-at-57th-iffi-with-four-indian-panorama-selections/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "SUNFLOWER",
+  "clues": {
+   "direct": "Tall yellow bloom that is the English title of Assamese film Surjyamukhi",
+   "medium": "Bright bloom naming an IFFI-bound drama about a lost bag of money",
+   "oblique": "It turns towards light, though its IFFI namesake turns on lost cash"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Northeast Cinema Finds its Spotlight at 57th IFFI with Four Indian Panorama Selections",
+   "url": "https://newsonair.gov.in/northeast-cinema-finds-its-spotlight-at-57th-iffi-with-four-indian-panorama-selections/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "PANORAMA",
+  "clues": {
+   "direct": "Wide view; with 'Indian', the IFFI section screening four Northeast films",
+   "medium": "Indian ___, IFFI section with its first Nyishi-language selection",
+   "oblique": "IFFI's sweeping view now takes in a Nyishi-language first"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Northeast Cinema Finds its Spotlight at 57th IFFI with Four Indian Panorama Selections",
+   "url": "https://newsonair.gov.in/northeast-cinema-finds-its-spotlight-at-57th-iffi-with-four-indian-panorama-selections/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "FOOTBALL",
+  "clues": {
+   "direct": "Eleven-a-side sport in which India and Pakistan contest the SAFF final",
+   "medium": "India have won nine SAFF titles in this sport",
+   "oblique": "India meet Pakistan in a final, but no bats or wickets needed"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports",
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Defending champions India to face Pakistan in SAFF Championship final in Dhaka today",
+   "url": "https://newsonair.gov.in/defending-champions-india-to-face-pakistan-in-saff-championship-final-in-dhaka-today/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "WEAVER",
+  "clues": {
+   "direct": "Loom worker from Karbi Anglong, the subject of the documentary Red Carpet",
+   "medium": "Karbi artisan's job in Aimee Baruah's documentary Red Carpet",
+   "oblique": "Red Carpet's Karbi star, who knows the ropes, or at least the threads"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Northeast Cinema Finds its Spotlight at 57th IFFI with Four Indian Panorama Selections",
+   "url": "https://newsonair.gov.in/northeast-cinema-finds-its-spotlight-at-57th-iffi-with-four-indian-panorama-selections/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "KUTCH",
+  "clues": {
+   "direct": "Gujarat district whose rebuilding after the 2001 earthquake featured at NITI Aayog's workshop",
+   "medium": "Region whose post-2001 reconstruction was recounted at the 'Leadership as Mission' workshop",
+   "oblique": "White desert land whose comeback became a leadership lesson at Bharat Mandapam"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "NITI Aayog launches five-part national workshop series on PM Modi’s 25 years as Head of Government",
+   "url": "https://newsonair.gov.in/niti-aayog-to-launch-five-part-national-workshop-series-on-pm-modis-25-years-as-head-of-government/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "TEAMWORK",
+  "clues": {
+   "direct": "Collaborative effort, which P K Mishra listed beside integrity and technology",
+   "medium": "It sits between integrity and technology in Mishra's three principles of Modi's leadership",
+   "oblique": "Mishra's middle principle of Modi's leadership: no solo players, please"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "NITI Aayog launches five-part national workshop series on PM Modi’s 25 years as Head of Government",
+   "url": "https://newsonair.gov.in/niti-aayog-to-launch-five-part-national-workshop-series-on-pm-modis-25-years-as-head-of-government/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "GURUDWARA",
+  "clues": {
+   "direct": "Sikh place of worship in Manila whose redevelopment PM Modi launched",
+   "medium": "Khalsa Diwan in Manila is one, and Modi helped lay its new foundation stone",
+   "oblique": "Modi's prayerful Manila stop, where the Panch Pyare watched a stone go down"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "PM Modi calls for greater India-ASEAN cooperation to ensure peace and stability in Indo-Pacific",
+   "url": "https://newsonair.gov.in/pm-modi-to-attend-23rd-asean-india-summit-and-21st-east-asia-summit-in-manila-today/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "MARCOS",
+  "clues": {
+   "direct": "Philippine President whom Modi congratulated on his successful ASEAN chairship",
+   "medium": "Manila summit host who earned Modi's praise as country coordinator for India",
+   "oblique": "Junior by name, but in the chair for ASEAN's big Manila gathering"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "PM Modi calls for greater India-ASEAN cooperation to ensure peace and stability in Indo-Pacific",
+   "url": "https://newsonair.gov.in/pm-modi-to-attend-23rd-asean-india-summit-and-21st-east-asia-summit-in-manila-today/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "SATELLITE",
+  "clues": {
+   "direct": "Orbiting craft whose data India and ASEAN will share for early disaster warnings",
+   "medium": "Type of data ASEAN and India will swap, alongside seismic information and weather forecasts",
+   "oblique": "High-flying informant that will help ASEAN and India see trouble coming"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "ASEAN-India agree to enhance regional coordination and build resilience against natural disasters",
+   "url": "https://newsonair.gov.in/asean-india-agree-to-enhance-regional-coordination-and-build-resilience-against-natural-disasters/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "NEPAL",
+  "clues": {
+   "direct": "Himalayan neighbour where experts called for stronger economic cooperation with India",
+   "medium": "Country whose PM's proposed visit could strengthen trust with India, says Ranjit Rae",
+   "oblique": "Lofty neighbour where experts want roaming phones and electricity to cross borders freely"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Nepal calls for stronger economic cooperation and close coordination with India",
+   "url": "https://newsonair.gov.in/nepal-calls-for-stronger-economic-cooperation-and-close-coordination-with-india/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "PIANO",
+  "clues": {
+   "direct": "Keyboard instrument featured in Gauri Mishra's wildcard performance at the AIR concert",
+   "medium": "Gauri Mishra's fusion act at Rang Bhavan featured this instrument",
+   "oblique": "Black and white keys to a wildcard's success at Rang Bhavan"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "AIR Rising Star Musical Concert provides platform for emerging young musical talent",
+   "url": "https://newsonair.gov.in/air-rising-star-musical-concert-provides-platform-for-emerging-young-musical-talent/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "JOSHI",
+  "clues": {
+   "direct": "Lyricist and Prasar Bharati Chairperson who inaugurated the AIR Rising Star concert",
+   "medium": "Prasar Bharati chief who urged young artists to join a rich radio tradition",
+   "oblique": "Man of words who opened a concert of young voices at Rang Bhavan"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "AIR Rising Star Musical Concert provides platform for emerging young musical talent",
+   "url": "https://newsonair.gov.in/air-rising-star-musical-concert-provides-platform-for-emerging-young-musical-talent/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "JACKFRUIT",
+  "clues": {
+   "direct": "Giant spiky produce, often cooked as kathal, among crops lifting 2025-26 horticulture output",
+   "medium": "Along with banana, mango, papaya, apple and pomegranate, it boosted India's horticulture estimates",
+   "oblique": "Prickly giant that helped fatten Chouhan's latest harvest figures"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Agriculture Minister projects India’s horticulture production to reach 3,869 lakh tonnes in 2025-26",
+   "url": "https://newsonair.gov.in/agriculture-minister-projects-indias-horticulture-production-to-reach-3869-lakh-tonnes-in-2025-26/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "AKASHVANI",
+  "clues": {
+   "direct": "India's public radio broadcaster, marking 90 years with concerts by young artists",
+   "medium": "At 90, it is giving musicians under 30 a stage at 26 stations",
+   "oblique": "Voice from the sky, aged 90, seeks singers under 30"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Akashvani to launch nationwide musical concert series AIR Rising Stars",
+   "url": "https://newsonair.gov.in/akashvani-to-launch-nationwide-musical-concert-series-air-rising-stars/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "YOUTUBE",
+  "clues": {
+   "direct": "Video platform whose view counts will decide the AIR Rising Stars cash prizes",
+   "medium": "Views here until 15 January decide the top Rising Stars cash prizes",
+   "oblique": "Where Rising Stars contestants hope you'll watch, and watch again, for prize money"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Akashvani to launch nationwide musical concert series AIR Rising Stars",
+   "url": "https://newsonair.gov.in/akashvani-to-launch-nationwide-musical-concert-series-air-rising-stars/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "BACKBONE",
+  "clues": {
+   "direct": "Spine; what ASEAN leaders call small businesses in the region's economies",
+   "medium": "ASEAN's AI declaration recognises small firms as this supporting part of regional economies",
+   "oblique": "Small firms give ASEAN economies this, so they can stand up straight"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "ASEAN adopts resolution to promote AI-powered growth among MSME acorss the region",
+   "url": "https://newsonair.gov.in/india-and-asean-agree-to-strengthen-cooperation-in-disaster-management-at-23rd-asean-india-summit-in-manila/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "SINGAPORE",
+  "clues": {
+   "oblique": "Lion City roars past China in India's electronics parts export figures"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India’s electronics exports grow 44% to $32 bn during first half of this fiscal",
+   "url": "https://newsonair.gov.in/indias-electronics-exports-grow-44-to-32-bn-in-six-months-this-fiscal/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "TOKYO",
+  "clues": {
+   "direct": "Japanese capital hosting the fourth India-Japan 2+2 dialogue of foreign and defence ministers",
+   "medium": "Rajnath Singh and Jaishankar will co-chair the 2+2 dialogue in this city",
+   "oblique": "Where two plus two equals four ministers, including Rajnath Singh and Jaishankar"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Defence Minister Rajnath Singh to visit Japan for two-day talks on bilateral defence cooperation",
+   "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-to-visit-japan-for-two-day-talks-on-bilateral-defence-cooperation/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "PRAGATI",
+  "clues": {
+   "direct": "Review platform, its name meaning progress, through which PM Modi tracked government programmes",
+   "medium": "Platform the Prime Minister used to review flagship schemes, Cabinet Secretary Somanathan noted",
+   "oblique": "Progress, in Hindi, is where Modi checked on progress, says Somanathan"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Civil servants must maintain political neutrality but can learn administrative skills from extraordinary leaders: Cabinet Secretary T. V. Somanathan",
+   "url": "https://newsonair.gov.in/civil-servants-can-maintain-political-neutrality-but-can-draw-leadership-qualities-from-extraordinary-leaders-says-cabinet-secretary-t-v-somanathan/",
+   "published_date": "2026-11-17"
+  }
+ },
+ {
+  "answer": "NAIDU",
+  "clues": {
+   "direct": "Civil Aviation Minister who says India could become a global sustainable jet fuel supplier",
+   "medium": "Union minister promising a draft sustainable aviation fuel policy within two weeks",
+   "oblique": "He wants India's planes flying high on greener, home-made fuel"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India has potential to become global producer and supplier of Sustainable Aviation Fuel, says Civil Aviation Minister",
+   "url": "https://newsonair.gov.in/india-has-potential-to-become-global-producer-and-supplier-of-sustainable-aviation-fuel-says-civil-aviation-minister/",
+   "published_date": "2026-11-17"
+  }
+ }
+]

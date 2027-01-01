@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "test-2026-11-08-trained-2",
+ "news_date": "2026-11-08",
+ "grid": [
+  "#DOROTHY#",
+  "####V####",
+  "##S#E####",
+  "#YATRA###",
+  "##R#S#T##",
+  "C#I###O##",
+  "LESSONS##",
+  "A#####S##",
+  "NEPAL####"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "answer": "DOROTHY",
+   "clue": "Karthik Subbaraj title on Keerthy Suresh's recent list of work",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Akka’ creator Dharmaraj Shetty: ‘A celebration of women’ and leadership lessons too",
+    "url": "https://scroll.in/reel/1096951/akka-creator-dharmaraj-shetty-a-celebration-of-women-and-leadership-lessons-too",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "OVERS",
+   "clue": "Bowlers deliver them by the half-dozen balls; 48.1 sank India's Under-19s",
+   "topic": "sports",
+   "source": {
+    "title": "India suffer three-wicket defeat to Pakistan in Under-19 Asia Cup",
+    "url": "https://newsonair.gov.in/india-suffer-three-wicket-defeat-to-pakistan-in-under-19-asia-cup/",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "SARIS",
+   "clue": "Yards of brocade in which Pernuru's rulers wrap up their power",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Akka’ creator Dharmaraj Shetty: ‘A celebration of women’ and leadership lessons too",
+    "url": "https://scroll.in/reel/1096951/akka-creator-dharmaraj-shetty-a-celebration-of-women-and-leadership-lessons-too",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "answer": "YATRA",
+   "clue": "Pilgrim's trip that Advani took by chariot, recalled in Modi's birthday tribute",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi credits L K Advani with giving BJP a foundation rooted in the Nation First principle",
+    "url": "https://newsonair.gov.in/pm-modi-credits-l-k-advani-with-giving-bjp-a-foundation-rooted-in-the-nation-first-principle/",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "answer": "TOSS",
+   "clue": "India's Under-19s won this, but not the match that followed",
+   "topic": "sports",
+   "source": {
+    "title": "India suffer three-wicket defeat to Pakistan in Under-19 Asia Cup",
+    "url": "https://newsonair.gov.in/india-suffer-three-wicket-defeat-to-pakistan-in-under-19-asia-cup/",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 6,
+   "col": 1,
+   "answer": "CLAN",
+   "clue": "Extended family group, led by women, that governs fictional Pernuru",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Akka’ creator Dharmaraj Shetty: ‘A celebration of women’ and leadership lessons too",
+    "url": "https://scroll.in/reel/1096951/akka-creator-dharmaraj-shetty-a-celebration-of-women-and-leadership-lessons-too",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "LESSONS",
+   "clue": "Things taught: Shetty's Pernuru drama offers some in leadership",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Akka’ creator Dharmaraj Shetty: ‘A celebration of women’ and leadership lessons too",
+    "url": "https://scroll.in/reel/1096951/akka-creator-dharmaraj-shetty-a-celebration-of-women-and-leadership-lessons-too",
+    "published_date": "2026-11-08"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "NEPAL",
+   "clue": "Where every dog truly had its day, just across India's border",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nepal celebrates Kukur Tihar as part of five-day Tihar festival",
+    "url": "https://newsonair.gov.in/nepal-celebrates-kukur-tihar-as-part-of-five-day-tihar-festival/",
+    "published_date": "2026-11-08"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "OVERS"
+    },
+    {
+     "word": "5D",
+     "guess": "TOSS"
+    },
+    {
+     "word": "7A",
+     "guess": "LESSONS"
+    },
+    {
+     "word": "8A",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "6D",
+     "guess": "CLAN"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "CLAN"
+    },
+    {
+     "word": "8A",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "7A",
+     "guess": "LESSONS"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "TOSS"
+    },
+    {
+     "word": "3D",
+     "guess": "SARIS"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "LESSONS"
+    },
+    {
+     "word": "8A",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "4A",
+     "guess": "YATRA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "TOSS"
+    },
+    {
+     "word": "3D",
+     "guess": "SARIS"
+    },
+    {
+     "word": "6D",
+     "guess": "CLAN"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

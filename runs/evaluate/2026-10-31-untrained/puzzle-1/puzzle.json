@@ -1,0 +1,240 @@
+{
+ "puzzle_id": "test-2026-10-31-untrained-1",
+ "news_date": "2026-10-31",
+ "grid": [
+  "##S#MIAMI",
+  "##T#A###N",
+  "##R#N###A",
+  "#GOLD###U",
+  "##K#A###G",
+  "#PETROL#U",
+  "####I#I#R",
+  "#KAANTE#A",
+  "########L"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "STROKE",
+   "clue": "Penalty ___, the one-on-one shot that gave Japan their only goal against India",
+   "topic": "sports",
+   "source": {
+    "title": "India defeat Japan 4-1 to register third consecutive win in Asian Champions Trophy",
+    "url": "https://newsonair.gov.in/india-defeat-japan-4-1-to-register-third-consecutive-win-in-asian-champions-trophy/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "answer": "MIAMI",
+   "clue": "Florida city due to host the G20 Leaders' Summit in December",
+   "topic": "current_affairs",
+   "source": {
+    "title": "EAM calls for freedom of navigation and end to attacks on civilian shipping",
+    "url": "https://newsonair.gov.in/eam-calls-for-prioritising-diplomacy-over-military-solutions-to-resolve-global-conflicts-at-g20-meeting/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "MANDARIN",
+   "clue": "It shares the dialogue with English in Lulu Wang's family drama",
+   "topic": "entertainment",
+   "source": {
+    "title": "Weekend watch: In ‘The Farewell’, grandma is dying and nobody has the heart to tell her",
+    "url": "https://scroll.in/reel/1096772/weekend-watch-in-the-farewell-grandma-is-dying-and-nobody-has-the-heart-to-tell-her",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "INAUGURAL",
+   "clue": "Like a ribbon-cutting speech, or a kabaddi championship without any defending champions",
+   "topic": "sports",
+   "source": {
+    "title": "India’s Men’s and Women’s Teams Reach Commonwealth Kabaddi Championship Finals",
+    "url": "https://newsonair.gov.in/indias-mens-and-womens-teams-reach-commonwealth-kabaddi-championship-finals/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "answer": "GOLD",
+   "clue": "India's women clinched this by beating Uganda 35-15 in Ahmedabad",
+   "topic": "sports",
+   "source": {
+    "title": "Indian Women Win Inaugural Commonwealth Kabaddi Championship Title",
+    "url": "https://newsonair.gov.in/indian-women-win-inaugural-commonwealth-kabaddi-championship-title/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "answer": "PETROL",
+   "clue": "Crude climbed, yet Super 98 slid: a surprise at the pump for UAE drivers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UAE announces reduction in petrol & diesel prices for November, despite rising crude prices",
+    "url": "https://newsonair.gov.in/uae-announces-reduction-in-petrol-diesel-prices-for-november-despite-rising-crude-prices/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 6,
+   "col": 7,
+   "answer": "LIE",
+   "clue": "Untruth; Lulu Wang's film says it is \"based on an actual\" one",
+   "topic": "entertainment",
+   "source": {
+    "title": "Weekend watch: In ‘The Farewell’, grandma is dying and nobody has the heart to tell her",
+    "url": "https://scroll.in/reel/1096772/weekend-watch-in-the-farewell-grandma-is-dying-and-nobody-has-the-heart-to-tell-her",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "answer": "KAANTE",
+   "clue": "Sanjay Gupta film whose Hindi title means \"thorns\"",
+   "topic": "entertainment",
+   "source": {
+    "title": "Filmmaker Sanjay Gupta Passes Away at 59",
+    "url": "https://newsonair.gov.in/filmmaker-sanjay-gupta-passes-away-at-59/",
+    "published_date": "2026-10-31"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "STROKE"
+    },
+    {
+     "word": "3D",
+     "guess": "INAUGURAL"
+    },
+    {
+     "word": "4A",
+     "guess": "GOLD"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 3
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "LIE"
+    },
+    {
+     "word": "7A",
+     "guess": "KAANTE"
+    },
+    {
+     "word": "2D",
+     "guess": "MANDARIN"
+    },
+    {
+     "word": "3D",
+     "guess": "INAUGURAL"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "PETROL"
+    },
+    {
+     "word": "2A",
+     "guess": "MIAMI"
+    },
+    {
+     "word": "4A",
+     "guess": "GOLD"
+    },
+    {
+     "word": "1D",
+     "guess": "STROKE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "INAUGURAL"
+    },
+    {
+     "word": "5A",
+     "guess": "RELIEF"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 1
+  }
+ ]
+}

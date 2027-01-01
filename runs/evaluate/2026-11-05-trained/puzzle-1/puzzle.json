@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-05-trained-1",
+ "news_date": "2026-11-05",
+ "grid": [
+  "####SOLAR",
+  "##D###I##",
+  "SHIRT#C#P",
+  "##W###E#E",
+  "#MAIDEN#N",
+  "##L#R#C#A",
+  "##I#A#E#N",
+  "####F###C",
+  "SPECTACLE"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "answer": "SOLAR",
+   "clue": "Type of sun-powered energy whose floating version the Vice President highlighted",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Vice President highlights India’s renewable energy progress at Bharat Summit",
+    "url": "https://newsonair.gov.in/vice-president-highlights-indias-renewable-energy-progress-at-bharat-summit/",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "LICENCE",
+   "clue": "Official permit that makers of substandard drugs could have suspended immediately",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Govt proposes immediate suspension of manufacturing licence of substandard drugs",
+    "url": "https://newsonair.gov.in/govt-proposes-immediate-suspension-of-manufacturing-licence-of-substandard-drugs/",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "answer": "DIWALI",
+   "clue": "Season of lamps, when Manoj Pahwa's character fears his secret will come to light",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Dilwali Diwali’ review: For once, a film is too short to realise its ambitions",
+    "url": "https://scroll.in/reel/1096857/dilwali-diwali-review-for-once-a-film-is-too-short-to-release-its-ambitions",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "SHIRT",
+   "clue": "Numbered garment Ronaldo is handing back to Portugal's team",
+   "topic": "sports",
+   "source": {
+    "title": "Cristiano Ronaldo announces retirement from international football",
+    "url": "https://newsonair.gov.in/ronaldo-announces-retirement-from-international-football/",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "answer": "PENANCE",
+   "clue": "Rigorous self-denial by which Yash's character wins boons from Brahma",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+    "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "answer": "MAIDEN",
+   "clue": "Runless over in cricket; for Maaya, a breakthrough kind of title in Lagos",
+   "topic": "sports",
+   "source": {
+    "title": "Maaya Rajeshwaran becomes first Indian woman since Sania Mirza to reach WTA quarter-final",
+    "url": "https://newsonair.gov.in/maaya-rajeshwaran-becomes-first-indian-woman-since-sania-mirza-to-reach-wta-quarter-final/",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "answer": "DRAFT",
+   "clue": "Rough writing: a reviewer feels Menon's film needed to go beyond its first",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Dilwali Diwali’ review: For once, a film is too short to realise its ambitions",
+    "url": "https://scroll.in/reel/1096857/dilwali-diwali-review-for-once-a-film-is-too-short-to-release-its-ambitions",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "SPECTACLE",
+   "clue": "Sleek, sumptuous and Hollywood-style: a reviewer's word for Ranbir Kapoor's eye-filling new film",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+    "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+    "published_date": "2026-11-05"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "LICENCE"
+    },
+    {
+     "word": "3D",
+     "guess": "DIWALI"
+    },
+    {
+     "word": "6A",
+     "guess": "MAIDEN"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "SHIRT"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "LICENCE"
+    },
+    {
+     "word": "3D",
+     "guess": "DIWALI"
+    },
+    {
+     "word": "7D",
+     "guess": "DRAFT"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "MAIDEN"
+    },
+    {
+     "word": "8A",
+     "guess": "SUMPTUOUS"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "DIWALI"
+    },
+    {
+     "word": "2D",
+     "guess": "LICENCE"
+    },
+    {
+     "word": "1A",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "7D",
+     "guess": "DRAFT"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "MAIDEN"
+    },
+    {
+     "word": "8A",
+     "guess": "SUMPTUOUS"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

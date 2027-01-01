@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "6A",
+    "guess": "DOUBLES"
+   },
+   {
+    "word": "4D",
+    "guess": "DHAKA"
+   },
+   {
+    "word": "7A",
+    "guess": "KINGS"
+   },
+   {
+    "word": "3A",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": "DUNE"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 4
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "4D",
+    "guess": "DHAKA"
+   },
+   {
+    "word": "6A",
+    "guess": "DOUBLES"
+   },
+   {
+    "word": "5D",
+    "guess": "ASSAM"
+   },
+   {
+    "word": "6D",
+    "guess": "DUNE"
+   },
+   {
+    "word": "3A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "KINGS"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "SATELLITE"
+   },
+   {
+    "word": "4D",
+    "guess": "DHAKA"
+   },
+   {
+    "word": "3A",
+    "guess": "PRAGATI"
+   },
+   {
+    "word": "6A",
+    "guess": "DOUBLES"
+   },
+   {
+    "word": "1D",
+    "guess": "PIANO"
+   },
+   {
+    "word": "6D",
+    "guess": "DUNE"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "KINGS"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

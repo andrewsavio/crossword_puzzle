@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "test-2026-11-17-untrained-2",
+  "news_date": "2026-11-17",
+  "grid": [
+   "###P##S##",
+   "###I##A##",
+   "#PRAGATI#",
+   "D##N##E#A",
+   "H#DOUBLES",
+   "A#U###L#S",
+   "KINGS#I#A",
+   "A#E###T#M",
+   "######E##"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 4,
+    "answer": "PIANO",
+    "clue": "Black and white keys to a wildcard's success at Rang Bhavan",
+    "topic": "current_affairs",
+    "source": {
+     "title": "AIR Rising Star Musical Concert provides platform for emerging young musical talent",
+     "url": "https://newsonair.gov.in/air-rising-star-musical-concert-provides-platform-for-emerging-young-musical-talent/",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "SATELLITE",
+    "clue": "Orbiting craft whose data India and ASEAN will share for early disaster warnings",
+    "topic": "current_affairs",
+    "source": {
+     "title": "ASEAN-India agree to enhance regional coordination and build resilience against natural disasters",
+     "url": "https://newsonair.gov.in/asean-india-agree-to-enhance-regional-coordination-and-build-resilience-against-natural-disasters/",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 2,
+    "answer": "PRAGATI",
+    "clue": "Progress, in Hindi, is where Modi checked on progress, says Somanathan",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Civil servants must maintain political neutrality but can learn administrative skills from extraordinary leaders: Cabinet Secretary T. V. Somanathan",
+     "url": "https://newsonair.gov.in/civil-servants-can-maintain-political-neutrality-but-can-draw-leadership-qualities-from-extraordinary-leaders-says-cabinet-secretary-t-v-somanathan/",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "DHAKA",
+    "clue": "City whose National Stadium stages the SAFF Championship final",
+    "topic": "sports",
+    "source": {
+     "title": "Defending champions India to face Pakistan in SAFF Championship final in Dhaka today",
+     "url": "https://newsonair.gov.in/defending-champions-india-to-face-pakistan-in-saff-championship-final-in-dhaka-today/",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "ASSAM",
+    "clue": "Famed for its brew, it now has a Karbi artisan's tale at IFFI",
+    "topic": "entertainment",
+    "source": {
+     "title": "Northeast Cinema Finds its Spotlight at 57th IFFI with Four Indian Panorama Selections",
+     "url": "https://newsonair.gov.in/northeast-cinema-finds-its-spotlight-at-57th-iffi-with-four-indian-panorama-selections/",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 3,
+    "answer": "DOUBLES",
+    "clue": "Two-a-side event in which Rankireddy and Chirag Shetty won in Hong Kong",
+    "topic": "sports",
+    "source": {
+     "title": "Badminton: Men’s Doubles pair of S. Rankireddy and Chirag Shetty advance to second round",
+     "url": "https://newsonair.gov.in/badminton-mens-doubles-pair-of-s-rankireddy-and-chirag-shetty-advance-to-second-round/",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 3,
+    "answer": "DUNE",
+    "clue": "Sandy pile that the next 007 film's director has already climbed",
+    "topic": "entertainment",
+    "source": {
+     "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+     "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 1,
+    "answer": "KINGS",
+    "clue": "Dhoni stops playing, yet stays among Chennai's crowned heads",
+    "topic": "sports",
+    "source": {
+     "title": "Dhoni retires from IPL; takes charge of CSK as mentor",
+     "url": "https://newsonair.gov.in/dhoni-retires-from-ipl-takes-charge-of-csk-as-mentor/",
+     "published_date": "2026-11-17"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "PIANO": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "PRAGATI": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "SATELLITE": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "DOUBLES": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "ASSAM": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "DUNE": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "KINGS": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  },
+  "DHAKA": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  }
+ }
+]

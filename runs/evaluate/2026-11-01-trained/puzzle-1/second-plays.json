@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "GOA"
+   },
+   {
+    "word": "3A",
+    "guess": "KABADDI"
+   },
+   {
+    "word": "6A",
+    "guess": "ARCHERS"
+   },
+   {
+    "word": "4A",
+    "guess": "UGANDA"
+   },
+   {
+    "word": "5D",
+    "guess": "SEED"
+   },
+   {
+    "word": "2D",
+    "guess": "TADASANA"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "GOA"
+   },
+   {
+    "word": "3A",
+    "guess": "KABADDI"
+   },
+   {
+    "word": "6A",
+    "guess": "ARCHERS"
+   },
+   {
+    "word": "1D",
+    "guess": "ORION"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": "SEED"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "3A",
+    "guess": "KABADDI"
+   },
+   {
+    "word": "7A",
+    "guess": "GOA"
+   },
+   {
+    "word": "6A",
+    "guess": "ARCHERS"
+   },
+   {
+    "word": "8A",
+    "guess": "VEDAS"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": "SEED"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

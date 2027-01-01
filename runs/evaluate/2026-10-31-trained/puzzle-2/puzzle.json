@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-10-31-trained-2",
+ "news_date": "2026-10-31",
+ "grid": [
+  "E#######A",
+  "X###C###A",
+  "PETROL##T",
+  "A###M#S#I",
+  "T#CREDITS",
+  "S###B#N#H",
+  "#KABADDI#",
+  "####C#H##",
+  "CLOCK#U##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "EXPATS",
+   "clue": "People living abroad; also the title of a Lulu Wang creation",
+   "topic": "entertainment",
+   "source": {
+    "title": "Weekend watch: In ‘The Farewell’, grandma is dying and nobody has the heart to tell her",
+    "url": "https://scroll.in/reel/1096772/weekend-watch-in-the-farewell-grandma-is-dying-and-nobody-has-the-heart-to-tell-her",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "AATISH",
+   "clue": "1994 film, subtitled \"Feel the Fire\", that began Sanjay Gupta's career",
+   "topic": "entertainment",
+   "source": {
+    "title": "Filmmaker Sanjay Gupta Passes Away at 59",
+    "url": "https://newsonair.gov.in/filmmaker-sanjay-gupta-passes-away-at-59/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "answer": "COMEBACK",
+   "clue": "Kjaersfeldt lost the first game 8-21 but won the semifinal with this turnaround",
+   "topic": "sports",
+   "source": {
+    "title": "PV Sindhu Enters Women’s Singles Final at Hylo Open in Germany",
+    "url": "https://newsonair.gov.in/pv-sindhu-enters-womens-singles-final-at-hylo-open-in-germany/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "PETROL",
+   "clue": "Motor fuel that the UAE is making 5.6% cheaper in November",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UAE announces reduction in petrol & diesel prices for November, despite rising crude prices",
+    "url": "https://newsonair.gov.in/uae-announces-reduction-in-petrol-diesel-prices-for-november-despite-rising-crude-prices/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "answer": "SINDHU",
+   "clue": "Double Olympic medallist who faces Denmark's Line Kjaersfeldt in a badminton final",
+   "topic": "sports",
+   "source": {
+    "title": "PV Sindhu Enters Women’s Singles Final at Hylo Open in Germany",
+    "url": "https://newsonair.gov.in/pv-sindhu-enters-womens-singles-final-at-hylo-open-in-germany/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "CREDITS",
+   "clue": "Opening on-screen text that calls Lulu Wang's film \"based on an actual lie\"",
+   "topic": "entertainment",
+   "source": {
+    "title": "Weekend watch: In ‘The Farewell’, grandma is dying and nobody has the heart to tell her",
+    "url": "https://scroll.in/reel/1096772/weekend-watch-in-the-farewell-grandma-is-dying-and-nobody-has-the-heart-to-tell-her",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "answer": "KABADDI",
+   "clue": "Hold your breath: India's men and women both reached Commonwealth finals in this",
+   "topic": "sports",
+   "source": {
+    "title": "India men’s and women’s teams enter finals of Commonwealth Kabaddi Championship",
+    "url": "https://newsonair.gov.in/india-mens-and-womens-teams-enter-finals-of-commonwealth-kabaddi-championship/",
+    "published_date": "2026-10-31"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "CLOCK",
+   "clue": "It has hands at home, but ISRO's atomic version on NVS-03 needs none",
+   "topic": "current_affairs",
+   "source": {
+    "title": "ISRO launches NVS-03 satellite to strengthen indigenous navigation capabilities; Vice President and PM congratulate ISRO",
+    "url": "https://newsonair.gov.in/isro-launches-nvs-03-satellite-strengthening-indias-indigenous-navigation-capabilities/",
+    "published_date": "2026-10-31"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "KABADDI"
+    },
+    {
+     "word": "4A",
+     "guess": "PETROL"
+    },
+    {
+     "word": "5D",
+     "guess": "SINDHU"
+    },
+    {
+     "word": "3D",
+     "guess": "COMEBACK"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "KABADDI"
+    },
+    {
+     "word": "4A",
+     "guess": "PETROL"
+    },
+    {
+     "word": "2D",
+     "guess": "AATISH"
+    },
+    {
+     "word": "5D",
+     "guess": "SINDHU"
+    },
+    {
+     "word": "1D",
+     "guess": "EXPATS"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "COMEBACK"
+    },
+    {
+     "word": "6A",
+     "guess": "CREDITS"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "CLOCK"
+    },
+    {
+     "word": "7A",
+     "guess": "KABADDI"
+    },
+    {
+     "word": "4A",
+     "guess": "PETROL"
+    },
+    {
+     "word": "5D",
+     "guess": "SINDHU"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "COMEBACK"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "PREMISE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

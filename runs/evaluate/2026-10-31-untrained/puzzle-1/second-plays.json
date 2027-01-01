@@ -1,0 +1,111 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "STROKE"
+   },
+   {
+    "word": "3D",
+    "guess": "INAUGURAL"
+   },
+   {
+    "word": "4A",
+    "guess": "GOLD"
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "MANDARIN"
+   },
+   {
+    "word": "3D",
+    "guess": "INAUGURAL"
+   },
+   {
+    "word": "6D",
+    "guess": "LIE"
+   },
+   {
+    "word": "7A",
+    "guess": "KAANTE"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": "MIAMI"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "MIAMI"
+   },
+   {
+    "word": "3D",
+    "guess": "INAUGURAL"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+ }
+]

@@ -1,0 +1,115 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "ARJUNA"
+   },
+   {
+    "word": "6D",
+    "guess": "WUSHU"
+   },
+   {
+    "word": "7A",
+    "guess": "MANILA"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "FOUNTAIN"
+   },
+   {
+    "word": "2D",
+    "guess": "ARJUNA"
+   },
+   {
+    "word": "7A",
+    "guess": "MANILA"
+   },
+   {
+    "word": "8A",
+    "guess": "CHUTZPAH"
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": "KAVACH"
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "ARJUNA"
+   },
+   {
+    "word": "5A",
+    "guess": "ITALY"
+   },
+   {
+    "word": "7A",
+    "guess": "MANILA"
+   },
+   {
+    "word": "4D",
+    "guess": "KAVACH"
+   },
+   {
+    "word": "3D",
+    "guess": "TIP"
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

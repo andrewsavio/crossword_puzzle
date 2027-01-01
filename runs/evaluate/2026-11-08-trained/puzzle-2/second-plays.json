@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "5D",
+    "guess": "TOSS"
+   },
+   {
+    "word": "2D",
+    "guess": "OVERS"
+   },
+   {
+    "word": "7A",
+    "guess": "LESSONS"
+   },
+   {
+    "word": "8A",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "6D",
+    "guess": "CLAN"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "6D",
+    "guess": "CLAN"
+   },
+   {
+    "word": "8A",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "7A",
+    "guess": "LESSONS"
+   },
+   {
+    "word": "3D",
+    "guess": "SARIS"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": "TOSS"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "8A",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "7A",
+    "guess": "LESSONS"
+   },
+   {
+    "word": "4A",
+    "guess": "YATRA"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": "TOSS"
+   },
+   {
+    "word": "6D",
+    "guess": "CLAN"
+   },
+   {
+    "word": "3D",
+    "guess": "LAMES"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

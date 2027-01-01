@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "6A",
+    "guess": "SHIRT"
+   },
+   {
+    "word": "4A",
+    "guess": "GOOGLE"
+   },
+   {
+    "word": "8A",
+    "guess": "AGNIVEERS"
+   },
+   {
+    "word": "3D",
+    "guess": "SPECTACLE"
+   },
+   {
+    "word": "5D",
+    "guess": "QUOTA"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "AYODHYA"
+   },
+   {
+    "word": "7D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "8A",
+    "guess": "AGNIVEERS"
+   },
+   {
+    "word": "2D",
+    "guess": "AYODHYA"
+   },
+   {
+    "word": "3D",
+    "guess": "SPECTACLE"
+   },
+   {
+    "word": "4A",
+    "guess": "GOOGLE"
+   },
+   {
+    "word": "7D",
+    "guess": "OGRES"
+   },
+   {
+    "word": "6A",
+    "guess": "SHIRT"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "GOOGLE"
+   },
+   {
+    "word": "8A",
+    "guess": "AGNIVEERS"
+   },
+   {
+    "word": "3D",
+    "guess": "SPECTACLE"
+   },
+   {
+    "word": "1A",
+    "guess": "SOLAR"
+   },
+   {
+    "word": "2D",
+    "guess": "AYODHYA"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "7D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": "SHIRT"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

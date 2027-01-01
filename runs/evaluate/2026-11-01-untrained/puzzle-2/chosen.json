@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "test-2026-11-01-untrained-2",
+  "news_date": "2026-11-01",
+  "grid": [
+   "###D#H###",
+   "#STUPAS##",
+   "#H#B#L###",
+   "TAKA#L#U#",
+   "#H#I#O#G#",
+   "#####W#A#",
+   "###OCEAN#",
+   "#####E#D#",
+   "##IRONMAN"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 4,
+    "answer": "DUBAI",
+    "clue": "Gujarat's summit team ended its Gulf tour here, after Qatar and Oman",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Gujarat presents Vibrant Gujarat 2027 pitch to Dubai’s business community",
+     "url": "https://newsonair.gov.in/gujarat-presents-vibrant-gujarat-2027-pitch-to-dubais-business-community/",
+     "published_date": "2026-11-01"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "HALLOWEEN",
+    "clue": "Spooky 31 October festival on which Europeans marched over the cost of living",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Massive protests sweep Europe over cost of living and deficient public services",
+     "url": "https://newsonair.gov.in/massive-protests-sweep-europe-over-cost-of-living-and-deficient-public-services/",
+     "published_date": "2026-11-01"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 2,
+    "col": 2,
+    "answer": "STUPAS",
+    "clue": "Sacred riverside neighbours in Gelephu, 15 metres tall and 108 metres apart",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Bhutan raises 108 sacred Buddhist stupas simultaneously in Gelephu Mindfulness City",
+     "url": "https://newsonair.gov.in/bhutan-raises-108-sacred-buddhist-stupas-simultaneously-in-gelephu-mindfulness-city/",
+     "published_date": "2026-11-01"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 2,
+    "answer": "SHAH",
+    "clue": "Union Home Minister who was chief guest at Chandigarh Police's 60th Raising Day",
+    "topic": "current_affairs",
+    "source": {
+     "title": "HM Amit Shah attends 60th Raising Day celebrations of Chandigarh Police",
+     "url": "https://newsonair.gov.in/hm-amit-shah-attends-60th-raising-day-celebrations-of-chandigarh-police/",
+     "published_date": "2026-11-01"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "TAKA",
+    "clue": "Dhaka's garment workers demand 30,000 of these as their monthly minimum",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Garment workers in Bangladesh protest, demand minimum monthly wage of 30,000 taka",
+     "url": "https://newsonair.gov.in/garment-workers-in-bangladesh-protest-demand-minimum-monthly-wage-of-30000-taka/",
+     "published_date": "2026-11-01"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 8,
+    "answer": "UGANDA",
+    "clue": "East African country beaten 35-15 by India's women in the Commonwealth kabaddi final",
+    "topic": "sports",
+    "source": {
+     "title": "India Clinch both Men’s & Women’s Titles at Inaugural Commonwealth Kabaddi Championship in Ahmedabad",
+     "url": "https://newsonair.gov.in/india-clinch-both-mens-womens-titles-at-inaugural-commonwealth-kabaddi-championship-in-ahmedabad/",
+     "published_date": "2026-11-01"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 7,
+    "col": 4,
+    "answer": "OCEAN",
+    "clue": "Vast sea, to which the star likened the emotions in his recut film",
+    "topic": "entertainment",
+    "source": {
+     "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+     "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+     "published_date": "2026-11-01"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 3,
+    "answer": "IRONMAN",
+    "clue": "Goa endurance event in which Biten Singh set a new course record",
+    "topic": "sports",
+    "source": {
+     "title": "Indian Army’s Biten Singh wins Ironman 70.3 Goa 2026, sets new course record",
+     "url": "https://newsonair.gov.in/indian-armys-biten-singh-wins-ironman-70-3-goa-2026-sets-new-course-record/",
+     "published_date": "2026-11-01"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "HALLOWEEN": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "IRONMAN": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "UGANDA": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "STUPAS": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "DUBAI": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "SHAH": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "TAKA": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "OCEAN": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  }
+ }
+]

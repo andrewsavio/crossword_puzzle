@@ -1,0 +1,191 @@
+[
+ {
+  "puzzle_id": "test-2026-11-08-trained-1",
+  "news_date": "2026-11-08",
+  "grid": [
+   "#####S###",
+   "##CROWN##",
+   "#####I###",
+   "M#LESSONS",
+   "I#I##S##A",
+   "X#Q#####R",
+   "E#U#HINDI",
+   "DUO#####S",
+   "##R######"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "SWISS",
+    "clue": "Like fine watches and Alpine chocolate, and Adkar and Bhosale's opponents in the final",
+    "topic": "sports",
+    "source": {
+     "title": "Tennis: Vaishnavi Adkar and Rutuja Bhosale to face Swiss duo in Chennai WTA doubles final",
+     "url": "https://newsonair.gov.in/tennis-vaishnavi-adkar-and-rutuja-bhosale-to-face-swiss-duo-in-chennai-wta-doubles-final/",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 2,
+    "col": 3,
+    "answer": "CROWN",
+    "clue": "Royal headgear, or the WTA doubles title Adkar and Bhosale were chasing",
+    "topic": "sports",
+    "source": {
+     "title": "Tennis: Vaishnavi Adkar and Rutuja Bhosale to face Swiss duo in Chennai WTA doubles final",
+     "url": "https://newsonair.gov.in/tennis-vaishnavi-adkar-and-rutuja-bhosale-to-face-swiss-duo-in-chennai-wta-doubles-final/",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "MIXED",
+    "clue": "Like some feelings, or the badminton final that denied India a fourth title",
+    "topic": "sports",
+    "source": {
+     "title": "Indian shuttlers clinch men’s and women’s singles titles in Telangana",
+     "url": "https://newsonair.gov.in/indian-shuttlers-clinch-mens-and-womens-singles-titles-in-telangana/",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 4,
+    "col": 3,
+    "answer": "LESSONS",
+    "clue": "Things taught: Shetty's Pernuru drama offers some in leadership",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Akka’ creator Dharmaraj Shetty: ‘A celebration of women’ and leadership lessons too",
+     "url": "https://scroll.in/reel/1096951/akka-creator-dharmaraj-shetty-a-celebration-of-women-and-leadership-lessons-too",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 3,
+    "answer": "LIQUOR",
+    "clue": "Alcoholic drink whose brewing trade supports the town of Pernuru",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Akka’ creator Dharmaraj Shetty: ‘A celebration of women’ and leadership lessons too",
+     "url": "https://scroll.in/reel/1096951/akka-creator-dharmaraj-shetty-a-celebration-of-women-and-leadership-lessons-too",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "SARIS",
+    "clue": "Heavily brocaded drapes worn by the ruling sisters of Pernuru",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Akka’ creator Dharmaraj Shetty: ‘A celebration of women’ and leadership lessons too",
+     "url": "https://scroll.in/reel/1096951/akka-creator-dharmaraj-shetty-a-celebration-of-women-and-leadership-lessons-too",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 7,
+    "col": 5,
+    "answer": "HINDI",
+    "clue": "Bollywood's tongue, lit up on the world's tallest tower for Diwali",
+    "topic": "current_affairs",
+    "source": {
+     "title": "UAE President, Vice President extend Diwali greetings, wish people good health and prosperity",
+     "url": "https://newsonair.gov.in/uae-president-vice-president-extend-diwali-greetings-wish-people-good-health-and-prosperity/",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 8,
+    "col": 1,
+    "answer": "DUO",
+    "clue": "Team of two, like tennis partners Vaishnavi Adkar and Rutuja Bhosale",
+    "topic": "sports",
+    "source": {
+     "title": "Indian pair Vaishnavi Adkar, Rutuja Bhosale lose women’s doubles final at Chennai Open",
+     "url": "https://newsonair.gov.in/indian-pair-vaishnavi-adkar-rutuja-bhosale-lose-womens-doubles-final-at-chennai-open/",
+     "published_date": "2026-11-08"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "SWISS": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  },
+  "CROWN": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "LESSONS": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "SARIS": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "HINDI": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "entertainment",
+    "current_affairs"
+   ]
+  },
+  "LIQUOR": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "DUO": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "MIXED": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  }
+ }
+]

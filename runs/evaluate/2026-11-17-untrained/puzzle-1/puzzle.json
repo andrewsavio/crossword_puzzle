@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-17-untrained-1",
+ "news_date": "2026-11-17",
+ "grid": [
+  "########S",
+  "TROPHY##R",
+  "###R####I",
+  "#TEAMWORK",
+  "#I#G#E##A",
+  "#GOA#A##N",
+  "#E#T#V##T",
+  "CRUISE##H",
+  "#S###R###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "SRIKANTH",
+   "clue": "Kidambi, the Indian player starting his Hong Kong singles campaign tomorrow",
+   "topic": "sports",
+   "source": {
+    "title": "Badminton: Men’s Doubles pair of S. Rankireddy and Chirag Shetty advance to second round",
+    "url": "https://newsonair.gov.in/badminton-mens-doubles-pair-of-s-rankireddy-and-chirag-shetty-advance-to-second-round/",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "TROPHY",
+   "clue": "India's favourite bit of heavy lifting, nine times done in SAFF",
+   "topic": "sports",
+   "source": {
+    "title": "Defending champions India to face Pakistan in SAFF Championship final in Dhaka today",
+    "url": "https://newsonair.gov.in/defending-champions-india-to-face-pakistan-in-saff-championship-final-in-dhaka-today/",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "answer": "PRAGATI",
+   "clue": "Progress, in Hindi, is where Modi checked on progress, says Somanathan",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Civil servants must maintain political neutrality but can learn administrative skills from extraordinary leaders: Cabinet Secretary T. V. Somanathan",
+    "url": "https://newsonair.gov.in/civil-servants-can-maintain-political-neutrality-but-can-draw-leadership-qualities-from-extraordinary-leaders-says-cabinet-secretary-t-v-somanathan/",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "answer": "TEAMWORK",
+   "clue": "It sits between integrity and technology in Mishra's three principles of Modi's leadership",
+   "topic": "current_affairs",
+   "source": {
+    "title": "NITI Aayog launches five-part national workshop series on PM Modi’s 25 years as Head of Government",
+    "url": "https://newsonair.gov.in/niti-aayog-to-launch-five-part-national-workshop-series-on-pm-modis-25-years-as-head-of-government/",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "answer": "TIGERS",
+   "clue": "Blue big cats in the nickname of India's SAFF finalists",
+   "topic": "sports",
+   "source": {
+    "title": "Defending champions India to face Pakistan in SAFF Championship final in Dhaka today",
+    "url": "https://newsonair.gov.in/defending-champions-india-to-face-pakistan-in-saff-championship-final-in-dhaka-today/",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 6,
+   "answer": "WEAVER",
+   "clue": "Red Carpet's Karbi star, who knows the ropes, or at least the threads",
+   "topic": "entertainment",
+   "source": {
+    "title": "Northeast Cinema Finds its Spotlight at 57th IFFI with Four Indian Panorama Selections",
+    "url": "https://newsonair.gov.in/northeast-cinema-finds-its-spotlight-at-57th-iffi-with-four-indian-panorama-selections/",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "answer": "GOA",
+   "clue": "Coastal state hosting the 57th International Film Festival of India",
+   "topic": "entertainment",
+   "source": {
+    "title": "Northeast Cinema Finds its Spotlight at 57th IFFI with Four Indian Panorama Selections",
+    "url": "https://newsonair.gov.in/northeast-cinema-finds-its-spotlight-at-57th-iffi-with-four-indian-panorama-selections/",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "answer": "CRUISE",
+   "clue": "Tom, whose Mission: Impossible films made Bond productions look stodgy",
+   "topic": "entertainment",
+   "source": {
+    "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+    "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+    "published_date": "2026-11-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "TIGERS"
+    },
+    {
+     "word": "1D",
+     "guess": "SRIKANTH"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 2
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "GOA"
+    },
+    {
+     "word": "7A",
+     "guess": "CRUISE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "PRAGATI"
+    },
+    {
+     "word": "4D",
+     "guess": "TIGERS"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "PRAGATI"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "GOA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 2
+  }
+ ]
+}

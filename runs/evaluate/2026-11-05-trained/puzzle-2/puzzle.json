@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "test-2026-11-05-trained-2",
+ "news_date": "2026-11-05",
+ "grid": [
+  "SOLAR#S##",
+  "###Y##P##",
+  "#GOOGLE##",
+  "###D##C##",
+  "Q#SHIRT#O",
+  "U##Y##A#G",
+  "O##A##C#R",
+  "T#####L#E",
+  "AGNIVEERS"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "answer": "SOLAR",
+   "clue": "Power from above that can now float, as the Vice President noted",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Vice President highlights India’s renewable energy progress at Bharat Summit",
+    "url": "https://newsonair.gov.in/vice-president-highlights-indias-renewable-energy-progress-at-bharat-summit/",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "AYODHYA",
+   "clue": "Arun Govil's kingdom, where the film slows down after a rousing start",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+    "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "SPECTACLE",
+   "clue": "Visually grand show, which a reviewer calls Nitesh Tiwari's sleek and sumptuous film",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+    "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "answer": "GOOGLE",
+   "clue": "American company partnering the Culture Ministry to put monuments and manuscripts online",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Culture Ministry signs MoU with Google Arts and Culture to digitise India’s heritage",
+    "url": "https://newsonair.gov.in/culture-ministry-signs-mou-with-google-arts-and-culture-to-digitise-indias-heritage/",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 1,
+   "answer": "QUOTA",
+   "clue": "Fixed share that Manu and Suruchi couldn't claim for Los Angeles",
+   "topic": "sports",
+   "source": {
+    "title": "India strike silver at ISSF World Shooting Championships",
+    "url": "https://newsonair.gov.in/india-strike-silver-at-issf-world-shooting-championships/",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "SHIRT",
+   "clue": "Seven's up! Ronaldo is taking this off for Portugal one last time",
+   "topic": "sports",
+   "source": {
+    "title": "Cristiano Ronaldo announces retirement from international football",
+    "url": "https://newsonair.gov.in/ronaldo-announces-retirement-from-international-football/",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "OGRES",
+   "clue": "Man-eating giants of folklore, seen as Hollywood imports in Nitesh Tiwari's film",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+    "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+    "published_date": "2026-11-05"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "AGNIVEERS",
+   "clue": "Four-year military recruits who now have a Cabinet-approved path to permanent service",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Cabinet creates pathway for all Agniveers to be absorbed in defence forces",
+    "url": "https://newsonair.gov.in/agniveers-get-two-year-extension-as-cabinet-approves-extension-of-service-period/",
+    "published_date": "2026-11-05"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "AGNIVEERS"
+    },
+    {
+     "word": "3D",
+     "guess": "SPECTACLE"
+    },
+    {
+     "word": "4A",
+     "guess": "GOOGLE"
+    },
+    {
+     "word": "6A",
+     "guess": "SHIRT"
+    },
+    {
+     "word": "5D",
+     "guess": "QUOTA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "AYODHYA"
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "GOOGLE"
+    },
+    {
+     "word": "2D",
+     "guess": "AYODHYA"
+    },
+    {
+     "word": "3D",
+     "guess": "SPECTACLE"
+    },
+    {
+     "word": "8A",
+     "guess": "AGNIVEERS"
+    },
+    {
+     "word": "7D",
+     "guess": "OGRES"
+    },
+    {
+     "word": "6A",
+     "guess": "SHIRT"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "AGNIVEERS"
+    },
+    {
+     "word": "3D",
+     "guess": "SPECTACLE"
+    },
+    {
+     "word": "4A",
+     "guess": "GOOGLE"
+    },
+    {
+     "word": "1A",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "2D",
+     "guess": "AYODHYA"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "SHIRT"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "test-2026-11-03-untrained-1",
+  "news_date": "2026-11-03",
+  "grid": [
+   "R####J###",
+   "E#P##U##B",
+   "G#I##D##I",
+   "U#R#SOLAR",
+   "L#A#Q###D",
+   "A#TRUMP#M",
+   "T#E#A###A",
+   "OBSESSION",
+   "R###H####"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "REGULATOR",
+    "clue": "Nepal's aviation rule-keeper, now seeking answers near Everest",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Nepal launches investigation into helicopter collision",
+     "url": "https://newsonair.gov.in/nepal-launches-investigation-into-helicopter-collision/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "JUDO",
+    "clue": "Japanese martial art in which Khushbu Darjada won Youth Olympic silver",
+    "topic": "sports",
+    "source": {
+     "title": "Rajkumari Chanu wins bronze in Women’s Wushu event at Youth Olympic Games",
+     "url": "https://newsonair.gov.in/rajkumari-chanu-wins-bronze-in-womens-wushu-event-at-youth-olympic-games/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 3,
+    "answer": "PIRATES",
+    "clue": "Armed sea robbers from whom the Indian Navy freed the fishing vessel Azini",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Indian Navy successfully liberates fishing vessel, Azini, from armed pirates off coast of Somalia",
+     "url": "https://newsonair.gov.in/indian-navy-successfully-liberates-fishing-vessel-azini-from-armed-pirates-off-coast-of-somalia/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "BIRDMAN",
+    "clue": "Hollywood film that, along with 1917, inspired Davakhar's use of long takes",
+    "topic": "entertainment",
+    "source": {
+     "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+     "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 4,
+    "col": 5,
+    "answer": "SOLAR",
+    "clue": "Kind of energy promoted by the international alliance India will lead again",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India reaffirms its commitment towards advancing international solar cooperation, says Pralhad Joshi",
+     "url": "https://newsonair.gov.in/india-reaffirms-its-commitment-towards-advancing-international-solar-cooperation-says-pralhad-joshi/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 5,
+    "answer": "SQUASH",
+    "clue": "Velavan Senthilkumar overcame Scotland's Greg Lobban in a final of this",
+    "topic": "sports",
+    "source": {
+     "title": "Squash: V. Senthilkumar clinches second PSA Copper-Level title at Czech Open",
+     "url": "https://newsonair.gov.in/squash-v-senthilkumar-clinches-second-psa-copper-level-title-at-czech-open/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 6,
+    "col": 3,
+    "answer": "TRUMP",
+    "clue": "Vance's boss, who indicated a settlement with Iran could be possible",
+    "topic": "current_affairs",
+    "source": {
+     "title": "US-Iran tensions escalate after reported Qeshm island strike",
+     "url": "https://newsonair.gov.in/us-iran-tensions-escalate-after-reported-qeshm-island-strike/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 8,
+    "col": 1,
+    "answer": "OBSESSION",
+    "clue": "Unhealthy fixation, a theme of Davakhar's film alongside jealousy, greed and power",
+    "topic": "entertainment",
+    "source": {
+     "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+     "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+     "published_date": "2026-11-03"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "SQUASH": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "OBSESSION": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "BIRDMAN": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "SOLAR": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "REGULATOR": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "PIRATES": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "JUDO": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "TRUMP": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  }
+ }
+]

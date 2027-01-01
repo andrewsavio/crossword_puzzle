@@ -1,0 +1,890 @@
+[
+ {
+  "answer": "BHOPAL",
+  "clues": {
+   "direct": "Madhya Pradesh capital hosting the Women's Asian Hockey Champions Trophy",
+   "medium": "City where Salima Tete's team opened with a 4-1 win",
+   "oblique": "Lakes aside, six women's hockey teams are making a splash here"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Women’s hockey: India defeat Malaysia 4-1",
+   "url": "https://newsonair.gov.in/womens-hockey-india-defeat-malaysia-4-1/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "MALAYSIA",
+  "clues": {
+   "direct": "Southeast Asian country beaten 4-1 by India's women in the hockey Champions Trophy",
+   "medium": "Nuramirah Zulkifli scored the only goal for this country against India"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Women’s hockey: India defeat Malaysia 4-1",
+   "url": "https://newsonair.gov.in/womens-hockey-india-defeat-malaysia-4-1/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "FIREWORKS",
+  "clues": {
+   "direct": "Dazzling sky display that lit up the women's hockey tournament's opening",
+   "medium": "They lit up the stadium as Mohan Yadav inaugurated the hockey tournament"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Women’s hockey: India defeat Malaysia 4-1",
+   "url": "https://newsonair.gov.in/womens-hockey-india-defeat-malaysia-4-1/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "AUCKLAND",
+  "clues": {
+   "direct": "New Zealand's largest city, where India's hockey men won 3-2",
+   "medium": "City where Sanjay's hockey team began its three-match series with a win",
+   "oblique": "City of Sails where India's hockey men took the wind from the hosts"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Hockey: Indian men register 3-2 victory over NZ",
+   "url": "https://newsonair.gov.in/hockey-indian-men-register-3-2-victory-over-nz/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "EQUALISER",
+  "clues": {
+   "direct": "Goal that levels the score, as Uttam Singh's did against New Zealand",
+   "medium": "What Uttam Singh found soon after Jonty Elmes put New Zealand ahead",
+   "oblique": "Uttam Singh's answer to Elmes: suddenly nobody was winning"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Hockey: Indian men register 3-2 victory over NZ",
+   "url": "https://newsonair.gov.in/hockey-indian-men-register-3-2-victory-over-nz/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "BADMINTON",
+  "clues": {
+   "direct": "Shuttlecock sport in which Satwik and Chirag reached the Hong Kong Open quarterfinals",
+   "medium": "Satwik and Chirag's game, which took them to Hong Kong's last eight",
+   "oblique": "Satwik and Chirag keep things flying over the net in Hong Kong"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "India defeat Malaysia to enter quarterfinals of Hong Kong Open badminton tournament",
+   "url": "https://newsonair.gov.in/india-defeat-malaysia-to-enter-quarterfinals-of-hong-kong-open-badminton-tournament/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "DENMARK",
+  "clues": {
+   "direct": "Scandinavian country of Rasmus Gemke, Lakshya Sen's opponent in Hong Kong",
+   "medium": "Lakshya Sen's Hong Kong pre-quarterfinal rival, Rasmus Gemke, plays for this nation",
+   "oblique": "Hamlet's home sends Gemke to ask Lakshya Sen: to be or not?"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India defeat Malaysia to enter quarterfinals of Hong Kong Open badminton tournament",
+   "url": "https://newsonair.gov.in/india-defeat-malaysia-to-enter-quarterfinals-of-hong-kong-open-badminton-tournament/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "BRONZE",
+  "clues": {
+   "direct": "Third-place medal Treesa and Gayatri won at the World Championships in New Delhi",
+   "medium": "Treesa and Gayatri, beaten in Hong Kong, won this at the World Championships",
+   "oblique": "Treesa and Gayatri's New Delhi metal offered no armour in Hong Kong"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India defeat Malaysia to enter quarterfinals of Hong Kong Open badminton tournament",
+   "url": "https://newsonair.gov.in/india-defeat-malaysia-to-enter-quarterfinals-of-hong-kong-open-badminton-tournament/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "GUKESH",
+  "clues": {
+   "direct": "World chess champion named among the Phenoms in TIME100 Next India",
+   "medium": "Board game world champion listed by TIME as one of India's Phenoms",
+   "oblique": "King of 64 squares who made a fine move onto TIME's list"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Nine Indian sporting stars shine in TIME100 Next India list",
+   "url": "https://newsonair.gov.in/nine-indian-sporting-stars-shine-in-time100-next-india-list/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "MIRZA",
+  "clues": {
+   "direct": "Sania, the former tennis star on the TIME100 Next India list"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Nine Indian sporting stars shine in TIME100 Next India list",
+   "url": "https://newsonair.gov.in/nine-indian-sporting-stars-shine-in-time100-next-india-list/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "CHANU",
+  "clues": {
+   "direct": "Mirabai, Olympic weightlifting medallist named in the TIME100 Next India list",
+   "medium": "Olympic medallist from Manipur listed among TIME's Innovators with Vaibhav Sooryavanshi",
+   "oblique": "TIME's Innovator who knows all about raising the bar"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Nine Indian sporting stars shine in TIME100 Next India list",
+   "url": "https://newsonair.gov.in/nine-indian-sporting-stars-shine-in-time100-next-india-list/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "HURDLES",
+  "clues": {
+   "direct": "Barriers jumped in the 400-metre race of TIME honouree Vithya Ramraj",
+   "medium": "Vithya Ramraj, one of TIME's Phenoms, holds the national record in this event",
+   "oblique": "Obstacles that helped, not hindered, Vithya Ramraj's run to TIME's list"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Nine Indian sporting stars shine in TIME100 Next India list",
+   "url": "https://newsonair.gov.in/nine-indian-sporting-stars-shine-in-time100-next-india-list/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "BUMRAH",
+  "clues": {
+   "direct": "Indian fast bowler Jasprit, who took three wickets on Day 1 in Wellington",
+   "medium": "India's most successful bowler on the first day against New Zealand",
+   "oblique": "Three Kiwis fell to his famous yorker-bowling arm on Wellington's opening day"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Test Cricket: New Zealand at 243 runs after losing 5 wickets at stumps on Day first against India",
+   "url": "https://newsonair.gov.in/mens-cricket-new-zealand-score-243-5-against-india-on-day-1-of-first-test/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "CENTURY",
+  "clues": {
+   "direct": "Score of 100 or more, like Henry Nicholls's unbeaten 113 against India",
+   "medium": "Nicholls reached his 12th in Tests; Phillips needs six more runs for one",
+   "oblique": "Nicholls took under a day over what takes calendars a hundred years"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports",
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Test Cricket: New Zealand at 243 runs after losing 5 wickets at stumps on Day first against India",
+   "url": "https://newsonair.gov.in/mens-cricket-new-zealand-score-243-5-against-india-on-day-1-of-first-test/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "STUMPS",
+  "clues": {
+   "direct": "Close of a day's Test play, when New Zealand were 243 for 5",
+   "medium": "Nicholls was 113 not out when this was called in Wellington",
+   "oblique": "Wooden trio that told Nicholls and Phillips to rest until Day 2"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Test Cricket: New Zealand at 243 runs after losing 5 wickets at stumps on Day first against India",
+   "url": "https://newsonair.gov.in/mens-cricket-new-zealand-score-243-5-against-india-on-day-1-of-first-test/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "TOSS",
+  "clues": {
+   "direct": "Pre-match coin flip that India won before choosing to bowl in Wellington",
+   "medium": "India won this in Wellington and opted to bowl first",
+   "oblique": "India's first success in Wellington was all up in the air"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Test Cricket: New Zealand at 243 runs after losing 5 wickets at stumps on Day first against India",
+   "url": "https://newsonair.gov.in/mens-cricket-new-zealand-score-243-5-against-india-on-day-1-of-first-test/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "GOA",
+  "clues": {
+   "direct": "Indian state hosting the 57th IFFI",
+   "medium": "Coastal host of this year's nine-day IFFI",
+   "oblique": "Beach lovers' favourite swaps sun for silver screens over nine IFFI days"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "IFFI: Goa prepares to welcome global film community for nine days of cinematic experiences",
+   "url": "https://newsonair.gov.in/57th-iffi-to-begin-tomorrow-in-goa-with-stories-without-borders-as-its-theme/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "SPAIN",
+  "clues": {
+   "direct": "European nation named Country of Honour at IFFI 2026",
+   "medium": "IFFI 2026's Country of Honour",
+   "oblique": "Flamenco's homeland takes a bow as IFFI's most honoured guest"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "IFFI: Goa prepares to welcome global film community for nine days of cinematic experiences",
+   "url": "https://newsonair.gov.in/57th-iffi-to-begin-tomorrow-in-goa-with-stories-without-borders-as-its-theme/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "RUSSIA",
+  "clues": {
+   "direct": "World's largest nation by area, and Partner Country at IFFI 2026",
+   "medium": "IFFI 2026's Partner Country",
+   "oblique": "Bolshoi's home finds a new dance partner in IFFI 2026"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "IFFI: Goa prepares to welcome global film community for nine days of cinematic experiences",
+   "url": "https://newsonair.gov.in/57th-iffi-to-begin-tomorrow-in-goa-with-stories-without-borders-as-its-theme/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "FESTIVAL",
+  "clues": {
+   "direct": "Celebratory event, like the nine-day film gathering opening in Panjim"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "IFFI: Goa prepares to welcome global film community for nine days of cinematic experiences",
+   "url": "https://newsonair.gov.in/57th-iffi-to-begin-tomorrow-in-goa-with-stories-without-borders-as-its-theme/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "ANIMATION",
+  "clues": {
+   "direct": "Cartoon film-making technique that gets its own new segment at IFFI 2026",
+   "medium": "New IFFI segment with five films from Japan, France and elsewhere",
+   "oblique": "IFFI's new segment where the stars may be drawn, not born"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "IFFI: Goa prepares to welcome global film community for nine days of cinematic experiences",
+   "url": "https://newsonair.gov.in/57th-iffi-to-begin-tomorrow-in-goa-with-stories-without-borders-as-its-theme/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "STADIUM",
+  "clues": {
+   "direct": "Sports venue type hosting IFFI's grand opening ceremony in Goa",
+   "medium": "Indoor venue named after Syama Prasad Mukherjee, staging IFFI's opening",
+   "oblique": "Built for sports fans, it welcomes film fans at IFFI's 5 PM opening"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "sports",
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "IFFI: Goa prepares to welcome global film community for nine days of cinematic experiences",
+   "url": "https://newsonair.gov.in/57th-iffi-to-begin-tomorrow-in-goa-with-stories-without-borders-as-its-theme/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "POLISH",
+  "clues": {
+   "direct": "Nationality of Paweł Pawlikowski, director of IFFI's opening-day film 'Fatherland'",
+   "medium": "Like the director of 'Fatherland', screening on IFFI's opening day",
+   "oblique": "Shoe shine, or the nationality of the man behind IFFI's 'Fatherland'"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "IFFI: Goa prepares to welcome global film community for nine days of cinematic experiences",
+   "url": "https://newsonair.gov.in/57th-iffi-to-begin-tomorrow-in-goa-with-stories-without-borders-as-its-theme/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "SCROLL",
+  "clues": {
+   "medium": "Kannan S's film in the IFFI 2026 line-up",
+   "oblique": "Thumbs do this on phones; Kannan S put it on IFFI's screen"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 to showcase five Tamil and six Telugu films exploring diverse themes",
+   "url": "https://newsonair.gov.in/iffi-2026-to-showcase-five-tamil-and-six-telugu-films-exploring-diverse-themes/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "JUBILEE",
+  "clues": {
+   "direct": "Special anniversary; the golden one marks 50 years of 'Bhakta Kannappa'",
+   "medium": "Golden IFFI section celebrating the 1976 film 'Bhakta Kannappa'",
+   "oblique": "Gold suits it at 50, as 'Bhakta Kannappa' shows at IFFI"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 to showcase five Tamil and six Telugu films exploring diverse themes",
+   "url": "https://newsonair.gov.in/iffi-2026-to-showcase-five-tamil-and-six-telugu-films-exploring-diverse-themes/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "TAMIL",
+  "clues": {
+   "direct": "Chennai's main language, represented by five films at IFFI 2026",
+   "medium": "Language of IFFI films 'Arivu' and 'Koodu'",
+   "oblique": "Thiruvalluvar's tongue gets five chances to speak at IFFI 2026"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "IFFI 2026 to showcase five Tamil and six Telugu films exploring diverse themes",
+   "url": "https://newsonair.gov.in/iffi-2026-to-showcase-five-tamil-and-six-telugu-films-exploring-diverse-themes/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "TELUGU",
+  "clues": {
+   "direct": "Main language of Andhra Pradesh, with six films selected for IFFI 2026",
+   "medium": "Language of IFFI selections 'Mayasabha' and 'Sing Geetham'",
+   "oblique": "Tollywood's tongue has six new reasons to talk at IFFI"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "IFFI 2026 to showcase five Tamil and six Telugu films exploring diverse themes",
+   "url": "https://newsonair.gov.in/iffi-2026-to-showcase-five-tamil-and-six-telugu-films-exploring-diverse-themes/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "NEST",
+  "clues": {
+   "direct": "Bird's home, and the English meaning of IFFI film 'Koodu'",
+   "medium": "What the title of Joyal Vijay's IFFI film 'Koodu' means",
+   "oblique": "Twiggy address that Joyal Vijay's 'Koodu' brings to IFFI"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 to showcase five Tamil and six Telugu films exploring diverse themes",
+   "url": "https://newsonair.gov.in/iffi-2026-to-showcase-five-tamil-and-six-telugu-films-exploring-diverse-themes/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "BORDERS",
+  "clues": {
+   "direct": "Lines between countries that stories go 'Without' in IFFI 2026's theme",
+   "medium": "IFFI 2026's theme promises 'Stories Without' these",
+   "oblique": "Maps need them, but IFFI's theme says stories do not"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment",
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "IFFI 2026 to showcase five Tamil and six Telugu films exploring diverse themes",
+   "url": "https://newsonair.gov.in/iffi-2026-to-showcase-five-tamil-and-six-telugu-films-exploring-diverse-themes/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "FACEBOOK",
+  "clues": {
+   "direct": "Social network on which Jyotika Jyoti went live before her arrest",
+   "medium": "Where Jyotika Jyoti broadcast live as police came to her home",
+   "oblique": "Zuckerberg's creation carried Jyotika Jyoti's live account of police at her door"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Bangladeshi actress arrested for alleged links with banned Awami league",
+   "url": "https://newsonair.gov.in/bangladeshi-actress-arrested-for-alleged-links-with-banned-awami-league/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "WARRANT",
+  "clues": {
+   "direct": "Legal document authorising arrest, which Jyotika Jyoti claimed police did not have",
+   "medium": "Jyotika Jyoti claimed police came to her home without one",
+   "oblique": "Justify, or the missing paper in Jyotika Jyoti's claim about police"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Bangladeshi actress arrested for alleged links with banned Awami league",
+   "url": "https://newsonair.gov.in/bangladeshi-actress-arrested-for-alleged-links-with-banned-awami-league/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "CENTENARY",
+  "clues": {
+   "direct": "Hundred-year milestone that FICCI marked with a convention addressed by PM Modi",
+   "oblique": "FICCI hits a ton, and the Prime Minister comes to applaud"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "PM Modi calls upon Indian industries to seize new opportunities arising from country’s growth story",
+   "url": "https://newsonair.gov.in/pm-modi-to-inaugurate-ficcis-annual-general-meeting-and-convention-in-new-delhi/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "TOKYO",
+  "clues": {
+   "direct": "Japanese capital that hosted the fourth India-Japan 2+2 ministerial dialogue",
+   "oblique": "Two plus two made four ministers in this city of the Shibuya crossing"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India and Japan to expand maritime security cooperation and joint defence manufacturing",
+   "url": "https://newsonair.gov.in/india-and-japan-to-expand-maritime-security-cooperation-and-joint-defence-manufacturing/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "UNICORN",
+  "clues": {
+   "direct": "Mythical one-horned beast sharing its name with the India-Japan stealth naval mast project",
+   "medium": "Stealth naval mast project that India and Japan agreed to fast-track",
+   "oblique": "Rare startup's label, also destined for warship masts under an India-Japan plan"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India and Japan to expand maritime security cooperation and joint defence manufacturing",
+   "url": "https://newsonair.gov.in/india-and-japan-to-expand-maritime-security-cooperation-and-joint-defence-manufacturing/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "JOSHI",
+  "clues": {
+   "direct": "Union Education Minister who presided over IIT Delhi's first Abu Dhabi convocation",
+   "medium": "Pralhad, who discussed AI in classrooms with a UAE minister in Dubai",
+   "oblique": "He called Abu Dhabi's IIT graduates a generation of bridge-builders"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Union Minister Pralhad Joshi holds bilateral discussion on AI and education cooperation with UAE Minister",
+   "url": "https://newsonair.gov.in/union-minister-pralhad-joshi-holds-bilateral-discussion-on-ai-and-education-cooperation-with-uae-minister/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "HYDROGEN",
+  "clues": {
+   "direct": "Lightest element, whose 'green' form featured in IIT Delhi-Abu Dhabi students' theses",
+   "medium": "Its green variety was a thesis topic for IIT Delhi-Abu Dhabi's first graduates",
+   "oblique": "Number one in the periodic table, green in Abu Dhabi's first IIT theses"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "First batch of IIT Delhi’ Abu Dhabi campus graduates",
+   "url": "https://newsonair.gov.in/first-batch-of-iit-delhi-abu-dhabi-campus-graduates/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "BUBBLE",
+  "clues": {
+   "direct": "Overinflated market boom, which the CEA sees easing in AI, to India's benefit",
+   "medium": "AI's is coming down to realistic levels, says Nageswaran, and India could gain",
+   "oblique": "Soapy sphere that the CEA expects AI to lose some air from"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India records $11.3 bn FPIs in first 18 days of November: CEA Anantha Nageswaran",
+   "url": "https://newsonair.gov.in/india-records-11-3-bn-fpis-in-november-cea-anantha-nageswaran/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "MUMBAI",
+  "clues": {
+   "direct": "Maharashtra's capital, where the World Federation of Exchanges held its annual meeting",
+   "medium": "City where Nageswaran told global stock exchanges that foreign capital is returning",
+   "oblique": "Dalal Street's hometown played host to the world's exchanges"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India records $11.3 bn FPIs in first 18 days of November: CEA Anantha Nageswaran",
+   "url": "https://newsonair.gov.in/india-records-11-3-bn-fpis-in-november-cea-anantha-nageswaran/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "LICENCE",
+  "clues": {
+   "direct": "Official permit; wholesalers of bulk drugs may soon need a separate one",
+   "medium": "Form 20-BC would be a new one, just for bulk drug wholesalers",
+   "oblique": "Drivers carry one; bulk drug wholesalers may soon need their very own"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Health Ministry proposes separate licensing framework for wholesale of bulk drugs",
+   "url": "https://newsonair.gov.in/health-ministry-proposes-separate-licensing-framework-for-wholesale-of-bulk-drugs/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "GAZETTE",
+  "clues": {
+   "direct": "Official government journal carrying the draft rules on antimicrobial drugs",
+   "oblique": "Government's own newspaper, where tougher rules for germ-fighters get a public airing"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Health Ministry proposes stricter regulation of antimicrobial drugs to tackle antimicrobial resistance",
+   "url": "https://newsonair.gov.in/health-ministry-proposes-stricter-regulation-of-antimicrobial-drugs-to-tackle-antimicrobial-resistance/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "JAMNAGAR",
+  "clues": {
+   "direct": "Gujarat city whose Air Force Station hosted Exercise Sahayata Setu's final day",
+   "medium": "General Subramani spoke at its Air Force Station as a disaster-relief exercise concluded",
+   "oblique": "Gujarat's refinery hub, where the CDS spoke of coming to the rescue"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "CDS General N S Raja Subramani says HADR reflects India’s commitment to human security at home and in its neighbourhood",
+   "url": "https://newsonair.gov.in/cds-general-n-s-raja-subramani-says-hadr-reflects-indias-commitment-to-human-security-at-home-and-in-its-neighbourhood/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "DOST",
+  "clues": {
+   "direct": "Hindi word for friend, and name of India's relief operation in Türkiye",
+   "medium": "India's relief operation in Türkiye, cited by the CDS alongside Brahma in Myanmar",
+   "oblique": "Yaar's synonym that named the Türkiye relief mission recalled by General Subramani"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "CDS General N S Raja Subramani says HADR reflects India’s commitment to human security at home and in its neighbourhood",
+   "url": "https://newsonair.gov.in/cds-general-n-s-raja-subramani-says-hadr-reflects-indias-commitment-to-human-security-at-home-and-in-its-neighbourhood/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "QUAD",
+  "clues": {
+   "direct": "Grouping of India, Japan, Australia and the US, whose leaders met in November",
+   "medium": "India and Japan welcomed this grouping's leaders' summit, held in November",
+   "oblique": "Foursome whose November summit won praise from Rajnath, Jaishankar and their Japanese hosts"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India and Japan unequivocally condemn terrorism; call for action against all UN-listed terrorist groups",
+   "url": "https://newsonair.gov.in/india-and-japan-unequivocally-condemn-terrorism-call-for-action-against-all-un-listed-terrorist-groups/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "DHAKA",
+  "clues": {
+   "direct": "Bangladesh's capital, where actress Jyotika Jyoti was arrested",
+   "medium": "City whose Detective Branch detained actress Jyotika Jyoti",
+   "oblique": "Muslin made it famous; its detectives took Jyotika Jyoti to Minto Road"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment",
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Bangladeshi actress arrested for alleged links with banned Awami league",
+   "url": "https://newsonair.gov.in/bangladeshi-actress-arrested-for-alleged-links-with-banned-awami-league/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "SHAH",
+  "clues": {
+   "direct": "Home Minister who addressed a two-day counter-terrorism conference in New Delhi",
+   "medium": "He wants every police station working on one unified anti-terror strategy",
+   "oblique": "Cabinet minister who wants police stations everywhere reading from the same page"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Govt developing integrated system to enable police stations to work under unified anti-terror strategy: HM Amit Shah",
+   "url": "https://newsonair.gov.in/hm-amit-shah-inaugurates-6th-anti-terror-conference-in-new-delhi/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "YADAV",
+  "clues": {
+   "direct": "Environment Minister who reviewed Delhi-NCR's pollution plans from Türkiye",
+   "medium": "He leads India's COP31 delegation and wants zero tolerance for open waste burning",
+   "oblique": "In Antalya for the climate, he kept a virtual eye on Delhi's air"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "sports",
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Environment Minister Bhupendra Yadav reviews preparedness of Winter Action Plans for Delhi-NCR pollution control",
+   "url": "https://newsonair.gov.in/environment-minister-bhupendra-yadav-reviews-preparedness-of-winter-action-plans-for-delhi-ncr-pollution-control/",
+   "published_date": "2026-11-19"
+  }
+ },
+ {
+  "answer": "WINTER",
+  "clues": {
+   "direct": "Cold season for which Delhi-NCR's civic bodies have pollution action plans",
+   "medium": "Delhi-NCR's road-sweeping machines are to run double shifts during this season",
+   "oblique": "When woollens come out and Delhi's road-sweeping machines go on double shift"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Environment Minister Bhupendra Yadav reviews preparedness of Winter Action Plans for Delhi-NCR pollution control",
+   "url": "https://newsonair.gov.in/environment-minister-bhupendra-yadav-reviews-preparedness-of-winter-action-plans-for-delhi-ncr-pollution-control/",
+   "published_date": "2026-11-19"
+  }
+ }
+]

@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "IRONMAN"
+   },
+   {
+    "word": "5D",
+    "guess": "UGANDA"
+   },
+   {
+    "word": "4A",
+    "guess": "TAKA"
+   },
+   {
+    "word": "3D",
+    "guess": "SHAH"
+   },
+   {
+    "word": "1D",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "3A",
+    "guess": "STUPAS"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "TAKA"
+   },
+   {
+    "word": "6A",
+    "guess": "OCEAN"
+   },
+   {
+    "word": "7A",
+    "guess": "IRONMAN"
+   },
+   {
+    "word": "3A",
+    "guess": "STUPAS"
+   },
+   {
+    "word": "1D",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "3D",
+    "guess": "SHAH"
+   },
+   {
+    "word": "2D",
+    "guess": "HALLOWEEN"
+   },
+   {
+    "word": "5D",
+    "guess": "UGANDA"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 8
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "IRONMAN"
+   },
+   {
+    "word": "1D",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "2D",
+    "guess": "HALLOWEEN"
+   },
+   {
+    "word": "3D",
+    "guess": "AMIT"
+   },
+   {
+    "word": "4A",
+    "guess": "TAKA"
+   },
+   {
+    "word": "3A",
+    "guess": "STUPAS"
+   },
+   {
+    "word": "3D",
+    "guess": "SHAH"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

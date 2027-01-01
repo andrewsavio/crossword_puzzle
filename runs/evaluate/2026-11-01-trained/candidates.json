@@ -1,0 +1,851 @@
+[
+ {
+  "answer": "SINDHU",
+  "clues": {
+   "direct": "Indian badminton star who beat Denmark's Line Kjærsfeldt to win the Hylo Open",
+   "medium": "Double Olympic medallist who won her second title of the season in 39 minutes",
+   "oblique": "Japan fell to her racquet earlier this year; now the Hylo Open has too"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "PV Sindhu wins second title of season, clinches Hylo Open Super 500 crown",
+   "url": "https://newsonair.gov.in/pv-sindhu-wins-second-title-of-season-clinches-hylo-open-super-500-crown/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "HOCKEY",
+  "clues": {
+   "direct": "Stick-and-ball sport whose Asian Championship is being played in Jalandhar",
+   "medium": "Sport in which India scored 22 goals in three Asian Championship matches",
+   "oblique": "India's sticks have done the talking in Jalandhar, 22 goals' worth"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "India lead points table with 22 goals as Asian Hockey Championship enters final phase",
+   "url": "https://newsonair.gov.in/india-lead-points-table-with-22-goals-as-asian-hockey-championship-enters-final-phase/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "ARCHERS",
+  "clues": {
+   "direct": "Bow-and-arrow athletes who won India three silvers and a bronze in Swiss event",
+   "medium": "Sachin Chechi, Tania Rani and Priya Gurjar, silver medallists with bows",
+   "oblique": "They took aim at the Swiss Open and came home with four medals"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Indian archers win three silver and one bronze at Swiss Open IWS Championship",
+   "url": "https://newsonair.gov.in/india-wins-two-silver-and-one-bronze-at-swiss-open-iws-archery-championship/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "IRONMAN",
+  "clues": {
+   "direct": "Gruelling swim, cycle and run event won in Goa by Army's Biten Singh",
+   "medium": "Endurance race, or Marvel hero, whose Goa course record fell to Biten Singh",
+   "oblique": "Metallic-sounding fellow who made 2,000 athletes swim, pedal and run at Miramar"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Indian Army’s Biten Singh wins Ironman 70.3 Goa 2026, sets new course record",
+   "url": "https://newsonair.gov.in/indian-armys-biten-singh-wins-ironman-70-3-goa-2026-sets-new-course-record/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "KABADDI",
+  "clues": {
+   "direct": "Raid-and-tackle sport in which India won both Commonwealth titles in Ahmedabad",
+   "medium": "Contact sport whose first Commonwealth Championship gave India two golds",
+   "oblique": "Holding your breath paid off twice for India in Ahmedabad"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "India Clinch both Men’s & Women’s Titles at Inaugural Commonwealth Kabaddi Championship in Ahmedabad",
+   "url": "https://newsonair.gov.in/india-clinch-both-mens-womens-titles-at-inaugural-commonwealth-kabaddi-championship-in-ahmedabad/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "ORGAN",
+  "clues": {
+   "direct": "Heart or kidney, say, whose donation the Vice President called a 'Mahadaan'",
+   "medium": "Body part; one deceased donor's gifts can save up to eight lives",
+   "oblique": "Musical instrument, or the life-saving gift praised by the Vice President at Talkatora"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Vice President CP Radhakrishnan inaugurates National Organ Transplant Games 2026",
+   "url": "https://newsonair.gov.in/vice-president-cp-radhakrishnan-inaugurates-national-organ-transplant-games-2026/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "MALAYSIA",
+  "clues": {
+   "direct": "Southeast Asian country beaten 4-2 by India at the Asian hockey event",
+   "medium": "Kuala Lumpur's team, unbeaten in Jalandhar until they met India",
+   "oblique": "Petronas Towers nation whose perfect run in Jalandhar was cut down by India"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Asian Hockey Championship: India register fourth consecutive victory, defeat Malaysia 4-2",
+   "url": "https://newsonair.gov.in/asian-hockey-championship-india-register-fourth-consecutive-victory-defeat-malaysia-4-2/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "GOA",
+  "clues": {
+   "direct": "Beach state where Biten Singh set a new triathlon course record",
+   "medium": "Small coastal state that drew triathletes from over 30 countries to Miramar"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Indian Army’s Biten Singh wins Ironman 70.3 Goa 2026, sets new course record",
+   "url": "https://newsonair.gov.in/indian-armys-biten-singh-wins-ironman-70-3-goa-2026-sets-new-course-record/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "SERIES",
+  "clues": {
+   "direct": "Set of matches; India won this T20 one 3-2 in New Zealand",
+   "medium": "India lost the last two T20Is but still won this set of five",
+   "oblique": "Like a set of TV episodes: India won the first three, hosts the rest"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports",
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "India Clinch T20I Series 3-2 Against New Zealand",
+   "url": "https://newsonair.gov.in/india-clinch-t20i-series-3-2-against-new-zealand/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "TADASANA",
+  "clues": {
+   "direct": "Standing mountain pose in yoga, performed together by 570 transplant recipients and donors",
+   "medium": "Yoga posture behind a record set at Delhi's Talkatora Stadium",
+   "oblique": "570 recipients and donors became mountains, simply by standing tall, for a record"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Vice President CP Radhakrishnan inaugurates National Organ Transplant Games 2026",
+   "url": "https://newsonair.gov.in/vice-president-cp-radhakrishnan-inaugurates-national-organ-transplant-games-2026/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "RECURVE",
+  "clues": {
+   "direct": "Olympic bow type used by Aditya Wadhwa to win Under-21 bronze",
+   "medium": "Bow with tips bending away from the shooter; Aditya Wadhwa's bronze-winning category",
+   "oblique": "Not compound: Wadhwa's bow bends back at the tips, and brought him bronze"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Indian archers win three silver and one bronze at Swiss Open IWS Championship",
+   "url": "https://newsonair.gov.in/india-wins-two-silver-and-one-bronze-at-swiss-open-iws-archery-championship/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "SEED",
+  "clues": {
+   "direct": "Tournament ranking position: Sindhu was second and Kjærsfeldt eighth at Hylo Open",
+   "medium": "Ranked player in a draw, as Hylo Open finalist Kjærsfeldt was at eight",
+   "oblique": "Gardener plants it; at the Hylo Open, the second one blossomed into champion"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "PV Sindhu wins second title of season, clinches Hylo Open Super 500 crown",
+   "url": "https://newsonair.gov.in/pv-sindhu-wins-second-title-of-season-clinches-hylo-open-super-500-crown/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "MOHALI",
+  "clues": {
+   "direct": "Punjab city near Chandigarh hosting the Asian hockey semi-finals and final",
+   "medium": "After Jalandhar, the Asian hockey knockouts move to this Punjab city",
+   "oblique": "Chandigarh's neighbour, where Asia's last four hockey teams will settle matters"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India lead points table with 22 goals as Asian Hockey Championship enters final phase",
+   "url": "https://newsonair.gov.in/india-lead-points-table-with-22-goals-as-asian-hockey-championship-enters-final-phase/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "PLEDGE",
+  "clues": {
+   "direct": "Solemn promise to donate organs, taken by the Vice President and the gathering",
+   "medium": "Vow the Vice President took with the crowd at the Transplant Games",
+   "oblique": "Word given at Talkatora Stadium, so that others may live"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Vice President CP Radhakrishnan inaugurates National Organ Transplant Games 2026",
+   "url": "https://newsonair.gov.in/vice-president-cp-radhakrishnan-inaugurates-national-organ-transplant-games-2026/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "TEST",
+  "clues": {
+   "direct": "Five-day cricket format India will play in New Zealand from November 19",
+   "medium": "Longest cricket format, with two matches closing India's New Zealand tour"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India to face hosts New Zealand in 5th & final T20I at Seddon Park in Hamilton",
+   "url": "https://newsonair.gov.in/india-to-face-hosts-new-zealand-in-5th-final-t20i-at-seddon-park-in-hamilton/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "UGANDA",
+  "clues": {
+   "direct": "East African country beaten 35-15 by India's women in the Commonwealth kabaddi final",
+   "medium": "Kampala's women took kabaddi silver behind India in Ahmedabad",
+   "oblique": "Lake Victoria nation whose women raided all the way to Ahmedabad's final"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India Clinch both Men’s & Women’s Titles at Inaugural Commonwealth Kabaddi Championship in Ahmedabad",
+   "url": "https://newsonair.gov.in/india-clinch-both-mens-womens-titles-at-inaugural-commonwealth-kabaddi-championship-in-ahmedabad/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "STALLONE",
+  "clues": {
+   "direct": "Actor-writer who fought his producers to reshoot his boxing movie's finish",
+   "medium": "He screamed \"Adrian!\" in a near-empty arena and felt completely foolish",
+   "oblique": "He feared he had over-acted, then teared up at his own boxing movie"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "ROCKY",
+  "clues": {
+   "direct": "Blockbuster boxing movie whose original finish its star fought to change",
+   "medium": "Battered boxer who loses the verdict but wins Adrian's embrace",
+   "oblique": "Stony-sounding hero who cared more about Adrian than the judges' verdict"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "CHAMPION",
+  "clues": {
+   "direct": "Title-holder, as Apollo was when the arena cheered his win",
+   "medium": "What the arena hailed Apollo as, while his battered rival slipped out"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "sports",
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "COMPOSER",
+  "clues": {
+   "direct": "Bill Conti's job on the boxing movie: writing its music",
+   "medium": "Bill Conti's role, which Stallone credits to divine intervention",
+   "oblique": "Conti made plenty of notes for Stallone's movie, all of them musical"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "BUDGET",
+  "clues": {
+   "direct": "Spending limit, set at $900,000 for Stallone's boxing movie",
+   "medium": "Stallone's team needed every penny of this $900,000",
+   "oblique": "Stallone's boxing movie had a tight one, with no penny to spare"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "POSTER",
+  "clues": {
+   "direct": "Publicity picture showing the boxer and Adrian hand in hand amid trash",
+   "medium": "It shows a hand-in-hand walk that never appears in Stallone's movie",
+   "oblique": "Wall hanging that preserves the hand-in-hand walk Stallone's movie left out"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "EXTRAS",
+  "clues": {
+   "direct": "Background actors, two of whom played reporters in Stallone's reshoot",
+   "oblique": "Faces in Stallone's crowd, though the name suggests they weren't needed"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "CURTAIN",
+  "clues": {
+   "direct": "Hanging cloth nailed to a board for Adrian's struggle through the crowd",
+   "oblique": "Drape expectations: it was nailed up for Adrian's big rush"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "PLYWOOD",
+  "clues": {
+   "direct": "Layered timber sheet Stallone stood on while screaming for Adrian",
+   "medium": "Stallone screamed for Adrian from a 10-foot-by-10-foot piece of this",
+   "oblique": "Board stiff? Stallone stood on this layered stuff, shouting for Adrian"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "SCORE",
+  "clues": {
+   "direct": "Movie's background music, symphonic in Bill Conti's hands",
+   "oblique": "Conti's contribution to the boxing movie, but nothing to do with points"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "RING",
+  "clues": {
+   "direct": "Roped boxing area; only one corner was built for Stallone's reshoot",
+   "medium": "To save money, Stallone's reshoot put together just one corner of it",
+   "oblique": "Square with a round name, which Adrian enters with Paulie's help"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "WINTER",
+  "clues": {
+   "direct": "Cold season when Stallone's boxing movie was filmed over 28 days",
+   "medium": "Stallone's twenty-eight days of filming came in the dead of this",
+   "oblique": "Stallone's 28-day shoot braved this chilly spell; summer was for editing"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "ORION",
+  "clues": {
+   "direct": "Publishing group behind Stallone's book, sharing its name with a hunter constellation",
+   "medium": "Starry hunter whose name is on the publisher of Stallone's book",
+   "oblique": "Stallone's book comes from this heavenly hunter with a famous belt"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "HAT",
+  "clues": {
+   "oblique": "Adrian's topper was the catch of the day for a fishing line"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "How Sylvester Stallone fought to change the original ending of his blockbuster film ‘Rocky’",
+   "url": "https://scroll.in/reel/1096771/how-sylvester-stallone-fought-to-change-the-original-ending-of-his-blockbuster-film-rocky",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "KERALAM",
+  "clues": {
+   "direct": "Southern state with Thiruvananthapuram as capital, greeted by PM Modi on its foundation day",
+   "medium": "PM praised this coastal state's healthcare and education achievers on its foundation day",
+   "oblique": "Birthday wishes from Modi reached this land of backwaters and coconut palms"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "PM Modi extends greetings on foundation days of Madhya Pradesh, Chhattisgarh, Haryana, Karnataka, Keralam & Tamil Nadu",
+   "url": "https://newsonair.gov.in/pm-modi-extends-greetings-on-foundation-days-of-madhya-pradesh-chhattisgarh-haryana-karnataka-keralam-tamil-nadu/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "TRICOLOUR",
+  "clues": {
+   "direct": "India's national flag, whose honour Haryana's athletes are enhancing, according to PM Modi",
+   "medium": "Flying symbol whose honour Haryana's athletes are enhancing, said the PM",
+   "oblique": "Saffron, white and green winner when Haryana's athletes shine, in Modi's greeting"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "PM Modi extends greetings on foundation days of Madhya Pradesh, Chhattisgarh, Haryana, Karnataka, Keralam & Tamil Nadu",
+   "url": "https://newsonair.gov.in/pm-modi-extends-greetings-on-foundation-days-of-madhya-pradesh-chhattisgarh-haryana-karnataka-keralam-tamil-nadu/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "BHAKER",
+  "clues": {
+   "direct": "Manu, the Olympic medal-winning shooter President Murmu praised at Haryana Day celebrations",
+   "medium": "Pistol shooter named by the President among daughters making Haryana proud",
+   "oblique": "Her aim was true, and the President's Haryana Day praise found its target"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "President says Beti Bachao, Beti Padhao Campaign marks milestone in women’s empowerment; Attends Haryana Day celebrations in Kurukshetra",
+   "url": "https://newsonair.gov.in/president-droupadi-murmu-to-attend-state-level-haryana-day-celebrations-in-kurukshetra/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "BHUTAN",
+  "clues": {
+   "direct": "Himalayan kingdom that raised 108 Buddhist stupas simultaneously in Gelephu",
+   "medium": "Neighbour of India where 40,000 volunteers raised 108 sacred structures in a day",
+   "oblique": "Land of the Thunder Dragon, where 58 sets of long horns heralded 108 risings"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Bhutan raises 108 sacred Buddhist stupas simultaneously in Gelephu Mindfulness City",
+   "url": "https://newsonair.gov.in/bhutan-raises-108-sacred-buddhist-stupas-simultaneously-in-gelephu-mindfulness-city/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "SUMMIT",
+  "clues": {
+   "direct": "High-level meeting: Gujarat's global investment one returns to Gandhinagar in January 2027",
+   "medium": "Gujarat's envoys toured the Gulf inviting investors to this big gathering",
+   "oblique": "Mountaineers reach it; Gujarat invites Dubai's investors to one in Gandhinagar"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "sports",
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Gujarat presents Vibrant Gujarat 2027 pitch to Dubai’s business community",
+   "url": "https://newsonair.gov.in/gujarat-presents-vibrant-gujarat-2027-pitch-to-dubais-business-community/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "SLEEPER",
+  "clues": {
+   "direct": "Type of overnight Vande Bharat train flagged off between Bengaluru and Mumbai",
+   "medium": "Vande Bharat variety with beds, now linking Bengaluru and Mumbai in 16 hours",
+   "oblique": "Tired traveller, or the new 16-coach ride from Bengaluru to Mumbai"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Railway Minister Ashwini Vaishnaw flags off Bengaluru-Mumbai Vande Bharat Sleeper Train; Says, it will seamlessly connect IT & startup hub with financial capital",
+   "url": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-flags-off-bengaluru-mumbai-vande-bharat-sleeper-train-in-karnataka/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "VAISHNAW",
+  "clues": {
+   "direct": "Ashwini, the Railway Minister who flagged off the Bengaluru-Mumbai overnight train",
+   "medium": "Union minister who promised Bengaluru to Chennai in 73 minutes by bullet train",
+   "oblique": "His flag sent 16 coaches gliding from Bengaluru towards Mumbai"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Railway Minister Ashwini Vaishnaw flags off Bengaluru-Mumbai Vande Bharat Sleeper Train; Says, it will seamlessly connect IT & startup hub with financial capital",
+   "url": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-flags-off-bengaluru-mumbai-vande-bharat-sleeper-train-in-karnataka/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "VEDAS",
+  "clues": {
+   "direct": "Ancient Hindu scriptures that Swami Shraddhanand spent his life serving, said President Murmu",
+   "medium": "Sacred Sanskrit texts central to Swami Shraddhanand's life of service",
+   "oblique": "Four old books served lifelong by the swami whom Murmu honoured in Kurukshetra"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "President Droupadi Murmu attends Swami Shraddhanand’s centenary sacrifice commemoration in Kurukshetra",
+   "url": "https://newsonair.gov.in/president-droupadi-murmu-attends-swami-shraddhanands-centenary-sacrifice-commemoration-in-kurukshetra/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "GURUKUL",
+  "clues": {
+   "direct": "Traditional residential school; one in Kurukshetra hosted President Murmu's tribute to Swami Shraddhanand",
+   "medium": "Kurukshetra venue of Murmu's speech, sharing its name with ancient India's teacher-run schools",
+   "oblique": "Pupils once lived with their teacher here; Murmu came to honour a swami"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "President Droupadi Murmu attends Swami Shraddhanand’s centenary sacrifice commemoration in Kurukshetra",
+   "url": "https://newsonair.gov.in/president-droupadi-murmu-attends-swami-shraddhanands-centenary-sacrifice-commemoration-in-kurukshetra/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "HORMUZ",
+  "clues": {
+   "direct": "Strait that the US warned Iran not to use as economic leverage",
+   "medium": "Iran discussed reopening this narrow Gulf shipping passage within 48 hours",
+   "oblique": "Tehran's tight spot: a narrow waterway Washington wants flowing normally again"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "US warns Iran against using Strait of Hormuz disruptions as economic leverage",
+   "url": "https://newsonair.gov.in/us-warns-iran-against-using-strait-of-hormuz-disruptions-as-economic-leverage/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "COAL",
+  "clues": {
+   "direct": "Black fuel whose imports into India fell to 104 million tonnes",
+   "medium": "India's power plants bought less of this mined fuel from abroad",
+   "oblique": "Black diamond losing its foreign sparkle, as India's imports dip 5.83 percent"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Coal imports fall from 111 to 104 million tonnes in a year",
+   "url": "https://newsonair.gov.in/coal-imports-fall-from-111-to-104-million-tonnes-in-a-year/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "TAKA",
+  "clues": {
+   "direct": "Bangladesh's currency; garment workers want 30,000 of it as minimum monthly wage",
+   "medium": "Garment workers in Dhaka want 30,000 of these every month",
+   "oblique": "Not rupees, but 30,000 of these would satisfy Dhaka's protesting garment workers"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Garment workers in Bangladesh protest, demand minimum monthly wage of 30,000 taka",
+   "url": "https://newsonair.gov.in/garment-workers-in-bangladesh-protest-demand-minimum-monthly-wage-of-30000-taka/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "HAWALA",
+  "clues": {
+   "direct": "Illegal money-transfer network used to move Mahadev App betting proceeds abroad",
+   "medium": "Mahadev betting money went abroad through these informal, off-the-books channels"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "CBI secures extradition of Mahadev App promoter Sourabh Chandrakar from Oman",
+   "url": "https://newsonair.gov.in/cbi-secures-extradition-of-mahadev-app-promoter-sourabh-chandrakar-from-oman/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "SALUTE",
+  "clues": {
+   "direct": "Gesture of respect Amit Shah took at the Chandigarh Police march past",
+   "medium": "Amit Shah took this from marching Chandigarh Police personnel on Raising Day",
+   "oblique": "Hands to foreheads: what Shah received as Chandigarh's police marked 60th Raising Day"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "HM Amit Shah attends 60th Raising Day celebrations of Chandigarh Police",
+   "url": "https://newsonair.gov.in/hm-amit-shah-attends-60th-raising-day-celebrations-of-chandigarh-police/",
+   "published_date": "2026-11-01"
+  }
+ },
+ {
+  "answer": "HALLOWEEN",
+  "clues": {
+   "direct": "October 31 festival of costumes, when cost-of-living protests swept Europe",
+   "medium": "Spooky date on which young Europeans marched over living costs",
+   "oblique": "On pumpkin night, Europe's youth sought better public services, not sweets"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Massive protests sweep Europe over cost of living and deficient public services",
+   "url": "https://newsonair.gov.in/massive-protests-sweep-europe-over-cost-of-living-and-deficient-public-services/",
+   "published_date": "2026-11-01"
+  }
+ }
+]

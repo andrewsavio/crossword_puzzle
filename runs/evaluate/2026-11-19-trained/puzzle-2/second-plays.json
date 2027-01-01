@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "6A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "1A",
+    "guess": "BANNED"
+   },
+   {
+    "word": "7A",
+    "guess": "JOSHI"
+   },
+   {
+    "word": "8A",
+    "guess": "CORNER"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "EQUALISER"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "NEST"
+   },
+   {
+    "word": "5D",
+    "guess": "SCROLL"
+   },
+   {
+    "word": "1A",
+    "guess": "BANNED"
+   },
+   {
+    "word": "6A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "JOSHI"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "BANNED"
+   },
+   {
+    "word": "3D",
+    "guess": "BRAHMA"
+   },
+   {
+    "word": "6A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "7A",
+    "guess": "JOSHI"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+ }
+]

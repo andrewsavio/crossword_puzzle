@@ -1,0 +1,115 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "ROCKY"
+   },
+   {
+    "word": "1A",
+    "guess": "CRICKET"
+   },
+   {
+    "word": "3A",
+    "guess": "PATEL"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "ROCKY"
+   },
+   {
+    "word": "1A",
+    "guess": "CRICKET"
+   },
+   {
+    "word": "2D",
+    "guess": "VILLAIN"
+   },
+   {
+    "word": "7A",
+    "guess": "MEMOIR"
+   },
+   {
+    "word": "3A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": "FOUNTAIN"
+   },
+   {
+    "word": "4D",
+    "guess": "LICENCE"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "3A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "CRICKET"
+   },
+   {
+    "word": "5A",
+    "guess": "ROCKY"
+   },
+   {
+    "word": "1D",
+    "guess": "COPPER"
+   },
+   {
+    "word": "4D",
+    "guess": "LICENCE"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "3A",
+    "guess": "PATEL"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

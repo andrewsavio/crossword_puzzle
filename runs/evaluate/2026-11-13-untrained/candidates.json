@@ -1,0 +1,905 @@
+[
+ {
+  "answer": "MIZORAM",
+  "clues": {
+   "direct": "North-eastern state whose first Arjuna awardee is hockey player Lalremsiami Hmar",
+   "medium": "Lalremsiami's home state, which promised her Rs 40 lakh",
+   "oblique": "Its long wait for an Arjuna ended with a girl from Kolasib"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Hockey player Lalremsiami Hmar becomes first sportperson from Mizoram to receive Arjuna award",
+   "url": "https://newsonair.gov.in/hockey-player-lalremsiami-hmar-becomes-first-sportperson-from-mizoram-to-receive-arjuna-award/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "ARJUNA",
+  "clues": {
+   "direct": "National sports award presented to hockey Olympian Lalremsiami Hmar at Rashtrapati Bhavan",
+   "medium": "Honour for 17 sportspersons, including Lalremsiami Hmar",
+   "oblique": "Mahabharata marksman whose name now adorns Lalremsiami's honours list"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Hockey player Lalremsiami Hmar becomes first sportperson from Mizoram to receive Arjuna award",
+   "url": "https://newsonair.gov.in/hockey-player-lalremsiami-hmar-becomes-first-sportperson-from-mizoram-to-receive-arjuna-award/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "MURMU",
+  "clues": {
+   "direct": "President of India who presented Lalremsiami Hmar with her sporting honour",
+   "medium": "She handed Lalremsiami her award in New Delhi",
+   "oblique": "Rashtrapati Bhavan resident who played host to a trailblazer from Kolasib"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Hockey player Lalremsiami Hmar becomes first sportperson from Mizoram to receive Arjuna award",
+   "url": "https://newsonair.gov.in/hockey-player-lalremsiami-hmar-becomes-first-sportperson-from-mizoram-to-receive-arjuna-award/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "HOCKEY",
+  "clues": {
+   "direct": "Stick-and-ball team sport played by new Arjuna awardee Lalremsiami Hmar",
+   "medium": "Lalremsiami joined a Thenzawl academy at 11 to learn this",
+   "oblique": "Lalremsiami stuck with it, and reached her goal at Rashtrapati Bhavan"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Hockey player Lalremsiami Hmar becomes first sportperson from Mizoram to receive Arjuna award",
+   "url": "https://newsonair.gov.in/hockey-player-lalremsiami-hmar-becomes-first-sportperson-from-mizoram-to-receive-arjuna-award/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "ARCHER",
+  "clues": {
+   "direct": "Bow-wielding sportsperson, like C. Lalremsanga at the Barcelona and Atlanta Olympics",
+   "medium": "C. Lalremsanga, Olympian before Lalremsiami, competed as one",
+   "oblique": "Lalremsiami's Olympic forerunner, who took a bow in Barcelona and Atlanta"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Hockey player Lalremsiami Hmar becomes first sportperson from Mizoram to receive Arjuna award",
+   "url": "https://newsonair.gov.in/hockey-player-lalremsiami-hmar-becomes-first-sportperson-from-mizoram-to-receive-arjuna-award/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "REWARD",
+  "clues": {
+   "direct": "Cash prize of Rs 40 lakh announced for Lalremsiami and Lalthantluangi",
+   "medium": "Lalremsiami and Lalthantluangi were each promised this after Asian Games gold",
+   "oblique": "Forty lakh ways of saying \"well played\" to Lalremsiami"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Hockey player Lalremsiami Hmar becomes first sportperson from Mizoram to receive Arjuna award",
+   "url": "https://newsonair.gov.in/hockey-player-lalremsiami-hmar-becomes-first-sportperson-from-mizoram-to-receive-arjuna-award/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "DAKAR",
+  "clues": {
+   "direct": "Senegal's capital, where India won 10 medals at the Youth Olympics",
+   "medium": "Host city where young Indians collected two golds in 2026",
+   "oblique": "African city that sent India's teenagers home with ten shiny souvenirs"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "2026 Summer Youth Olympic Games: India clinches 10 Medals with 2 gold, 3 silver & 5 bronze",
+   "url": "https://newsonair.gov.in/2026-summer-youth-olympic-games-india-clinches-10-medals-with-2-gold-3-silver-5-bronze/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "BOXING",
+  "clues": {
+   "direct": "Ring sport that brought Gunjan and Lairenlakpam Meetei Youth Olympic golds",
+   "medium": "Gunjan and Lairenlakpam Meetei won India's first Youth Olympic golds in this",
+   "oblique": "Gunjan and Meetei struck gold here, quite literally with their fists"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "2026 Summer Youth Olympic Games: India clinches 10 Medals with 2 gold, 3 silver & 5 bronze",
+   "url": "https://newsonair.gov.in/2026-summer-youth-olympic-games-india-clinches-10-medals-with-2-gold-3-silver-5-bronze/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "WUSHU",
+  "clues": {
+   "direct": "Chinese martial art that gave India a first-time Youth Olympics medal",
+   "medium": "India's first-time medal sports in Senegal included this, alongside beach wrestling",
+   "oblique": "Kung fu's sporting cousin kicked open a new medal door in Senegal"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "2026 Summer Youth Olympic Games: India clinches 10 Medals with 2 gold, 3 silver & 5 bronze",
+   "url": "https://newsonair.gov.in/2026-summer-youth-olympic-games-india-clinches-10-medals-with-2-gold-3-silver-5-bronze/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "SWIMMING",
+  "clues": {
+   "direct": "Pool sport in which India won a first-ever Youth Olympics medal",
+   "medium": "India's first-time medals in Senegal came in wushu, beach wrestling and this"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "2026 Summer Youth Olympic Games: India clinches 10 Medals with 2 gold, 3 silver & 5 bronze",
+   "url": "https://newsonair.gov.in/2026-summer-youth-olympic-games-india-clinches-10-medals-with-2-gold-3-silver-5-bronze/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "BRONZE",
+  "clues": {
+   "direct": "Third-place medal, of which India won five at the 2026 Youth Olympics",
+   "medium": "Half of India's ten Youth Olympics medals were this",
+   "oblique": "Five young Indian finishes in Senegal had this copper-and-tin glow"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "2026 Summer Youth Olympic Games: India clinches 10 Medals with 2 gold, 3 silver & 5 bronze",
+   "url": "https://newsonair.gov.in/2026-summer-youth-olympic-games-india-clinches-10-medals-with-2-gold-3-silver-5-bronze/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "KISHAN",
+  "clues": {
+   "medium": "He matched Axar Patel's 46 in the fifth ODI against New Zealand"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Men’s cricket: India defeat host NZ in fifth ODI to clinch series 3-1",
+   "url": "https://newsonair.gov.in/fourth-odi-between-india-new-zealand-underway-in-mount-maunganui/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "SIRAJ",
+  "clues": {
+   "direct": "Indian pacer Mohammed, who took two wickets in the Mount Maunganui decider",
+   "medium": "He and Axar Patel dismissed two New Zealanders each in the fifth ODI",
+   "oblique": "Mohammed, whose double strike helped spoil New Zealand's home comforts"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Men’s cricket: India defeat host NZ in fifth ODI to clinch series 3-1",
+   "url": "https://newsonair.gov.in/fourth-odi-between-india-new-zealand-underway-in-mount-maunganui/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "STREAK",
+  "clues": {
+   "direct": "Unbroken run, like New Zealand's 11 unbeaten home series ended by India",
+   "medium": "New Zealand's stretched to 11 home series before India ended it",
+   "oblique": "Eleven series long in New Zealand, until India snapped it"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Men’s cricket: India defeat host NZ in fifth ODI to clinch series 3-1",
+   "url": "https://newsonair.gov.in/fourth-odi-between-india-new-zealand-underway-in-mount-maunganui/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "WICKETS",
+  "clues": {
+   "direct": "Bowlers' prizes, three of which Arshdeep Singh claimed in the fifth ODI",
+   "medium": "Arshdeep Singh took three at Mount Maunganui, Siraj two",
+   "oblique": "Arshdeep collected three, and New Zealand's batters took the long walk"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Men’s cricket: India defeat host NZ in fifth ODI to clinch series 3-1",
+   "url": "https://newsonair.gov.in/fourth-odi-between-india-new-zealand-underway-in-mount-maunganui/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "TARGET",
+  "clues": {
+   "direct": "Score to chase, set at 210 for New Zealand in the fifth ODI",
+   "medium": "New Zealand's was 210, but they managed only 187",
+   "oblique": "New Zealand aimed for it at Mount Maunganui, but fell 23 short"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports",
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Men’s cricket: India defeat host NZ in fifth ODI to clinch series 3-1",
+   "url": "https://newsonair.gov.in/fourth-odi-between-india-new-zealand-underway-in-mount-maunganui/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "ROCKY",
+  "clues": {
+   "direct": "1976 boxing blockbuster whose making is dramatised in Peter Farrelly's new film",
+   "medium": "Anthony Ippolito's character insists that only he can play this hero",
+   "oblique": "Bumpy-sounding 1976 hit whose uphill birth Peter Farrelly now retells"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+   "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "STALLONE",
+  "clues": {
+   "direct": "Hollywood star played by Anthony Ippolito in Peter Farrelly's new film",
+   "medium": "Author of The Steps, he refused to let anyone else play his hero",
+   "oblique": "He wrote himself into the ring, and Ippolito now mimics his speech"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+   "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "HOLLYWOOD",
+  "clues": {
+   "direct": "Home of American cinema, saluted in Peter Farrelly's new movie",
+   "medium": "Farrelly's new film is called a love letter to this place",
+   "oblique": "Dream factory that gets a valentine, not a scolding, from Farrelly's film"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+   "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "OSCARS",
+  "clues": {
+   "direct": "Academy Awards, three of which went to Stallone's 1976 boxing film",
+   "oblique": "Golden men, three of whom went home with Stallone's 1976 ring drama"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+   "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "BOXER",
+  "clues": {
+   "direct": "Ring fighter, like the hero Stallone insisted on playing himself",
+   "medium": "Stallone's script followed one of these, determined to succeed",
+   "oblique": "Gloved dreamer at the heart of the Stallone script two producers liked"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+   "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "MEMOIR",
+  "clues": {
+   "direct": "Life story, such as Stallone's The Steps, published weeks before Farrelly's film",
+   "medium": "The Steps, recently published by Stallone, is one",
+   "oblique": "Stallone takes The Steps down into his own past in this"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+   "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "CHUTZPAH",
+  "clues": {
+   "direct": "Bold nerve of Stallone's that Anthony Ippolito captures on screen",
+   "medium": "Along with unusual speech patterns, Ippolito channels this Stallone quality"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+   "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "BUDGET",
+  "clues": {
+   "direct": "Spending limit, minuscule for director John G Avildsen on his 1976 boxing film",
+   "medium": "Avildsen had a schedule to keep and a minuscule one of these",
+   "oblique": "Avildsen's was flyweight, though his boxing film punched far above it"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+   "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "LUCKNOW",
+  "clues": {
+   "direct": "Uttar Pradesh capital where Ranjan lives in the film Parivarik ManuRanjan",
+   "medium": "City where government employee Ranjan has a spacious home but no bride",
+   "oblique": "Nawabi city where Helen takes charge of Ranjan's spacious house"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Parivarik ManuRanjan’ review: Charming leads can get you only so far",
+   "url": "https://scroll.in/reel/1096978/parivarik-manuranjan-review-charming-leads-can-get-you-only-so-far",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "TRIPATHI",
+  "clues": {
+   "direct": "Actor Pankaj, who plays the unattached Ranjan in Parivarik ManuRanjan",
+   "medium": "He plays Ranjan, the government employee who hires Helen",
+   "oblique": "Unlikely romantic lead who gets a super-smart property manager in a new comedy"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Parivarik ManuRanjan’ review: Charming leads can get you only so far",
+   "url": "https://scroll.in/reel/1096978/parivarik-manuranjan-review-charming-leads-can-get-you-only-so-far",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "HYDARI",
+  "clues": {
+   "direct": "Actress Aditi Rao, who plays Helen in Parivarik ManuRanjan",
+   "medium": "She plays the super-efficient Helen who walks into Ranjan's home"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Parivarik ManuRanjan’ review: Charming leads can get you only so far",
+   "url": "https://scroll.in/reel/1096978/parivarik-manuranjan-review-charming-leads-can-get-you-only-so-far",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "BACHELOR",
+  "clues": {
+   "direct": "Unmarried man, like government employee Ranjan in Parivarik ManuRanjan",
+   "medium": "Ranjan is a confirmed one when Helen walks in",
+   "oblique": "House-owning Ranjan, before Helen's charms threaten his single-occupancy status"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Parivarik ManuRanjan’ review: Charming leads can get you only so far",
+   "url": "https://scroll.in/reel/1096978/parivarik-manuranjan-review-charming-leads-can-get-you-only-so-far",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "FOUNTAIN",
+  "clues": {
+   "direct": "Ornamental water jet in Ranjan's courtyard that Helen repairs",
+   "medium": "Broken courtyard feature that Helen fixes for Ranjan",
+   "oblique": "It gets its spurt back once Helen starts managing Ranjan's home"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Parivarik ManuRanjan’ review: Charming leads can get you only so far",
+   "url": "https://scroll.in/reel/1096978/parivarik-manuranjan-review-charming-leads-can-get-you-only-so-far",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "HOUSEWORK",
+  "clues": {
+   "direct": "Domestic chores, which Parivarik ManuRanjan suggests deserve respect",
+   "medium": "Respect for this is one theme of Parivarik ManuRanjan",
+   "oblique": "Helen's sweeping success at Ranjan's residence tries to give this its due"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Parivarik ManuRanjan’ review: Charming leads can get you only so far",
+   "url": "https://scroll.in/reel/1096978/parivarik-manuranjan-review-charming-leads-can-get-you-only-so-far",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "GOSSIP",
+  "clues": {
+   "direct": "Rumour-monger, like the neighbour Tamanna in Parivarik ManuRanjan",
+   "medium": "Sunita Rajwar's Tamanna is the neighbourhood one in Parivarik ManuRanjan",
+   "oblique": "Tongue-wagging Tamanna, won over by Helen's household skills"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Parivarik ManuRanjan’ review: Charming leads can get you only so far",
+   "url": "https://scroll.in/reel/1096978/parivarik-manuranjan-review-charming-leads-can-get-you-only-so-far",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "VILLAIN",
+  "clues": {
+   "direct": "Bad guy who barely justifies his presence in Parivarik ManuRanjan",
+   "medium": "Role that barely earns its place in Ranjan and Helen's tale",
+   "oblique": "He's up to no good, and little use to Ranjan and Helen's plot"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Parivarik ManuRanjan’ review: Charming leads can get you only so far",
+   "url": "https://scroll.in/reel/1096978/parivarik-manuranjan-review-charming-leads-can-get-you-only-so-far",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "VACCINES",
+  "clues": {
+   "direct": "Covid jabs India sent to over 100 countries, as the Vice-President recalled",
+   "medium": "India shared these with over 100 countries in the pandemic, Radhakrishnan noted",
+   "oblique": "Radhakrishnan's example of innovation serving humanity: a sharp gift to 100-plus nations"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India not only participates in emerging global economic order but also leads in shaping it: VP Radhakrishnan",
+   "url": "https://newsonair.gov.in/india-not-only-participates-in-emerging-global-economic-order-but-also-leads-in-shaping-it-vp-radhakrishnan/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "COASTLINE",
+  "clues": {
+   "direct": "Andhra Pradesh's 1,053-kilometre edge along the sea, praised by the Vice-President",
+   "medium": "Andhra's stretches 1,053 kilometres, helping make it a gateway for global business"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India not only participates in emerging global economic order but also leads in shaping it: VP Radhakrishnan",
+   "url": "https://newsonair.gov.in/india-not-only-participates-in-emerging-global-economic-order-but-also-leads-in-shaping-it-vp-radhakrishnan/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "KOLKATA",
+  "clues": {
+   "direct": "West Bengal capital that will host the 19th Pravasi Bharatiya Divas",
+   "medium": "Eastern city where the diaspora will gather from 7th to 9th January"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India seeks positive, forward-looking ties with Bangladesh under structured mechanisms, says MEA",
+   "url": "https://newsonair.gov.in/india-seeks-positive-forward-looking-ties-with-bangladesh-under-structured-mechanisms-says-mea/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "SEAFARER",
+  "clues": {
+   "direct": "Ship worker like Akshay Harish, given emergency travel papers to leave Iran",
+   "medium": "Akshay Harish, by occupation, cleared to return from Chabahar to Keralam"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India seeks positive, forward-looking ties with Bangladesh under structured mechanisms, says MEA",
+   "url": "https://newsonair.gov.in/india-seeks-positive-forward-looking-ties-with-bangladesh-under-structured-mechanisms-says-mea/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "KAVACH",
+  "clues": {
+   "direct": "Indigenous train collision avoidance system fitted on the Bengaluru-Madgaon Vande Bharat",
+   "medium": "Home-grown safety system aboard the new Vande Bharat to Madgaon",
+   "oblique": "Armour, in Hindi, worn by the new train from Bengaluru to Goa"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "PM Modi to launch various development projects worth over Rs 15,600 cr in Bengaluru, Karnataka today",
+   "url": "https://newsonair.gov.in/pm-modi-to-launch-various-development-projects-worth-over-rs-15600-cr-in-bengaluru-karnataka-today/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "MANILA",
+  "clues": {
+   "direct": "Philippine capital where PM Modi will attend the 23rd ASEAN-India Summit",
+   "medium": "Southeast Asian city awaiting PM Modi for the 23rd ASEAN-India Summit",
+   "oblique": "Act East takes Modi to this bayside city, sharing its name with an envelope"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "PM Modi will discuss various ways to further strengthen INDIA-ASEAN ties during Manila visit: MEA",
+   "url": "https://newsonair.gov.in/pm-modi-will-discuss-various-ways-to-further-strengthen-india-asean-ties-during-manila-visit-mea/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "FLEET",
+  "clues": {
+   "direct": "Operator's group of vehicles, whose minimum size may drop from 50 to five",
+   "medium": "Cab rental firms may soon need only five vehicles in theirs, not 50",
+   "oblique": "Five cabs may soon be enough to make one; it also means swift"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "entertainment",
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Govt proposes reforms to simplify rules for governing cab rental businesses & improve passenger safety",
+   "url": "https://newsonair.gov.in/govt-proposes-reforms-to-simplify-rules-for-governing-cab-rental-businesses-improve-passenger-safety/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "ITALY",
+  "clues": {
+   "direct": "Country governed from Rome, among seven European markets NSEIX opened to Indian investors",
+   "medium": "Mediterranean nation among seven markets Indians can now reach through GIFT City",
+   "oblique": "Indian investors can now get a foot in this boot via GIFT City"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "NSEIX opens European markets to Indian investors via GIFT City platform",
+   "url": "https://newsonair.gov.in/nseix-opens-european-markets-to-indian-investors-via-gift-city-platform/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "GADKARI",
+  "clues": {
+   "direct": "Union highways minister who said better roads cut logistics costs to nine per cent",
+   "medium": "Minister who told the Visakhapatnam summit that logistics costs had fallen",
+   "oblique": "He paved the way from 16 per cent to nine, he told Visakhapatnam"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Good road infrastructure and better connectivity essential for global competitiveness, says Nitin Gadkari",
+   "url": "https://newsonair.gov.in/good-road-infrastructure-and-better-connectivity-essential-for-global-competitiveness-says-nitin-gadkari/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "TUNNEL",
+  "clues": {
+   "direct": "Underground passage, like the 36 between Jammu and Srinagar cited at the summit",
+   "medium": "Atal or Zoji La, for example, among projects improving connectivity in difficult areas"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Good road infrastructure and better connectivity essential for global competitiveness, says Nitin Gadkari",
+   "url": "https://newsonair.gov.in/good-road-infrastructure-and-better-connectivity-essential-for-global-competitiveness-says-nitin-gadkari/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "COPPER",
+  "clues": {
+   "direct": "Reddish metal listed with gold among Balochistan's riches in a letter to the UN",
+   "medium": "Metal named beside gold in the Baloch American Congress's appeal on natural resources",
+   "oblique": "Good conductor mentioned just after gold in a Baloch letter to world leaders"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "BAC appeals to world leaders to obtain consent of Baloch people before making agreements with Pakistan",
+   "url": "https://newsonair.gov.in/bac-appeals-to-world-leaders-to-obtain-consent-of-baloch-people-before-making-agreement-with-pakistan/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "NADDA",
+  "clues": {
+   "direct": "Union Health Minister who called India's TB fight a nationwide Jan Andolan",
+   "medium": "Minister who welcomed the WHO report showing 94 per cent TB treatment success",
+   "oblique": "Healthy figures from WHO on TB pleased this keeper of the nation's wellbeing"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Fight against TB becomes Jan Andolan, powered by community participation and patient-centric care: J P Nadda",
+   "url": "https://newsonair.gov.in/fight-against-tb-becomes-jan-andolan-powered-by-community-participation-and-patient-centric-care-j-p-nadda/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "TIP",
+  "clues": {
+   "direct": "Extra money for a driver, which a ride app was penalised for seeking early",
+   "medium": "Pre-ride request for this cost a cab platform ten lakh rupees",
+   "oblique": "Small gratitude, sought too soon, brought a ten-lakh bill for a ride app"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "CCPA imposes penalty on cab company asking consumers tips for faster rides",
+   "url": "https://newsonair.gov.in/ccpa-imposes-penalty-on-cab-company-asking-consumers-tips-for-faster-rides/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "MUNDA",
+  "clues": {
+   "direct": "Birsa, the tribal freedom fighter honoured by students at Dubai's Janjatiya Gaurav Divas",
+   "oblique": "Bhagwan Birsa, whose birthday brought 20 Dubai and Emirates schools together"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Indian Consulate in Dubai marks Janjatiya Gaurav Divas with School Students, celebrates India’s tribal heritage",
+   "url": "https://newsonair.gov.in/indian-consulate-in-dubai-marks-janjatiya-gaurav-divas-with-school-students-celebrates-indias-tribal-heritage/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "ARYABHATA",
+  "clues": {
+   "direct": "Ancient Indian astronomer PM Modi praised alongside Varahamihira in Mysuru",
+   "medium": "Early stargazer named with Varahamihira as the PM opened a Mysuru planetarium",
+   "oblique": "He counted on the stars long before computers, Modi reminded Mysuru"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Opening India’s space sector to private players empowers young innovators to build and launch rockets, says PM Modi",
+   "url": "https://newsonair.gov.in/opening-indias-space-sector-to-private-players-empowers-young-innovators-to-build-and-launch-rockets-says-pm-modi/",
+   "published_date": "2026-11-13"
+  }
+ },
+ {
+  "answer": "ECLIPSES",
+  "clues": {
+   "direct": "Solar and lunar events our ancestors timed accurately, PM Modi said in Mysuru",
+   "medium": "Ancient Indians calculated the timing of these sky events, the PM told Mysuru",
+   "oblique": "Shady happenings our ancestors saw coming, as Modi noted at a planetarium"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Opening India’s space sector to private players empowers young innovators to build and launch rockets, says PM Modi",
+   "url": "https://newsonair.gov.in/opening-indias-space-sector-to-private-players-empowers-young-innovators-to-build-and-launch-rockets-says-pm-modi/",
+   "published_date": "2026-11-13"
+  }
+ }
+]

@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "test-2026-11-13-trained-2",
+  "news_date": "2026-11-13",
+  "grid": [
+   "CRICKET#V",
+   "O#######I",
+   "PATEL###L",
+   "P###I###L",
+   "E#ROCKY#A",
+   "R###E###I",
+   "#FOUNTAIN",
+   "####C####",
+   "###MEMOIR"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "CRICKET",
+    "clue": "Chirping insect whose namesake game brought India a 3-1 win in New Zealand",
+    "topic": "sports",
+    "source": {
+     "title": "Men’s cricket: India defeat host NZ in fifth ODI to clinch series 3-1",
+     "url": "https://newsonair.gov.in/fourth-odi-between-india-new-zealand-underway-in-mount-maunganui/",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "COPPER",
+    "clue": "Bronze needs it; Baloch campaigners want a say before investors dig for it",
+    "topic": "current_affairs",
+    "source": {
+     "title": "BAC appeals to world leaders to obtain consent of Baloch people before making agreements with Pakistan",
+     "url": "https://newsonair.gov.in/bac-appeals-to-world-leaders-to-obtain-consent-of-baloch-people-before-making-agreement-with-pakistan/",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "VILLAIN",
+    "clue": "Bad guy, whose presence in Parivarik ManuRanjan's plot is barely justified, says a reviewer",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Parivarik ManuRanjan’ review: Charming leads can get you only so far",
+     "url": "https://scroll.in/reel/1096978/parivarik-manuranjan-review-charming-leads-can-get-you-only-so-far",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "answer": "PATEL",
+    "clue": "Gujarat left-armer who hurt New Zealand twice over: 46 runs, then two wickets",
+    "topic": "sports",
+    "source": {
+     "title": "Men’s cricket: India defeat host NZ in fifth ODI to clinch series 3-1",
+     "url": "https://newsonair.gov.in/fourth-odi-between-india-new-zealand-underway-in-mount-maunganui/",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 5,
+    "answer": "LICENCE",
+    "clue": "Official permit cab rental firms could get electronically, valid across a whole state",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Govt proposes reforms to simplify rules for governing cab rental businesses & improve passenger safety",
+     "url": "https://newsonair.gov.in/govt-proposes-reforms-to-simplify-rules-for-governing-cab-rental-businesses-improve-passenger-safety/",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 3,
+    "answer": "ROCKY",
+    "clue": "1976 Best Picture winner whose tight-budget making is now a film itself",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+     "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 7,
+    "col": 2,
+    "answer": "FOUNTAIN",
+    "clue": "Broken courtyard water feature that handy Helen gets working for Ranjan",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Parivarik ManuRanjan’ review: Charming leads can get you only so far",
+     "url": "https://scroll.in/reel/1096978/parivarik-manuranjan-review-charming-leads-can-get-you-only-so-far",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 4,
+    "answer": "MEMOIR",
+    "clue": "Stallone's The Steps is this kind of book, published weeks before Farrelly's film",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+     "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+     "published_date": "2026-11-13"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "LICENCE": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "FOUNTAIN": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "ROCKY": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "MEMOIR": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "VILLAIN": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "PATEL": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  },
+  "COPPER": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "CRICKET": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  }
+ }
+]

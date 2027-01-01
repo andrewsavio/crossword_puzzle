@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "LICENCE"
+   },
+   {
+    "word": "3A",
+    "guess": "PENALTY"
+   },
+   {
+    "word": "6A",
+    "guess": "SANIA"
+   },
+   {
+    "word": "7A",
+    "guess": "SHIRT"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "CHARIOT"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": "MIRZA"
+   },
+   {
+    "word": "4D",
+    "guess": "TIZZY"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "LICENCE"
+   },
+   {
+    "word": "2D",
+    "guess": "CHARIOT"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "LICENCE"
+   },
+   {
+    "word": "8A",
+    "guess": "AGNIPATH"
+   },
+   {
+    "word": "5D",
+    "guess": "ODISHA"
+   },
+   {
+    "word": "3A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+ }
+]

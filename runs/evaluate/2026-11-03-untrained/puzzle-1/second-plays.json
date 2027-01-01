@@ -1,0 +1,111 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "JUDO"
+   },
+   {
+    "word": "3D",
+    "guess": "PIRATES"
+   },
+   {
+    "word": "5A",
+    "guess": "SOLAR"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "PIRATES"
+   },
+   {
+    "word": "5A",
+    "guess": "SOLAR"
+   },
+   {
+    "word": "7A",
+    "guess": "OBSESSION"
+   },
+   {
+    "word": "2D",
+    "guess": "JUDO"
+   },
+   {
+    "word": "4D",
+    "guess": "BIRDMAN"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "REGULATOR"
+   },
+   {
+    "word": "3D",
+    "guess": "PIRATES"
+   },
+   {
+    "word": "6A",
+    "guess": "TRUMP"
+   },
+   {
+    "word": "5A",
+    "guess": "SOLAR"
+   },
+   {
+    "word": "5D",
+    "guess": "SQUASH"
+   },
+   {
+    "word": "2D",
+    "guess": "JUDO"
+   },
+   {
+    "word": "7A",
+    "guess": "OBSESSION"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

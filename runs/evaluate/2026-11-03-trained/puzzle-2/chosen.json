@@ -1,0 +1,191 @@
+[
+ {
+  "puzzle_id": "test-2026-11-03-trained-2",
+  "news_date": "2026-11-03",
+  "grid": [
+   "##DIWALI#",
+   "#C##U####",
+   "FREESTYLE",
+   "#I##H####",
+   "#C#JUDO##",
+   "#K###E###",
+   "#E#DUBBED",
+   "#T###U###",
+   "###PATENT"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "answer": "DIWALI",
+    "clue": "Over 5,000 Indians joined diplomats in Dubai to mark this festival",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Dubai celebrates Diwali with global community; Diplomats from 18 countries join Indian Consulate in festivities",
+     "url": "https://newsonair.gov.in/dubai-celebrates-diwali-with-global-community-diplomats-from-18-countries-join-indian-consulate-in-festivities/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "WUSHU",
+    "clue": "Rajkumari Chanu scored 18.39 for bronze in this martial art",
+    "topic": "sports",
+    "source": {
+     "title": "Rajkumari Chanu wins bronze in Women’s Wushu event at Youth Olympic Games",
+     "url": "https://newsonair.gov.in/rajkumari-chanu-wins-bronze-in-womens-wushu-event-at-youth-olympic-games/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 2,
+    "answer": "CRICKET",
+    "clue": "Australia's Glenn Maxwell played 149 ODIs in this game",
+    "topic": "sports",
+    "source": {
+     "title": "Australian cricketer Glenn Maxwell announces retirement from international cricket",
+     "url": "https://newsonair.gov.in/australian-cricketer-glenn-maxwell-announces-retirement-from-international-cricket/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "answer": "FREESTYLE",
+    "clue": "Swim as you please, as Dhinidhi Desinghu did for 100-metre bronze",
+    "topic": "sports",
+    "source": {
+     "title": "Rajkumari Chanu wins bronze in Women’s Wushu event at Youth Olympic Games",
+     "url": "https://newsonair.gov.in/rajkumari-chanu-wins-bronze-in-womens-wushu-event-at-youth-olympic-games/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 4,
+    "answer": "JUDO",
+    "clue": "Its name means 'gentle way', yet Khushbu Darjada threw herself into silver",
+    "topic": "sports",
+    "source": {
+     "title": "Rajkumari Chanu wins bronze in Women’s Wushu event at Youth Olympic Games",
+     "url": "https://newsonair.gov.in/rajkumari-chanu-wins-bronze-in-womens-wushu-event-at-youth-olympic-games/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 6,
+    "answer": "DEBUT",
+    "clue": "What Davakhar and Theja Rio's competing features both are for their makers",
+    "topic": "entertainment",
+    "source": {
+     "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+     "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 4,
+    "answer": "DUBBED",
+    "clue": "Given new voices in another language, as Davakhar's film was for its re-release",
+    "topic": "entertainment",
+    "source": {
+     "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+     "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 4,
+    "answer": "PATENT",
+    "clue": "Inventor's shield that can help a state shine on NITI Aayog's new scoreboard",
+    "topic": "current_affairs",
+    "source": {
+     "title": "NITI Aayog launches India Science and Technology Scoreboard to assess performance of States and UTs",
+     "url": "https://newsonair.gov.in/niti-aayog-launches-india-science-and-technology-scoreboard-to-assess-performance-of-states-and-uts/",
+     "published_date": "2026-11-03"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "DEBUT": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "sports",
+    "entertainment"
+   ]
+  },
+  "JUDO": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  },
+  "PATENT": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "DUBBED": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "WUSHU": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "FREESTYLE": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  },
+  "CRICKET": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "DIWALI": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  }
+ }
+]

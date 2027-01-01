@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "8A",
+    "guess": "SQUASH"
+   },
+   {
+    "word": "1A",
+    "guess": "COPPER"
+   },
+   {
+    "word": "2D",
+    "guess": "PIRATES"
+   },
+   {
+    "word": "5A",
+    "guess": "SOLAR"
+   },
+   {
+    "word": "6A",
+    "guess": "DEBUT"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "8A",
+    "guess": "SQUASH"
+   },
+   {
+    "word": "1A",
+    "guess": "COPPER"
+   },
+   {
+    "word": "2D",
+    "guess": "PIRATES"
+   },
+   {
+    "word": "5A",
+    "guess": "SOLAR"
+   },
+   {
+    "word": "3D",
+    "guess": "RITUAL"
+   },
+   {
+    "word": "6A",
+    "guess": "DEBUT"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "COPPER"
+   },
+   {
+    "word": "8A",
+    "guess": "SQUASH"
+   },
+   {
+    "word": "5A",
+    "guess": "SOLAR"
+   },
+   {
+    "word": "7A",
+    "guess": "EXPORTS"
+   },
+   {
+    "word": "2D",
+    "guess": "PIRATES"
+   },
+   {
+    "word": "4D",
+    "guess": "FOUNDERS"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "test-2026-11-17-trained-1",
+  "news_date": "2026-11-17",
+  "grid": [
+   "MIZORAM##",
+   "#####K#C#",
+   "N###JAPAN",
+   "A#M##S#P#",
+   "I#E##H#T#",
+   "DUNE#V#A#",
+   "U#T##A#I#",
+   "##O##N#N#",
+   "CIRCUIT##"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "MIZORAM",
+    "clue": "Highly literate hill state toured by a former British MP in an IFFI documentary",
+    "topic": "entertainment",
+    "source": {
+     "title": "Northeast Cinema Finds its Spotlight at 57th IFFI with Four Indian Panorama Selections",
+     "url": "https://newsonair.gov.in/northeast-cinema-finds-its-spotlight-at-57th-iffi-with-four-indian-panorama-selections/",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "AKASHVANI",
+    "clue": "Broadcaster staging concerts by under-30 musicians at 26 of its stations",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Akashvani to launch nationwide musical concert series AIR Rising Stars",
+     "url": "https://newsonair.gov.in/akashvani-to-launch-nationwide-musical-concert-series-air-rising-stars/",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 8,
+    "answer": "CAPTAIN",
+    "clue": "Ship's boss, or Dhoni's old India job before today's IPL farewell",
+    "topic": "sports",
+    "source": {
+     "title": "Dhoni retires from IPL; takes charge of CSK as mentor",
+     "url": "https://newsonair.gov.in/dhoni-retires-from-ipl-takes-charge-of-csk-as-mentor/",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 1,
+    "answer": "NAIDU",
+    "clue": "Minister with high-flying hopes for greener jet fuel made in India",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India has potential to become global producer and supplier of Sustainable Aviation Fuel, says Civil Aviation Minister",
+     "url": "https://newsonair.gov.in/india-has-potential-to-become-global-producer-and-supplier-of-sustainable-aviation-fuel-says-civil-aviation-minister/",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 5,
+    "answer": "JAPAN",
+    "clue": "Land of the rising sun, where two plus two equals four ministers talking",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Defence Minister Rajnath Singh to visit Japan for two-day talks on bilateral defence cooperation",
+     "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-to-visit-japan-for-two-day-talks-on-bilateral-defence-cooperation/",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 4,
+    "col": 3,
+    "answer": "MENTOR",
+    "clue": "Dhoni's new job at CSK, guiding the squad's youngsters",
+    "topic": "sports",
+    "source": {
+     "title": "Dhoni retires from IPL; takes charge of CSK as mentor",
+     "url": "https://newsonair.gov.in/dhoni-retires-from-ipl-takes-charge-of-csk-as-mentor/",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "DUNE",
+    "clue": "Villeneuve's well-received film series, with a third part featuring the new 007",
+    "topic": "entertainment",
+    "source": {
+     "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+     "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+     "published_date": "2026-11-17"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "CIRCUIT",
+    "clue": "Racing track also found on tiny boards speeding up India's electronics exports",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India’s electronics exports grow 44% to $32 bn during first half of this fiscal",
+     "url": "https://newsonair.gov.in/indias-electronics-exports-grow-44-to-32-bn-in-six-months-this-fiscal/",
+     "published_date": "2026-11-17"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "MENTOR": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "DUNE": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "NAIDU": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "CIRCUIT": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "AKASHVANI": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "MIZORAM": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "JAPAN": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "CAPTAIN": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  }
+ }
+]

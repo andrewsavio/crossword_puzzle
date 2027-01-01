@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "CRICKET"
+   },
+   {
+    "word": "1A",
+    "guess": "DIWALI"
+   },
+   {
+    "word": "4A",
+    "guess": "FREESTYLE"
+   },
+   {
+    "word": "2D",
+    "guess": "WUSHU"
+   },
+   {
+    "word": "5A",
+    "guess": "JUDO"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "DIWALI"
+   },
+   {
+    "word": "2D",
+    "guess": "WUSHU"
+   },
+   {
+    "word": "3D",
+    "guess": "CRICKET"
+   },
+   {
+    "word": "7A",
+    "guess": "DUBBED"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": "JUDO"
+   },
+   {
+    "word": "6D",
+    "guess": "DEBUT"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "DIWALI"
+   },
+   {
+    "word": "2D",
+    "guess": "WUSHU"
+   },
+   {
+    "word": "3D",
+    "guess": "CRICKET"
+   },
+   {
+    "word": "8A",
+    "guess": "PATENT"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": "JUDO"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

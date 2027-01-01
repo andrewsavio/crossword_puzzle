@@ -1,0 +1,244 @@
+{
+ "puzzle_id": "test-2026-11-13-untrained-1",
+ "news_date": "2026-11-13",
+ "grid": [
+  "#FOUNTAIN",
+  "######R##",
+  "T#K###J##",
+  "ITALY#U##",
+  "P#V###N#W",
+  "#MANILA#U",
+  "##C#####S",
+  "#CHUTZPAH",
+  "########U"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "answer": "FOUNTAIN",
+   "clue": "Ornamental water jet in Ranjan's courtyard that Helen repairs",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Parivarik ManuRanjan’ review: Charming leads can get you only so far",
+    "url": "https://scroll.in/reel/1096978/parivarik-manuranjan-review-charming-leads-can-get-you-only-so-far",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "ARJUNA",
+   "clue": "National sports award presented to hockey Olympian Lalremsiami Hmar at Rashtrapati Bhavan",
+   "topic": "sports",
+   "source": {
+    "title": "Hockey player Lalremsiami Hmar becomes first sportperson from Mizoram to receive Arjuna award",
+    "url": "https://newsonair.gov.in/hockey-player-lalremsiami-hmar-becomes-first-sportperson-from-mizoram-to-receive-arjuna-award/",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "answer": "TIP",
+   "clue": "Small gratitude, sought too soon, brought a ten-lakh bill for a ride app",
+   "topic": "current_affairs",
+   "source": {
+    "title": "CCPA imposes penalty on cab company asking consumers tips for faster rides",
+    "url": "https://newsonair.gov.in/ccpa-imposes-penalty-on-cab-company-asking-consumers-tips-for-faster-rides/",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "KAVACH",
+   "clue": "Armour, in Hindi, worn by the new train from Bengaluru to Goa",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi to launch various development projects worth over Rs 15,600 cr in Bengaluru, Karnataka today",
+    "url": "https://newsonair.gov.in/pm-modi-to-launch-various-development-projects-worth-over-rs-15600-cr-in-bengaluru-karnataka-today/",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "ITALY",
+   "clue": "Country governed from Rome, among seven European markets NSEIX opened to Indian investors",
+   "topic": "current_affairs",
+   "source": {
+    "title": "NSEIX opens European markets to Indian investors via GIFT City platform",
+    "url": "https://newsonair.gov.in/nseix-opens-european-markets-to-indian-investors-via-gift-city-platform/",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "WUSHU",
+   "clue": "Chinese martial art that gave India a first-time Youth Olympics medal",
+   "topic": "sports",
+   "source": {
+    "title": "2026 Summer Youth Olympic Games: India clinches 10 Medals with 2 gold, 3 silver & 5 bronze",
+    "url": "https://newsonair.gov.in/2026-summer-youth-olympic-games-india-clinches-10-medals-with-2-gold-3-silver-5-bronze/",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "answer": "MANILA",
+   "clue": "Act East takes Modi to this bayside city, sharing its name with an envelope",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi will discuss various ways to further strengthen INDIA-ASEAN ties during Manila visit: MEA",
+    "url": "https://newsonair.gov.in/pm-modi-will-discuss-various-ways-to-further-strengthen-india-asean-ties-during-manila-visit-mea/",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "answer": "CHUTZPAH",
+   "clue": "Bold nerve of Stallone's that Anthony Ippolito captures on screen",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+    "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+    "published_date": "2026-11-13"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ARJUNA"
+    },
+    {
+     "word": "6D",
+     "guess": "WUSHU"
+    },
+    {
+     "word": "7A",
+     "guess": "MANILA"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 3
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ARJUNA"
+    },
+    {
+     "word": "1A",
+     "guess": "FOUNTAIN"
+    },
+    {
+     "word": "7A",
+     "guess": "MANILA"
+    },
+    {
+     "word": "8A",
+     "guess": "CHUTZPAH"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "KAVACH"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ARJUNA"
+    },
+    {
+     "word": "4D",
+     "guess": "KAVACH"
+    },
+    {
+     "word": "5A",
+     "guess": "ITALY"
+    },
+    {
+     "word": "7A",
+     "guess": "MANILA"
+    },
+    {
+     "word": "3D",
+     "guess": "TIP"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

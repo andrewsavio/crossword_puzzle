@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "LICENCE"
+   },
+   {
+    "word": "3D",
+    "guess": "DIWALI"
+   },
+   {
+    "word": "6A",
+    "guess": "MAIDEN"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "SHIRT"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "7D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "LICENCE"
+   },
+   {
+    "word": "3D",
+    "guess": "DIWALI"
+   },
+   {
+    "word": "7D",
+    "guess": "DRAFT"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": "MAIDEN"
+   },
+   {
+    "word": "8A",
+    "guess": "SUMPTUOUS"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "DIWALI"
+   },
+   {
+    "word": "1A",
+    "guess": "SOLAR"
+   },
+   {
+    "word": "2D",
+    "guess": "LICENCE"
+   },
+   {
+    "word": "7D",
+    "guess": "DRAFT"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": "MAIDEN"
+   },
+   {
+    "word": "8A",
+    "guess": "SUMPTUOUS"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

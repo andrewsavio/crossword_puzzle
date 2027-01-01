@@ -1,0 +1,191 @@
+[
+ {
+  "puzzle_id": "test-2026-11-05-untrained-1",
+  "news_date": "2026-11-05",
+  "grid": [
+   "G#FODDER#",
+   "O###U###T",
+   "L###B###I",
+   "DOUBLES#Z",
+   "####I#I#Z",
+   "##PENALTY",
+   "######V##",
+   "######E##",
+   "#SAMUDRA#"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "GOLD",
+    "clue": "Yash's Lankan king sets a dress code that would thrill any jeweller",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+     "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "answer": "FODDER",
+    "clue": "Food security of another kind: the Centre wants states to fill the trough",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Centre advises States, UTs to strengthen fodder security under VB-G RAM G Act",
+     "url": "https://newsonair.gov.in/centre-advises-states-uts-to-strengthen-fodder-security-under-vb-g-ram-g-act/",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "DUBLIN",
+    "clue": "Irish capital from which a Rome-bound flight was diverted to France",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Bomb threats target more than a dozen flights across Europe",
+     "url": "https://newsonair.gov.in/bomb-threats-target-more-than-a-dozen-flights-across-europe/",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "TIZZY",
+    "clue": "State of nervous agitation Ansh's parents enter on hearing he will visit",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Dilwali Diwali’ review: For once, a film is too short to realise its ambitions",
+     "url": "https://scroll.in/reel/1096857/dilwali-diwali-review-for-once-a-film-is-too-short-to-release-its-ambitions",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "DOUBLES",
+    "clue": "Format for pairs in which Maaya won a title with Yelyzaveta Kotliar",
+    "topic": "sports",
+    "source": {
+     "title": "Maaya Rajeshwaran becomes first Indian woman since Sania Mirza to reach WTA quarter-final",
+     "url": "https://newsonair.gov.in/maaya-rajeshwaran-becomes-first-indian-woman-since-sania-mirza-to-reach-wta-quarter-final/",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 4,
+    "col": 7,
+    "answer": "SILVER",
+    "clue": "Medal India's women won in the 10-metre air pistol team event",
+    "topic": "sports",
+    "source": {
+     "title": "India strike silver at ISSF World Shooting Championships",
+     "url": "https://newsonair.gov.in/india-strike-silver-at-issf-world-shooting-championships/",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 3,
+    "answer": "PENALTY",
+    "clue": "Shayak Dost missed one in the 34th minute against India",
+    "topic": "sports",
+    "source": {
+     "title": "India defeat Pakistan 3-2 in SAFF Championship",
+     "url": "https://newsonair.gov.in/india-to-open-saff-championship-title-defence-against-pakistan-in-dhaka/",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 2,
+    "answer": "SAMUDRA",
+    "clue": "Gods once churned it for nectar; now India invites drillers to seek oil",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India highlights investment opportunities in energy sector at ADIPEC",
+     "url": "https://newsonair.gov.in/india-highlights-investment-opportunities-in-energy-sector-at-adipec/",
+     "published_date": "2026-11-05"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "SILVER": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "SAMUDRA": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "DOUBLES": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "PENALTY": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "GOLD": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "sports",
+    "entertainment"
+   ]
+  },
+  "DUBLIN": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "TIZZY": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "FODDER": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  }
+ }
+]

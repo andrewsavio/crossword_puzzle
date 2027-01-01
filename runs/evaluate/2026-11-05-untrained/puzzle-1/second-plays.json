@@ -1,0 +1,135 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "FODDER"
+   },
+   {
+    "word": "5A",
+    "guess": "DOUBLES"
+   },
+   {
+    "word": "6D",
+    "guess": "SILVER"
+   },
+   {
+    "word": "7A",
+    "guess": "PENALTY"
+   },
+   {
+    "word": "3D",
+    "guess": "DUBLIN"
+   },
+   {
+    "word": "1D",
+    "guess": "GOLD"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "FODDER"
+   },
+   {
+    "word": "6D",
+    "guess": "SILVER"
+   },
+   {
+    "word": "1D",
+    "guess": "GOLD"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": "DOUBLES"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "DUBLIN"
+   },
+   {
+    "word": "7A",
+    "guess": "PENALTY"
+   },
+   {
+    "word": "4D",
+    "guess": "TIZZY"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "FODDER"
+   },
+   {
+    "word": "3D",
+    "guess": "DUBLIN"
+   },
+   {
+    "word": "6D",
+    "guess": "SILVER"
+   },
+   {
+    "word": "8A",
+    "guess": "SAMUDRA"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": "DOUBLES"
+   },
+   {
+    "word": "7A",
+    "guess": "PENALTY"
+   },
+   {
+    "word": "1D",
+    "guess": "GOLD"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

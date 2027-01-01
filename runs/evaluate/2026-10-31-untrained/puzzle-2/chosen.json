@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "test-2026-10-31-untrained-2",
+  "news_date": "2026-10-31",
+  "grid": [
+   "#I#V##P##",
+   "#N#A##E#M",
+   "PATRIOT#A",
+   "#U#A##R#N",
+   "#G#N#GOLD",
+   "#U#A##L#A",
+   "#R#S####R",
+   "AATISH##I",
+   "#L####SEN"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 2,
+    "answer": "INAUGURAL",
+    "clue": "First-ever, like the Commonwealth Kabaddi Championship held in Ahmedabad",
+    "topic": "sports",
+    "source": {
+     "title": "India’s Men’s and Women’s Teams Reach Commonwealth Kabaddi Championship Finals",
+     "url": "https://newsonair.gov.in/indias-mens-and-womens-teams-reach-commonwealth-kabaddi-championship-finals/",
+     "published_date": "2026-10-31"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 4,
+    "answer": "VARANASI",
+    "clue": "Bullet train plan puts this city 3 hours 33 minutes from Delhi",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Vande Bharat Sleeper Express Between Varanasi and Delhi Flagged Off",
+     "url": "https://newsonair.gov.in/vande-bharat-sleeper-express-between-varanasi-and-delhi-flagged-off/",
+     "published_date": "2026-10-31"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "PETROL",
+    "clue": "UAE motorists will pay 5.6% less for it in November",
+    "topic": "current_affairs",
+    "source": {
+     "title": "UAE announces reduction in petrol & diesel prices for November, despite rising crude prices",
+     "url": "https://newsonair.gov.in/uae-announces-reduction-in-petrol-diesel-prices-for-november-despite-rising-crude-prices/",
+     "published_date": "2026-10-31"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "MANDARIN",
+    "clue": "Chinese language spoken alongside English in Lulu Wang's 2019 film",
+    "topic": "entertainment",
+    "source": {
+     "title": "Weekend watch: In ‘The Farewell’, grandma is dying and nobody has the heart to tell her",
+     "url": "https://scroll.in/reel/1096772/weekend-watch-in-the-farewell-grandma-is-dying-and-nobody-has-the-heart-to-tell-her",
+     "published_date": "2026-10-31"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "answer": "PATRIOT",
+    "clue": "US air-defence missile system; Ukraine is cleared to buy 500 interceptors for it",
+    "topic": "current_affairs",
+    "source": {
+     "title": "US approves $2.1 billion Patriot missile deal for Ukraine; Zelenskyy welcomes approval",
+     "url": "https://newsonair.gov.in/us-approves-2-1-billion-patriot-missile-deal-for-ukraine-zelenskyy-welcomes-approval/",
+     "published_date": "2026-10-31"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 6,
+    "answer": "GOLD",
+    "clue": "Top medal won by India's women at the Commonwealth Kabaddi Championship",
+    "topic": "sports",
+    "source": {
+     "title": "Indian Women Win Inaugural Commonwealth Kabaddi Championship Title",
+     "url": "https://newsonair.gov.in/indian-women-win-inaugural-commonwealth-kabaddi-championship-title/",
+     "published_date": "2026-10-31"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 8,
+    "col": 1,
+    "answer": "AATISH",
+    "clue": "Sanjay Gupta's career was kindled in 1994 by this warm-sounding title",
+    "topic": "entertainment",
+    "source": {
+     "title": "Filmmaker Sanjay Gupta Passes Away at 59",
+     "url": "https://newsonair.gov.in/filmmaker-sanjay-gupta-passes-away-at-59/",
+     "published_date": "2026-10-31"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 7,
+    "answer": "SEN",
+    "clue": "Indian badminton ace Lakshya, who reached the Hylo Open men's semi-finals",
+    "topic": "sports",
+    "source": {
+     "title": "PV Sindhu Enters Women’s Singles Final at Hylo Open in Germany",
+     "url": "https://newsonair.gov.in/pv-sindhu-enters-womens-singles-final-at-hylo-open-in-germany/",
+     "published_date": "2026-10-31"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "PATRIOT": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "VARANASI": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "INAUGURAL": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "PETROL": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "AATISH": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "GOLD": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "MANDARIN": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "SEN": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  }
+ }
+]

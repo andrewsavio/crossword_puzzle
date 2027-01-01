@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "CAPTAIN"
+   },
+   {
+    "word": "6D",
+    "guess": "MENTOR"
+   },
+   {
+    "word": "5A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "2D",
+    "guess": "AKASHVANI"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "DUNE"
+   },
+   {
+    "word": "8A",
+    "guess": "CIRCUIT"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "6D",
+    "guess": "MENTOR"
+   },
+   {
+    "word": "5A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "7A",
+    "guess": "DUNE"
+   },
+   {
+    "word": "2D",
+    "guess": "AKASHVANI"
+   },
+   {
+    "word": "1A",
+    "guess": "MIZORAM"
+   },
+   {
+    "word": "8A",
+    "guess": "CIRCUIT"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "6D",
+    "guess": "MENTOR"
+   },
+   {
+    "word": "2D",
+    "guess": "AKASHVANI"
+   },
+   {
+    "word": "4D",
+    "guess": "NAIDU"
+   },
+   {
+    "word": "8A",
+    "guess": "CIRCUIT"
+   },
+   {
+    "word": "7A",
+    "guess": "DUNE"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

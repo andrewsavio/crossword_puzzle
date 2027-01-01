@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "BADMINTON"
+   },
+   {
+    "word": "4D",
+    "guess": "TAMIL"
+   },
+   {
+    "word": "8A",
+    "guess": "CORNER"
+   },
+   {
+    "word": "6D",
+    "guess": "ARCHER"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "UNICORN"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "BADMINTON"
+   },
+   {
+    "word": "4D",
+    "guess": "TAMIL"
+   },
+   {
+    "word": "5A",
+    "guess": "DHAKA"
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": "QUAD"
+   },
+   {
+    "word": "7A",
+    "guess": "UNICORN"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "BADMINTON"
+   },
+   {
+    "word": "7A",
+    "guess": "UNICORN"
+   },
+   {
+    "word": "1D",
+    "guess": "QUAD"
+   },
+   {
+    "word": "2A",
+    "guess": "BUBBLE"
+   },
+   {
+    "word": "4D",
+    "guess": "TAMIL"
+   },
+   {
+    "word": "5A",
+    "guess": "DHAKA"
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

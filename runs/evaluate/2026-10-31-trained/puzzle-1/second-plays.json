@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "PATEL"
+   },
+   {
+    "word": "4A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "5D",
+    "guess": "UGANDA"
+   },
+   {
+    "word": "6D",
+    "guess": "SEED"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": "SILICA"
+   },
+   {
+    "word": "3D",
+    "guess": "JAZBAA"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "3D",
+    "guess": "JAZBAA"
+   },
+   {
+    "word": "7A",
+    "guess": "PATEL"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "CLOCK"
+   },
+   {
+    "word": "7A",
+    "guess": "PATEL"
+   },
+   {
+    "word": "4A",
+    "guess": "JAPAN"
+   },
+   {
+    "word": "6A",
+    "guess": "SILICA"
+   },
+   {
+    "word": "2D",
+    "guess": "CREDITS"
+   },
+   {
+    "word": "3D",
+    "guess": "JAZBAA"
+   },
+   {
+    "word": "6D",
+    "guess": "SEED"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

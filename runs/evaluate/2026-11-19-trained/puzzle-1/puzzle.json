@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-19-trained-1",
+ "news_date": "2026-11-19",
+ "grid": [
+  "Q##BUBBLE",
+  "U#####A##",
+  "A#T###D##",
+  "DHAKA#M#A",
+  "##M###I#R",
+  "UNICORN#C",
+  "##L###T#H",
+  "######O#E",
+  "###CORNER"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "QUAD",
+   "clue": "Foursome whose November summit won praise at the Tokyo two-plus-two",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India and Japan unequivocally condemn terrorism; call for action against all UN-listed terrorist groups",
+    "url": "https://newsonair.gov.in/india-and-japan-unequivocally-condemn-terrorism-call-for-action-against-all-un-listed-terrorist-groups/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "BUBBLE",
+   "clue": "Overinflated market; the Chief Economic Adviser says the AI one is deflating",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India records $11.3 bn FPIs in first 18 days of November: CEA Anantha Nageswaran",
+    "url": "https://newsonair.gov.in/india-records-11-3-bn-fpis-in-november-cea-anantha-nageswaran/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "BADMINTON",
+   "clue": "Racket sport of the Hong Kong Open, where Satwiksairaj and Chirag advanced",
+   "topic": "sports",
+   "source": {
+    "title": "India defeat Malaysia to enter quarterfinals of Hong Kong Open badminton tournament",
+    "url": "https://newsonair.gov.in/india-defeat-malaysia-to-enter-quarterfinals-of-hong-kong-open-badminton-tournament/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "TAMIL",
+   "clue": "South Indian language of five films chosen for IFFI 2026",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI 2026 to showcase five Tamil and six Telugu films exploring diverse themes",
+    "url": "https://newsonair.gov.in/iffi-2026-to-showcase-five-tamil-and-six-telugu-films-exploring-diverse-themes/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "DHAKA",
+   "clue": "City famed for fine muslin, where detectives questioned Jyotika Jyoti",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bangladeshi actress arrested for alleged links with banned Awami league",
+    "url": "https://newsonair.gov.in/bangladeshi-actress-arrested-for-alleged-links-with-banned-awami-league/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "ARCHER",
+   "clue": "Kumkum Mohod, on target for TIME's Innovators section, takes a bow as this",
+   "topic": "sports",
+   "source": {
+    "title": "Nine Indian sporting stars shine in TIME100 Next India list",
+    "url": "https://newsonair.gov.in/nine-indian-sporting-stars-shine-in-time100-next-india-list/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "UNICORN",
+   "clue": "Fabled horned creature that New Delhi and Tokyo want on warships, minus the hooves",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India and Japan to expand maritime security cooperation and joint defence manufacturing",
+    "url": "https://newsonair.gov.in/india-and-japan-to-expand-maritime-security-cooperation-and-joint-defence-manufacturing/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "CORNER",
+   "clue": "Where two walls meet, or how Sanjay made it 3-1 in Auckland",
+   "topic": "sports",
+   "source": {
+    "title": "Hockey: Indian men register 3-2 victory over NZ",
+    "url": "https://newsonair.gov.in/hockey-indian-men-register-3-2-victory-over-nz/",
+    "published_date": "2026-11-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "BADMINTON"
+    },
+    {
+     "word": "8A",
+     "guess": "CORNER"
+    },
+    {
+     "word": "4D",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "UNICORN"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "BADMINTON"
+    },
+    {
+     "word": "5A",
+     "guess": "DHAKA"
+    },
+    {
+     "word": "4D",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "QUAD"
+    },
+    {
+     "word": "7A",
+     "guess": "UNICORN"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "QUAD"
+    },
+    {
+     "word": "3D",
+     "guess": "BADMINTON"
+    },
+    {
+     "word": "7A",
+     "guess": "UNICORN"
+    },
+    {
+     "word": "2A",
+     "guess": "BUBBLE"
+    },
+    {
+     "word": "5A",
+     "guess": "DHAKA"
+    },
+    {
+     "word": "4D",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

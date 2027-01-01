@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "PISTOL"
+   },
+   {
+    "word": "2D",
+    "guess": "COPPER"
+   },
+   {
+    "word": "6A",
+    "guess": "GAMBLE"
+   },
+   {
+    "word": "5A",
+    "guess": "SOLAR"
+   },
+   {
+    "word": "4A",
+    "guess": "JUDO"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "RANGOLI"
+   },
+   {
+    "word": "7D",
+    "guess": "MODI"
+   },
+   {
+    "word": "8A",
+    "guess": "TUITIONS"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 8
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "COPPER"
+   },
+   {
+    "word": "5A",
+    "guess": "SOLAR"
+   },
+   {
+    "word": "6A",
+    "guess": "GAMBLE"
+   },
+   {
+    "word": "8A",
+    "guess": "TUITIONS"
+   },
+   {
+    "word": "3D",
+    "guess": "RANGOLI"
+   },
+   {
+    "word": "7D",
+    "guess": "MODI"
+   },
+   {
+    "word": "4A",
+    "guess": "JUDO"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "COPPER"
+   },
+   {
+    "word": "3D",
+    "guess": "RANGOLI"
+   },
+   {
+    "word": "5A",
+    "guess": "SOLAR"
+   },
+   {
+    "word": "6A",
+    "guess": "GAMBLE"
+   },
+   {
+    "word": "7D",
+    "guess": "MODI"
+   },
+   {
+    "word": "8A",
+    "guess": "TUITIONS"
+   },
+   {
+    "word": "4A",
+    "guess": "JUDO"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

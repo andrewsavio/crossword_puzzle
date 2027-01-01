@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "test-2026-11-17-trained-2",
+ "news_date": "2026-11-17",
+ "grid": [
+  "#####DUNE",
+  "#####H###",
+  "#CAPTAIN#",
+  "#####K###",
+  "##POTATO#",
+  "#######S#",
+  "KINGS##C#",
+  "####E##A#",
+  "##MENTOR#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 6,
+   "answer": "DUNE",
+   "clue": "Sandy heap from which Villeneuve climbs to the world of 007",
+   "topic": "entertainment",
+   "source": {
+    "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+    "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "DHAKA",
+   "clue": "Bangladesh's capital, hosting today's SAFF football final",
+   "topic": "sports",
+   "source": {
+    "title": "Defending champions India to face Pakistan in SAFF Championship final in Dhaka today",
+    "url": "https://newsonair.gov.in/defending-champions-india-to-face-pakistan-in-saff-championship-final-in-dhaka-today/",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "answer": "CAPTAIN",
+   "clue": "Ship's boss, or Dhoni's old India job before today's IPL farewell",
+   "topic": "sports",
+   "source": {
+    "title": "Dhoni retires from IPL; takes charge of CSK as mentor",
+    "url": "https://newsonair.gov.in/dhoni-retires-from-ipl-takes-charge-of-csk-as-mentor/",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "POTATO",
+   "clue": "Samosa filler whose farm figures have swelled by nearly 12 percent",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Agriculture Minister projects India’s horticulture production to reach 3,869 lakh tonnes in 2025-26",
+    "url": "https://newsonair.gov.in/agriculture-minister-projects-indias-horticulture-production-to-reach-3869-lakh-tonnes-in-2025-26/",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "answer": "OSCAR",
+   "clue": "Prize that The Drama or Primetime might put within the new 007's reach",
+   "topic": "entertainment",
+   "source": {
+    "title": "Will Robert Pattinson shake and stir the James Bond universe?",
+    "url": "https://scroll.in/reel/1097119/will-robert-pattinson-shake-and-stir-the-james-bond-universe",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "KINGS",
+   "clue": "Chennai's Super monarchs, who keep Dhoni at court though he plays no more",
+   "topic": "sports",
+   "source": {
+    "title": "Dhoni retires from IPL; takes charge of CSK as mentor",
+    "url": "https://newsonair.gov.in/dhoni-retires-from-ipl-takes-charge-of-csk-as-mentor/",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 7,
+   "col": 5,
+   "answer": "SEN",
+   "clue": "Like Srikanth, this Indian singles star starts in Hong Kong tomorrow",
+   "topic": "sports",
+   "source": {
+    "title": "Badminton: Men’s Doubles pair of S. Rankireddy and Chirag Shetty advance to second round",
+    "url": "https://newsonair.gov.in/badminton-mens-doubles-pair-of-s-rankireddy-and-chirag-shetty-advance-to-second-round/",
+    "published_date": "2026-11-17"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "MENTOR",
+   "clue": "No more sixes from Dhoni at CSK, just wise words in this post",
+   "topic": "sports",
+   "source": {
+    "title": "Dhoni retires from IPL; takes charge of CSK as mentor",
+    "url": "https://newsonair.gov.in/dhoni-retires-from-ipl-takes-charge-of-csk-as-mentor/",
+    "published_date": "2026-11-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "DHAKA"
+    },
+    {
+     "word": "5A",
+     "guess": "KINGS"
+    },
+    {
+     "word": "6D",
+     "guess": "SEN"
+    },
+    {
+     "word": "2A",
+     "guess": "CAPTAIN"
+    },
+    {
+     "word": "7A",
+     "guess": "MENTOR"
+    },
+    {
+     "word": "1A",
+     "guess": "DUNE"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "DHAKA"
+    },
+    {
+     "word": "1A",
+     "guess": "DUNE"
+    },
+    {
+     "word": "7A",
+     "guess": "MENTOR"
+    },
+    {
+     "word": "4D",
+     "guess": "OSCAR"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": "POTATO"
+    },
+    {
+     "word": "6D",
+     "guess": "SEN"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "DHAKA"
+    },
+    {
+     "word": "7A",
+     "guess": "MENTOR"
+    },
+    {
+     "word": "3A",
+     "guess": "POTATO"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "DUNE"
+    },
+    {
+     "word": "4D",
+     "guess": "OSCAR"
+    },
+    {
+     "word": "6D",
+     "guess": "SEN"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

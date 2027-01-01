@@ -1,0 +1,902 @@
+[
+ {
+  "answer": "HOCKEY",
+  "clues": {
+   "direct": "Sport in which India thrashed South Korea 8-0 in Jalandhar",
+   "medium": "Harmanpreet Singh's team won 8-0 against South Korea in this",
+   "oblique": "Sticks did the talking as India put eight past Korea"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Hockey: India register 5th successive win in Asian Champions Trophy in Jalandhar",
+   "url": "https://newsonair.gov.in/india-register-5th-successive-win-in-asian-champions-trophy-in-jalandhar/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "UNBEATEN",
+  "clues": {
+   "direct": "Without a single defeat, like India in the Asian Champions Trophy league stage",
+   "medium": "India's status after five league matches in Jalandhar",
+   "oblique": "Five played, five won: India's loss column stayed empty, making them this"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Hockey: India register 5th successive win in Asian Champions Trophy in Jalandhar",
+   "url": "https://newsonair.gov.in/india-register-5th-successive-win-in-asian-champions-trophy-in-jalandhar/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "MOHALI",
+  "clues": {
+   "direct": "Punjab city hosting the Asian Champions Trophy semi-finals and medal matches",
+   "medium": "India and Korea meet again here, at the stadium named after Balbir Singh Senior"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Hockey: India register 5th successive win in Asian Champions Trophy in Jalandhar",
+   "url": "https://newsonair.gov.in/india-register-5th-successive-win-in-asian-champions-trophy-in-jalandhar/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "PISTOL",
+  "clues": {
+   "direct": "Handgun used by India's men to win 50 metre team gold in Doha",
+   "medium": "Ravinder, Saurabh and Amanpreet won team gold with this over 50 metres",
+   "oblique": "Ravinder's sidearm struck team gold, but his event has no Olympic place"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India bag gold and two silver medals at ISSF World Championships in Doha",
+   "url": "https://newsonair.gov.in/shooting-indian-troika-clinches-team-gold-in-mens-50m-pistol/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "RIFLE",
+  "clues": {
+   "direct": "Long-barrelled gun with which Elavenil Valarivan's trio won team silver in Doha",
+   "medium": "Elavenil, Sonam and Shambhavi took 10 metre team silver with this",
+   "oblique": "Elavenil's trio shouldered it, added air, and came away with silver"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India bag gold and two silver medals at ISSF World Championships in Doha",
+   "url": "https://newsonair.gov.in/shooting-indian-troika-clinches-team-gold-in-mens-50m-pistol/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "DOHA",
+  "clues": {
+   "direct": "Qatar's capital, where India won men's team gold at the shooting World Championships",
+   "medium": "Ravinder Singh won a team gold and an individual silver in this city",
+   "oblique": "Gulf city where Indian shooters struck gold rather than oil"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "India bag gold and two silver medals at ISSF World Championships in Doha",
+   "url": "https://newsonair.gov.in/shooting-indian-troika-clinches-team-gold-in-mens-50m-pistol/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "MAXWELL",
+  "clues": {
+   "direct": "Australian all-rounder who has retired from international cricket after 14 years",
+   "medium": "He leaves international cricket with 3,990 ODI runs and 136 wickets",
+   "oblique": "Australia's 'Big Show' closes after 149 ODIs and 130 T20Is"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Australian cricketer Glenn Maxwell announces retirement from international cricket",
+   "url": "https://newsonair.gov.in/australian-cricketer-glenn-maxwell-announces-retirement-from-international-cricket/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "CURTAIN",
+  "clues": {
+   "direct": "Stage drape that Glenn Maxwell figuratively brought down on his international career",
+   "medium": "Maxwell brought this down on 14 years of playing for Australia",
+   "oblique": "It falls in theatres, and now on Maxwell's 14-year Australian show"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Australian cricketer Glenn Maxwell announces retirement from international cricket",
+   "url": "https://newsonair.gov.in/australian-cricketer-glenn-maxwell-announces-retirement-from-international-cricket/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "LEGACY",
+  "clues": {
+   "direct": "Lasting contribution left behind, in Glenn Maxwell's case built on breathtaking strokeplay",
+   "medium": "Retiring Maxwell leaves one built on match-winning performances",
+   "oblique": "What Maxwell bequeaths to cricket, no will required"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Australian cricketer Glenn Maxwell announces retirement from international cricket",
+   "url": "https://newsonair.gov.in/australian-cricketer-glenn-maxwell-announces-retirement-from-international-cricket/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "SQUASH",
+  "clues": {
+   "direct": "Racquet sport in which Velavan Senthilkumar won the Czech Open",
+   "medium": "Velavan Senthilkumar overcame Scotland's Greg Lobban in a final of this",
+   "oblique": "Sounds like a fruity drink, but it earned Senthilkumar a title in Brno"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Squash: V. Senthilkumar clinches second PSA Copper-Level title at Czech Open",
+   "url": "https://newsonair.gov.in/squash-v-senthilkumar-clinches-second-psa-copper-level-title-at-czech-open/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "COPPER",
+  "clues": {
+   "direct": "Reddish metal naming the PSA level of Senthilkumar's Czech Open title",
+   "medium": "Senthilkumar's wins in Brno and Budapest were both at this PSA level",
+   "oblique": "Not gold, silver or bronze, yet Senthilkumar finished first for it in Brno"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Squash: V. Senthilkumar clinches second PSA Copper-Level title at Czech Open",
+   "url": "https://newsonair.gov.in/squash-v-senthilkumar-clinches-second-psa-copper-level-title-at-czech-open/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "BUDAPEST",
+  "clues": {
+   "direct": "Hungarian capital where Senthilkumar won an August title before his Czech Open triumph",
+   "medium": "Before Brno, Senthilkumar won his first Copper-level crown in this city",
+   "oblique": "Senthilkumar's August on the Danube set up a Czech encore"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Squash: V. Senthilkumar clinches second PSA Copper-Level title at Czech Open",
+   "url": "https://newsonair.gov.in/squash-v-senthilkumar-clinches-second-psa-copper-level-title-at-czech-open/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "WUSHU",
+  "clues": {
+   "direct": "Chinese martial art in which Rajkumari Chanu won Youth Olympic bronze",
+   "medium": "Rajkumari Chanu scored 18.39 in the Changquan category of this",
+   "oblique": "Chanu's 18.39 routine had Chinese roots and a bronze finish"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Rajkumari Chanu wins bronze in Women’s Wushu event at Youth Olympic Games",
+   "url": "https://newsonair.gov.in/rajkumari-chanu-wins-bronze-in-womens-wushu-event-at-youth-olympic-games/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "JUDO",
+  "clues": {
+   "direct": "Japanese martial art in which Khushbu Darjada won Youth Olympic silver",
+   "medium": "Khushbu Darjada took 63-kilogram silver in this at the Youth Olympics",
+   "oblique": "Khushbu's grip on silver came in a sport of throws and holds"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Rajkumari Chanu wins bronze in Women’s Wushu event at Youth Olympic Games",
+   "url": "https://newsonair.gov.in/rajkumari-chanu-wins-bronze-in-womens-wushu-event-at-youth-olympic-games/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "FREESTYLE",
+  "clues": {
+   "direct": "Swimming event, usually front crawl, that brought Dhinidhi Desinghu 100-metre bronze",
+   "oblique": "Dhinidhi's route to bronze suggests swimmers may please themselves"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Rajkumari Chanu wins bronze in Women’s Wushu event at Youth Olympic Games",
+   "url": "https://newsonair.gov.in/rajkumari-chanu-wins-bronze-in-womens-wushu-event-at-youth-olympic-games/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "DAKAR",
+  "clues": {
+   "direct": "Senegal's capital, where Rajkumari Chanu won a Youth Olympic bronze",
+   "medium": "Chanu, Khushbu and Dhinidhi won Youth Olympic medals in this city",
+   "oblique": "Once a famous rally's finish line, now where young Indians collect Olympic medals"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Rajkumari Chanu wins bronze in Women’s Wushu event at Youth Olympic Games",
+   "url": "https://newsonair.gov.in/rajkumari-chanu-wins-bronze-in-womens-wushu-event-at-youth-olympic-games/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "GONDHAL",
+  "clues": {
+   "direct": "Santosh Davakhar's film, India's official entry for the Best International Feature Oscar",
+   "medium": "India's Oscar pick, which unfolds over a single night in a 1960s village",
+   "oblique": "All-night village performance that now hopes to keep Hollywood awake"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "OSCAR",
+  "clues": {
+   "direct": "Hollywood award that Santosh Davakhar's village drama is chasing for India",
+   "medium": "Prize sought by both Davakhar's film and Theja Rio's Angh",
+   "oblique": "Golden fellow Davakhar hopes to bring home in March"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "MARATHI",
+  "clues": {
+   "direct": "Maharashtra's language, in which India's official Academy Awards entry was made",
+   "medium": "Original tongue of Davakhar's film, before the Hindi, Tamil and Telugu dubs"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "NAGALAND",
+  "clues": {
+   "direct": "Northeastern state where Theja Rio's Oscar hopeful Angh is set",
+   "medium": "Setting of Angh, the Indian film making an independent Academy Awards bid",
+   "oblique": "Kohima's state gives Davakhar's film a homegrown rival"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "TORONTO",
+  "clues": {
+   "direct": "Canadian city whose film festival gave Angh a major award in September",
+   "medium": "Festival city where Theja Rio's first feature won a big prize",
+   "oblique": "Angh found September glory here, well north of Hollywood"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "CANNES",
+  "clues": {
+   "direct": "French festival town where Davakhar screened his short film Adnyat in 2017",
+   "medium": "Where Davakhar watched close to 40 films in 12 days",
+   "oblique": "Riviera classroom where a visiting short-film maker binged for 12 days"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "NASHIK",
+  "clues": {
+   "direct": "Maharashtra district home to Sinnar, the village of director Davakhar's grandfather",
+   "medium": "District where young Davakhar watched the all-night performances that inspired his film",
+   "oblique": "Wine country where a future director's childhood all-nighters involved no exams"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "FADNAVIS",
+  "clues": {
+   "direct": "Maharashtra Chief Minister whose wife Amruta was named guest at a Mumbai screening",
+   "medium": "Devendra or Amruta, the latter billed to grace Davakhar's private Mumbai show",
+   "oblique": "Political household with a seat at Davakhar's private Mumbai show"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "BIRDMAN",
+  "clues": {
+   "direct": "Hollywood film that, along with 1917, inspired Davakhar's use of long takes",
+   "medium": "Long-take movie that influenced the 24-minute opening of India's Oscar entry",
+   "oblique": "Winged-sounding inspiration for Davakhar's reluctance to cut"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "OBSESSION",
+  "clues": {
+   "direct": "Unhealthy fixation, a theme of Davakhar's film alongside jealousy, greed and power",
+   "medium": "It follows \"Sacred\" in the English title of India's Oscar entry",
+   "oblique": "Davakhar's English title makes this unhealthy preoccupation sound holy"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "JEALOUSY",
+  "clues": {
+   "direct": "Green-eyed emotion Davakhar lists among his film's themes, with greed and power",
+   "medium": "Theme likely to flare when Suman has a husband, suitor and lover",
+   "oblique": "Green-eyed monster lurking among Davakhar's villagers"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "GAMBLE",
+  "clues": {
+   "direct": "Risky bet, as the headline describes the effort behind India's Oscar entry",
+   "medium": "All-risk move by Davakhar, who funded his own film when producers balked",
+   "oblique": "Davakhar's roll of the dice, staked with his construction earnings"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "LOADER",
+  "clues": {
+   "direct": "Worker who shifts goods, teenage Davakhar's job at a textile company"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "TUITIONS",
+  "clues": {
+   "direct": "Private lessons Davakhar helped his mother give to boost family earnings",
+   "oblique": "After-school business in which the future director was mum's assistant"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "DEBUT",
+  "clues": {
+   "direct": "First appearance, as Davakhar's Oscar-bound feature is for him"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "sports",
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "THICKET",
+  "clues": {
+   "direct": "Dense tangle of bushes, a metaphor for the Oscar voters entrants must navigate",
+   "medium": "Overgrown image used for the mass of American voters facing India's entry"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+   "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "VENTURE",
+  "clues": {
+   "direct": "Type of capital for start-ups at the heart of the DFDF-Buimerc pact",
+   "medium": "Kind of capital bringing Dubai's DFDF and Buimerc together",
+   "oblique": "Risky undertaking, or the sort of capital DFDF and Buimerc are backing"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Dubai Future District Fund and Buimerc agree on strategic cooperation to boost India-UAE innovation ties",
+   "url": "https://newsonair.gov.in/dubai-future-district-fund-and-buimerc-agree-on-strategic-cooperation-to-boost-india-uae-innovation-ties/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "JAISALMER",
+  "clues": {
+   "direct": "Rajasthan's desert city where Rajnath Singh chaired a meeting on modernising the forces",
+   "medium": "Rajasthan city that hosted the defence ministry's Consultative Committee meeting",
+   "oblique": "The Golden City, where Rajnath Singh's panel discussed a modern military"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Raksha Mantri Rajnath Singh says modern warfare now extends to space, cyber and digital domains",
+   "url": "https://newsonair.gov.in/indias-defence-exports-surge-to-over-38-cr-in-2025-26-from-686-cr-in-2013-14-says-rajnath-singh/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "DIWALI",
+  "clues": {
+   "direct": "Festival of Lights celebrated in Dubai by the Indian consulate and seven partner countries",
+   "medium": "Festival that drew over 5,000 Indians and many diplomats together in Dubai",
+   "oblique": "It lit up Dubai's diplomatic calendar, with seven partner nations sharing the glow"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Dubai celebrates Diwali with global community; Diplomats from 18 countries join Indian Consulate in festivities",
+   "url": "https://newsonair.gov.in/dubai-celebrates-diwali-with-global-community-diplomats-from-18-countries-join-indian-consulate-in-festivities/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "RANGOLI",
+  "clues": {
+   "direct": "Colourful floor art that was a competition event at Dubai's Festival of Lights bash",
+   "medium": "Indian consulate's Dubai festivities held contests in dance and this colourful art",
+   "oblique": "Contest at Dubai's consulate festivities where powder, not paint, might win the day"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Dubai celebrates Diwali with global community; Diplomats from 18 countries join Indian Consulate in festivities",
+   "url": "https://newsonair.gov.in/dubai-celebrates-diwali-with-global-community-diplomats-from-18-countries-join-indian-consulate-in-festivities/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "TASHKENT",
+  "clues": {
+   "direct": "Uzbek capital where the Indian Embassy issued advisories for students",
+   "medium": "Central Asian city whose Indian Embassy has issued advisories for students",
+   "oblique": "Would-be doctors should heed advice from India's mission in this Silk Road city"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Centre committed to protecting Indian Medical students from exploitation in Uzbekistan by unscrupulous elements: MEA",
+   "url": "https://newsonair.gov.in/mea-urges-indian-students-to-study-advisories-before-pursuing-higher-education-abroad/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "HORMUZ",
+  "clues": {
+   "direct": "Strait that US-Iran diplomacy aims to reopen, home to Qeshm Island",
+   "medium": "Qeshm Island's waterway, which diplomats hope to see reopened",
+   "oblique": "Washington and Tehran must find common ground before this narrow water reopens"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "US-Iran tensions escalate after reported Qeshm island strike",
+   "url": "https://newsonair.gov.in/us-iran-tensions-escalate-after-reported-qeshm-island-strike/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "TRUMP",
+  "clues": {
+   "direct": "US President who said Iran wanted an agreement as soon as possible",
+   "medium": "Vance's boss, who indicated a settlement with Iran could be possible",
+   "oblique": "Leader with a winning card's name, hinting at a deal with Tehran"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "US-Iran tensions escalate after reported Qeshm island strike",
+   "url": "https://newsonair.gov.in/us-iran-tensions-escalate-after-reported-qeshm-island-strike/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "NIFTY",
+  "clues": {
+   "direct": "NSE's benchmark index, whose GIFT City futures now begin trading at 5:15 am",
+   "medium": "Index whose GIFT futures now start at 5:15 am, not 6:30",
+   "oblique": "Smart-sounding index that now wakes up earlier in GIFT City"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "NSE International Exchange extends trading hours to facilitate international investors",
+   "url": "https://newsonair.gov.in/nse-international-exchange-extends-trading-hours-to-facilitate-international-investors/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "PIRATES",
+  "clues": {
+   "direct": "Armed sea robbers from whom the Indian Navy freed the fishing vessel Azini",
+   "medium": "Azini's hijackers, overcome by the Indian Navy off Somalia"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Indian Navy successfully liberates fishing vessel, Azini, from armed pirates off coast of Somalia",
+   "url": "https://newsonair.gov.in/indian-navy-successfully-liberates-fishing-vessel-azini-from-armed-pirates-off-coast-of-somalia/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "CLIMATE",
+  "clues": {
+   "direct": "Long-term weather pattern; action on it is COP31's focus in Antalya",
+   "medium": "India wants equitable action on this at COP31 in Antalya",
+   "oblique": "Its change will bring negotiators, India's included, to Antalya this month"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "India to pursue solution-orientated & equitable climate action at COP31 in Antalya, says Environment Minister",
+   "url": "https://newsonair.gov.in/india-to-pursue-solution-orientated-equitable-climate-action-at-cop31-in-antalya-says-environment-minister/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "MODI",
+  "clues": {
+   "direct": "PM under whom India has worked towards restoring around 22 million hectares",
+   "medium": "Bhupender Yadav credited his leadership for India's land restoration progress"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "entertainment",
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India to pursue solution-orientated & equitable climate action at COP31 in Antalya, says Environment Minister",
+   "url": "https://newsonair.gov.in/india-to-pursue-solution-orientated-equitable-climate-action-at-cop31-in-antalya-says-environment-minister/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "SOLAR",
+  "clues": {
+   "direct": "Kind of energy promoted by the international alliance India will lead again",
+   "medium": "International ___ Alliance: body that elected India President for a third straight term"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "India reaffirms its commitment towards advancing international solar cooperation, says Pralhad Joshi",
+   "url": "https://newsonair.gov.in/india-reaffirms-its-commitment-towards-advancing-international-solar-cooperation-says-pralhad-joshi/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "FIJI",
+  "clues": {
+   "direct": "Pacific island nation where India-led alliance projects help power clinics and schools",
+   "medium": "Like Madagascar and Seychelles, it gained from sun-power projects cited by Pralhad Joshi",
+   "oblique": "Rugby-loving islands where sunshine helps schools and clinics, as Pralhad Joshi noted"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India reaffirms its commitment towards advancing international solar cooperation, says Pralhad Joshi",
+   "url": "https://newsonair.gov.in/india-reaffirms-its-commitment-towards-advancing-international-solar-cooperation-says-pralhad-joshi/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "PATENT",
+  "clues": {
+   "direct": "Inventor's legal right; applications for it count in NITI Aayog's new state scoreboard",
+   "medium": "Applications for this help measure states on NITI Aayog's new scoreboard",
+   "oblique": "Bright idea's bodyguard, now helping states score with NITI Aayog"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "NITI Aayog launches India Science and Technology Scoreboard to assess performance of States and UTs",
+   "url": "https://newsonair.gov.in/niti-aayog-launches-india-science-and-technology-scoreboard-to-assess-performance-of-states-and-uts/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "COSMETICS",
+  "clues": {
+   "direct": "Beauty products such as lipstick that may soon enter India through more import hubs",
+   "medium": "Along with drugs and medical devices, these may get more import entry points"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Centre Proposes expansion of authorised import hubs for drugs, medical devices and cosmetics to streamline healthcare supply chains",
+   "url": "https://newsonair.gov.in/union-ministry-of-health-and-family-welfare-proposes-amendment-to-rule-43a-of-drugs-rules-1945/",
+   "published_date": "2026-11-03"
+  }
+ },
+ {
+  "answer": "REGULATOR",
+  "clues": {
+   "direct": "Official watchdog, like Nepal's aviation body now investigating a helicopter collision",
+   "oblique": "Nepal's aviation rule-keeper, now seeking answers near Everest"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Nepal launches investigation into helicopter collision",
+   "url": "https://newsonair.gov.in/nepal-launches-investigation-into-helicopter-collision/",
+   "published_date": "2026-11-03"
+  }
+ }
+]

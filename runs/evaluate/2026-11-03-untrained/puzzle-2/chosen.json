@@ -1,0 +1,191 @@
+[
+ {
+  "puzzle_id": "test-2026-11-03-untrained-2",
+  "news_date": "2026-11-03",
+  "grid": [
+   "#########",
+   "P#######C",
+   "I##R#JUDO",
+   "SOLAR###P",
+   "T##N####P",
+   "O##GAMBLE",
+   "L##O#O##R",
+   "###L#D###",
+   "#TUITIONS"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 2,
+    "col": 1,
+    "answer": "PISTOL",
+    "clue": "Ravinder, Saurabh and Amanpreet won team gold with this over 50 metres",
+    "topic": "sports",
+    "source": {
+     "title": "India bag gold and two silver medals at ISSF World Championships in Doha",
+     "url": "https://newsonair.gov.in/shooting-indian-troika-clinches-team-gold-in-mens-50m-pistol/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "COPPER",
+    "clue": "Senthilkumar's wins in Brno and Budapest were both at this PSA level",
+    "topic": "sports",
+    "source": {
+     "title": "Squash: V. Senthilkumar clinches second PSA Copper-Level title at Czech Open",
+     "url": "https://newsonair.gov.in/squash-v-senthilkumar-clinches-second-psa-copper-level-title-at-czech-open/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "answer": "RANGOLI",
+    "clue": "Colourful floor art that was a competition event at Dubai's Festival of Lights bash",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Dubai celebrates Diwali with global community; Diplomats from 18 countries join Indian Consulate in festivities",
+     "url": "https://newsonair.gov.in/dubai-celebrates-diwali-with-global-community-diplomats-from-18-countries-join-indian-consulate-in-festivities/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 3,
+    "col": 6,
+    "answer": "JUDO",
+    "clue": "Khushbu Darjada took 63-kilogram silver in this at the Youth Olympics",
+    "topic": "sports",
+    "source": {
+     "title": "Rajkumari Chanu wins bronze in Women’s Wushu event at Youth Olympic Games",
+     "url": "https://newsonair.gov.in/rajkumari-chanu-wins-bronze-in-womens-wushu-event-at-youth-olympic-games/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "SOLAR",
+    "clue": "Kind of energy promoted by the international alliance India will lead again",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India reaffirms its commitment towards advancing international solar cooperation, says Pralhad Joshi",
+     "url": "https://newsonair.gov.in/india-reaffirms-its-commitment-towards-advancing-international-solar-cooperation-says-pralhad-joshi/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 6,
+    "col": 4,
+    "answer": "GAMBLE",
+    "clue": "Risky bet, as the headline describes the effort behind India's Oscar entry",
+    "topic": "entertainment",
+    "source": {
+     "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+     "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "7D",
+    "direction": "down",
+    "row": 6,
+    "col": 6,
+    "answer": "MODI",
+    "clue": "PM under whom India has worked towards restoring around 22 million hectares",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India to pursue solution-orientated & equitable climate action at COP31 in Antalya, says Environment Minister",
+     "url": "https://newsonair.gov.in/india-to-pursue-solution-orientated-equitable-climate-action-at-cop31-in-antalya-says-environment-minister/",
+     "published_date": "2026-11-03"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 2,
+    "answer": "TUITIONS",
+    "clue": "Private lessons Davakhar helped his mother give to boost family earnings",
+    "topic": "entertainment",
+    "source": {
+     "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+     "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+     "published_date": "2026-11-03"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "MODI": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment",
+    "current_affairs"
+   ]
+  },
+  "GAMBLE": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "COPPER": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "JUDO": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "RANGOLI": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "SOLAR": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "PISTOL": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "TUITIONS": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  }
+ }
+]

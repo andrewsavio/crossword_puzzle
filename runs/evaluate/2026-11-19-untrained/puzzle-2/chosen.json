@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "test-2026-11-19-untrained-2",
+  "news_date": "2026-11-19",
+  "grid": [
+   "#BUMRAH##",
+   "#A#######",
+   "#D###H###",
+   "#M#S#U###",
+   "WINTER###",
+   "#N#U#D###",
+   "#TAMIL#G#",
+   "#O#P#E#O#",
+   "#N#S#SHAH"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 2,
+    "answer": "BUMRAH",
+    "clue": "Indian fast bowler Jasprit, who took three wickets on Day 1 in Wellington",
+    "topic": "sports",
+    "source": {
+     "title": "Test Cricket: New Zealand at 243 runs after losing 5 wickets at stumps on Day first against India",
+     "url": "https://newsonair.gov.in/mens-cricket-new-zealand-score-243-5-against-india-on-day-1-of-first-test/",
+     "published_date": "2026-11-19"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 2,
+    "answer": "BADMINTON",
+    "clue": "Satwik and Chirag's game, which took them to Hong Kong's last eight",
+    "topic": "sports",
+    "source": {
+     "title": "India defeat Malaysia to enter quarterfinals of Hong Kong Open badminton tournament",
+     "url": "https://newsonair.gov.in/india-defeat-malaysia-to-enter-quarterfinals-of-hong-kong-open-badminton-tournament/",
+     "published_date": "2026-11-19"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 3,
+    "col": 6,
+    "answer": "HURDLES",
+    "clue": "Vithya Ramraj, one of TIME's Phenoms, holds the national record in this event",
+    "topic": "sports",
+    "source": {
+     "title": "Nine Indian sporting stars shine in TIME100 Next India list",
+     "url": "https://newsonair.gov.in/nine-indian-sporting-stars-shine-in-time100-next-india-list/",
+     "published_date": "2026-11-19"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 4,
+    "col": 4,
+    "answer": "STUMPS",
+    "clue": "Nicholls was 113 not out when this was called in Wellington",
+    "topic": "sports",
+    "source": {
+     "title": "Test Cricket: New Zealand at 243 runs after losing 5 wickets at stumps on Day first against India",
+     "url": "https://newsonair.gov.in/mens-cricket-new-zealand-score-243-5-against-india-on-day-1-of-first-test/",
+     "published_date": "2026-11-19"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "WINTER",
+    "clue": "When woollens come out and Delhi's road-sweeping machines go on double shift",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Environment Minister Bhupendra Yadav reviews preparedness of Winter Action Plans for Delhi-NCR pollution control",
+     "url": "https://newsonair.gov.in/environment-minister-bhupendra-yadav-reviews-preparedness-of-winter-action-plans-for-delhi-ncr-pollution-control/",
+     "published_date": "2026-11-19"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 7,
+    "col": 2,
+    "answer": "TAMIL",
+    "clue": "Thiruvalluvar's tongue gets five chances to speak at IFFI 2026",
+    "topic": "entertainment",
+    "source": {
+     "title": "IFFI 2026 to showcase five Tamil and six Telugu films exploring diverse themes",
+     "url": "https://newsonair.gov.in/iffi-2026-to-showcase-five-tamil-and-six-telugu-films-exploring-diverse-themes/",
+     "published_date": "2026-11-19"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 7,
+    "col": 8,
+    "answer": "GOA",
+    "clue": "Indian state hosting the 57th IFFI",
+    "topic": "entertainment",
+    "source": {
+     "title": "IFFI: Goa prepares to welcome global film community for nine days of cinematic experiences",
+     "url": "https://newsonair.gov.in/57th-iffi-to-begin-tomorrow-in-goa-with-stories-without-borders-as-its-theme/",
+     "published_date": "2026-11-19"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 6,
+    "answer": "SHAH",
+    "clue": "Cabinet minister who wants police stations everywhere reading from the same page",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Govt developing integrated system to enable police stations to work under unified anti-terror strategy: HM Amit Shah",
+     "url": "https://newsonair.gov.in/hm-amit-shah-inaugurates-6th-anti-terror-conference-in-new-delhi/",
+     "published_date": "2026-11-19"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "TAMIL": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "STUMPS": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "HURDLES": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "BADMINTON": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "BUMRAH": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "SHAH": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "GOA": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "WINTER": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  }
+ }
+]

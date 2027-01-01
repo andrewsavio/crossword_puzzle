@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "6D",
+    "guess": "GOA"
+   },
+   {
+    "word": "3D",
+    "guess": "STUMPS"
+   },
+   {
+    "word": "1A",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "5A",
+    "guess": "TAMIL"
+   },
+   {
+    "word": "7A",
+    "guess": "SHAH"
+   },
+   {
+    "word": "1D",
+    "guess": "BADMINTON"
+   },
+   {
+    "word": "2D",
+    "guess": "HURDLES"
+   },
+   {
+    "word": "4A",
+    "guess": "WINTER"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 8
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "6D",
+    "guess": "GOA"
+   },
+   {
+    "word": "5A",
+    "guess": "TAMIL"
+   },
+   {
+    "word": "7A",
+    "guess": "SHAH"
+   },
+   {
+    "word": "3D",
+    "guess": "STUMPS"
+   },
+   {
+    "word": "4A",
+    "guess": "WINTER"
+   },
+   {
+    "word": "1D",
+    "guess": "BADMINTON"
+   },
+   {
+    "word": "2D",
+    "guess": "HURDLES"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "6D",
+    "guess": "GOA"
+   },
+   {
+    "word": "5A",
+    "guess": "TAMIL"
+   },
+   {
+    "word": "1D",
+    "guess": "BADMINTON"
+   },
+   {
+    "word": "7A",
+    "guess": "SHAH"
+   },
+   {
+    "word": "3D",
+    "guess": "STUMPS"
+   },
+   {
+    "word": "4A",
+    "guess": "WINTER"
+   },
+   {
+    "word": "2D",
+    "guess": "HURDLES"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

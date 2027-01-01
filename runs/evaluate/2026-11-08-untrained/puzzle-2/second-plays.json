@@ -1,0 +1,111 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "4D",
+    "guess": "TOSS"
+   },
+   {
+    "word": "7A",
+    "guess": "MILESTONE"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "PANDEMIC"
+   },
+   {
+    "word": "5D",
+    "guess": "QUEEN"
+   },
+   {
+    "word": "8A",
+    "guess": "HINDI"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "MARIGOLD"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "MARIGOLD"
+   },
+   {
+    "word": "6A",
+    "guess": "RANGOLI"
+   },
+   {
+    "word": "8A",
+    "guess": "HINDI"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": "TOSS"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+ }
+]

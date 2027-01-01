@@ -1,0 +1,892 @@
+[
+ {
+  "answer": "RONALDO",
+  "clues": {
+   "direct": "Portugal's record scorer who announced his international retirement at 41",
+   "medium": "He sits on 985 career goals, but will add none for Portugal",
+   "oblique": "Fifteen short of a thousand, but no more for his country"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Cristiano Ronaldo announces retirement from international football",
+   "url": "https://newsonair.gov.in/ronaldo-announces-retirement-from-international-football/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "PORTUGAL",
+  "clues": {
+   "direct": "European country whose No. 7 jersey Cristiano Ronaldo will no longer wear",
+   "medium": "Its football federation expressed \"immense admiration\" for a retiring star",
+   "oblique": "After 146 goals from one man, this nation needs a new No. 7"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Cristiano Ronaldo announces retirement from international football",
+   "url": "https://newsonair.gov.in/ronaldo-announces-retirement-from-international-football/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "MESSI",
+  "clues": {
+   "direct": "Argentina great who ended his international career with a send-off match last month",
+   "medium": "He bowed out of international football shortly before Ronaldo did",
+   "oblique": "Even in leaving the international stage, he got there before Ronaldo"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Cristiano Ronaldo announces retirement from international football",
+   "url": "https://newsonair.gov.in/ronaldo-announces-retirement-from-international-football/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "SHIRT",
+  "clues": {
+   "direct": "Garment numbered 7 that Ronaldo is handing back to his national team",
+   "medium": "Ronaldo says the day has come to hand back his No. 7 ___",
+   "oblique": "Seven's up: Ronaldo is returning this, and not to the laundry"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Cristiano Ronaldo announces retirement from international football",
+   "url": "https://newsonair.gov.in/ronaldo-announces-retirement-from-international-football/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "FAREWELL",
+  "clues": {
+   "direct": "Goodbye; the kind of match Messi had with Argentina last month",
+   "medium": "Messi got this sort of match for his country; Ronaldo did not",
+   "oblique": "Messi's was a much anticipated match; Ronaldo's was a social media post"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Cristiano Ronaldo announces retirement from international football",
+   "url": "https://newsonair.gov.in/ronaldo-announces-retirement-from-international-football/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "CHENNAI",
+  "clues": {
+   "direct": "Tamil Nadu capital where Maaya Rajeshwaran reached a WTA quarter-final",
+   "medium": "Host city of the Open where a 17-year-old Indian made the last eight",
+   "oblique": "Southern city where the world No. 669 made a mockery of rankings"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Maaya Rajeshwaran becomes first Indian woman since Sania Mirza to reach WTA quarter-final",
+   "url": "https://newsonair.gov.in/maaya-rajeshwaran-becomes-first-indian-woman-since-sania-mirza-to-reach-wta-quarter-final/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "MIRZA",
+  "clues": {
+   "direct": "Sania, India's last woman in a WTA singles quarter-final before Maaya Rajeshwaran",
+   "medium": "Her 2012 Pattaya Open run is the feat Maaya has finally matched",
+   "oblique": "After nearly 15 years, her last-eight feat has teenage company"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Maaya Rajeshwaran becomes first Indian woman since Sania Mirza to reach WTA quarter-final",
+   "url": "https://newsonair.gov.in/maaya-rajeshwaran-becomes-first-indian-woman-since-sania-mirza-to-reach-wta-quarter-final/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "TENNIS",
+  "clues": {
+   "direct": "Racquet sport in which 17-year-old Maaya Rajeshwaran reached a WTA quarter-final",
+   "medium": "Maaya's sport, in which she beat Poland's Falkowska 6-4, 6-3",
+   "oblique": "Where love means nothing, and a 669th-ranked teenager can beat the 277th"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Maaya Rajeshwaran becomes first Indian woman since Sania Mirza to reach WTA quarter-final",
+   "url": "https://newsonair.gov.in/maaya-rajeshwaran-becomes-first-indian-woman-since-sania-mirza-to-reach-wta-quarter-final/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "DOUBLES",
+  "clues": {
+   "direct": "Format for pairs in which Maaya won a title with Yelyzaveta Kotliar",
+   "oblique": "Maaya needed a Ukrainian's help to win this title"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Maaya Rajeshwaran becomes first Indian woman since Sania Mirza to reach WTA quarter-final",
+   "url": "https://newsonair.gov.in/maaya-rajeshwaran-becomes-first-indian-woman-since-sania-mirza-to-reach-wta-quarter-final/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "DHAKA",
+  "clues": {
+   "direct": "Bangladesh's capital, where India beat Pakistan 3-2 in the SAFF Championship",
+   "medium": "India's footballers edged Pakistan at this city's National Stadium",
+   "oblique": "Capital where India's three-goal cushion nearly burst against Pakistan"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India defeat Pakistan 3-2 in SAFF Championship",
+   "url": "https://newsonair.gov.in/india-to-open-saff-championship-title-defence-against-pakistan-in-dhaka/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "PENALTY",
+  "clues": {
+   "direct": "Spot kick that Pakistan's Shayak Dost failed to convert against India",
+   "medium": "Shayak Dost missed one in the 34th minute against India",
+   "oblique": "Pakistan's Dost proved India's friend when he wasted this"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India defeat Pakistan 3-2 in SAFF Championship",
+   "url": "https://newsonair.gov.in/india-to-open-saff-championship-title-defence-against-pakistan-in-dhaka/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "STOPPAGE",
+  "clues": {
+   "direct": "___ time: added minutes in which Pakistan scored twice against India",
+   "medium": "Both of Pakistan's goals against India came in this kind of time",
+   "oblique": "Ironically named time when Pakistan's scoring against India finally started"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India defeat Pakistan 3-2 in SAFF Championship",
+   "url": "https://newsonair.gov.in/india-to-open-saff-championship-title-defence-against-pakistan-in-dhaka/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "DOHA",
+  "clues": {
+   "direct": "Qatar's capital, where India's shooters won a World Championship team medal",
+   "medium": "Gulf city where Manu, Suruchi and Sainyam finished second to China",
+   "oblique": "Gulf city where India's shooting trio aimed high and China aimed higher"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India strike silver at ISSF World Shooting Championships",
+   "url": "https://newsonair.gov.in/india-strike-silver-at-issf-world-shooting-championships/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "BHAKER",
+  "clues": {
+   "direct": "Manu, the Indian shooter in the medal-winning women's air pistol team",
+   "medium": "She shared a team medal with Suruchi Singh and Sainyam in Doha",
+   "oblique": "Team joy, solo heartbreak: Suruchi and she both missed Los Angeles quota places"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India strike silver at ISSF World Shooting Championships",
+   "url": "https://newsonair.gov.in/india-strike-silver-at-issf-world-shooting-championships/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "SILVER",
+  "clues": {
+   "direct": "Medal India's women won in the 10-metre air pistol team event",
+   "medium": "India now has three medals of this colour at Doha's shooting championships",
+   "oblique": "China's golden aim left India's shooting trio with this lining"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "India strike silver at ISSF World Shooting Championships",
+   "url": "https://newsonair.gov.in/india-strike-silver-at-issf-world-shooting-championships/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "PISTOL",
+  "clues": {
+   "direct": "Handgun whose air version brought India's women's trio a medal in Doha",
+   "medium": "Manu Bhaker's team won a medal in the 10-metre air ___",
+   "oblique": "Air apparent: India's trio held this steady to finish second in Doha"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India strike silver at ISSF World Shooting Championships",
+   "url": "https://newsonair.gov.in/india-strike-silver-at-issf-world-shooting-championships/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "RAMAYANA",
+  "clues": {
+   "direct": "Ancient epic brought to the screen in two parts by Nitesh Tiwari",
+   "medium": "Ranbir Kapoor and Sai Pallavi lead this 195-minute film; part two is due 2028",
+   "oblique": "Valmiki's tale gets Hollywood-style gloss, but its big battle must wait until 2028"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+   "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "RAAVAN",
+  "clues": {
+   "direct": "Ten-headed king of Lanka, played by Yash in Nitesh Tiwari's film",
+   "medium": "Yash's self-made, gold-loving ruler, with whom the film unusually begins",
+   "oblique": "With ten heads, he easily overshadows the hero of a 195-minute spectacle"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+   "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "AYODHYA",
+  "clues": {
+   "direct": "Dashrath's kingdom, from which Ranbir Kapoor's character is exiled in Nitesh Tiwari's film",
+   "medium": "Where Nitesh Tiwari's epic slows down after its rousing introduction",
+   "oblique": "Palace intrigue here costs Arun Govil's screen heir his home for 14 years"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+   "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "RAHMAN",
+  "clues": {
+   "direct": "Oscar-winning composer whose songs for Nitesh Tiwari's epic were called indifferent",
+   "medium": "He shares musical duties with Hans Zimmer on Ranbir Kapoor's new epic",
+   "oblique": "Jai Ho man whose tunes left a critic of Yash's new film unmoved"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+   "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "LAKSHMAN",
+  "clues": {
+   "direct": "Loyal brother played by Ravie Dubey, exiled with Ranbir Kapoor's hero",
+   "medium": "Ravie Dubey's plucky, irreverent role in Nitesh Tiwari's epic",
+   "oblique": "Sibling who brings rare laughs to Nitesh Tiwari's very solemn epic"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+   "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "JATAYU",
+  "clues": {
+   "direct": "Mythical vulture voiced by Anupam Kher in Nitesh Tiwari's epic",
+   "medium": "Anupam Kher lends his voice to this foe of Yash's character",
+   "oblique": "Anupam Kher wings it, vocally, in a battle with a ten-headed king"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+   "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "CHARIOT",
+  "clues": {
+   "direct": "Ancient wheeled vehicle, a flying one in which Yash's character abducts Sita"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+   "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "GOLD",
+  "clues": {
+   "direct": "Precious metal worn by Yash's Lankan king and his citizens",
+   "medium": "Yash's king ensures his citizens are decked in this, just as he is",
+   "oblique": "Yash's Lankan king sets a dress code that would thrill any jeweller"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "sports",
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+   "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "OGRES",
+  "clues": {
+   "direct": "Monstrous giants of folklore, outsized and Hollywood-inspired in Nitesh Tiwari's epic",
+   "medium": "Outsized Hollywood-style creatures that punctuate Nitesh Tiwari's mythological film",
+   "oblique": "Shrek's kind, seemingly imported from Hollywood for Ranbir Kapoor's mythological outing"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+   "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "NETFLIX",
+  "clues": {
+   "direct": "Streaming service showing Ritesh Menon's 61-minute film about a family's new home",
+   "medium": "Where to watch Manoj Pahwa and Neelu Kohli as reluctant posh-complex residents",
+   "oblique": "No binge needed: its Hindi offering with Manoj Pahwa lasts just 61 minutes"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Dilwali Diwali’ review: For once, a film is too short to realise its ambitions",
+   "url": "https://scroll.in/reel/1096857/dilwali-diwali-review-for-once-a-film-is-too-short-to-release-its-ambitions",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "NORWAY",
+  "clues": {
+   "direct": "Scandinavian country where engineer Ansh lives in Ritesh Menon's 61-minute film",
+   "medium": "Nordic base of Ansh, the engineer who video-calls his parents",
+   "oblique": "Land of fjords, and of a son unaware that his parents sneak out"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Dilwali Diwali’ review: For once, a film is too short to realise its ambitions",
+   "url": "https://scroll.in/reel/1096857/dilwali-diwali-review-for-once-a-film-is-too-short-to-release-its-ambitions",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "MUMBAI",
+  "clues": {
+   "direct": "Maharashtra's capital, where Ansh buys his family a posh new flat",
+   "medium": "City where Manoj Pahwa's Sudhir prefers his old house to a posh complex",
+   "oblique": "Maximum City, where one screen family finds minimum charm in moving upmarket"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment",
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Dilwali Diwali’ review: For once, a film is too short to realise its ambitions",
+   "url": "https://scroll.in/reel/1096857/dilwali-diwali-review-for-once-a-film-is-too-short-to-release-its-ambitions",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "APARTMENT",
+  "clues": {
+   "direct": "Home in a posh complex that engineer Ansh buys for his family",
+   "medium": "Ansh's generous purchase, which his parents keep sneaking away from",
+   "oblique": "Son's lofty gift, to which his family dashes whenever he video-calls"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Dilwali Diwali’ review: For once, a film is too short to realise its ambitions",
+   "url": "https://scroll.in/reel/1096857/dilwali-diwali-review-for-once-a-film-is-too-short-to-release-its-ambitions",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "TIZZY",
+  "clues": {
+   "direct": "State of nervous agitation Ansh's parents enter on hearing he will visit"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Dilwali Diwali’ review: For once, a film is too short to realise its ambitions",
+   "url": "https://scroll.in/reel/1096857/dilwali-diwali-review-for-once-a-film-is-too-short-to-release-its-ambitions",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "NOSTALGIA",
+  "clues": {
+   "direct": "Wistful longing for the past, felt by Manoj Pahwa's Sudhir in a 61-minute film",
+   "medium": "Sudhir's feeling for the good old times, left underexplored in Ritesh Menon's film",
+   "oblique": "Even a posh new flat can't cure Sudhir of this backward-looking ache"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "‘Dilwali Diwali’ review: For once, a film is too short to realise its ambitions",
+   "url": "https://scroll.in/reel/1096857/dilwali-diwali-review-for-once-a-film-is-too-short-to-release-its-ambitions",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "ODISHA",
+  "clues": {
+   "direct": "Eastern state where a 4-million-tonne oil storage facility is proposed at Chandikhol",
+   "medium": "State whose Chandikhol site was pitched to energy investors in Abu Dhabi",
+   "oblique": "Jagannath's home state may soon save four million tonnes for an oily day"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India highlights investment opportunities in energy sector at ADIPEC",
+   "url": "https://newsonair.gov.in/india-highlights-investment-opportunities-in-energy-sector-at-adipec/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "SAMUDRA",
+  "clues": {
+   "direct": "Hindi word for sea that begins India's 8.8-billion-dollar deepwater exploration programme, ___ Manthan",
+   "medium": "___ Manthan, the offshore exploration plan pitched to investors in Abu Dhabi",
+   "oblique": "Gods once churned it for nectar; now India invites drillers to seek oil"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India highlights investment opportunities in energy sector at ADIPEC",
+   "url": "https://newsonair.gov.in/india-highlights-investment-opportunities-in-energy-sector-at-adipec/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "SOLAR",
+  "clues": {
+   "direct": "Sun-powered energy whose floating version the Vice President listed among emerging technologies",
+   "medium": "Its floating form was among emerging technologies the Vice President highlighted in Delhi"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Vice President highlights India’s renewable energy progress at Bharat Summit",
+   "url": "https://newsonair.gov.in/vice-president-highlights-indias-renewable-energy-progress-at-bharat-summit/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "HYDROGEN",
+  "clues": {
+   "direct": "Lightest gas, a clean fuel Gadkari says farmers are set to provide",
+   "medium": "Fuel that farmers will soon provide, according to Gadkari in Jaunpur",
+   "oblique": "Number one in the table, and next on the farm, Gadkari told Jaunpur"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Union Minister Nitin Gadkari sets target for road projects worth ₹5 lakh crore in UP",
+   "url": "https://newsonair.gov.in/union-minister-nitin-gadkari-sets-target-for-road-projects-worth-%e2%82%b95-lakh-crore-in-up/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "GADKARI",
+  "clues": {
+   "direct": "Union highways minister who set a ₹5 lakh crore road target for UP",
+   "medium": "Minister who opened the Machhlishahr-Bhadohi road and promised UP many more",
+   "oblique": "He is going the extra mile in UP, with ₹5 lakh crore in mind"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Union Minister Nitin Gadkari sets target for road projects worth ₹5 lakh crore in UP",
+   "url": "https://newsonair.gov.in/union-minister-nitin-gadkari-sets-target-for-road-projects-worth-%e2%82%b95-lakh-crore-in-up/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "DIWALI",
+  "clues": {
+   "direct": "Festival of lights for which Ansh comes home in Ritesh Menon's film",
+   "medium": "Ansh's visit for this occasion sends parents Sudhir and Sukhmani into a panic",
+   "oblique": "Lamps light up, and so does parental panic, when Ansh visits for this"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment",
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "‘Dilwali Diwali’ review: For once, a film is too short to realise its ambitions",
+   "url": "https://scroll.in/reel/1096857/dilwali-diwali-review-for-once-a-film-is-too-short-to-release-its-ambitions",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "GOOGLE",
+  "clues": {
+   "direct": "Search giant whose Arts and Culture arm will help digitise India's heritage",
+   "medium": "Tech company whose arts arm signed a heritage pact with the Culture Ministry",
+   "oblique": "Searching for India's past? This new partner of the Culture Ministry can help"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Culture Ministry signs MoU with Google Arts and Culture to digitise India’s heritage",
+   "url": "https://newsonair.gov.in/culture-ministry-signs-mou-with-google-arts-and-culture-to-digitise-indias-heritage/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "MUSEUM",
+  "clues": {
+   "direct": "Building for historical exhibits, like Yuge Yugeen Bharat in North and South Blocks",
+   "medium": "What Delhi's North and South Blocks are being turned into",
+   "oblique": "Files out, artefacts in: the next posting for North and South Blocks"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Culture Ministry signs MoU with Google Arts and Culture to digitise India’s heritage",
+   "url": "https://newsonair.gov.in/culture-ministry-signs-mou-with-google-arts-and-culture-to-digitise-indias-heritage/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "LICENCE",
+  "clues": {
+   "direct": "Official permit that drugmakers could have suspended at once over substandard medicines",
+   "medium": "Drugmakers failing critical quality tests may see this suspended at once",
+   "oblique": "Fail the quality test, and this paper gets bitter medicine under draft rules"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Govt proposes immediate suspension of manufacturing licence of substandard drugs",
+   "url": "https://newsonair.gov.in/govt-proposes-immediate-suspension-of-manufacturing-licence-of-substandard-drugs/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "DUBLIN",
+  "clues": {
+   "direct": "Irish capital from which a Rome-bound flight was diverted to France",
+   "medium": "Starting point of the Aer Lingus flight that landed safely at Evreux",
+   "oblique": "Rome was the plan, Evreux the detour; where did the Aer Lingus begin?"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Bomb threats target more than a dozen flights across Europe",
+   "url": "https://newsonair.gov.in/bomb-threats-target-more-than-a-dozen-flights-across-europe/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "FODDER",
+  "clues": {
+   "direct": "Cattle feed that the Centre wants states to secure under a rural jobs law",
+   "medium": "Centre's advisory asks states to tackle its scarcity and help livestock owners",
+   "oblique": "Food security of another kind: the Centre wants states to fill the trough"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Centre advises States, UTs to strengthen fodder security under VB-G RAM G Act",
+   "url": "https://newsonair.gov.in/centre-advises-states-uts-to-strengthen-fodder-security-under-vb-g-ram-g-act/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "AGNIPATH",
+  "clues": {
+   "direct": "Four-year military recruitment scheme that the Cabinet has just overhauled",
+   "medium": "Scheme whose willing recruits now have a pathway to permanent military service",
+   "oblique": "Fiery road for young soldiers, now with a longer route to permanence"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Cabinet creates pathway for all Agniveers to be absorbed in defence forces",
+   "url": "https://newsonair.gov.in/agniveers-get-two-year-extension-as-cabinet-approves-extension-of-service-period/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "KNESSET",
+  "clues": {
+   "direct": "Israeli parliament whose factions are meeting President Herzog after an inconclusive election",
+   "medium": "Herzog is consulting its newly elected factions on the next government",
+   "oblique": "House with no clear winner, so its factions keep calling on Herzog"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Israeli President Isaac Herzog holds consultations with Knesset factions",
+   "url": "https://newsonair.gov.in/israeli-president-isaac-herzog-holds-consultations-with-knesset-factions/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "NETANYAHU",
+  "clues": {
+   "direct": "Israeli prime minister endorsed by Likud and Shas to form the next government",
+   "medium": "Likud leader competing with Gadi Eisenkot for the first chance to form government",
+   "oblique": "Incumbent hoping Herzog's consultations end with a familiar face, not Eisenkot's"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Israeli President Isaac Herzog holds consultations with Knesset factions",
+   "url": "https://newsonair.gov.in/israeli-president-isaac-herzog-holds-consultations-with-knesset-factions/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "SENATE",
+  "clues": {
+   "direct": "US upper chamber that Democrats captured in the midterm elections",
+   "medium": "Democrats took control of it, along with the House of Representatives",
+   "oblique": "Upper storey of Congress, with Democrats now holding the keys"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "US President acknowledges Iran war impact on US midterm election results",
+   "url": "https://newsonair.gov.in/us-president-acknowledges-iran-war-impact-on-us-midterm-election-results/",
+   "published_date": "2026-11-05"
+  }
+ },
+ {
+  "answer": "TRUMP",
+  "clues": {
+   "direct": "US President who admitted the Iran war hurt his party in the midterms",
+   "medium": "He said the midterm defeat was no personal rebuke",
+   "oblique": "Card-table winner whose party had a losing hand in the midterms"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "US President acknowledges Iran war impact on US midterm election results",
+   "url": "https://newsonair.gov.in/us-president-acknowledges-iran-war-impact-on-us-midterm-election-results/",
+   "published_date": "2026-11-05"
+  }
+ }
+]

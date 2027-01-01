@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "test-2026-11-05-untrained-2",
+  "news_date": "2026-11-05",
+  "grid": [
+   "##LICENCE",
+   "####H####",
+   "#PENALTY#",
+   "O###R#I##",
+   "D##MIRZA#",
+   "I###O#Z##",
+   "SHIRT#Y##",
+   "H########",
+   "AGNIPATH#"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "answer": "LICENCE",
+    "clue": "Drugmakers failing critical quality tests may see this suspended at once",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Govt proposes immediate suspension of manufacturing licence of substandard drugs",
+     "url": "https://newsonair.gov.in/govt-proposes-immediate-suspension-of-manufacturing-licence-of-substandard-drugs/",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "CHARIOT",
+    "clue": "Ancient wheeled vehicle, a flying one in which Yash's character abducts Sita",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Ramayana: Part 1’ review: A sleek and sumptuous spectacle",
+     "url": "https://scroll.in/reel/1096773/ramayana-part-1-review-a-sleek-and-sumptuous-spectacle",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 2,
+    "answer": "PENALTY",
+    "clue": "Pakistan's Dost proved India's friend when he wasted this",
+    "topic": "sports",
+    "source": {
+     "title": "India defeat Pakistan 3-2 in SAFF Championship",
+     "url": "https://newsonair.gov.in/india-to-open-saff-championship-title-defence-against-pakistan-in-dhaka/",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "TIZZY",
+    "clue": "State of nervous agitation Ansh's parents enter on hearing he will visit",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Dilwali Diwali’ review: For once, a film is too short to realise its ambitions",
+     "url": "https://scroll.in/reel/1096857/dilwali-diwali-review-for-once-a-film-is-too-short-to-release-its-ambitions",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "ODISHA",
+    "clue": "State whose Chandikhol site was pitched to energy investors in Abu Dhabi",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India highlights investment opportunities in energy sector at ADIPEC",
+     "url": "https://newsonair.gov.in/india-highlights-investment-opportunities-in-energy-sector-at-adipec/",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 4,
+    "answer": "MIRZA",
+    "clue": "Sania, India's last woman in a WTA singles quarter-final before Maaya Rajeshwaran",
+    "topic": "sports",
+    "source": {
+     "title": "Maaya Rajeshwaran becomes first Indian woman since Sania Mirza to reach WTA quarter-final",
+     "url": "https://newsonair.gov.in/maaya-rajeshwaran-becomes-first-indian-woman-since-sania-mirza-to-reach-wta-quarter-final/",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 1,
+    "answer": "SHIRT",
+    "clue": "Garment numbered 7 that Ronaldo is handing back to his national team",
+    "topic": "sports",
+    "source": {
+     "title": "Cristiano Ronaldo announces retirement from international football",
+     "url": "https://newsonair.gov.in/ronaldo-announces-retirement-from-international-football/",
+     "published_date": "2026-11-05"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "AGNIPATH",
+    "clue": "Scheme whose willing recruits now have a pathway to permanent military service",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Cabinet creates pathway for all Agniveers to be absorbed in defence forces",
+     "url": "https://newsonair.gov.in/agniveers-get-two-year-extension-as-cabinet-approves-extension-of-service-period/",
+     "published_date": "2026-11-05"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "PENALTY": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  },
+  "TIZZY": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "MIRZA": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "CHARIOT": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "SHIRT": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "LICENCE": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "ODISHA": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "AGNIPATH": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  }
+ }
+]

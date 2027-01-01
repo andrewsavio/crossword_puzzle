@@ -1,0 +1,191 @@
+[
+ {
+  "puzzle_id": "test-2026-11-08-untrained-2",
+  "news_date": "2026-11-08",
+  "grid": [
+   "#PANDEMIC",
+   "######A##",
+   "#S##T#R#Q",
+   "RANGOLI#U",
+   "#R##S#G#E",
+   "MILESTONE",
+   "#S####L#N",
+   "###HINDI#",
+   "#########"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 2,
+    "answer": "PANDEMIC",
+    "clue": "Worldwide Covid outbreak during which Shetty started writing Akka",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Akka’ creator Dharmaraj Shetty: ‘A celebration of women’ and leadership lessons too",
+     "url": "https://scroll.in/reel/1096951/akka-creator-dharmaraj-shetty-a-celebration-of-women-and-leadership-lessons-too",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "MARIGOLD",
+    "clue": "Nepal's loyal companions wore garlands of this on their special day",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Nepal celebrates Kukur Tihar as part of five-day Tihar festival",
+     "url": "https://newsonair.gov.in/nepal-celebrates-kukur-tihar-as-part-of-five-day-tihar-festival/",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 2,
+    "answer": "SARIS",
+    "clue": "Sheetal Sharma chose bright shades and earthy hues for these in Akka",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Akka’ creator Dharmaraj Shetty: ‘A celebration of women’ and leadership lessons too",
+     "url": "https://scroll.in/reel/1096951/akka-creator-dharmaraj-shetty-a-celebration-of-women-and-leadership-lessons-too",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 5,
+    "answer": "TOSS",
+    "clue": "India's Under-19s won this, but not the match, against Pakistan",
+    "topic": "sports",
+    "source": {
+     "title": "India suffer three-wicket defeat to Pakistan in Under-19 Asia Cup",
+     "url": "https://newsonair.gov.in/india-suffer-three-wicket-defeat-to-pakistan-in-under-19-asia-cup/",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 9,
+    "answer": "QUEEN",
+    "clue": "Female monarch, the role Rudra wants for herself in Pernuru",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Akka’ creator Dharmaraj Shetty: ‘A celebration of women’ and leadership lessons too",
+     "url": "https://scroll.in/reel/1096951/akka-creator-dharmaraj-shetty-a-celebration-of-women-and-leadership-lessons-too",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "RANGOLI",
+    "clue": "Floor show that greeted flyers at San Francisco airport this Diwali",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Diwali celebrated across world with greetings from global leaders",
+     "url": "https://newsonair.gov.in/diwali-celebrated-across-world-with-greetings-from-global-leaders/",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "MILESTONE",
+    "clue": "Roadside marker that Adkar and Bhosale hoped to pass on a Chennai court",
+    "topic": "sports",
+    "source": {
+     "title": "Tennis: Vaishnavi Adkar and Rutuja Bhosale to face Swiss duo in Chennai WTA doubles final",
+     "url": "https://newsonair.gov.in/tennis-vaishnavi-adkar-and-rutuja-bhosale-to-face-swiss-duo-in-chennai-wta-doubles-final/",
+     "published_date": "2026-11-08"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 8,
+    "col": 4,
+    "answer": "HINDI",
+    "clue": "Indian language the UAE President used for Diwali wishes, besides Arabic and English",
+    "topic": "current_affairs",
+    "source": {
+     "title": "UAE President, Vice President extend Diwali greetings, wish people good health and prosperity",
+     "url": "https://newsonair.gov.in/uae-president-vice-president-extend-diwali-greetings-wish-people-good-health-and-prosperity/",
+     "published_date": "2026-11-08"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "RANGOLI": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "MARIGOLD": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "MILESTONE": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  },
+  "TOSS": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "PANDEMIC": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "SARIS": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "HINDI": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment",
+    "current_affairs"
+   ]
+  },
+  "QUEEN": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  }
+ }
+]

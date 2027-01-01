@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "KABADDI"
+   },
+   {
+    "word": "4A",
+    "guess": "PETROL"
+   },
+   {
+    "word": "5D",
+    "guess": "SINDHU"
+   },
+   {
+    "word": "3D",
+    "guess": "COMEBACK"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 4
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "5D",
+    "guess": "SINDHU"
+   },
+   {
+    "word": "2D",
+    "guess": "AATISH"
+   },
+   {
+    "word": "1D",
+    "guess": "EXPATS"
+   },
+   {
+    "word": "7A",
+    "guess": "KABADDI"
+   },
+   {
+    "word": "4A",
+    "guess": "PETROL"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "COMEBACK"
+   },
+   {
+    "word": "6A",
+    "guess": "CREDITS"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "PETROL"
+   },
+   {
+    "word": "7A",
+    "guess": "KABADDI"
+   },
+   {
+    "word": "8A",
+    "guess": "CLOCK"
+   },
+   {
+    "word": "5D",
+    "guess": "SINDHU"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "COMEBACK"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": "CREDITS"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

@@ -1,0 +1,115 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "3A",
+    "guess": "ROCKY"
+   },
+   {
+    "word": "4A",
+    "guess": "WUSHU"
+   },
+   {
+    "word": "3D",
+    "guess": "REWARD"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "3A",
+    "guess": "ROCKY"
+   },
+   {
+    "word": "5A",
+    "guess": "TRIPATHI"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": "TIP"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "3A",
+    "guess": "ROCKY"
+   },
+   {
+    "word": "1A",
+    "guess": "KAVACH"
+   },
+   {
+    "word": "2D",
+    "guess": "COASTLINE"
+   },
+   {
+    "word": "6D",
+    "guess": "TIP"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "COPPER"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

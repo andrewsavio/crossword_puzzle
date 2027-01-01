@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-19-trained-2",
+ "news_date": "2026-11-19",
+ "grid": [
+  "#BANNED##",
+  "#####Q#B#",
+  "NEST#U#R#",
+  "##C#JAPAN",
+  "##R##L#H#",
+  "#JOSHI#M#",
+  "##L##S#A#",
+  "##L##E###",
+  "###CORNER"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "answer": "BANNED",
+   "clue": "Not allowed, as Bangladesh's Awami League has found",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bangladeshi actress arrested for alleged links with banned Awami league",
+    "url": "https://newsonair.gov.in/bangladeshi-actress-arrested-for-alleged-links-with-banned-awami-league/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "EQUALISER",
+   "clue": "Uttam Singh's answer to Elmes: suddenly nobody in Auckland was ahead",
+   "topic": "sports",
+   "source": {
+    "title": "Hockey: Indian men register 3-2 victory over NZ",
+    "url": "https://newsonair.gov.in/hockey-indian-men-register-3-2-victory-over-nz/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "answer": "BRAHMA",
+   "clue": "Four-faced creator whose name travelled to Myanmar with Indian aid, General Subramani recalled",
+   "topic": "current_affairs",
+   "source": {
+    "title": "CDS General N S Raja Subramani says HADR reflects India’s commitment to human security at home and in its neighbourhood",
+    "url": "https://newsonair.gov.in/cds-general-n-s-raja-subramani-says-hadr-reflects-indias-commitment-to-human-security-at-home-and-in-its-neighbourhood/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "NEST",
+   "clue": "Bird's home, and the English meaning of IFFI film Koodu",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI 2026 to showcase five Tamil and six Telugu films exploring diverse themes",
+    "url": "https://newsonair.gov.in/iffi-2026-to-showcase-five-tamil-and-six-telugu-films-exploring-diverse-themes/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "SCROLL",
+   "clue": "Kannan S's IFFI film, named like moving down a phone screen",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI 2026 to showcase five Tamil and six Telugu films exploring diverse themes",
+    "url": "https://newsonair.gov.in/iffi-2026-to-showcase-five-tamil-and-six-telugu-films-exploring-diverse-themes/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 5,
+   "answer": "JAPAN",
+   "clue": "East Asian nation that hosted Rajnath Singh and S. Jaishankar for 2+2 talks",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India and Japan to expand maritime security cooperation and joint defence manufacturing",
+    "url": "https://newsonair.gov.in/india-and-japan-to-expand-maritime-security-cooperation-and-joint-defence-manufacturing/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "answer": "JOSHI",
+   "clue": "Union Education Minister Pralhad, who discussed AI-enabled learning in Dubai",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Union Minister Pralhad Joshi holds bilateral discussion on AI and education cooperation with UAE Minister",
+    "url": "https://newsonair.gov.in/union-minister-pralhad-joshi-holds-bilateral-discussion-on-ai-and-education-cooperation-with-uae-minister/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "CORNER",
+   "clue": "Where two walls meet, or how Sanjay made it 3-1 in Auckland",
+   "topic": "sports",
+   "source": {
+    "title": "Hockey: Indian men register 3-2 victory over NZ",
+    "url": "https://newsonair.gov.in/hockey-indian-men-register-3-2-victory-over-nz/",
+    "published_date": "2026-11-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "BANNED"
+    },
+    {
+     "word": "6A",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "8A",
+     "guess": "CORNER"
+    },
+    {
+     "word": "7A",
+     "guess": "JOSHI"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "EQUALISER"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "BANNED"
+    },
+    {
+     "word": "4A",
+     "guess": "NEST"
+    },
+    {
+     "word": "5D",
+     "guess": "SCROLL"
+    },
+    {
+     "word": "6A",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "7A",
+     "guess": "JOSHI"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "BANNED"
+    },
+    {
+     "word": "3D",
+     "guess": "BRAHMA"
+    },
+    {
+     "word": "6A",
+     "guess": "JAPAN"
+    },
+    {
+     "word": "7A",
+     "guess": "JOSHI"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "EQUALISED"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  }
+ ]
+}

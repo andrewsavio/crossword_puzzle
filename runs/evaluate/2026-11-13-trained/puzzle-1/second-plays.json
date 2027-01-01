@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "CRICKET"
+   },
+   {
+    "word": "4D",
+    "guess": "MANILA"
+   },
+   {
+    "word": "5D",
+    "guess": "ARJUNA"
+   },
+   {
+    "word": "6A",
+    "guess": "DAKAR"
+   },
+   {
+    "word": "3D",
+    "guess": "ROCKETS"
+   },
+   {
+    "word": "8A",
+    "guess": "PATEL"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "5D",
+    "guess": "ARJUNA"
+   },
+   {
+    "word": "4D",
+    "guess": "MANILA"
+   },
+   {
+    "word": "7A",
+    "guess": "CRICKET"
+   },
+   {
+    "word": "3D",
+    "guess": "ROCKETS"
+   },
+   {
+    "word": "2A",
+    "guess": "OSCARS"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "ROCKETS"
+   },
+   {
+    "word": "4D",
+    "guess": "MANILA"
+   },
+   {
+    "word": "5D",
+    "guess": "ARJUNA"
+   },
+   {
+    "word": "7A",
+    "guess": "CRICKET"
+   },
+   {
+    "word": "6A",
+    "guess": "DAKAR"
+   },
+   {
+    "word": "1D",
+    "guess": "LICENCE"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

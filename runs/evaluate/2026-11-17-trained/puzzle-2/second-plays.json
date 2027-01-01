@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "DHAKA"
+   },
+   {
+    "word": "2A",
+    "guess": "CAPTAIN"
+   },
+   {
+    "word": "5A",
+    "guess": "KINGS"
+   },
+   {
+    "word": "7A",
+    "guess": "MENTOR"
+   },
+   {
+    "word": "6D",
+    "guess": "SEN"
+   },
+   {
+    "word": "1A",
+    "guess": "DUNE"
+   },
+   {
+    "word": "3A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "MENTOR"
+   },
+   {
+    "word": "1D",
+    "guess": "DHAKA"
+   },
+   {
+    "word": "1A",
+    "guess": "DUNE"
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": "SEN"
+   },
+   {
+    "word": "4D",
+    "guess": "OSCAR"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "3A",
+    "guess": "POTATO"
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "DHAKA"
+   },
+   {
+    "word": "3A",
+    "guess": "POTATO"
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": "DUNE"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+ }
+]

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-13-trained-1",
+ "news_date": "2026-11-13",
+ "grid": [
+  "#########",
+  "L#OSCARS#",
+  "I#####O##",
+  "C#M###C#A",
+  "E#A#DAKAR",
+  "N#N###E#J",
+  "CRICKET#U",
+  "E#L###S#N",
+  "#PATEL##A"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "LICENCE",
+   "clue": "Permission to drive business: one e-document could cover a cab firm's whole state",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Govt proposes reforms to simplify rules for governing cab rental businesses & improve passenger safety",
+    "url": "https://newsonair.gov.in/govt-proposes-reforms-to-simplify-rules-for-governing-cab-rental-businesses-improve-passenger-safety/",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "answer": "OSCARS",
+   "clue": "Stallone's 1976 hit took home three of these, including Best Picture",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+    "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "answer": "ROCKETS",
+   "clue": "Space launch vehicles that young Indian entrepreneurs are now sending up, said Modi",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Opening India’s space sector to private players empowers young innovators to build and launch rockets, says PM Modi",
+    "url": "https://newsonair.gov.in/opening-indias-space-sector-to-private-players-empowers-young-innovators-to-build-and-launch-rockets-says-pm-modi/",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "answer": "MANILA",
+   "clue": "An envelope's namesake city awaits Modi for an ASEAN meeting",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi will discuss various ways to further strengthen INDIA-ASEAN ties during Manila visit: MEA",
+    "url": "https://newsonair.gov.in/pm-modi-will-discuss-various-ways-to-further-strengthen-india-asean-ties-during-manila-visit-mea/",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "ARJUNA",
+   "clue": "National sports award, named after a Pandava, that Lalremsiami has received",
+   "topic": "sports",
+   "source": {
+    "title": "Hockey player Lalremsiami Hmar becomes first sportperson from Mizoram to receive Arjuna award",
+    "url": "https://newsonair.gov.in/hockey-player-lalremsiami-hmar-becomes-first-sportperson-from-mizoram-to-receive-arjuna-award/",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 5,
+   "answer": "DAKAR",
+   "clue": "Host city of India's second-best Youth Olympics performance",
+   "topic": "sports",
+   "source": {
+    "title": "2026 Summer Youth Olympic Games: India clinches 10 Medals with 2 gold, 3 silver & 5 bronze",
+    "url": "https://newsonair.gov.in/2026-summer-youth-olympic-games-india-clinches-10-medals-with-2-gold-3-silver-5-bronze/",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "CRICKET",
+   "clue": "Chirping insect whose namesake game brought India a 3-1 win in New Zealand",
+   "topic": "sports",
+   "source": {
+    "title": "Men’s cricket: India defeat host NZ in fifth ODI to clinch series 3-1",
+    "url": "https://newsonair.gov.in/fourth-odi-between-india-new-zealand-underway-in-mount-maunganui/",
+    "published_date": "2026-11-13"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "PATEL",
+   "clue": "Gujarat left-armer who hurt New Zealand twice over: 46 runs, then two wickets",
+   "topic": "sports",
+   "source": {
+    "title": "Men’s cricket: India defeat host NZ in fifth ODI to clinch series 3-1",
+    "url": "https://newsonair.gov.in/fourth-odi-between-india-new-zealand-underway-in-mount-maunganui/",
+    "published_date": "2026-11-13"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "ROCKETS"
+    },
+    {
+     "word": "7A",
+     "guess": "CRICKET"
+    },
+    {
+     "word": "5D",
+     "guess": "ARJUNA"
+    },
+    {
+     "word": "6A",
+     "guess": "DAKAR"
+    },
+    {
+     "word": "4D",
+     "guess": "MANILA"
+    },
+    {
+     "word": "8A",
+     "guess": "PATEL"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "CRICKET"
+    },
+    {
+     "word": "2A",
+     "guess": "OSCARS"
+    },
+    {
+     "word": "4D",
+     "guess": "MANILA"
+    },
+    {
+     "word": "5D",
+     "guess": "ARJUNA"
+    },
+    {
+     "word": "3D",
+     "guess": "ROCKETS"
+    },
+    {
+     "word": "6A",
+     "guess": "DAKAR"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "ROCKETS"
+    },
+    {
+     "word": "4D",
+     "guess": "MANILA"
+    },
+    {
+     "word": "5D",
+     "guess": "ARJUNA"
+    },
+    {
+     "word": "7A",
+     "guess": "CRICKET"
+    },
+    {
+     "word": "1D",
+     "guess": "LICENCE"
+    },
+    {
+     "word": "6A",
+     "guess": "DAKAR"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

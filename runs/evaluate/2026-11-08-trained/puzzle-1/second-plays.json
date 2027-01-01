@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "SWISS"
+   },
+   {
+    "word": "7A",
+    "guess": "DUO"
+   },
+   {
+    "word": "3D",
+    "guess": "MIXED"
+   },
+   {
+    "word": "4A",
+    "guess": "LESSONS"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": "CROWN"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "DUO"
+   },
+   {
+    "word": "1D",
+    "guess": "SWISS"
+   },
+   {
+    "word": "6A",
+    "guess": "HINDI"
+   },
+   {
+    "word": "4A",
+    "guess": "LESSONS"
+   },
+   {
+    "word": "5D",
+    "guess": "SARIS"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "DUO"
+   },
+   {
+    "word": "6A",
+    "guess": "HINDI"
+   },
+   {
+    "word": "1D",
+    "guess": "SWISS"
+   },
+   {
+    "word": "4A",
+    "guess": "LESSONS"
+   },
+   {
+    "word": "4D",
+    "guess": "LIQUOR"
+   },
+   {
+    "word": "5D",
+    "guess": "SARIS"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

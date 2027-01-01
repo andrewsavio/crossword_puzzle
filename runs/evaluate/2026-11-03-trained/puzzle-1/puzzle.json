@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-11-03-trained-1",
+ "news_date": "2026-11-03",
+ "grid": [
+  "###COPPER",
+  "F#####I#I",
+  "O#SOLAR#T",
+  "U#####A#U",
+  "N#DEBUT#A",
+  "D#####E#L",
+  "EXPORTS##",
+  "R########",
+  "SQUASH###"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "COPPER",
+   "clue": "Wiring metal that marks the level of Senthilkumar's wins in Budapest and Brno",
+   "topic": "sports",
+   "source": {
+    "title": "Squash: V. Senthilkumar clinches second PSA Copper-Level title at Czech Open",
+    "url": "https://newsonair.gov.in/squash-v-senthilkumar-clinches-second-psa-copper-level-title-at-czech-open/",
+    "published_date": "2026-11-03"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "PIRATES",
+   "clue": "Jolly Roger types whose hold on the Azini was ended by India's Navy",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Indian Navy successfully liberates fishing vessel, Azini, from armed pirates off coast of Somalia",
+    "url": "https://newsonair.gov.in/indian-navy-successfully-liberates-fishing-vessel-azini-from-armed-pirates-off-coast-of-somalia/",
+    "published_date": "2026-11-03"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "RITUAL",
+   "clue": "Traditional ceremony, like the all-night Jagran performance at the heart of Davakhar's film",
+   "topic": "entertainment",
+   "source": {
+    "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+    "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+    "published_date": "2026-11-03"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "FOUNDERS",
+   "clue": "They begin businesses, and a Buimerc deal may begin their Dubai chapter",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Dubai Future District Fund and Buimerc agree on strategic cooperation to boost India-UAE innovation ties",
+    "url": "https://newsonair.gov.in/dubai-future-district-fund-and-buimerc-agree-on-strategic-cooperation-to-boost-india-uae-innovation-ties/",
+    "published_date": "2026-11-03"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "answer": "SOLAR",
+   "clue": "Type of energy that Pralhad Joshi says has empowered 3 million farmers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India reaffirms its commitment towards advancing international solar cooperation, says Pralhad Joshi",
+    "url": "https://newsonair.gov.in/india-reaffirms-its-commitment-towards-advancing-international-solar-cooperation-says-pralhad-joshi/",
+    "published_date": "2026-11-03"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "DEBUT",
+   "clue": "Davakhar and Theja Rio both aim for Hollywood glory on their opening outing",
+   "topic": "entertainment",
+   "source": {
+    "title": "The all-risk gamble behind ‘Gondhal’ as it charts its journey to the Oscars",
+    "url": "https://scroll.in/reel/1096823/the-all-risk-gamble-behind-gondhal-as-it-charts-its-journey-to-the-oscars",
+    "published_date": "2026-11-03"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "EXPORTS",
+   "clue": "Goods sold abroad; India's defence ones reached 38,424 crore rupees in 2025-26",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Raksha Mantri Rajnath Singh says modern warfare now extends to space, cyber and digital domains",
+    "url": "https://newsonair.gov.in/indias-defence-exports-surge-to-over-38-cr-in-2025-26-from-686-cr-in-2013-14-says-rajnath-singh/",
+    "published_date": "2026-11-03"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "SQUASH",
+   "clue": "Racket sport in which Velavan Senthilkumar won the Czech Open",
+   "topic": "sports",
+   "source": {
+    "title": "Squash: V. Senthilkumar clinches second PSA Copper-Level title at Czech Open",
+    "url": "https://newsonair.gov.in/squash-v-senthilkumar-clinches-second-psa-copper-level-title-at-czech-open/",
+    "published_date": "2026-11-03"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "COPPER"
+    },
+    {
+     "word": "8A",
+     "guess": "SQUASH"
+    },
+    {
+     "word": "2D",
+     "guess": "PIRATES"
+    },
+    {
+     "word": "5A",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "6A",
+     "guess": "DEBUT"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "SQUASH"
+    },
+    {
+     "word": "2D",
+     "guess": "PIRATES"
+    },
+    {
+     "word": "5A",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "3D",
+     "guess": "RITUAL"
+    },
+    {
+     "word": "1A",
+     "guess": "COPPER"
+    },
+    {
+     "word": "6A",
+     "guess": "DEBUT"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "SQUASH"
+    },
+    {
+     "word": "2D",
+     "guess": "PIRATES"
+    },
+    {
+     "word": "7A",
+     "guess": "EXPORTS"
+    },
+    {
+     "word": "1A",
+     "guess": "COPPER"
+    },
+    {
+     "word": "5A",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "4D",
+     "guess": "FOUNDERS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

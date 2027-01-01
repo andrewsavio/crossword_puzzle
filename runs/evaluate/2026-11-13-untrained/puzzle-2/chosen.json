@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "test-2026-11-13-untrained-2",
+  "news_date": "2026-11-13",
+  "grid": [
+   "###KAVACH",
+   "#######O#",
+   "#ROCKY#A#",
+   "#E#####S#",
+   "#WUSHU#T#",
+   "#A#####L#",
+   "TRIPATHI#",
+   "#D###I#N#",
+   "###COPPER"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 4,
+    "answer": "KAVACH",
+    "clue": "Armour, in Hindi, worn by the new train from Bengaluru to Goa",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi to launch various development projects worth over Rs 15,600 cr in Bengaluru, Karnataka today",
+     "url": "https://newsonair.gov.in/pm-modi-to-launch-various-development-projects-worth-over-rs-15600-cr-in-bengaluru-karnataka-today/",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 8,
+    "answer": "COASTLINE",
+    "clue": "Andhra's stretches 1,053 kilometres, helping make it a gateway for global business",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India not only participates in emerging global economic order but also leads in shaping it: VP Radhakrishnan",
+     "url": "https://newsonair.gov.in/india-not-only-participates-in-emerging-global-economic-order-but-also-leads-in-shaping-it-vp-radhakrishnan/",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 2,
+    "answer": "ROCKY",
+    "clue": "Bumpy-sounding 1976 hit whose uphill birth Peter Farrelly now retells",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘I Play Rocky’ review: A salute to Sylvester Stallone and a love letter to Hollywood",
+     "url": "https://scroll.in/reel/1097047/i-play-rocky-review-a-salute-to-sylvester-stallone-and-a-love-letter-to-hollywood",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 2,
+    "answer": "REWARD",
+    "clue": "Forty lakh ways of saying \"well played\" to Lalremsiami",
+    "topic": "sports",
+    "source": {
+     "title": "Hockey player Lalremsiami Hmar becomes first sportperson from Mizoram to receive Arjuna award",
+     "url": "https://newsonair.gov.in/hockey-player-lalremsiami-hmar-becomes-first-sportperson-from-mizoram-to-receive-arjuna-award/",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 5,
+    "col": 2,
+    "answer": "WUSHU",
+    "clue": "Kung fu's sporting cousin kicked open a new medal door in Senegal",
+    "topic": "sports",
+    "source": {
+     "title": "2026 Summer Youth Olympic Games: India clinches 10 Medals with 2 gold, 3 silver & 5 bronze",
+     "url": "https://newsonair.gov.in/2026-summer-youth-olympic-games-india-clinches-10-medals-with-2-gold-3-silver-5-bronze/",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 7,
+    "col": 1,
+    "answer": "TRIPATHI",
+    "clue": "Unlikely romantic lead who gets a super-smart property manager in a new comedy",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Parivarik ManuRanjan’ review: Charming leads can get you only so far",
+     "url": "https://scroll.in/reel/1096978/parivarik-manuranjan-review-charming-leads-can-get-you-only-so-far",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 7,
+    "col": 6,
+    "answer": "TIP",
+    "clue": "Small gratitude, sought too soon, brought a ten-lakh bill for a ride app",
+    "topic": "current_affairs",
+    "source": {
+     "title": "CCPA imposes penalty on cab company asking consumers tips for faster rides",
+     "url": "https://newsonair.gov.in/ccpa-imposes-penalty-on-cab-company-asking-consumers-tips-for-faster-rides/",
+     "published_date": "2026-11-13"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 4,
+    "answer": "COPPER",
+    "clue": "Good conductor mentioned just after gold in a Baloch letter to world leaders",
+    "topic": "current_affairs",
+    "source": {
+     "title": "BAC appeals to world leaders to obtain consent of Baloch people before making agreements with Pakistan",
+     "url": "https://newsonair.gov.in/bac-appeals-to-world-leaders-to-obtain-consent-of-baloch-people-before-making-agreement-with-pakistan/",
+     "published_date": "2026-11-13"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "ROCKY": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "REWARD": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  },
+  "WUSHU": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  },
+  "TRIPATHI": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "TIP": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "COPPER": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "COASTLINE": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "KAVACH": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  }
+ }
+]

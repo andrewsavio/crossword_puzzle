@@ -1,0 +1,224 @@
+{
+ "puzzle_id": "test-2026-11-19-untrained-1",
+ "news_date": "2026-11-19",
+ "grid": [
+  "#DENMARK#",
+  "##Q######",
+  "##U##QUAD",
+  "GOA###N##",
+  "##L#N#I##",
+  "#LICENCE#",
+  "##S#S#O##",
+  "#CENTURY#",
+  "##R###N##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "answer": "DENMARK",
+   "clue": "Scandinavian country of Rasmus Gemke, Lakshya Sen's opponent in Hong Kong",
+   "topic": "sports",
+   "source": {
+    "title": "India defeat Malaysia to enter quarterfinals of Hong Kong Open badminton tournament",
+    "url": "https://newsonair.gov.in/india-defeat-malaysia-to-enter-quarterfinals-of-hong-kong-open-badminton-tournament/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "EQUALISER",
+   "clue": "Uttam Singh's answer to Elmes: suddenly nobody was winning",
+   "topic": "sports",
+   "source": {
+    "title": "Hockey: Indian men register 3-2 victory over NZ",
+    "url": "https://newsonair.gov.in/hockey-indian-men-register-3-2-victory-over-nz/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "answer": "QUAD",
+   "clue": "Foursome whose November summit won praise from Rajnath, Jaishankar and their Japanese hosts",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India and Japan unequivocally condemn terrorism; call for action against all UN-listed terrorist groups",
+    "url": "https://newsonair.gov.in/india-and-japan-unequivocally-condemn-terrorism-call-for-action-against-all-un-listed-terrorist-groups/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "answer": "UNICORN",
+   "clue": "Mythical one-horned beast sharing its name with the India-Japan stealth naval mast project",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India and Japan to expand maritime security cooperation and joint defence manufacturing",
+    "url": "https://newsonair.gov.in/india-and-japan-to-expand-maritime-security-cooperation-and-joint-defence-manufacturing/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "GOA",
+   "clue": "Beach lovers' favourite swaps sun for silver screens over nine IFFI days",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI: Goa prepares to welcome global film community for nine days of cinematic experiences",
+    "url": "https://newsonair.gov.in/57th-iffi-to-begin-tomorrow-in-goa-with-stories-without-borders-as-its-theme/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "answer": "NEST",
+   "clue": "What the title of Joyal Vijay's IFFI film 'Koodu' means",
+   "topic": "entertainment",
+   "source": {
+    "title": "IFFI 2026 to showcase five Tamil and six Telugu films exploring diverse themes",
+    "url": "https://newsonair.gov.in/iffi-2026-to-showcase-five-tamil-and-six-telugu-films-exploring-diverse-themes/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "answer": "LICENCE",
+   "clue": "Official permit; wholesalers of bulk drugs may soon need a separate one",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Health Ministry proposes separate licensing framework for wholesale of bulk drugs",
+    "url": "https://newsonair.gov.in/health-ministry-proposes-separate-licensing-framework-for-wholesale-of-bulk-drugs/",
+    "published_date": "2026-11-19"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "answer": "CENTURY",
+   "clue": "Nicholls reached his 12th in Tests; Phillips needs six more runs for one",
+   "topic": "sports",
+   "source": {
+    "title": "Test Cricket: New Zealand at 243 runs after losing 5 wickets at stumps on Day first against India",
+    "url": "https://newsonair.gov.in/mens-cricket-new-zealand-score-243-5-against-india-on-day-1-of-first-test/",
+    "published_date": "2026-11-19"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "DENMARK"
+    },
+    {
+     "word": "8A",
+     "guess": "CENTURY"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 2
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "NEST"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 1
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "QUAD"
+    },
+    {
+     "word": "7A",
+     "guess": "LICENCE"
+    },
+    {
+     "word": "4D",
+     "guess": "UNICORN"
+    },
+    {
+     "word": "8A",
+     "guess": "CENTURY"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "NEST"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}
