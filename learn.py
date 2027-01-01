@@ -182,6 +182,33 @@ def table_rows(before, after):
     return "\n".join(lines)
 
 
+def score_table(puzzles):
+    """The top of the log: every round's scores at a glance."""
+    lines = ["| Round | News of | " + " | ".join(p.replace("_", " ") for p in PEOPLE) + " | On target |", "|---" * (len(PEOPLE) + 3) + "|"]
+    for number, puzzle in enumerate(puzzles, 1):
+        got = scores(puzzle)
+        hit = sum(TARGET[0] <= n <= TARGET[1] for n in got.values())
+        lines.append(f"| {number} | {puzzle['news_date']} | " + " | ".join(str(got[p]) for p in PEOPLE) + f" | {hit} of {len(got)} |")
+    return "\n".join(lines)
+
+
+def main_changes(before, after, most=3):
+    """Say in plain sentences what this round changed: the biggest shifts in belief, and how much letters help."""
+    shifts = []
+    for p in PEOPLE:
+        for where, place in (("headline", "in a headline"), ("body", "only inside a story")):
+            for topic in ("sports", "entertainment", "current_affairs"):
+                old, new = (chance(b, p, where=where, topic=topic) for b in (before, after))
+                shifts.append((abs(new - old), f"- It now expects the {p.replace('_', ' ')} to solve {new:.0%} of {topic.replace('_', ' ')} "
+                                               f"words that appear {place}. Before this round it expected {old:.0%}."))
+    lines = [text for _, text in sorted(shifts, key=lambda s: -s[0])[:most]]
+    if after["cut"] != before["cut"]:
+        lines.append(f"- It now thinks crossing letters start to help once {after['cut']:.0%} of a word is filled in, not {before['cut']:.0%}.")
+    kept = {r["rule"] for r in before["rules"]} & {r["rule"] for r in after["rules"]}
+    lines.append(f"- It rewrote its clue rules: {len(after['rules'])} now, {len(kept)} of them word for word as before.")
+    return lines
+
+
 def log_entry(number, puzzle, tags, before, after, why):
     """The improvement log entry for one round, written entirely from the records."""
     got = scores(puzzle)
@@ -197,7 +224,10 @@ def log_entry(number, puzzle, tags, before, after, why):
         *(f"| {p['persona'].replace('_', ' ')} | {p['words_solved']} of 8 | {'yes' if p['gave_up'] else 'no'} |" for p in puzzle["plays"]), "",
         f"**On target (5 or 6):** {hit} of {len(got)} personas.", "",
         "**Words used:** " + ", ".join(f"{n} {k}" for k, n in sorted(mix.items())) + ".", "",
-        "**What the creator now believes** (chance of solving, before -> after this round):", "", table_rows(before, after), "",
+        "**What the creator changed for the next puzzle:**", "", *main_changes(before, after), "",
+        f"**Why it changed its rules:** {why}", "",
+        "**Its clue rules now:**", "", *(rules or ["- None"]), "",
+        "<details><summary>Everything it believes (chance of solving, before -> after this round)</summary>", "", table_rows(before, after), "",
         f"\"Enough letters\" means at least {after['cut']:.0%} of the word is already filled in by crossing words "
         f"(before this round: {before['cut']:.0%}). The creator works this out from the plays.", "",
-        "**Its clue rules now:**", "", *(rules or ["- None"]), "", f"**Why it changed them:** {why}", ""])
+        "</details>", ""])

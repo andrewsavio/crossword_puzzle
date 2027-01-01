@@ -3,13 +3,12 @@
     python run.py train            # 5 learning rounds, no human input
     python run.py train myrun      # the same from scratch, in another folder
     python run.py evaluate         # untrained against trained creator, on days neither has seen
-    python run.py compare myrun    # the creator in use against an improved one trained in myrun, on 8 more unseen days
     python run.py final            # the 3 puzzles to submit, in final/
 
 Every step is saved as soon as it finishes. If a run stops, the same command carries on from there
 and never repeats a finished step, so no puzzle gets a second, luckier play.
 """
-import itertools, json, os, random, subprocess, sys, time, types
+import itertools, json, os, random, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
@@ -19,10 +18,8 @@ import check_puzzle, creator, learn, llm, news, player
 HERE = Path(__file__).parent
 TRAIN_DAYS = ("2026-12-18", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28")
 TEST_DAYS = ("2026-11-29", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-06")
-COMPARE_DAYS = ("2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28")
 FINAL_DAYS = ("2026-12-30", "2027-01-01", "2027-01-02")  # the last one must be the day before submission
 TEST_PUZZLES = 2  # per creator and day
-IN_USE = "28d56d7"  # the commit with the code of the creator in use; its brain is in runs/
 
 
 def step(path, make):
@@ -47,15 +44,15 @@ def stories_for(day):
     return stories
 
 
-def write_words(path, day, brain, maker=creator):
-    return step(path, lambda: maker.candidates(stories_for(day), [r["rule"] for r in brain["rules"]]))
+def write_words(path, day, brain):
+    return step(path, lambda: creator.candidates(stories_for(day), [r["rule"] for r in brain["rules"]]))
 
 
-def one_puzzle(folder, puzzle_id, day, brain, explore, words=None, maker=creator):
+def one_puzzle(folder, puzzle_id, day, brain, explore, words=None):
     """News -> words (unless given) -> puzzle -> three plays. Returns (played puzzle, tags)."""
     stories = stories_for(day)
-    found = words or write_words(folder / "candidates.json", day, brain, maker)
-    chosen = step(folder / "chosen.json", lambda: maker.make_puzzle(
+    found = words or write_words(folder / "candidates.json", day, brain)
+    chosen = step(folder / "chosen.json", lambda: creator.make_puzzle(
         puzzle_id, day, found, random.Random(puzzle_id), brain, explore))
     puzzle, tags = chosen
     played = step(folder / "puzzle.json", lambda: {**puzzle, "plays": player.play_all(puzzle, stories)})
@@ -67,15 +64,16 @@ def one_puzzle(folder, puzzle_id, day, brain, explore, words=None, maker=creator
 
 def train(folder):
     """Five rounds. Each one starts from the brain the last one left behind."""
-    brain, entries = learn.new_brain(), []
+    brain, entries, puzzles = learn.new_brain(), [], []
     for number, day in enumerate(TRAIN_DAYS, 1):
         started, here = time.time(), folder / "train" / f"round-{number}"
         puzzle, tags = one_puzzle(here, f"train-{number}", day, brain, explore=True)
         after, why = step(here / "brain.json", lambda: learn.learn(brain, puzzle, tags))
+        puzzles.append(puzzle)
         entries.append(learn.log_entry(number, puzzle, tags, brain, after, why))
         (folder / "improvement_log.md").write_text(
             "# Improvement log\n\nWritten by `run.py`. The goal is for each persona to solve 5 or 6 of the 8 words.\n\n"
-            + "\n".join(entries), "utf-8")
+            + learn.score_table(puzzles) + "\n\n" + "\n".join(entries), "utf-8")
         brain = after
         print(f"round {number}  {day}  {learn.scores(puzzle)}  ({time.time() - started:.0f}s)", flush=True)
     return brain
@@ -103,49 +101,26 @@ def final(folder):
         print(f"{name}  {day}  {learn.scores(puzzle)}  passes check_puzzle.py", flush=True)
 
 
-def creator_at(commit):
-    """The creator's code as it was at an earlier commit. Everything else it relies on must still be the same."""
-    def git(*args):
-        return subprocess.run(["git", *args], cwd=HERE, capture_output=True, check=True, encoding="utf-8").stdout
-    changed = git("diff", "--name-only", commit, "--", "grid.py", "learn.py", "llm.py", "news.py", "player.py").split()
-    if changed:
-        raise SystemExit(f"This would not be a fair test: {', '.join(changed)} changed since {commit}.")
-    then = types.ModuleType("creator_then")
-    exec(git("show", f"{commit}:creator.py"), vars(then))
-    return then
-
-
 def evaluate(folder):
     """Did training help? The same code, with an empty brain and with the trained one."""
-    return fair_test(folder, TEST_DAYS, {"untrained": (creator, learn.new_brain()), "trained": (creator, trained_brain(folder))},
+    return fair_test(folder, TEST_DAYS, {"untrained": learn.new_brain(), "trained": trained_brain(folder)},
                      "Written by `run.py evaluate`. Both creators used the same code, news and player. The only difference is what the "
                      "trained one learned in its 5 rounds. Nothing here was fed back into it.")
-
-
-def compare(folder):
-    """Is the creator trained in `folder` better than the one in use? Each has its own code and its own brain."""
-    if folder == HERE / "runs":  # that would overwrite the results of evaluate()
-        raise SystemExit("Name the folder of the improved creator: python run.py compare myrun")
-    return fair_test(folder, COMPARE_DAYS, {"current": (creator_at(IN_USE), trained_brain(HERE / "runs")),
-                                            "improved": (creator, trained_brain(folder))},
-                     f"Written by `run.py compare`. Both creators used the same news and player. The current one has the code of commit "
-                     f"{IN_USE} and the brain in `runs/`. The improved one has the new code and the brain in `{folder.name}/`. "
-                     "Nothing here was fed back into either.")
 
 
 def fair_test(folder, days, sides, about):
     """Both creators make puzzles for the same new days, and nothing is fed back into either brain.
 
-    sides: {name: (creator code, brain)}, with the one to beat first.
+    sides: {name: brain}, with the one to beat first.
     """
     out = folder / "evaluate"
 
     def one_side(day, name):
-        maker, brain = sides[name]
-        words, rows = write_words(out / f"{day}-{name}" / "candidates.json", day, brain, maker), []
+        brain = sides[name]
+        words, rows = write_words(out / f"{day}-{name}" / "candidates.json", day, brain), []
         for n in range(1, TEST_PUZZLES + 1):
             here = out / f"{day}-{name}" / f"puzzle-{n}"
-            puzzle, _ = one_puzzle(here, f"test-{day}-{name}-{n}", day, brain, False, words, maker)
+            puzzle, _ = one_puzzle(here, f"test-{day}-{name}-{n}", day, brain, False, words)
             again = step(here / "second-plays.json", lambda: player.play_all(puzzle, stories_for(day)))  # less luck per puzzle
             got = [p["words_solved"] for p in puzzle["plays"] + again]
             print(f"{day}  {name:9}  puzzle {n}  {got}", flush=True)
@@ -217,7 +192,7 @@ def report(rows, about=""):
 if __name__ == "__main__":
     command = sys.argv[1] if len(sys.argv) > 1 else ""
     folder = HERE / (sys.argv[2] if len(sys.argv) > 2 else "runs")
-    commands = {"train": train, "evaluate": evaluate, "compare": compare, "final": final}
+    commands = {"train": train, "evaluate": evaluate, "final": final}
     if command not in commands:
         raise SystemExit(__doc__)
     try:

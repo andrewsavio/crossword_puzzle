@@ -1,5 +1,5 @@
 """Run: python -m unittest   (no AI calls, no internet)"""
-import inspect, json, random, re, subprocess, tempfile, types, unittest
+import json, random, re, subprocess, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
@@ -314,7 +314,7 @@ class Learning(unittest.TestCase):
             after, why = learn.learn(learn.new_brain(), self.sample, self.tags)
         self.assertEqual(after["rules"], [{"rule": "good", "evidence": ["ALBUM"]}])
         entry = learn.log_entry(1, self.sample, self.tags, learn.new_brain(), after, why)
-        for part in ("Round 1", "| sports fan | 5 of 8 | yes |", "- good (evidence: ALBUM)", "Why it changed them:** w", "50% ->", "of the word is already filled in"):
+        for part in ("Round 1", "| sports fan | 5 of 8 | yes |", "- good (evidence: ALBUM)", "Why it changed its rules:** w", "50% ->", "Before this round it expected 50%", "1 now, 0 of them word for word", "of the word is already filled in"):
             self.assertIn(part, entry)
         for word in ("Added", "Dropped"):
             self.assertNotIn(word, entry)
@@ -370,6 +370,7 @@ class Training(unittest.TestCase):
             self.assertEqual(calls, [])
             log = (Path(d) / "improvement_log.md").read_text("utf-8")
         self.assertEqual([log.count(f"## Round {n}:") for n in range(1, 7)], [1, 1, 1, 1, 1, 0])
+        self.assertEqual(log.count("| 5 | 6 | 5 | 3 of 3 |"), 5)  # the score table at the top
         self.assertEqual(rules_seen, [[], ["rule after 8 words"], ["rule after 16 words"], ["rule after 24 words"], ["rule after 32 words"]])
         self.assertEqual(len(brain["words"]), 40)
 
@@ -418,43 +419,10 @@ class Evaluation(unittest.TestCase):
                          {(day, t, False): 2 for day in run.TEST_DAYS for t in (True, False)})
         self.assertFalse(set(run.TEST_DAYS) & set(run.TRAIN_DAYS))
 
-    def test_compare_gives_each_creator_its_own_code_and_brain(self):
-        sample, made = json.loads((HERE / "sample_puzzle.json").read_text("utf-8")), []
-
-        def code(version):
-            """A stand-in for one version of creator.py that notes what it was asked to do."""
-            def make(puzzle_id, day, words, rng, brain, explore):
-                made.append((day, version, brain["rules"][0]["rule"], words[0], explore))
-                return {**sample, "plays": []}, {}
-            return types.SimpleNamespace(candidates=lambda stories, rules: [f"{version} word, {rules[0]}"], make_puzzle=make)
-
-        new = code("new")
-        with tempfile.TemporaryDirectory() as d, mock.patch.object(run, "HERE", Path(d)), mock.patch("builtins.print"), \
-                mock.patch.object(run, "creator_at", return_value=code("old")), mock.patch.object(run, "stories_for", return_value=[]), \
-                mock.patch.object(creator, "candidates", new.candidates), mock.patch.object(creator, "make_puzzle", new.make_puzzle), \
-                mock.patch.object(player, "play_all", return_value=sample["plays"]):
-            for name in ("runs", "myrun"):
-                run.step(Path(d) / name / "train" / "round-5" / "brain.json", lambda: [{**learn.new_brain(), "rules": [{"rule": f"rule from {name}"}]}, "why"])
-            rows = run.compare(Path(d) / "myrun")
-            self.assertEqual(run.compare(Path(d) / "myrun"), rows)  # reads the saved results back
-            self.assertRaises(SystemExit, run.compare, Path(d) / "runs")  # would overwrite the results of evaluate()
-            self.assertEqual([p.name for p in (Path(d) / "runs").iterdir()], ["train"])
-            self.assertIn("| | Current | Improved |", (Path(d) / "myrun" / "evaluation.md").read_text("utf-8"))
-        self.assertEqual(sorted(made), sorted([(day, "old", "rule from runs", "old word, rule from runs", False) for day in run.COMPARE_DAYS] * 2 +
-                                              [(day, "new", "rule from myrun", "new word, rule from myrun", False) for day in run.COMPARE_DAYS] * 2))
-        self.assertEqual([r["creator"] for r in rows], ["current", "improved"] * 16)
-
-    @unittest.skipUnless((HERE / ".git").exists(), "needs the Git history")
-    def test_creator_in_use_runs_its_old_code(self):
-        tries = lambda code: inspect.signature(code.make_puzzle).parameters["count"].default
-        self.assertEqual((tries(run.creator_at(run.IN_USE)), tries(creator)), (400, 400))
-        self.assertRaises(SystemExit, run.creator_at, "3efe7b2")  # the player was different then
-
-    def test_compare_days_are_unused(self):
-        used = {p.name[:10] for old in ("runs", "runs-v2") for p in (HERE / old / "evaluate").iterdir()} | set(run.TRAIN_DAYS)
-        practice, reserved = {"2026-12-08", "2026-12-10"}, {"2026-12-05", "2026-12-30", "2027-01-01", "2027-01-02"}
-        self.assertEqual(len(set(run.COMPARE_DAYS)), 8)
-        self.assertFalse(set(run.COMPARE_DAYS) & (used | practice | reserved))
+    def test_days_are_unused(self):
+        used = {p.name[:10] for old in ("runs-v2", "runs-v4") for p in (HERE / old / "evaluate").iterdir()} | set(run.TRAIN_DAYS)
+        practice = {"2026-12-08", "2026-12-10"}
+        self.assertFalse(set(run.TEST_DAYS) & (used | practice | set(run.FINAL_DAYS) | {"2026-12-05"}))
 
 
 class Final(unittest.TestCase):
@@ -488,7 +456,7 @@ class Final(unittest.TestCase):
             self.assertRaises(SystemExit, run.stories_for, run.FINAL_DAYS[0])
 
     def test_final_days_are_unseen(self):
-        self.assertFalse(set(run.FINAL_DAYS) & {*run.TRAIN_DAYS, *run.TEST_DAYS, *run.COMPARE_DAYS})
+        self.assertFalse(set(run.FINAL_DAYS) & {*run.TRAIN_DAYS, *run.TEST_DAYS})
 
 
 if __name__ == "__main__":
