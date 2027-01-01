@@ -1,0 +1,495 @@
+[
+ {
+  "results": [
+   {
+    "person": "sports_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "sections": [
+     "sports"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.143,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "sections": [
+     "sports"
+    ],
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.111,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "headline",
+    "level": "medium",
+    "share": 0.2,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "sections": [
+     "entertainment"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "sections": [
+     "entertainment"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.286,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.125,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "sections": [
+     "entertainment"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "sections": [
+     "entertainment"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "sections": [
+     "sports"
+    ],
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.111,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.167,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "sections": [
+     "entertainment"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "sections": [
+     "sports"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.286,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "headline",
+    "level": "medium",
+    "share": 0.2,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.125,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "sections": [
+     "current_affairs"
+    ],
+    "where": "headline",
+    "level": "medium",
+    "share": 0.2,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "sections": [
+     "sports"
+    ],
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.333,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "sections": [
+     "entertainment"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "sections": [
+     "entertainment"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.143,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "sections": [
+     "sports"
+    ],
+    "where": "body",
+    "level": "direct",
+    "share": 0.143,
+    "solved": false
+   }
+  ],
+  "cut": 0.25,
+  "rules": [
+   {
+    "rule": "Draw most words from headlines or the central fact of a story. Use a word from deep in the body only if it is a familiar word or name that the clue can define without the story.",
+    "evidence": [
+     "WINTER",
+     "MURMU",
+     "QUALIFIER",
+     "LATIN",
+     "MIAMI",
+     "TURMERIC",
+     "NETFLIX",
+     "VETERAN"
+    ]
+   },
+   {
+    "rule": "Put a plain definition or category in every clue, so a reader who missed the story can still reach the word. Never rely on a fill-in-the-blank from an event or section title.",
+    "evidence": [
+     "LATIN",
+     "WINTER",
+     "VETERAN",
+     "NETFLIX"
+    ]
+   },
+   {
+    "rule": "When the category has many members (cities, spices, platforms), add a second widely known hint that singles out the answer. A minor news detail does not do that job.",
+    "evidence": [
+     "MIAMI",
+     "TURMERIC"
+    ]
+   },
+   {
+    "rule": "For oblique clues, use light wordplay on the everyday meaning of a common word and keep one clear link to the headline.",
+    "evidence": [
+     "WINTER",
+     "QUALIFIER"
+    ]
+   },
+   {
+    "rule": "For people, offer nationally known figures, and clue them by a public action or role rather than a small detail.",
+    "evidence": [
+     "MURMU"
+    ]
+   },
+   {
+    "rule": "Offer a balanced mix: mostly words any reader can get, plus some that favour fans of sports, entertainment or current affairs in equal measure. Avoid words that no group is likely to know.",
+    "evidence": [
+     "WINTER",
+     "MURMU",
+     "QUALIFIER",
+     "NETFLIX",
+     "VETERAN",
+     "MIAMI",
+     "TURMERIC",
+     "LATIN"
+    ]
+   }
+  ],
+  "words": [
+   {
+    "day": "2026-12-18",
+    "answer": "LATIN",
+    "clue": "Word before \"American\" in the IFFK section that screened five films",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "sections": [
+     "entertainment"
+    ],
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "NETFLIX",
+    "clue": "Streaming platform that released the 95-minute documentary on Sukesh Chandrasekhar",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "sections": [
+     "entertainment"
+    ],
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 2,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "WINTER",
+    "clue": "Chilly time for dope cheats, as Parliament takes up a stricter law",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "oblique",
+    "sections": [
+     "current_affairs"
+    ],
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "VETERAN",
+    "clue": "Long-experienced player, as Joshna was described after beating Saskia Beinhard",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "sections": [
+     "sports"
+    ],
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "MURMU",
+    "clue": "She opened a national children's science exhibition in Puducherry",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "sections": [
+     "current_affairs"
+    ],
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "MIAMI",
+    "clue": "Florida city where Modi attended the G20 Summit",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "sections": [
+     "current_affairs"
+    ],
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": false,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "QUALIFIER",
+    "clue": "Before the main course, Nepal must get through this ten-team starter",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "sections": [
+     "sports"
+    ],
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 3
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "TURMERIC",
+    "clue": "Yellow spice: Meghalaya's Lakadong variety was shown at the India Women Trade Fair",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "sections": [
+     "current_affairs"
+    ],
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": false,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 0
+    }
+   }
+  ]
+ },
+ "There were no earlier rules, so all six are new: every reader solved 5 of 8, which is on target, so they aim to keep that mix of shared and specialist words while avoiding clues like LATIN that nobody could solve. Headline words went 9 for 9 against 6 of 15 for body words, but this is only one puzzle, so the rules are provisional, especially the one on people, which rests on a single clue."
+]

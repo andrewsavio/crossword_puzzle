@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-5",
+ "news_date": "2026-12-28",
+ "grid": [
+  "M########",
+  "I#KISHAN#",
+  "L#####R#M",
+  "L###D#R#A",
+  "EXPORTERS",
+  "T#O#A#S#T",
+  "S#W#W#T#E",
+  "##E#####R",
+  "##RESORT#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "MILLETS",
+   "clue": "Small grains, big gains: India tops the world with jowar and its cousins",
+   "topic": "current_affairs",
+   "source": {
+    "title": "From Indian Fields to Global Markets: Agri-Exports Gather Pace",
+    "url": "https://newsonair.gov.in/from-indian-fields-to-global-markets-agri-exports-gather-pace/",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "answer": "KISHAN",
+   "clue": "Left-handed keeper-batter who kept the series prize after Sri Lanka's 3-0 defeat",
+   "topic": "sports",
+   "source": {
+    "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+    "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "answer": "ARREST",
+   "clue": "Taxing officers can't make this kind of catch once GST changes kick in",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Parliament passes three amended GST Bills to benefit MSMEs and consumers",
+    "url": "https://newsonair.gov.in/parliament-passes-three-amended-gst-bills-to-benefit-msmes-and-consumers/",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "answer": "MASTER",
+   "clue": "Chess ace or original recording? For Sumit, a politician who loses his way",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+    "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "answer": "DRAW",
+   "clue": "Sketch a picture of Praggnanandhaa and Sarana finishing level",
+   "topic": "sports",
+   "source": {
+    "title": "Chess: Indian Grandmaster R. Praggnanandhaa draws against Alexey in 12th round",
+    "url": "https://newsonair.gov.in/chess-indian-grandmaster-r-praggnanandhaa-draws-against-alexey-in-12th-round/",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "EXPORTERS",
+   "clue": "They send their best overseas, and the Centre is sending them trade-pact tips",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Centre planning nationwide outreach campaign to help Indian exporters tap opportunities under on FTAs",
+    "url": "https://newsonair.gov.in/centre-planning-nationwide-outreach-campaign-to-help-indian-exporters-tap-opportunities-under-on-ftas/",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 5,
+   "col": 3,
+   "answer": "POWER",
+   "clue": "Political authority, which corrodes an idealist in Sumit's Bangladeshi film",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+    "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "RESORT",
+   "clue": "Getaway spot that hosts a Corleone-inspired sequence in Sumit's film",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+    "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "DRAW"
+    },
+    {
+     "word": "6A",
+     "guess": "EXPORTERS"
+    },
+    {
+     "word": "7D",
+     "guess": "POWER"
+    },
+    {
+     "word": "2A",
+     "guess": "KISHAN"
+    },
+    {
+     "word": "3D",
+     "guess": "ARREST"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "EXPORTERS"
+    },
+    {
+     "word": "7D",
+     "guess": "POWER"
+    },
+    {
+     "word": "4D",
+     "guess": "MASTER"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "DRAW"
+    },
+    {
+     "word": "8A",
+     "guess": "RESORT"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "ARREST"
+    },
+    {
+     "word": "6A",
+     "guess": "EXPORTERS"
+    },
+    {
+     "word": "1D",
+     "guess": "MILLETS"
+    },
+    {
+     "word": "7D",
+     "guess": "POWER"
+    },
+    {
+     "word": "5D",
+     "guess": "DRAW"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

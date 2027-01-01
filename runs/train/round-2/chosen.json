@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-23",
+  "grid": [
+   "MAYOR##O#",
+   "####A##S#",
+   "DOPING#C#",
+   "I#I#K##A#",
+   "E#L#IYER#",
+   "S#O#N####",
+   "E#T#G####",
+   "L#S#SQUAD",
+   "#########"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "MAYOR",
+    "clue": "Civic head, a post Clint Eastwood once held in Carmel, California",
+    "topic": "entertainment",
+    "source": {
+     "title": "Oscar-winning Hollywood actor and filmmaker Clint Eastwood dies at 96",
+     "url": "https://newsonair.gov.in/oscar-winning-hollywood-actor-and-filmmaker-clint-eastwood-dies-at-96/",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "RANKINGS",
+    "clue": "The ICC's ladders without rungs: Rohit climbs two places, Jadeja 41",
+    "topic": "sports",
+    "source": {
+     "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
+     "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 8,
+    "answer": "OSCAR",
+    "clue": "Academy honour that crowned Eastwood's move into directing",
+    "topic": "entertainment",
+    "source": {
+     "title": "Oscar-winning Hollywood actor and filmmaker Clint Eastwood dies at 96",
+     "url": "https://newsonair.gov.in/oscar-winning-hollywood-actor-and-filmmaker-clint-eastwood-dies-at-96/",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "answer": "DOPING",
+    "clue": "Use of banned performance-enhancing drugs in sport, targeted by a Rajya Sabha bill",
+    "topic": "current_affairs",
+    "source": {
+     "title": "RS passes Bill to align penal provisions for doping with revised World Anti-Doping Code",
+     "url": "https://newsonair.gov.in/rs-passes-bill-to-align-penal-provisions-for-doping-with-revised-world-anti-doping-code/",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 1,
+    "answer": "DIESEL",
+    "clue": "An engine inventor lives on in this fuel; the PM doused shortage talk",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi assures farmers of uninterrupted availability of essential commodities despite Gulf conflicts",
+     "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 3,
+    "answer": "PILOTS",
+    "clue": "Cockpit crew honoured in Oni Sen's series about a 1999 operation",
+    "topic": "entertainment",
+    "source": {
+     "title": "The best streaming shows of 2026",
+     "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 5,
+    "answer": "IYER",
+    "clue": "Star batter Shreyas, named captain for the ODIs against Zimbabwe",
+    "topic": "sports",
+    "source": {
+     "title": "Men’s squad for three-match ODI series against Zimbabwe announced; Shreyas Iyer to lead the side",
+     "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 8,
+    "col": 5,
+    "answer": "SQUAD",
+    "clue": "Fifteen-strong selection, announced by the BCCI, that includes Rohit and Virat",
+    "topic": "sports",
+    "source": {
+     "title": "Men’s squad for three-match ODI series against Zimbabwe announced; Shreyas Iyer to lead the side",
+     "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
+     "published_date": "2026-12-23"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "DOPING": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "PILOTS": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "RANKINGS": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  },
+  "MAYOR": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "SQUAD": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "sports"
+   ]
+  },
+  "DIESEL": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "IYER": {
+   "where": "headline",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "OSCAR": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "entertainment"
+   ]
+  }
+ }
+]

@@ -1,0 +1,826 @@
+[
+ {
+  "answer": "SWEEP",
+  "clues": {
+   "direct": "Winning of every match in a series, like India's 3-0 over Sri Lanka",
+   "medium": "India's 3-0 result against Sri Lanka, leaving the visitors with nothing",
+   "oblique": "Broom work: India left no match for Sri Lanka to pick up"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+   "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "TOSS",
+  "clues": {
+   "direct": "Coin flip that India won before choosing to bat first in Pune",
+   "medium": "India won this in Pune before a single ball was bowled",
+   "oblique": "Heads or tails, it fell India's way before the 259-run feast in Pune"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+   "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "MAMMOTH",
+  "clues": {
+   "medium": "Word for Sri Lanka's 260-run target, borrowed from an extinct giant",
+   "oblique": "Woolly beast of a target that proved too big for Sri Lanka"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+   "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "ZIMBABWE",
+  "clues": {
+   "direct": "African country touring India for three ODIs from January 3",
+   "medium": "India's next cricket visitors, due at Eden Gardens on January 3",
+   "oblique": "Harare's team will swap home for Eden when the ODIs begin"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+   "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "SIRAJ",
+  "clues": {
+   "direct": "Indian fast bowler Mohammed, who took two Sri Lankan wickets in Pune",
+   "medium": "Hyderabad pacer with two wickets in India's 17-run win over Sri Lanka",
+   "oblique": "Hyderabad's pace export, who served Sri Lanka double trouble in Pune"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+   "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "KISHAN",
+  "clues": {
+   "medium": "Sooryavanshi starred in Pune; this teammate was named best of the whole series",
+   "oblique": "Left-handed keeper-batter who kept the series prize after Sri Lanka's 3-0 defeat"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+   "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "PUNJAB",
+  "clues": {
+   "direct": "State whose team beat Odisha 1-0 for the senior women's hockey title",
+   "medium": "Northern champions of women's hockey after a 1-0 final in Kolkata",
+   "oblique": "Land of five rivers needed just one goal to sink Odisha"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Punjab win 16th Hockey India Senior Women National Championship 2026",
+   "url": "https://newsonair.gov.in/punjab-win-16th-hockey-india-senior-women-national-championship-2026/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "HOCKEY",
+  "clues": {
+   "direct": "Stick-and-ball sport whose senior women's national title went to Punjab",
+   "medium": "Sport in which Punjab's women beat Odisha 1-0 to become national champions",
+   "oblique": "Sticks came out in Kolkata, and Punjab's women had the last hit"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Punjab win 16th Hockey India Senior Women National Championship 2026",
+   "url": "https://newsonair.gov.in/punjab-win-16th-hockey-india-senior-women-national-championship-2026/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "BRONZE",
+  "clues": {
+   "direct": "Medal for third place, won by Maharashtra in women's national hockey",
+   "medium": "Maharashtra's reward for beating Madhya Pradesh 3-0 in women's hockey",
+   "oblique": "Copper and tin mix that Maharashtra's women earned with three hockey goals"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Punjab win 16th Hockey India Senior Women National Championship 2026",
+   "url": "https://newsonair.gov.in/punjab-win-16th-hockey-india-senior-women-national-championship-2026/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "ODISHA",
+  "clues": {
+   "direct": "Eastern state that lost the women's national hockey final 1-0 to Punjab",
+   "medium": "Runners-up to Punjab in the senior women's national hockey final",
+   "oblique": "Konark's sun did not shine on this state in Kolkata's hockey final"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports",
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Punjab win 16th Hockey India Senior Women National Championship 2026",
+   "url": "https://newsonair.gov.in/punjab-win-16th-hockey-india-senior-women-national-championship-2026/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "CHESS",
+  "clues": {
+   "direct": "Board game whose world rapid championship is being played in Istanbul",
+   "medium": "Game in which Arjun Erigaisi held Magnus Carlsen in Istanbul",
+   "oblique": "Knights and bishops clash in Istanbul, with Praggnanandhaa giving the orders"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Chess: Indian Grandmaster R. Praggnanandhaa draws against Alexey in 12th round",
+   "url": "https://newsonair.gov.in/chess-indian-grandmaster-r-praggnanandhaa-draws-against-alexey-in-12th-round/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "RAPID",
+  "clues": {
+   "direct": "Quick chess format of the world championship being played in Istanbul",
+   "medium": "Fast type of world title Praggnanandhaa is playing for in Istanbul",
+   "oblique": "Like a river's rushing stretch, Istanbul's world chess event does not dawdle"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Chess: Indian Grandmaster R. Praggnanandhaa draws against Alexey in 12th round",
+   "url": "https://newsonair.gov.in/chess-indian-grandmaster-r-praggnanandhaa-draws-against-alexey-in-12th-round/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "DRAW",
+  "clues": {
+   "direct": "Result with no winner, as in Praggnanandhaa's 12th-round game against Alexey Sarana",
+   "oblique": "Sketch a picture of Praggnanandhaa and Sarana finishing level"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Chess: Indian Grandmaster R. Praggnanandhaa draws against Alexey in 12th round",
+   "url": "https://newsonair.gov.in/chess-indian-grandmaster-r-praggnanandhaa-draws-against-alexey-in-12th-round/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "ISTANBUL",
+  "clues": {
+   "direct": "Turkish city hosting the World Rapid Chess Championship",
+   "medium": "Bosphorus city where Praggnanandhaa and Sarana met in the 12th round",
+   "oblique": "City across two continents where nothing could separate Praggnanandhaa and Sarana"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Chess: Indian Grandmaster R. Praggnanandhaa draws against Alexey in 12th round",
+   "url": "https://newsonair.gov.in/chess-indian-grandmaster-r-praggnanandhaa-draws-against-alexey-in-12th-round/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "CARLSEN",
+  "clues": {
+   "direct": "Norwegian chess grandmaster Magnus, held by Arjun Erigaisi in Istanbul",
+   "medium": "Norway's chess great, who could not beat Arjun Erigaisi in Istanbul",
+   "oblique": "Norway's board king, whom Arjun Erigaisi checked but did not topple in Istanbul"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Chess: Indian Grandmaster R. Praggnanandhaa draws against Alexey in 12th round",
+   "url": "https://newsonair.gov.in/chess-indian-grandmaster-r-praggnanandhaa-draws-against-alexey-in-12th-round/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "MASTER",
+  "clues": {
+   "direct": "Rezwan Shahriar Sumit's new Bangladeshi film, named after its hero's fond nickname",
+   "oblique": "Chess ace or original recording? For Sumit, a politician who loses his way"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "POWER",
+  "clues": {
+   "direct": "Political authority, which corrodes an idealist in Sumit's Bangladeshi film"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment",
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "TEACHER",
+  "clues": {
+   "direct": "Classroom professional, Jahir's job before he enters politics in Sumit's film"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "ELECTION",
+  "clues": {
+   "direct": "Voting contest that Jahir wins with a majority in Sumit's film",
+   "medium": "Each new one makes Bangladesh's tea stalls vibrant, says Sumit"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "DHAKA",
+  "clues": {
+   "direct": "Bangladesh's capital, where Sumit says you are bound to meet politically active people",
+   "oblique": "Muslin made it famous; Sumit finds politics woven through its daily life"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment",
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "KERALA",
+  "clues": {
+   "direct": "Southern Indian state whose international film festival recently screened Sumit's political drama",
+   "medium": "Indian state that recently gave Sumit's Bangladeshi drama a festival screening",
+   "oblique": "Backwaters state that brought a Bangladeshi political tale to its big screen"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "ROTTERDAM",
+  "clues": {
+   "direct": "Dutch port city whose film festival premiered Sumit's drama in February",
+   "medium": "European city where Sumit's film premiered and won an award",
+   "oblique": "Big Dutch port where Sumit's film was launched and came away with a prize"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "COPPOLA",
+  "clues": {
+   "direct": "Hollywood director Francis Ford, whose Mafia classic inspired Sumit",
+   "medium": "American film-maker whose Michael Corleone helped shape Jahir's journey",
+   "oblique": "He made an offer Sumit couldn't refuse: Michael Corleone's arc as inspiration"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "GODFATHER",
+  "clues": {
+   "direct": "Mafia boss of the Hollywood classic whose final scene Sumit pays tribute to",
+   "medium": "Michael Corleone's eventual role, in a film that inspired Sumit",
+   "oblique": "Man at a christening, or the Corleone boss whose screen saga inspired Sumit"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "COMPASS",
+  "clues": {
+   "direct": "Direction-finding device; Sumit's film has a moral one in Jahir's wife, Jharna",
+   "medium": "Navigational aid that describes Jharna's moral role in Sumit's film"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "RESORT",
+  "clues": {
+   "direct": "Holiday property where Sumit set his tribute to a Mafia classic",
+   "medium": "Getaway spot that hosts a Corleone-inspired sequence in Sumit's film",
+   "oblique": "Not the last one, but a holiday setting for Sumit's Corleone homage"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "COIN",
+  "clues": {
+   "direct": "Two-sided piece of money to which Sumit likens the chairperson and Nirbahi officer",
+   "oblique": "Heads, the chairperson; tails, the Nirbahi officer, in Sumit's comparison"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "BAZAARS",
+  "clues": {
+   "direct": "Markets that, Sumit says, turn vibrant whenever Bangladesh goes to the polls",
+   "medium": "Shopping spots that buzz with Bangladesh's poll talk, alongside tea stalls",
+   "oblique": "Haggling places where, Sumit notes, poll season has Bangladeshis trading political dreams"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+   "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "WATER",
+  "clues": {
+   "direct": "Vital liquid whose conservation earned 69 winners national awards from the President",
+   "medium": "Minister promises clean tap supply of this to every rural household by 2028",
+   "oblique": "President wants budgets for it, though it usually runs through your fingers"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "President confers National Water Awards; Calls for comprehensive and collective approach to water conservation",
+   "url": "https://newsonair.gov.in/president-to-confer-7th-national-water-awards-for-2025-in-new-delhi-today/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "MURMU",
+  "clues": {
+   "direct": "President of India who presented the national conservation awards at Vigyan Bhawan",
+   "oblique": "First citizen who wants the nation to budget in drops, not rupees"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "President confers National Water Awards; Calls for comprehensive and collective approach to water conservation",
+   "url": "https://newsonair.gov.in/president-to-confer-7th-national-water-awards-for-2025-in-new-delhi-today/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "ARREST",
+  "clues": {
+   "direct": "Taking into custody, a power GST officers lose under the amended law",
+   "medium": "Tax officers will lose this police-style power under Bills passed by Parliament",
+   "oblique": "Taxing officers can't make this kind of catch once GST changes kick in"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Parliament passes three amended GST Bills to benefit MSMEs and consumers",
+   "url": "https://newsonair.gov.in/parliament-passes-three-amended-gst-bills-to-benefit-msmes-and-consumers/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "MACRON",
+  "clues": {
+   "direct": "French President who condemned the US military strike on Cuba",
+   "medium": "European leader who said military intervention never brings about real change",
+   "oblique": "Voice from the Élysée Palace hoping Washington shows restraint over Cuba"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Worldwide condemnation of US military strike against Cuba",
+   "url": "https://newsonair.gov.in/worldwide-condemnation-of-us-military-strike-against-cuba/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "QUANTUM",
+  "clues": {
+   "direct": "Physics of tiny particles, focus of a national mission Jitendra Singh praised",
+   "medium": "Type of technology in which India hit a communication milestone within three years",
+   "oblique": "Tiny leap, big stride: science minister hails India's communication feat in this field"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "DST provides technological solutions and accelerates progress across sectors, says Dr Jitendra Singh",
+   "url": "https://newsonair.gov.in/dst-provides-technological-solutions-and-accelerates-progress-across-sectors-says-dr-jitendra-singh/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "MILLETS",
+  "clues": {
+   "direct": "Hardy grains such as ragi and bajra; India leads world production",
+   "medium": "India ranks first in producing these, along with rice, pulses, jute and spices",
+   "oblique": "Small grains, big gains: India tops the world with jowar and its cousins"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "From Indian Fields to Global Markets: Agri-Exports Gather Pace",
+   "url": "https://newsonair.gov.in/from-indian-fields-to-global-markets-agri-exports-gather-pace/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "DIRECTORY",
+  "clues": {
+   "direct": "Public listing the RBI started so borrowers can verify digital loan apps",
+   "medium": "RBI's reference aid for checking loan apps, with 3,207 entries",
+   "oblique": "Once for finding phone numbers, now RBI's version helps spot genuine loan apps"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "RBI operationalises public directory of Digital Lending Applications to curb frauds",
+   "url": "https://newsonair.gov.in/rbi-operationalises-public-directory-of-digital-lending-applications-to-curb-frauds/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "MULE",
+  "clues": {
+   "direct": "Pack animal whose name describes bank accounts used to move cyber-fraud money",
+   "medium": "Animal label for 36.13 lakh suspect bank accounts flagged by cybercrime centre",
+   "oblique": "Stubborn beast of burden, found carrying crooks' cash in a Suspect Registry"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "RBI operationalises public directory of Digital Lending Applications to curb frauds",
+   "url": "https://newsonair.gov.in/rbi-operationalises-public-directory-of-digital-lending-applications-to-curb-frauds/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "TAIWAN",
+  "clues": {
+   "direct": "Island that removed 47 satellite positioning devices over national security fears",
+   "medium": "Island whose security bureau feared rooftop equipment could aid China's BeiDou system",
+   "oblique": "Island that cleared its rooftops to keep BeiDou from finding its way"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Taiwan removes 47 satellite positioning antennas installed by company allegedly linked to China",
+   "url": "https://newsonair.gov.in/taiwan-removes-47-satellite-positioning-antennas-installed-by-company-allegedly-linked-to-china/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "ANTENNAS",
+  "clues": {
+   "direct": "Signal-receiving devices, 47 of which Taiwan removed over security concerns",
+   "oblique": "Insects have feelers; Taiwan had 47 of these on rooftops, now gone"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Taiwan removes 47 satellite positioning antennas installed by company allegedly linked to China",
+   "url": "https://newsonair.gov.in/taiwan-removes-47-satellite-positioning-antennas-installed-by-company-allegedly-linked-to-china/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "EXPORTERS",
+  "clues": {
+   "direct": "Businesses selling goods abroad, targeted by a month-long campaign on trade pacts",
+   "medium": "Centre's January-February outreach will teach these businesses to use free trade agreements",
+   "oblique": "They send their best overseas, and the Centre is sending them trade-pact tips"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Centre planning nationwide outreach campaign to help Indian exporters tap opportunities under on FTAs",
+   "url": "https://newsonair.gov.in/centre-planning-nationwide-outreach-campaign-to-help-indian-exporters-tap-opportunities-under-on-ftas/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "LUDHIANA",
+  "clues": {
+   "direct": "Punjab industrial city chosen for a workshop on free trade agreements",
+   "medium": "Northern hub joining Tiruppur and Bhadohi on the trade-pact workshop list",
+   "oblique": "Punjab's woollens city, where free trade talk may soon warm up sellers"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Centre planning nationwide outreach campaign to help Indian exporters tap opportunities under on FTAs",
+   "url": "https://newsonair.gov.in/centre-planning-nationwide-outreach-campaign-to-help-indian-exporters-tap-opportunities-under-on-ftas/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "MODI",
+  "clues": {
+   "direct": "Prime Minister who chaired the sixth National Conference of Chief Secretaries",
+   "medium": "Leader who asked states for district-level plans to gain from trade pacts",
+   "oblique": "Team India's captain, off the cricket field, tells states to think district-wise"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "PM Modi calls for district-level and product-specific strategies to harness opportunities arising out of FTAs",
+   "url": "https://newsonair.gov.in/pm-modi-calls-for-district-level-and-product-specific-strategies-to-harness-opportunities-arising-out-of-ftas/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "GARLAND",
+  "clues": {
+   "direct": "String of flowers whose makers are covered by the PM Vishwakarma scheme",
+   "medium": "Floral item whose makers join blacksmiths among 18 trades in a central scheme",
+   "oblique": "Wedding-day neckwear whose makers can now string together a five per cent loan"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "25 lakh applications approved for assistance under PM Vishwakarma Scheme since its launch",
+   "url": "https://newsonair.gov.in/25-lakh-applications-approved-for-assistance-under-pm-vishwakarma-scheme-since-its-launch/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "LENDING",
+  "clues": {
+   "direct": "Giving loans, the business of digital apps that drew over 15,900 complaints",
+   "oblique": "Friends regret doing this with books; 15,900 complaints concern apps doing it"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Govt says Over 15,900 complaints received against digital lending apps since 2024 up to November this year",
+   "url": "https://newsonair.gov.in/govt-says-over-15900-complaints-received-against-digital-lending-apps-since-2024-up-to-november-this-year/",
+   "published_date": "2026-12-28"
+  }
+ },
+ {
+  "answer": "SACHET",
+  "clues": {
+   "direct": "RBI portal for complaints about loan apps; also a small shampoo packet",
+   "medium": "Small packet sharing its name with the RBI's online complaints portal",
+   "oblique": "Shampoo comes out of it; complaints about loan apps go into it"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Govt says Over 15,900 complaints received against digital lending apps since 2024 up to November this year",
+   "url": "https://newsonair.gov.in/govt-says-over-15900-complaints-received-against-digital-lending-apps-since-2024-up-to-november-this-year/",
+   "published_date": "2026-12-28"
+  }
+ }
+]

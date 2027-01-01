@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "train-4",
+ "news_date": "2026-12-27",
+ "grid": [
+  "####W####",
+  "CHEMICALS",
+  "####C####",
+  "BANGKOK##",
+  "I###E##F#",
+  "O#S#T##R#",
+  "P#HASINA#",
+  "I#A####M#",
+  "C#H#NOBEL"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "WICKETS",
+   "clue": "Sets of stumps and bails; India's women won by five in Benoni",
+   "topic": "sports",
+   "source": {
+    "title": "Women’s Cricket: India beat South Africa by 5 wickets in first T20I of 3-match series in Benoni",
+    "url": "https://newsonair.gov.in/india-defeat-south-africa-by-5-wickets-in-opening-match-of-womens-t20i-3-match-series/",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "CHEMICALS",
+   "clue": "Industrial substances whose makers get a boost from the BHAVYA Rasayan scheme",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Year End Review 2026 : Department of Chemicals and Petrochemicals",
+    "url": "https://newsonair.gov.in/year-end-review-2026-department-of-chemicals-and-petrochemicals/",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "BANGKOK",
+   "clue": "Tuk-tuk city where a Kolkata cueist completed his Grand Slam",
+   "topic": "sports",
+   "source": {
+    "title": "India’s Sourav Kothari beat Min Sithu Tun of Myanmar 4-2 to clinch Asian billiards title in Bangkok",
+    "url": "https://newsonair.gov.in/indias-sourav-kothari-beat-min-sithu-tun-of-myanmar-4-2-to-clinch-asian-billiards-title-in-bangkok/",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "answer": "BIOPIC",
+   "clue": "Screen life of a real person, like Raghavan's Ikkis about a 1971 soldier",
+   "topic": "entertainment",
+   "source": {
+    "title": "2026 yearender: The Bollywood film releases that stood their ground",
+    "url": "https://scroll.in/reel/1097979/2026-yearender-the-bollywood-film-releases-that-stood-their-ground",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "answer": "FRAME",
+   "clue": "Pictures hang in one; Kothari sealed his Asian final by winning one",
+   "topic": "sports",
+   "source": {
+    "title": "India’s Sourav Kothari beat Min Sithu Tun of Myanmar 4-2 to clinch Asian billiards title in Bangkok",
+    "url": "https://newsonair.gov.in/indias-sourav-kothari-beat-min-sithu-tun-of-myanmar-4-2-to-clinch-asian-billiards-title-in-bangkok/",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 6,
+   "col": 3,
+   "answer": "SHAH",
+   "clue": "Cooperation Minister greeted by Chekhla's children on a day of inaugurations",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Union Minister Amit Shah to attend various inauguration & foundation stone-laying ceremonies across Gujarat",
+    "url": "https://newsonair.gov.in/union-minister-amit-shah-to-attend-various-inauguration-foundation-stone-laying-ceremonies-across-gujarat/",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "answer": "HASINA",
+   "clue": "Ex-leader who proposed a December 28 homecoming through the Benapole land border",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Bangladesh witnesses heightened political tensions, violence & series of arrests ahead of former PM Hasina’s proposed return",
+    "url": "https://newsonair.gov.in/bangladesh-on-high-alert-krishak-dal-leader-killed-50-arrested-border-vigilance-intensified-ahead-of-hasinas-return/",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "answer": "NOBEL",
+   "clue": "Dynamite inventor's honour, carried by Thomas Mann on Pawlikowski's road trip",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Fatherland’ review: An exquisitely crafted vignette of guilt and acceptance",
+    "url": "https://scroll.in/reel/1098009/fatherland-review-an-exquisitely-crafted-vignette-of-guilt-and-acceptance",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "WICKETS"
+    },
+    {
+     "word": "2A",
+     "guess": "CHEMICALS"
+    },
+    {
+     "word": "3A",
+     "guess": "BANGKOK"
+    },
+    {
+     "word": "5D",
+     "guess": "SHAH"
+    },
+    {
+     "word": "6A",
+     "guess": "HASINA"
+    },
+    {
+     "word": "4D",
+     "guess": "FRAME"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "CHEMICALS"
+    },
+    {
+     "word": "1D",
+     "guess": "WICKETS"
+    },
+    {
+     "word": "3A",
+     "guess": "BANGKOK"
+    },
+    {
+     "word": "7A",
+     "guess": "NOBEL"
+    },
+    {
+     "word": "3D",
+     "guess": "BIOPIC"
+    },
+    {
+     "word": "6A",
+     "guess": "HASINA"
+    },
+    {
+     "word": "4D",
+     "guess": "FRAME"
+    },
+    {
+     "word": "5D",
+     "guess": "SHAH"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "CHEMICALS"
+    },
+    {
+     "word": "1D",
+     "guess": "WICKETS"
+    },
+    {
+     "word": "3A",
+     "guess": "BANGKOK"
+    },
+    {
+     "word": "6A",
+     "guess": "HASINA"
+    },
+    {
+     "word": "5D",
+     "guess": "SHAH"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

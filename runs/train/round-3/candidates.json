@@ -1,0 +1,909 @@
+[
+ {
+  "answer": "CRICKET",
+  "clues": {
+   "direct": "Bat-and-ball sport India's women play against South Africa in Benoni tonight",
+   "medium": "Game in which Smriti Mandhana's team swept South Africa 3-0",
+   "oblique": "Chirping insect that will keep India's fans up from 9:30 tonight"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Indian women’s team to take on hosts South Africa in a first T20I in Benoni today",
+   "url": "https://newsonair.gov.in/indian-womens-team-to-take-on-hosts-south-africa-in-first-t20i-in-benoni-today/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "HOCKEY",
+  "clues": {
+   "direct": "Stick-and-ball sport whose women's national title Punjab and Odisha will contest",
+   "medium": "Sport in which Punjab beat Madhya Pradesh 2-0 in a national semi-final",
+   "oblique": "Sport where Punjab and Odisha will stick at it for the national title"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+   "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "PUNJAB",
+  "clues": {
+   "direct": "Northern state that beat Madhya Pradesh 2-0 to reach the women's hockey final",
+   "medium": "State whose women blanked Madhya Pradesh 2-0 in a hockey semi-final",
+   "oblique": "Land of five rivers, now two goals better than Madhya Pradesh"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+   "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "ODISHA",
+  "clues": {
+   "direct": "Eastern state that beat Maharashtra in a shoot-out to reach the hockey final",
+   "medium": "Coastal state that beat Maharashtra at hockey after a goalless regulation time",
+   "oblique": "Konark's state needed extra drama, not sunshine, to get past Maharashtra at hockey"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+   "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "KOLKATA",
+  "clues": {
+   "direct": "West Bengal's capital, staging the senior women's national hockey final",
+   "medium": "City where Punjab and Odisha meet for the national women's hockey title",
+   "oblique": "City of Joy, though only Punjab or Odisha will feel it at hockey's finish"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+   "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "FINAL",
+  "clues": {
+   "direct": "Title-deciding match that Punjab and Odisha will play in Kolkata",
+   "medium": "Match Punjab and Odisha reached by winning their last-four hockey games"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports",
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+   "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "HOSTS",
+  "clues": {
+   "direct": "Home side, which is South Africa's role against India's women in Benoni",
+   "medium": "What South Africa's players are to India's visiting women cricketers"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Indian women to face hosts South Africa in 1st T20I of 3-match series",
+   "url": "https://newsonair.gov.in/indian-women-to-face-hosts-south-africa-in-1st-t20i-of-3-match-series/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "SERIES",
+  "clues": {
+   "direct": "Set of matches, like the three T20Is India's women play in South Africa",
+   "medium": "Run of several matches; India's women took the ODI one 3-0",
+   "oblique": "Not for binge-watching: a three-part South African drama opening in Benoni"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Indian women to face hosts South Africa in 1st T20I of 3-match series",
+   "url": "https://newsonair.gov.in/indian-women-to-face-hosts-south-africa-in-1st-t20i-of-3-match-series/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "MANDHANA",
+  "clues": {
+   "direct": "Smriti, the star batter leading India's women in the Benoni T20I",
+   "medium": "Star batter in charge of India's women against South Africa in Benoni",
+   "oblique": "Smriti, a batter hoping to give South Africa more bad memories in Benoni"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Indian women’s team to take on hosts South Africa in a first T20I in Benoni today",
+   "url": "https://newsonair.gov.in/indian-womens-team-to-take-on-hosts-south-africa-in-first-t20i-in-benoni-today/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "INDIA",
+  "clues": {
+   "direct": "Country staging the first Women's Champions Trophy in February",
+   "medium": "Nation that won all three women's ODIs against South Africa",
+   "oblique": "Tricolour side that left South Africa's ODI wins column blank, three times over"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports",
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Indian women’s team to take on hosts South Africa in a first T20I in Benoni today",
+   "url": "https://newsonair.gov.in/indian-womens-team-to-take-on-hosts-south-africa-in-first-t20i-in-benoni-today/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "TROPHY",
+  "clues": {
+   "direct": "Winner's cup; a new women's Champions one is up for grabs in February",
+   "medium": "Silverware that women's cricket champions will lift for the first time in February",
+   "oblique": "Shelf-filler for champions: women cricketers get a brand-new one to chase in February"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Indian women’s team to take on hosts South Africa in a first T20I in Benoni today",
+   "url": "https://newsonair.gov.in/indian-womens-team-to-take-on-hosts-south-africa-in-first-t20i-in-benoni-today/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "BATTER",
+  "clues": {
+   "direct": "Player who scores runs, like India's star Smriti Mandhana",
+   "medium": "Smriti Mandhana's role with the willow, besides leading India in Benoni",
+   "oblique": "Pakora coating that also describes Smriti Mandhana, leading India in Benoni"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Indian women to face hosts South Africa in 1st T20I of 3-match series",
+   "url": "https://newsonair.gov.in/indian-women-to-face-hosts-south-africa-in-1st-t20i-of-3-match-series/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "FEBRUARY",
+  "clues": {
+   "direct": "Month when India hosts the first Women's Champions Trophy",
+   "medium": "Month in which women's cricket gets its new Champions Trophy",
+   "oblique": "Shortest month, but long enough for India to host a new women's trophy"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Indian women’s team to take on hosts South Africa in a first T20I in Benoni today",
+   "url": "https://newsonair.gov.in/indian-womens-team-to-take-on-hosts-south-africa-in-first-t20i-in-benoni-today/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "INAUGURAL",
+  "clues": {
+   "direct": "First-ever, like the Women's Champions Trophy coming to India in February",
+   "medium": "Describes February's Women's Champions Trophy, an event with no past winners",
+   "oblique": "Like a ribbon-cutting speech, or a Women's Champions Trophy with no defending champion"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Indian women’s team to take on hosts South Africa in a first T20I in Benoni today",
+   "url": "https://newsonair.gov.in/indian-womens-team-to-take-on-hosts-south-africa-in-first-t20i-in-benoni-today/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "STADIUM",
+  "clues": {
+   "direct": "Large sports venue, like the Kolkata one staging the women's hockey final",
+   "medium": "Kolkata venue with stands, where Punjab and Odisha play for the hockey title",
+   "oblique": "Ground with plenty of seats, though Punjab and Odisha's hockey players won't need them"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+   "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "TIED",
+  "clues": {
+   "medium": "How the Odisha-Maharashtra hockey semi-final stood after regulation time, with neither side ahead",
+   "oblique": "Knotted like shoelaces, as Odisha and Maharashtra were before their shoot-out"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+   "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "BEGUILED",
+  "clues": {
+   "direct": "Charmed or enchanted, like the women who meet Clint Eastwood's John in 1971 movie",
+   "oblique": "Under a spell, though Eastwood's wounded John used no magic wand"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+   "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "EASTWOOD",
+  "clues": {
+   "direct": "Clint, the Dirty Harry star and director who died at 96",
+   "medium": "Hollywood actor-director whose seven-decade career ended with a 2024 courtroom movie",
+   "oblique": "Dirty Harry star whose name joins a sunrise direction to timber"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+   "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "WEEKEND",
+  "clues": {
+   "direct": "Saturday and Sunday, when a 1971 Clint Eastwood movie is recommended viewing",
+   "medium": "Two-day break for which an unusual Eastwood movie is suggested"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+   "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "RISK",
+  "clues": {
+   "direct": "Chance of loss or danger, a word many Clint Eastwood obituaries mention",
+   "medium": "Gamble that Eastwood's obituaries say he was willing to take",
+   "oblique": "Insurers measure it; Eastwood's tributes admire him for embracing it"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+   "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "SEMINARY",
+  "clues": {
+   "direct": "Religious school where Eastwood's injured John is sheltered in the 1971 movie"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+   "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "SOLDIER",
+  "clues": {
+   "direct": "Army man, like the injured Union fighter Eastwood plays in a 1971 movie",
+   "medium": "John's job in the 1863-set drama starring Eastwood"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+   "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "NOVEL",
+  "clues": {
+   "direct": "Book-length fiction, like Thomas P Cullinan's work adapted for Eastwood's 1971 movie",
+   "medium": "Cullinan's fictional work that both Don Siegel and Sofia Coppola adapted",
+   "oblique": "New, by another meaning, yet Cullinan's book has reached the screen twice"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+   "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "JUROR",
+  "clues": {
+   "direct": "Member of a trial panel, featured in the title of Eastwood's last movie",
+   "medium": "Courtroom verdict-giver, numbered two in Eastwood's 2024 directing farewell",
+   "oblique": "One of a panel with a verdict to reach, in Eastwood's 2024 swansong"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+   "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "DEBUT",
+  "clues": {
+   "direct": "First appearance, as Eastwood made behind the camera with 1971's Play Misty For Me",
+   "medium": "Play Misty For Me was this career first for Eastwood as director",
+   "oblique": "A beginner's moment, even for star Eastwood, when he started directing in 1971"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+   "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "DHAKA",
+  "clues": {
+   "direct": "Bangladesh's capital, where director Morshedul Islam was taken from his home",
+   "medium": "South Asian capital whose Bhatara area is home to director Morshedul Islam",
+   "oblique": "Capital once famed for muslin, now in news over director Morshedul Islam's detention"
+  },
+  "kind": "place",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment",
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+   "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "CUSTODY",
+  "clues": {
+   "direct": "State of being held by police, as director Morshedul Islam is in Bangladesh",
+   "medium": "Morshedul Islam's detention status while officers examine cases against him",
+   "oblique": "Parents may contest it in court; Morshedul Islam is in the police kind"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+   "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "FILMMAKER",
+  "clues": {
+   "direct": "Movie director, the profession of Bangladesh's detained Morshedul Islam",
+   "medium": "Morshedul Islam's creative profession, which has brought him acclaim in Bangladesh",
+   "oblique": "One who usually calls the shots, like Bangladesh's detained Morshedul Islam"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+   "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "POLICE",
+  "clues": {
+   "direct": "Law enforcement force now holding Bangladeshi director Morshedul Islam",
+   "medium": "Uniformed force to which activists handed over director Morshedul Islam",
+   "oblique": "Force with a beat but no band, now examining cases against Morshedul Islam"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment",
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+   "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "SLOGANS",
+  "clues": {
+   "direct": "Political chants raised against the Awami League when Morshedul Islam was detained",
+   "medium": "Rallying cries heard in the video of Morshedul Islam's detention",
+   "oblique": "Advertisers love catchy ones; the group detaining Morshedul Islam chanted political ones"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+   "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "CHAIRMAN",
+  "clues": {
+   "direct": "Head of a company board, a post Morshedul Islam once held at Somoy Television",
+   "medium": "Top post Morshedul Islam formerly held at a Bangladeshi TV channel",
+   "oblique": "Furniture plus fellow gives Morshedul Islam's old top job at Somoy Television"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+   "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "UPRISING",
+  "clues": {
+   "direct": "Mass revolt, like Bangladesh's of July 2024, linked to a case against Morshedul Islam",
+   "medium": "July 2024 revolt in Bangladesh, cited in a case naming Morshedul Islam",
+   "oblique": "Popular revolt, skyward by its first two letters, that shook Bangladesh in July 2024"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+   "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "BRAVE",
+  "clues": {
+   "direct": "Courageous, as leaders described the Sahibzades in their Veer Baal Diwas tributes",
+   "oblique": "Like a lion-heart: fitting word for the young Sahibzades saluted on December 26"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "VP, PM and other leaders pay tribute to brave Sahibzades on Veer Baal Diwas",
+   "url": "https://newsonair.gov.in/vp-pm-and-other-leaders-pay-tribute-to-brave-sahibzades-on-veer-baal-diwas/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "CHILDREN",
+  "clues": {
+   "direct": "Young people, 22 of whom received national awards from President Murmu",
+   "medium": "Young achievers from 16 States and Union Territories honoured by President Murmu",
+   "oblique": "Small people, big honours: 22 of these minors had a major day in Delhi"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "President Murmu confers Rashtriya Bal Puraskar on 22 children for their outstanding achievements in diverse fields",
+   "url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-today-for-outstanding-achievements-in-diverse-fields/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "FARMERS",
+  "clues": {
+   "direct": "People who grow crops; Amit Shah says new trade pacts offer them opportunities",
+   "medium": "Rural producers set to gain from Canada, US and EU deals, says Shah",
+   "oblique": "Field workers who may reap benefits from deals with Canada and the EU"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Amit Shah says recent trade agreements open new opportunities for farmers and MSMEs",
+   "url": "https://newsonair.gov.in/amit-shah-says-recent-trade-agreements-open-new-opportunities-for-farmers-and-msmes/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "ISRAEL",
+  "clues": {
+   "direct": "West Asian country planning to expand academic and scientific partnerships with India in 2027",
+   "medium": "Country whose Ben-Gurion University is working with IIT Madras and other Indian partners",
+   "oblique": "Nation with Negev scholars hoping to have good chemistry with the IITs"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "India and Israel to expand academic, scientific partnerships in 2027",
+   "url": "https://newsonair.gov.in/india-and-israel-to-expand-academic-scientific-partnerships-in-2027/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "AIRPORTS",
+  "clues": {
+   "direct": "Places where planes land; Bangladesh has deployed extra forces at them",
+   "medium": "Travel hubs getting extra guards in Bangladesh, including one in Dhaka",
+   "oblique": "Bangladesh wants no flights of fancy at these terminals, so checks are tighter"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Bangladesh steps up security at airports, border areas and key installations amid political tensions",
+   "url": "https://newsonair.gov.in/former-pm-sheikh-hasina-to-return-to-bangladesh-on-december-28-announces-awami-league-party/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "SUBMARINE",
+  "clues": {
+   "direct": "Underwater vessel; South Korea is preparing to build its first nuclear-powered one",
+   "medium": "Naval vessel Seoul wants to launch in the mid-2030s, using US-supplied fuel",
+   "oblique": "Seoul's deep thinking: a vessel that goes under, if Washington supplies the fuel"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "South Korea begins preparations to build first nuclear-powered submarine",
+   "url": "https://newsonair.gov.in/south-korea-begins-preparations-to-build-first-nuclear-powered-submarine/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "TOURISM",
+  "clues": {
+   "direct": "Travel industry in which India now leads South Asia, after climbing nine places",
+   "medium": "Sector supporting 9.9 crore Indian jobs in 2025, with a nine-place global rise",
+   "oblique": "Holiday business that has itself travelled: up nine places in global rankings"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "India rises nine places to lead South Asia in 2026 global tourism rankings",
+   "url": "https://newsonair.gov.in/india-rises-nine-places-to-lead-south-asia-in-2026-global-tourism-rankings/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "MACHINERY",
+  "clues": {
+   "direct": "Mechanical equipment; India's output of the earthmoving and mining kind rose 160.3 per cent",
+   "medium": "Factory equipment whose printing type grew 134.4 per cent between FY20 and FY25",
+   "oblique": "Moving parts that moved up: mining and printing types more than doubled output"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India’s capital goods output surges 22.5% in October 2026",
+   "url": "https://newsonair.gov.in/indias-capital-goods-output-surges-22-5-in-october-2026/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "SPORTS",
+  "clues": {
+   "direct": "Games and athletics, the field in which seven children won Rashtriya Bal Puraskars",
+   "medium": "Award category with seven young winners, more than bravery or art",
+   "oblique": "Active pastimes: President Murmu's playful remedy for children glued to phones"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "President Murmu confers Rashtriya Bal Puraskar on 22 children for their outstanding achievements in diverse fields",
+   "url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-today-for-outstanding-achievements-in-diverse-fields/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "AHMEDABAD",
+  "clues": {
+   "direct": "Gujarat city where Amit Shah reviewed preparations for the 2030 Commonwealth Games",
+   "medium": "City whose Circuit House hosted Shah's review of 2030 and 2036 Games plans",
+   "oblique": "Sabarmati city getting in shape for 2030, with Shah checking its fitness"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Amit Shah says recent trade agreements open new opportunities for farmers and MSMEs",
+   "url": "https://newsonair.gov.in/amit-shah-says-recent-trade-agreements-open-new-opportunities-for-farmers-and-msmes/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "JUBILEE",
+  "clues": {
+   "direct": "Special anniversary, the golden kind celebrated by Nehru Memorial College in Sullia",
+   "medium": "Milestone celebration that brought the Vice President to a Sullia college founded in 1976",
+   "oblique": "Golden occasion for a Karnataka college turning 50, with the Vice President as guest"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Vice President C. P. Radhakrishnan calls upon educational institutions to embrace technological advancements, AI & innovation",
+   "url": "https://newsonair.gov.in/vice-president-c-p-radhakrishnan-highlights-role-of-educational-institutions-in-achieving-viksit-bharat-by-2047/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "DREAMS",
+  "clues": {
+   "direct": "Aspirations that PM Modi says Indian children are pursuing with confidence",
+   "medium": "Ambitions that President Murmu hopes young award winners will inspire others to pursue",
+   "oblique": "Usually seen asleep, yet Modi says India's children are chasing these with confidence"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "President Droupadi Murmu, PM Modi congratulate all award winners of Pradhan Mantri Rashtriya Bal Puraskar 2026",
+   "url": "https://newsonair.gov.in/president-droupadi-murmu-pm-modi-congratulate-all-award-winners-of-pradhan-mantri-rashtriya-bal-puraskar-2026/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "HASINA",
+  "clues": {
+   "direct": "Former Bangladesh Prime Minister Sheikh, who announced a possible return",
+   "medium": "Ex-Prime Minister whose possible return has Bangladesh tightening security",
+   "oblique": "Former Dhaka leader whose talk of a comeback put border guards on alert"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Bangladesh steps up security at airports, border areas and key installations amid political tensions",
+   "url": "https://newsonair.gov.in/former-pm-sheikh-hasina-to-return-to-bangladesh-on-december-28-announces-awami-league-party/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "YOGA",
+  "clues": {
+   "direct": "Ancient Indian practice of postures and breathing, included in INS Ikshak's Mozambique outreach",
+   "medium": "Wellness practice in a session held during an Indian naval ship's Mozambique visit",
+   "oblique": "Indian Navy's flexible approach to Mozambique ties: some stretching on a port call"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "INS Ikshak conducts joint training, community outreach in Mozambique",
+   "url": "https://newsonair.gov.in/ins-ikshak-conducts-joint-training-community-outreach-in-mozambique/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "NETFLIX",
+  "clues": {
+   "direct": "Streaming platform that partnered with the Tourism Ministry to promote India",
+   "medium": "Entertainment company partnering a ministry, alongside Google and IndiGo, to promote India",
+   "oblique": "Binge-watchers' favourite now helping India stream in more foreign visitors"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "India rises nine places to lead South Asia in 2026 global tourism rankings",
+   "url": "https://newsonair.gov.in/india-rises-nine-places-to-lead-south-asia-in-2026-global-tourism-rankings/",
+   "published_date": "2026-12-26"
+  }
+ },
+ {
+  "answer": "QUIZ",
+  "clues": {
+   "direct": "Question-and-answer contest, among the Veer Baal Diwas activities in Maharashtra schools",
+   "medium": "Knowledge contest held alongside debate and elocution in Maharashtra schools for Veer Baal Diwas",
+   "oblique": "Maharashtra schools questioned pupils on Veer Baal Diwas, but only for this contest"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "VP, PM Modi, HM Amit Shah & Defence Minister pay tribute to brave Sahibzades on Veer Baal Diwas",
+   "url": "https://newsonair.gov.in/pm-modi-pays-tribute-to-brave-sahibzades-and-mata-gujri-ji-on-the-occasion-of-veer-baal-diwas/",
+   "published_date": "2026-12-26"
+  }
+ }
+]

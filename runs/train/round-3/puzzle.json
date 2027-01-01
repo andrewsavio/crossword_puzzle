@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "train-3",
+ "news_date": "2026-12-26",
+ "grid": [
+  "###BATTER",
+  "########I",
+  "###SPORTS",
+  "###T####K",
+  "DREAMS#B#",
+  "###D###R#",
+  "POLICE#A#",
+  "###U###V#",
+  "FILMMAKER"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "BATTER",
+   "clue": "Player who scores runs, like India's star Smriti Mandhana",
+   "topic": "sports",
+   "source": {
+    "title": "Indian women to face hosts South Africa in 1st T20I of 3-match series",
+    "url": "https://newsonair.gov.in/indian-women-to-face-hosts-south-africa-in-1st-t20i-of-3-match-series/",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "RISK",
+   "clue": "Insurers measure it; Eastwood's tributes admire him for embracing it",
+   "topic": "entertainment",
+   "source": {
+    "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+    "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 4,
+   "answer": "SPORTS",
+   "clue": "Active pastimes: President Murmu's playful remedy for children glued to phones",
+   "topic": "current_affairs",
+   "source": {
+    "title": "President Murmu confers Rashtriya Bal Puraskar on 22 children for their outstanding achievements in diverse fields",
+    "url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-today-for-outstanding-achievements-in-diverse-fields/",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "answer": "STADIUM",
+   "clue": "Ground with plenty of seats, though Punjab and Odisha's hockey players won't need them",
+   "topic": "sports",
+   "source": {
+    "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+    "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "DREAMS",
+   "clue": "Usually seen asleep, yet Modi says India's children are chasing these with confidence",
+   "topic": "current_affairs",
+   "source": {
+    "title": "President Droupadi Murmu, PM Modi congratulate all award winners of Pradhan Mantri Rashtriya Bal Puraskar 2026",
+    "url": "https://newsonair.gov.in/president-droupadi-murmu-pm-modi-congratulate-all-award-winners-of-pradhan-mantri-rashtriya-bal-puraskar-2026/",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "answer": "BRAVE",
+   "clue": "Courageous, as leaders described the Sahibzades in their Veer Baal Diwas tributes",
+   "topic": "current_affairs",
+   "source": {
+    "title": "VP, PM and other leaders pay tribute to brave Sahibzades on Veer Baal Diwas",
+    "url": "https://newsonair.gov.in/vp-pm-and-other-leaders-pay-tribute-to-brave-sahibzades-on-veer-baal-diwas/",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "POLICE",
+   "clue": "Law enforcement force now holding Bangladeshi director Morshedul Islam",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+    "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "FILMMAKER",
+   "clue": "Movie director, the profession of Bangladesh's detained Morshedul Islam",
+   "topic": "entertainment",
+   "source": {
+    "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+    "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "FILMMAKER"
+    },
+    {
+     "word": "6A",
+     "guess": "POLICE"
+    },
+    {
+     "word": "1A",
+     "guess": "BATTER"
+    },
+    {
+     "word": "3D",
+     "guess": "STADIUM"
+    },
+    {
+     "word": "2D",
+     "guess": "RISK"
+    },
+    {
+     "word": "5D",
+     "guess": "BRAVE"
+    },
+    {
+     "word": "3A",
+     "guess": "SPORTS"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "FILMMAKER"
+    },
+    {
+     "word": "6A",
+     "guess": "POLICE"
+    },
+    {
+     "word": "2D",
+     "guess": "RISK"
+    },
+    {
+     "word": "5D",
+     "guess": "BRAVE"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "STADIUM"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": "SPORTS"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "FILMMAKER"
+    },
+    {
+     "word": "6A",
+     "guess": "POLICE"
+    },
+    {
+     "word": "5D",
+     "guess": "BRAVE"
+    },
+    {
+     "word": "2D",
+     "guess": "RISK"
+    },
+    {
+     "word": "4A",
+     "guess": "DREAMS"
+    },
+    {
+     "word": "3A",
+     "guess": "SPORTS"
+    },
+    {
+     "word": "3D",
+     "guess": "STADIUM"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

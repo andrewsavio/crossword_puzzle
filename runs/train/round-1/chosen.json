@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-18",
+  "grid": [
+   "LATIN###W",
+   "####E###I",
+   "##VETERAN",
+   "####F###T",
+   "#M##L#M#E",
+   "QUALIFIER",
+   "#R##X#A##",
+   "#M####M##",
+   "TURMERIC#"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "LATIN",
+    "clue": "Word before \"American\" in the IFFK section that screened five films",
+    "topic": "entertainment",
+    "source": {
+     "title": "31st International Film Festival of Keralam to conclude today",
+     "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "NETFLIX",
+    "clue": "Streaming platform that released the 95-minute documentary on Sukesh Chandrasekhar",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+     "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "WINTER",
+    "clue": "Chilly time for dope cheats, as Parliament takes up a stricter law",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Govt lists 6 new bills, including stricter anti-doping law, for Winter Session of Parliament beginning Dec 21",
+     "url": "https://newsonair.gov.in/govt-lists-6-new-bills-including-stricter-anti-doping-law-for-winter-session-of-parliament-beginning-dec-21/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 3,
+    "col": 3,
+    "answer": "VETERAN",
+    "clue": "Long-experienced player, as Joshna was described after beating Saskia Beinhard",
+    "topic": "sports",
+    "source": {
+     "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+     "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 5,
+    "col": 2,
+    "answer": "MURMU",
+    "clue": "She opened a national children's science exhibition in Puducherry",
+    "topic": "current_affairs",
+    "source": {
+     "title": "President Droupadi Murmu calls for greater ethical responsibility in using written word in the age of AI",
+     "url": "https://newsonair.gov.in/president-droupadi-murmu-to-inaugurate-53rd-rashtriya-bal-vigyanik-pradarshini/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 7,
+    "answer": "MIAMI",
+    "clue": "Florida city where Modi attended the G20 Summit",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi arrives in New Delhi after concluding his four nation visit to Czech Republic, Canada, US and Belgium",
+     "url": "https://newsonair.gov.in/pm-modi-arrives-in-new-delhi-after-concluding-his-four-nation-visit-to-czech-republic-canada-us-and-belgium/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "QUALIFIER",
+    "clue": "Before the main course, Nepal must get through this ten-team starter",
+    "topic": "sports",
+    "source": {
+     "title": "Nepal qualify for 2027 Cricket World Cup Qualifier, defeating Namibia in Kathmandu",
+     "url": "https://newsonair.gov.in/nepal-qualify-for-2027-cricket-world-cup-qualifier-defeating-namibia-in-kathmandu/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "TURMERIC",
+    "clue": "Yellow spice: Meghalaya's Lakadong variety was shown at the India Women Trade Fair",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Women’s entrepreneurs can benefit entire communities: VP Radhakrishnan",
+     "url": "https://newsonair.gov.in/womens-entrepreneurs-can-benefit-entire-communities-vp-radhakrishnan/",
+     "published_date": "2026-12-18"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "QUALIFIER": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "sports"
+   ]
+  },
+  "WINTER": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "MURMU": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "TURMERIC": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "MIAMI": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "VETERAN": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "NETFLIX": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "LATIN": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "entertainment"
+   ]
+  }
+ }
+]
