@@ -1,0 +1,701 @@
+[
+ {
+  "answer": "ZIMBABWE",
+  "clues": {
+   "direct": "African country whose team plays India in three one-day cricket matches this January",
+   "medium": "Harare is the capital of these visitors, India's one-day opponents in January",
+   "oblique": "Country with Victoria Falls hopes India's wickets tumble too, in January's three-match series"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Men’s squad for three-match ODI series against Zimbabwe announced; Shreyas Iyer to lead the side",
+   "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "HYDERABAD",
+  "clues": {
+   "direct": "Charminar city hosting the second India-Zimbabwe ODI on 6 January",
+   "medium": "Biryani-famous southern city that stages the middle match of January's one-day series",
+   "oblique": "City of pearls, strung between two others on January's one-day cricket schedule"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Men’s squad for three-match ODI series against Zimbabwe announced; Shreyas Iyer to lead the side",
+   "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "MUMBAI",
+  "clues": {
+   "direct": "Maharashtra's capital, hosting the final India-Zimbabwe ODI on 9 January",
+   "medium": "Bollywood's home city, where January's one-day cricket series wraps up",
+   "oblique": "City of film shoots gets the closing scene of January's three-match cricket series"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Men’s squad for three-match ODI series against Zimbabwe announced; Shreyas Iyer to lead the side",
+   "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "NAMIBIA",
+  "clues": {
+   "direct": "South Africa's north-western neighbour, a co-host of cricket's 2027 men's World Cup",
+   "medium": "Desert nation that sent cheetahs to India, now a 2027 World Cup co-host",
+   "oblique": "Windhoek's country: one third of the trio throwing cricket's 2027 World Cup party"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Men’s squad for three-match ODI series against Zimbabwe announced; Shreyas Iyer to lead the side",
+   "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "ROHIT",
+  "clues": {
+   "direct": "First name of batter Sharma, who hit 116 and 179 against Sri Lanka",
+   "medium": "Sharma who captained India to the 2024 T20 World Cup, now climbing ODI rankings",
+   "oblique": "Mumbai opener Sharma proves veterans can still climb: two ranking places, no ladder needed"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
+   "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "KOHLI",
+  "clues": {
+   "direct": "Virat, the star batter who keeps his top-two spot in the ODI rankings",
+   "medium": "Anushka Sharma's cricketer husband, who hit two centuries against Sri Lanka",
+   "oblique": "Delhi-born 'King' of batting keeps his seat in the one-day top two"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
+   "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "FOURTH",
+  "clues": {
+   "direct": "Rohit Sharma's new position in the ODI batting rankings, just after third",
+   "medium": "Just outside a podium finish: Rohit Sharma's new ODI batting rank",
+   "oblique": "Position Rohit Sharma reaches after climbing two places; America's July holiday shares it"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
+   "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "AHMEDABAD",
+  "clues": {
+   "direct": "Gujarat's largest city, where India beat Sri Lanka in the deciding ODI",
+   "medium": "Sabarmati Ashram city where Shubman Gill's unbeaten 172 sealed the series",
+   "oblique": "City of Gandhi's ashram showed Sri Lanka little mercy in the one-day decider"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
+   "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "BUMRAH",
+  "clues": {
+   "direct": "Jasprit, the India fast bowler who rose to 24th in the ODI rankings",
+   "medium": "India's yorker-famous pace ace, up 19 places in the ODI bowling rankings",
+   "oblique": "Fast bowler with a famously unusual action speeds up the rankings by 19 places"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
+   "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "KASHMIR",
+  "clues": {
+   "direct": "Jammu's partner in the territory that finished 21st at the Khelo India Games",
+   "medium": "Dal Lake's valley, which shared a 10-podium Khelo India haul with Jammu",
+   "oblique": "Saffron-growing valley adds two golds to its colours at Khelo India, alongside Jammu"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+   "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "TELANGANA",
+  "clues": {
+   "direct": "Southern state, formed in 2014, that hosted the eighth Khelo India Games",
+   "medium": "Host of the latest Khelo India Games, this state split from Andhra Pradesh",
+   "oblique": "India's youngest state, fittingly, played host to young athletes at Khelo India"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+   "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "MEDALS",
+  "clues": {
+   "direct": "Gold, silver and bronze awards; Jammu and Kashmir won 10 at Khelo India",
+   "medium": "Maharashtra collected 143 of these winners' prizes at Khelo India",
+   "oblique": "Maharashtra's athletes need strong necks: they took home 143 of these shiny awards"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+   "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "YOUTH",
+  "clues": {
+   "direct": "Teenage years; word completing 'Khelo India ___ Games', where Maharashtra topped the tally",
+   "medium": "Age group named in the title of the Khelo India Games that Maharashtra topped",
+   "oblique": "Life stage that fades with age, but shone at Khelo India's eighth Games"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+   "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "WRESTLING",
+  "clues": {
+   "direct": "Mat sport of holds and pins that added to Jammu and Kashmir's tally",
+   "medium": "Sport of Aamir Khan's 'Dangal' that helped Jammu and Kashmir at Khelo India",
+   "oblique": "Sport where being pinned is bad news, but it lifted Jammu and Kashmir's tally"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+   "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "FENCING",
+  "clues": {
+   "direct": "Sword-fighting sport that added to Jammu and Kashmir's Khelo India medal tally",
+   "medium": "Bhavani Devi's Olympic sport, which also brought Jammu and Kashmir Khelo India success",
+   "oblique": "Sport with swords, not garden boundaries, that boosted Jammu and Kashmir's Khelo India tally"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+   "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "EASTWOOD",
+  "clues": {
+   "direct": "Clint, the Oscar-winning Hollywood actor and filmmaker who has died at 96",
+   "oblique": "Compass point plus timber: surname of the late 'Million Dollar Baby' director"
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Oscar-winning Hollywood actor and filmmaker Clint Eastwood dies at 96",
+   "url": "https://newsonair.gov.in/oscar-winning-hollywood-actor-and-filmmaker-clint-eastwood-dies-at-96/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "HOLLYWOOD",
+  "clues": {
+   "medium": "Los Angeles movie hub where Clint Eastwood was a star since the 1960s"
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Oscar-winning Hollywood actor and filmmaker Clint Eastwood dies at 96",
+   "url": "https://newsonair.gov.in/oscar-winning-hollywood-actor-and-filmmaker-clint-eastwood-dies-at-96/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "MAYOR",
+  "clues": {
+   "direct": "Head of a town council, a post Clint Eastwood once held in Carmel",
+   "medium": "Civic post Clint Eastwood once held in the seaside town of Carmel",
+   "oblique": "Town hall's top job, once filled in Carmel by a famous screen cowboy"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Oscar-winning Hollywood actor and filmmaker Clint Eastwood dies at 96",
+   "url": "https://newsonair.gov.in/oscar-winning-hollywood-actor-and-filmmaker-clint-eastwood-dies-at-96/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "WESTERN",
+  "clues": {
+   "direct": "Cowboy film genre in which Clint Eastwood played a quick-trigger loner",
+   "medium": "Clint Eastwood's quick-trigger loner belonged to this genre, like 'Sholay' with Stetsons",
+   "oblique": "Genre of saloons and sheriffs that suited Clint Eastwood's quick-trigger loner"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Oscar-winning Hollywood actor and filmmaker Clint Eastwood dies at 96",
+   "url": "https://newsonair.gov.in/oscar-winning-hollywood-actor-and-filmmaker-clint-eastwood-dies-at-96/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "DIRECTOR",
+  "clues": {
+   "direct": "Filmmaker in charge on set, as Clint Eastwood was for 'Unforgiven'",
+   "oblique": "Boss with a folding chair on set, like Clint Eastwood on 'Unforgiven'"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Oscar-winning Hollywood actor and filmmaker Clint Eastwood dies at 96",
+   "url": "https://newsonair.gov.in/oscar-winning-hollywood-actor-and-filmmaker-clint-eastwood-dies-at-96/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "DETECTIVE",
+  "clues": {
+   "direct": "Police investigator, the rule-breaking kind Clint Eastwood famously played",
+   "medium": "Besides cowboys, Clint Eastwood played a rule-breaking one of these crime-solvers"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Oscar-winning Hollywood actor and filmmaker Clint Eastwood dies at 96",
+   "url": "https://newsonair.gov.in/oscar-winning-hollywood-actor-and-filmmaker-clint-eastwood-dies-at-96/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "KARISMA",
+  "clues": {
+   "direct": "Actress Kapoor, who plays a world-weary cop in the series 'Brown'",
+   "medium": "Kareena Kapoor's elder sister, praised as the troubled cop in 'Brown'",
+   "oblique": "'Dil To Pagal Hai' star Kapoor swaps dancing shoes for a badge in 'Brown'"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "The best streaming shows of 2026",
+   "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "KOLKATA",
+  "clues": {
+   "direct": "West Bengal's capital, hosting the first India-Zimbabwe ODI on 3 January",
+   "medium": "Howrah Bridge city where January's one-day cricket series begins"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Men’s squad for three-match ODI series against Zimbabwe announced; Shreyas Iyer to lead the side",
+   "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "MUSSOORIE",
+  "clues": {
+   "direct": "Uttarakhand hill station where the Vikrant Massey series 'Musafir Cafe' is set",
+   "medium": "'Queen of the Hills' that hosts the friends of 'Musafir Cafe'",
+   "oblique": "Hill station near Dehradun where Vikrant Massey's 'Musafir Cafe' serves life-altering choices"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "The best streaming shows of 2026",
+   "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "KARGIL",
+  "clues": {
+   "direct": "1999 India-Pakistan war revisited in the series 'Operation Safed Sagar'",
+   "medium": "Ladakh district whose 1999 conflict is the backdrop to 'Operation Safed Sagar'",
+   "oblique": "Ladakh town whose name recalls 1999, and the pilots of 'Operation Safed Sagar'"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "The best streaming shows of 2026",
+   "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "NETFLIX",
+  "clues": {
+   "direct": "Streaming platform that carries 'Akka', 'Kohrra' and 'Musafir Cafe'",
+   "medium": "'Squid Game' streamer that is also home to 'Operation Safed Sagar'",
+   "oblique": "Streamer with a red 'N', where 'Kohrra' viewers return for more fog"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "The best streaming shows of 2026",
+   "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "MATKA",
+  "clues": {
+   "direct": "Old Mumbai numbers-betting game in the title of Vijay Varma's '___ King'",
+   "medium": "Vijay Varma is 'King' of this gambling game in Nagraj Manjule's series",
+   "oblique": "Earthen water pot, or the betting game that crowns Vijay Varma 'King'"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "The best streaming shows of 2026",
+   "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "AKKA",
+  "clues": {
+   "direct": "Tamil word for elder sister, and title of Keerthy Suresh's bejewelled Netflix series",
+   "medium": "Keerthy Suresh's matriarchal-clan drama, named with the Tamil word for elder sister",
+   "oblique": "Southern 'didi' who reads the same backwards, in Keerthy Suresh's bejewelled series"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "The best streaming shows of 2026",
+   "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "PRINCIPAL",
+  "clues": {
+   "direct": "School head who guides unruly students in the comedy 'Adarsh Baal Vidyalaya'",
+   "medium": "'Adarsh Baal Vidyalaya' follows this person, whose office naughty students dread",
+   "oblique": "Head that surely aches, herding the unruly school pupils of 'Adarsh Baal Vidyalaya'"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "The best streaming shows of 2026",
+   "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "THRONE",
+  "clues": {
+   "direct": "Royal seat that Radhika Apte's mysterious Rudra claims in the series 'Akka'",
+   "medium": "Radhika Apte's Rudra wants this from Keerthy Suresh's ruling clan in 'Akka'",
+   "oblique": "Monarch's chair with two takers, Keerthy Suresh and Radhika Apte, in 'Akka'"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "The best streaming shows of 2026",
+   "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "CAFE",
+  "clues": {
+   "direct": "Coffee shop in Mussoorie where Vikrant Massey's Chander meets Sudha and Preeti",
+   "medium": "Mussoorie spot for hot drinks and big decisions in Vikrant Massey's series",
+   "oblique": "Coffee stop where love is also brewing for Vikrant Massey in Mussoorie"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "The best streaming shows of 2026",
+   "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "UREA",
+  "clues": {
+   "direct": "Nitrogen fertiliser sold in India at around 266 rupees per 45 kg bag",
+   "medium": "Farm input whose stocks top 80 lakh tonnes, Nirmala Sitharaman told Parliament",
+   "oblique": "White granules that feed fields; a bag costs several times more in Pakistan"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Parliament approves bill enabling govt to appropriate some funds for additional expenditure",
+   "url": "https://newsonair.gov.in/parliament-approves-bill-enabling-govt-to-appropriate-some-funds-for-additional-expenditure/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "RUPEE",
+  "clues": {
+   "direct": "Indian currency that has slipped against the dollar, a Congress MP told Lok Sabha",
+   "medium": "It has lost ground to the dollar, Congress's Venugopal said in Lok Sabha",
+   "oblique": "Money in your wallet that came up short against Uncle Sam's, said Venugopal"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Lok Sabha passes first batch of Supplementary Demands for Grants for 2026-27",
+   "url": "https://newsonair.gov.in/lok-sabha-passes-first-batch-of-supplementary-demands-for-grants-for-2026-27/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "DELHI",
+  "clues": {
+   "direct": "National capital whose slums get protection from punitive action until December 2030",
+   "medium": "Manohar Lal's Bill shields unauthorised colonies in this Red Fort city till 2030",
+   "oblique": "City with a 2047 master plan, where jhuggis just won four more years"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Parliament passes bill protecting Delhi slums, unauthorised structures from punitive action",
+   "url": "https://newsonair.gov.in/key-bills-listed-for-consideration-and-passage-today-in-both-houses-of-parliament/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "FARMERS",
+  "clues": {
+   "direct": "Crop growers whom PM Modi assured of steady fertiliser supplies at Hapur rally",
+   "medium": "December 23 honours these workers, whom Modi addressed in Hapur",
+   "oblique": "They feed us all; Modi's Hapur rally fell on their national day"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "PM Modi assures farmers of uninterrupted availability of essential commodities despite Gulf conflicts",
+   "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "SUGARCANE",
+  "clues": {
+   "direct": "Sweet, tall crop of western Uttar Pradesh whose importance Jayant Chaudhary highlighted at Hapur",
+   "medium": "Jaggery begins with this crop, highlighted by Jayant Chaudhary at Modi's rally",
+   "oblique": "Juice-stall stalk that got a sweet mention from Jayant Chaudhary in Hapur"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi assures farmers of uninterrupted availability of essential commodities despite Gulf conflicts",
+   "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "DOPING",
+  "clues": {
+   "direct": "Use of banned performance-enhancing drugs in sport, targeted by a Rajya Sabha Bill",
+   "medium": "Mansukh Mandaviya's Bill proposes jail for suppliers who help athletes cheat this way",
+   "oblique": "Unfair chemical shortcut to the podium; its suppliers could now face five years' jail"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "RS passes Bill to align penal provisions for doping with revised World Anti-Doping Code",
+   "url": "https://newsonair.gov.in/rs-passes-bill-to-align-penal-provisions-for-doping-with-revised-world-anti-doping-code/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "OLYMPIC",
+  "clues": {
+   "direct": "___ Games: five-ring sporting event India has bid to host in 2036",
+   "medium": "Describes the Games India hopes to stage in 2036, six years after Commonwealth ones",
+   "oblique": "Like a torch, flame or five-ringed flag India hopes to welcome in 2036"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "RS passes Bill to align penal provisions for doping with revised World Anti-Doping Code",
+   "url": "https://newsonair.gov.in/rs-passes-bill-to-align-penal-provisions-for-doping-with-revised-world-anti-doping-code/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "GURUGRAM",
+  "clues": {
+   "direct": "Haryana city near Delhi that hosted the Indo-German Summit 2026",
+   "medium": "Haryana's corporate hub, where Indian and German business leaders met for a summit",
+   "oblique": "Haryana's Millennium City, which recently said both 'Namaste' and 'Willkommen' to summit guests"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Indo-German Summit 2026 was held in Gurugram",
+   "url": "https://newsonair.gov.in/indo-german-summit-2026-was-held-in-gurugram/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "GERMANY",
+  "clues": {
+   "direct": "European country that joined India for a summit on investment, education and skills",
+   "medium": "Berlin's country, where a new pact may help Indian nursing students train",
+   "oblique": "Land of Oktoberfest that may soon welcome more Indian trainee nurses"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Indo-German Summit 2026 was held in Gurugram",
+   "url": "https://newsonair.gov.in/indo-german-summit-2026-was-held-in-gurugram/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "TOURISM",
+  "clues": {
+   "direct": "Travel industry that generated 9.9 crore Indian jobs in 2025",
+   "medium": "India rose to 31st in an index of travel and this holiday-driven sector",
+   "oblique": "Business of sightseers and selfies, giving India a nine-place climb worth a postcard"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "India improves its ranking by climbing nine places to 31st in Travel and Tourism Development Index 2026",
+   "url": "https://newsonair.gov.in/india-improves-its-ranking-by-climbing-nine-places-to-31st-in-travel-and-tourism-development-index-2026/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "DHOLAVIRA",
+  "clues": {
+   "direct": "Harappan site in Gujarat's Kutch named Best Tourism Village 2026 by UN Tourism",
+   "medium": "Gujarat's Indus Valley site that won a UN village award for 2026",
+   "oblique": "Ancient Harappan city in Kutch, now honoured by the UN as a village"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "India improves its ranking by climbing nine places to 31st in Travel and Tourism Development Index 2026",
+   "url": "https://newsonair.gov.in/india-improves-its-ranking-by-climbing-nine-places-to-31st-in-travel-and-tourism-development-index-2026/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "GUYANA",
+  "clues": {
+   "direct": "South American country of Catherine Pollard, recommended as interim UN chief",
+   "medium": "Georgetown is the capital of this country, birthplace of the UN's proposed interim head",
+   "oblique": "Cricket-loving South American nation whose daughter may mind the UN shop till February"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "UN Security Council recommends Guyanese diplomat Catherine Pollard as Interim Secretary-General",
+   "url": "https://newsonair.gov.in/unsc-unanimously-recommends-guyanese-diplomat-catherine-pollard-to-serve-as-interim-secretary-general/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "GUTERRES",
+  "clues": {
+   "direct": "António, the Portuguese UN Secretary-General whose second term expires on December 31",
+   "medium": "Catherine Pollard is set to follow this Portuguese Secretary-General at the UN",
+   "oblique": "António, leaving the world's top diplomatic desk after two terms without a permanent heir"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "UN Security Council recommends Guyanese diplomat Catherine Pollard as Interim Secretary-General",
+   "url": "https://newsonair.gov.in/unsc-unanimously-recommends-guyanese-diplomat-catherine-pollard-to-serve-as-interim-secretary-general/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "BROADBAND",
+  "clues": {
+   "direct": "High-speed internet that a World Bank project will improve for 47 million Bangladeshis",
+   "medium": "World Bank money will bring this fast connection to millions in Bangladesh",
+   "oblique": "Buffering's enemy: internet service getting a World Bank boost in Bangladesh"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Bangladesh gets $378m funding from World Bank for health, digital projects",
+   "url": "https://newsonair.gov.in/bangladesh-gets-378m-funding-from-world-bank-for-health-digital-projects/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "MINERALS",
+  "clues": {
+   "direct": "Substances dug from the earth; Vice President Radhakrishnan wants Indian capability in 'critical' ones",
+   "medium": "Quartz and mica are examples; Radhakrishnan linked 'critical' ones to national security",
+   "oblique": "Vitamins' usual partners, called 'critical' by the Vice President for India's self-reliance"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Naxal-free India enabled remote tribal areas to benefit from development says VP Radhakrishnan",
+   "url": "https://newsonair.gov.in/naxal-free-india-enabled-remote-tribal-areas-to-benefit-from-development-says-vp-radhakrishnan/",
+   "published_date": "2026-12-23"
+  }
+ },
+ {
+  "answer": "BARLEY",
+  "clues": {
+   "direct": "Cereal grain named with rice in PM Modi's Kisan Diwas prayer to Mother Earth",
+   "medium": "Called jau in Hindi, this grain featured in Modi's Kisan Diwas message",
+   "oblique": "Grain behind most malt, given a place beside rice in Modi's salutation"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Vice President, PM pay tributes to former Prime Minister Chaudhary Charan Singh",
+   "url": "https://newsonair.gov.in/vice-president-pm-pay-tributes-to-former-prime-minister-chaudhary-charan-singh/",
+   "published_date": "2026-12-23"
+  }
+ }
+]

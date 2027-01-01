@@ -1,0 +1,338 @@
+[
+ {
+  "results": [
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": false
+   }
+  ],
+  "rules": [
+   {
+    "rule": "Make at least half the words solvable by all three readers: well-known names, places, numbers or everyday words that a general reader could get without following that section.",
+    "evidence": [
+     "TELANGANA",
+     "EIGHT",
+     "GOYAL"
+    ]
+   },
+   {
+    "rule": "Prefer answers that appear in a headline. Offer a word found only in the body when it is a common word or the clue gives it away without the story.",
+    "evidence": [
+     "TELANGANA",
+     "GOYAL",
+     "EIGHT",
+     "PRAGUE",
+     "TIHAR",
+     "FRANCE",
+     "TENNIS"
+    ]
+   },
+   {
+    "rule": "In every clue, include one plain hook from general knowledge, such as a first name plus job title, a category or a well-known association. Don't rely on a lesser-known person, venue or result as the main pointer.",
+    "evidence": [
+     "GOYAL",
+     "PRAGUE",
+     "TENNIS"
+    ]
+   },
+   {
+    "rule": "In oblique clues, keep the wordplay light and pair it with a clear definition of the answer, such as 'country' or 'prison'. A pun or a capital city alone is not enough.",
+    "evidence": [
+     "TIHAR",
+     "FRANCE",
+     "GERMANY"
+    ]
+   },
+   {
+    "rule": "For sports words, write clues that a non-fan can solve: choose places, countries or common terms, and explain them without needing the match or the players.",
+    "evidence": [
+     "TENNIS",
+     "FRANCE",
+     "GERMANY",
+     "TELANGANA"
+    ]
+   },
+   {
+    "rule": "Spread the specialist words evenly across sports, entertainment and current affairs, so each reader gets some from their own section and no section dominates the hard ones.",
+    "evidence": [
+     "PRAGUE",
+     "TIHAR",
+     "FRANCE",
+     "TENNIS",
+     "GERMANY"
+    ]
+   }
+  ],
+  "words": [
+   {
+    "day": "2026-12-18",
+    "answer": "PRAGUE",
+    "clue": "Czech capital where Modi held talks with Andrej Babiš",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": false,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "TELANGANA",
+    "clue": "Khelo India Youth Games host whose minister Vakiti Srihari opened the Kho-Kho",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "EIGHT",
+    "clue": "Number of days IFFK had been under way before today's conclusion",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "GOYAL",
+    "clue": "Piyush, the Commerce Minister who called three trade deals a \"hat-trick\"",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "TIHAR",
+    "clue": "Capital lock-up that, a new documentary hears, hardly cramps Chandrasekhar's style",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": true,
+     "current_affairs_fan": false
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "FRANCE",
+    "clue": "Paris's squash men said 'au revoir' to India's hopes of a final",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "GERMANY",
+    "clue": "Berlin's side found Akanksha Salunkhe and Joshna Chinappa the wurst possible opponents",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "TENNIS",
+    "clue": "Table sport in which Rithvik Gupta won Khelo India gold at Nizamabad",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    }
+   }
+  ]
+ },
+ "There were no earlier rules, so all six are new. The sports fan solved 6, the current affairs fan 5 and the entertainment fan only 4, with three of that reader's four misses on sports words, so the rules favour widely known answers, self-sufficient clues and a fairer spread of specialist words; with only one puzzle to go on, they are provisional."
+]

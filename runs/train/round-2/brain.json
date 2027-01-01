@@ -1,0 +1,619 @@
+[
+ {
+  "results": [
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "medium",
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "medium",
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "medium",
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "medium",
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "solved": true
+   }
+  ],
+  "rules": [
+   {
+    "rule": "Make about half the words solvable by all three readers. Take these mainly from headlines: well-known places, famous surnames or everyday words.",
+    "evidence": [
+     "TELANGANA",
+     "GOYAL",
+     "MEDALS",
+     "FARMERS",
+     "KASHMIR",
+     "DELHI"
+    ]
+   },
+   {
+    "rule": "Make the other half section words that a follower of that section should get and one or two other readers may miss. Look for these in the body text, and don't make every word easy.",
+    "evidence": [
+     "PRAGUE",
+     "TIHAR",
+     "MATKA",
+     "AHMEDABAD",
+     "TENNIS",
+     "FRANCE",
+     "GERMANY"
+    ]
+   },
+   {
+    "rule": "Split the section words evenly between sports, entertainment and current affairs. Offer enough harder current affairs and entertainment words, so that sports does not supply most of the misses.",
+    "evidence": [
+     "PRAGUE",
+     "TIHAR",
+     "MATKA",
+     "FRANCE",
+     "GERMANY",
+     "TENNIS",
+     "AHMEDABAD"
+    ]
+   },
+   {
+    "rule": "For words meant for everyone, define the answer itself with a strong general pointer: a first name plus job, a famous landmark, a state's capital or a translation. The clue should work without the story.",
+    "evidence": [
+     "GOYAL",
+     "DELHI",
+     "KASHMIR",
+     "MUMBAI",
+     "AKKA"
+    ]
+   },
+   {
+    "rule": "Don't assume a sports word is easy because it is a familiar place or common term. If the clue leans on a match, player or result, treat it as a section word; for everyone, lead with a stronger non-sport pointer.",
+    "evidence": [
+     "AHMEDABAD",
+     "TENNIS",
+     "FRANCE",
+     "GERMANY",
+     "MUMBAI",
+     "KASHMIR"
+    ]
+   },
+   {
+    "rule": "Treat oblique clues as hard, even for familiar answers. Keep the wordplay light and state plainly what the answer is, such as 'country' or 'prison'.",
+    "evidence": [
+     "TIHAR",
+     "FRANCE",
+     "GERMANY"
+    ]
+   }
+  ],
+  "words": [
+   {
+    "day": "2026-12-18",
+    "answer": "PRAGUE",
+    "clue": "Czech capital where Modi held talks with Andrej Babiš",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": false,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "TELANGANA",
+    "clue": "Khelo India Youth Games host whose minister Vakiti Srihari opened the Kho-Kho",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "EIGHT",
+    "clue": "Number of days IFFK had been under way before today's conclusion",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "GOYAL",
+    "clue": "Piyush, the Commerce Minister who called three trade deals a \"hat-trick\"",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "TIHAR",
+    "clue": "Capital lock-up that, a new documentary hears, hardly cramps Chandrasekhar's style",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": true,
+     "current_affairs_fan": false
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "FRANCE",
+    "clue": "Paris's squash men said 'au revoir' to India's hopes of a final",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "GERMANY",
+    "clue": "Berlin's side found Akanksha Salunkhe and Joshna Chinappa the wurst possible opponents",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "TENNIS",
+    "clue": "Table sport in which Rithvik Gupta won Khelo India gold at Nizamabad",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "MATKA",
+    "clue": "Vijay Varma is 'King' of this gambling game in Nagraj Manjule's series",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "medium",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": true,
+     "current_affairs_fan": false
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "MEDALS",
+    "clue": "Maharashtra collected 143 of these winners' prizes at Khelo India",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "AHMEDABAD",
+    "clue": "Sabarmati Ashram city where Shubman Gill's unbeaten 172 sealed the series",
+    "topic": "sports",
+    "where": "body",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "FARMERS",
+    "clue": "December 23 honours these workers, whom Modi addressed in Hapur",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "MUMBAI",
+    "clue": "Maharashtra's capital, hosting the final India-Zimbabwe ODI on 9 January",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "KASHMIR",
+    "clue": "Dal Lake's valley, which shared a 10-podium Khelo India haul with Jammu",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "AKKA",
+    "clue": "Keerthy Suresh's matriarchal-clan drama, named with the Tamil word for elder sister",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "DELHI",
+    "clue": "Manohar Lal's Bill shields unauthorised colonies in this Red Fort city till 2030",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    }
+   }
+  ]
+ },
+ "The second puzzle was too easy for two readers (7, 7 and 6 solved, against 6, 4 and 5 in the first), so I now ask for a balance of easy and section words instead of pushing every clue towards easy. I also dropped the idea that familiar places and terms make sports words easy, since four such words were missed, and asked for more hard current affairs and entertainment words because sports supplied most of the misses."
+]

@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-28",
+  "grid": [
+   "CUBA#####",
+   "##H##MILK",
+   "##A###S##",
+   "MODI##T##",
+   "##O#DHAKA",
+   "##H###N##",
+   "#ZIMBABWE",
+   "######U##",
+   "####SALT#"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "CUBA",
+    "clue": "Caribbean island nation whose sovereignty China and Brazil defended after US military action",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Worldwide condemnation of US military strike against Cuba",
+     "url": "https://newsonair.gov.in/worldwide-condemnation-of-us-military-strike-against-cuba/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "BHADOHI",
+    "clue": "Carpet town where the Centre's trade-pact workshops are to be rolled out",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Centre planning nationwide outreach campaign to help Indian exporters tap opportunities under on FTAs",
+     "url": "https://newsonair.gov.in/centre-planning-nationwide-outreach-campaign-to-help-indian-exporters-tap-opportunities-under-on-ftas/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 2,
+    "col": 6,
+    "answer": "MILK",
+    "clue": "India remains the world's largest producer of this daily drink, topping 253 million tonnes",
+    "topic": "current_affairs",
+    "source": {
+     "title": "From Indian Fields to Global Markets: Agri-Exports Gather Pace",
+     "url": "https://newsonair.gov.in/from-indian-fields-to-global-markets-agri-exports-gather-pace/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "answer": "ISTANBUL",
+    "clue": "Turkish city hosting the World Rapid Chess Championship 2026",
+    "topic": "sports",
+    "source": {
+     "title": "Chess: Indian Grandmaster R. Praggnanandhaa draws against Alexey in 12th round",
+     "url": "https://newsonair.gov.in/chess-indian-grandmaster-r-praggnanandhaa-draws-against-alexey-in-12th-round/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "MODI",
+    "clue": "Leader who chaired the Chief Secretaries' conference and urged product-specific trade strategies",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi calls for district-level and product-specific strategies to harness opportunities arising out of FTAs",
+     "url": "https://newsonair.gov.in/pm-modi-calls-for-district-level-and-product-specific-strategies-to-harness-opportunities-arising-out-of-ftas/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 5,
+    "answer": "DHAKA",
+    "clue": "Capital city where, Sumit suggests, dodging politically active folk is nearly impossible",
+    "topic": "entertainment",
+    "source": {
+     "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+     "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 2,
+    "answer": "ZIMBABWE",
+    "clue": "Country last in the alphabet, but next on India's cricket fixture list",
+    "topic": "sports",
+    "source": {
+     "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+     "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 5,
+    "answer": "SALT",
+    "clue": "Seasoning that completes Sumit's 2020 movie title: 'The ___ in Our Waters'",
+    "topic": "entertainment",
+    "source": {
+     "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+     "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+     "published_date": "2026-12-28"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "ISTANBUL": {
+   "where": "body",
+   "level": "direct"
+  },
+  "DHAKA": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "SALT": {
+   "where": "body",
+   "level": "direct"
+  },
+  "MILK": {
+   "where": "body",
+   "level": "medium"
+  },
+  "ZIMBABWE": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "BHADOHI": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "CUBA": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "MODI": {
+   "where": "headline",
+   "level": "medium"
+  }
+ }
+]

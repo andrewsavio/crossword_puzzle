@@ -1,0 +1,276 @@
+{
+ "puzzle_id": "train-4",
+ "news_date": "2026-12-27",
+ "grid": [
+  "NEPAL####",
+  "A#######B",
+  "G##H##M#A",
+  "A#POPCORN",
+  "L##C##D#G",
+  "A##K#MILK",
+  "NOBEL###O",
+  "D##Y####K",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "answer": "NEPAL",
+   "clue": "Himalayan neighbour of India among six teams at the throwball cup",
+   "topic": "sports",
+   "source": {
+    "title": "Throwball International Cup 2026 begins in Itanagar; India defeat Bangladesh in men’s and women’s categories",
+    "url": "https://newsonair.gov.in/throwball-international-cup-2026-begins-in-itanagar-india-defeat-bangladesh-in-mens-and-womens-categories/",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "NAGALAND",
+   "clue": "Kohima's state threw a huge party, then won national praise for tidying up",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Mann Ki Baat: PM Modi lauds Nagaland’s waste management initiative during Hornbill Festival",
+    "url": "https://newsonair.gov.in/mann-ki-baat-pm-modi-lauds-nagalands-waste-management-initiative-during-hornbill-festival/",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "answer": "BANGKOK",
+   "clue": "Thai city where an Indian cueist completed a rare Grand Slam",
+   "topic": "sports",
+   "source": {
+    "title": "India’s Sourav Kothari beat Min Sithu Tun of Myanmar 4-2 to clinch Asian billiards title in Bangkok",
+    "url": "https://newsonair.gov.in/indias-sourav-kothari-beat-min-sithu-tun-of-myanmar-4-2-to-clinch-asian-billiards-title-in-bangkok/",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "answer": "HOCKEY",
+   "clue": "India's women stuck at it and turned their Asian Games goals into gold",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Indian farmers, artisans to gain wider access to global markets through recent trade pacts: PM on Mann Ki Baat",
+    "url": "https://newsonair.gov.in/pm-modi-to-address-141st-episode-of-mann-ki-baat-tomorrow/",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "answer": "MODI",
+   "clue": "Narendra, thanked by a state sports minister for his radio praise",
+   "topic": "sports",
+   "source": {
+    "title": "Telangana State Sports Minister expresses gratitude to PM for entrusting Telangana with responsibility to host 8th edition of Khelo India Games",
+    "url": "https://newsonair.gov.in/telangana-state-sports-minister-expresses-gratitude-to-pm-for-entrusting-telangana-with-responsibility-to-host-8th-edition-of-khelo-india-games/",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "answer": "POPCORN",
+   "clue": "Border 2 and the new Drishyam helped sell buckets of this crunchy snack",
+   "topic": "entertainment",
+   "source": {
+    "title": "2026 yearender: The Bollywood film releases that stood their ground",
+    "url": "https://scroll.in/reel/1097979/2026-yearender-the-bollywood-film-releases-that-stood-their-ground",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 6,
+   "answer": "MILK",
+   "clue": "Dairy drink in which India ranks first, producing 253.81 million tonnes in 2025-26",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Animal husbandry sector plays key role in rural livelihoods, women’s empowerment: Rajiv Ranjan Singh",
+    "url": "https://newsonair.gov.in/animal-husbandry-sector-plays-key-role-in-rural-livelihoods-womens-empowerment-rajiv-ranjan-singh/",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "NOBEL",
+   "clue": "Stockholm's famous prize, already held by the novelist touring in Fatherland",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Fatherland’ review: An exquisitely crafted vignette of guilt and acceptance",
+    "url": "https://scroll.in/reel/1098009/fatherland-review-an-exquisitely-crafted-vignette-of-guilt-and-acceptance",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "NAGALAND"
+    },
+    {
+     "word": "2D",
+     "guess": "BANGKOK"
+    },
+    {
+     "word": "4D",
+     "guess": "MODI"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "MILK"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "POPCORN"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "MODI"
+    },
+    {
+     "word": "6A",
+     "guess": "MILK"
+    },
+    {
+     "word": "7A",
+     "guess": "NOBEL"
+    },
+    {
+     "word": "5A",
+     "guess": "POPCORN"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "BANGKOK"
+    },
+    {
+     "word": "1D",
+     "guess": "NAGALAND"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "DOGGED"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "MODI"
+    },
+    {
+     "word": "6A",
+     "guess": "MILK"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "BANGKOK"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "POPCORN"
+    },
+    {
+     "word": "1D",
+     "guess": "NAGALAND"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

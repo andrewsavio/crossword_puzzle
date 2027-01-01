@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-18",
+  "grid": [
+   "P###T####",
+   "R###EIGHT",
+   "A#F#L#O#I",
+   "GERMANY#H",
+   "U#A#N#A#A",
+   "E#N#G#L#R",
+   "##C#A####",
+   "#TENNIS##",
+   "####A####"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "PRAGUE",
+    "clue": "Czech capital where Modi held talks with Andrej Babiš",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi arrives in New Delhi after concluding his four nation visit to Czech Republic, Canada, US and Belgium",
+     "url": "https://newsonair.gov.in/pm-modi-arrives-in-new-delhi-after-concluding-his-four-nation-visit-to-czech-republic-canada-us-and-belgium/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "TELANGANA",
+    "clue": "Khelo India Youth Games host whose minister Vakiti Srihari opened the Kho-Kho",
+    "topic": "sports",
+    "source": {
+     "title": "8th Khelo India Youth Games 2026 progressing in full swing across Telangana",
+     "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-2026-progressing-in-full-swing-across-telangana/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 2,
+    "col": 5,
+    "answer": "EIGHT",
+    "clue": "Number of days IFFK had been under way before today's conclusion",
+    "topic": "entertainment",
+    "source": {
+     "title": "31st International Film Festival of Keralam to conclude today",
+     "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "answer": "GOYAL",
+    "clue": "Piyush, the Commerce Minister who called three trade deals a \"hat-trick\"",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Union Minister Piyush Goyal describes three landmark FTAs with US, Canada and EU as “hat-trick”; Says deals will provide access to nearly 50% of global economy",
+     "url": "https://newsonair.gov.in/union-minister-piyush-goyal-describes-three-landmark-ftas-with-us-canada-and-eu-as-hat-trick-says-deals-will-provide-access-to-nearly-50-of-global-economy/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "TIHAR",
+    "clue": "Capital lock-up that, a new documentary hears, hardly cramps Chandrasekhar's style",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+     "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 3,
+    "col": 3,
+    "answer": "FRANCE",
+    "clue": "Paris's squash men said 'au revoir' to India's hopes of a final",
+    "topic": "sports",
+    "source": {
+     "title": "India Men’s squash team scripts history with maiden World Championships bronze",
+     "url": "https://newsonair.gov.in/india-mens-squash-team-scripts-history-with-maiden-world-championships-bronze/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "GERMANY",
+    "clue": "Berlin's side found Akanksha Salunkhe and Joshna Chinappa the wurst possible opponents",
+    "topic": "sports",
+    "source": {
+     "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+     "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 8,
+    "col": 2,
+    "answer": "TENNIS",
+    "clue": "Table sport in which Rithvik Gupta won Khelo India gold at Nizamabad",
+    "topic": "sports",
+    "source": {
+     "title": "8th Khelo India Youth Games 2026 progressing in full swing across Telangana",
+     "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-2026-progressing-in-full-swing-across-telangana/",
+     "published_date": "2026-12-18"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "GERMANY": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "FRANCE": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "GOYAL": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "TENNIS": {
+   "where": "body",
+   "level": "direct"
+  },
+  "TELANGANA": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "PRAGUE": {
+   "where": "body",
+   "level": "direct"
+  },
+  "EIGHT": {
+   "where": "body",
+   "level": "direct"
+  },
+  "TIHAR": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]

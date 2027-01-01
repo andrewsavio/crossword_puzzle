@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "train-2",
+ "news_date": "2026-12-23",
+ "grid": [
+  "M##M#####",
+  "AHMEDABAD",
+  "T##D#####",
+  "K#FARMERS",
+  "A##L#U###",
+  "#KASHMIR#",
+  "#####B###",
+  "#####AKKA",
+  "#DELHI###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "MATKA",
+   "clue": "Vijay Varma is 'King' of this gambling game in Nagraj Manjule's series",
+   "topic": "entertainment",
+   "source": {
+    "title": "The best streaming shows of 2026",
+    "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "MEDALS",
+   "clue": "Maharashtra collected 143 of these winners' prizes at Khelo India",
+   "topic": "sports",
+   "source": {
+    "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+    "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "AHMEDABAD",
+   "clue": "Sabarmati Ashram city where Shubman Gill's unbeaten 172 sealed the series",
+   "topic": "sports",
+   "source": {
+    "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
+    "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "answer": "FARMERS",
+   "clue": "December 23 honours these workers, whom Modi addressed in Hapur",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi assures farmers of uninterrupted availability of essential commodities despite Gulf conflicts",
+    "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 6,
+   "answer": "MUMBAI",
+   "clue": "Maharashtra's capital, hosting the final India-Zimbabwe ODI on 9 January",
+   "topic": "sports",
+   "source": {
+    "title": "Men’s squad for three-match ODI series against Zimbabwe announced; Shreyas Iyer to lead the side",
+    "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "answer": "KASHMIR",
+   "clue": "Dal Lake's valley, which shared a 10-podium Khelo India haul with Jammu",
+   "topic": "sports",
+   "source": {
+    "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+    "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 6,
+   "answer": "AKKA",
+   "clue": "Keerthy Suresh's matriarchal-clan drama, named with the Tamil word for elder sister",
+   "topic": "entertainment",
+   "source": {
+    "title": "The best streaming shows of 2026",
+    "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "DELHI",
+   "clue": "Manohar Lal's Bill shields unauthorised colonies in this Red Fort city till 2030",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Parliament passes bill protecting Delhi slums, unauthorised structures from punitive action",
+    "url": "https://newsonair.gov.in/key-bills-listed-for-consideration-and-passage-today-in-both-houses-of-parliament/",
+    "published_date": "2026-12-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "AHMEDABAD"
+    },
+    {
+     "word": "6A",
+     "guess": "KASHMIR"
+    },
+    {
+     "word": "5D",
+     "guess": "MUMBAI"
+    },
+    {
+     "word": "8A",
+     "guess": "DELHI"
+    },
+    {
+     "word": "4A",
+     "guess": "FARMERS"
+    },
+    {
+     "word": "2D",
+     "guess": "MEDALS"
+    },
+    {
+     "word": "7A",
+     "guess": "AKKA"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "AKKA"
+    },
+    {
+     "word": "1D",
+     "guess": "MATKA"
+    },
+    {
+     "word": "8A",
+     "guess": "DELHI"
+    },
+    {
+     "word": "2D",
+     "guess": "MEDALS"
+    },
+    {
+     "word": "5D",
+     "guess": "MUMBAI"
+    },
+    {
+     "word": "4A",
+     "guess": "FARMERS"
+    },
+    {
+     "word": "6A",
+     "guess": "KASHMIR"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "DELHI"
+    },
+    {
+     "word": "6A",
+     "guess": "KASHMIR"
+    },
+    {
+     "word": "4A",
+     "guess": "FARMERS"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "MEDALS"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "MUMBAI"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "AKKA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}
