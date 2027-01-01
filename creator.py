@@ -29,6 +29,7 @@ Choose {n} different answers from these stories and write three clues for each.
 Answers:
 - One word of 3 to 9 letters, A to Z only, exactly as it is spelled in the story.
 - Recognisable to ordinary readers: names, places, things and lively words. Avoid abbreviations and dull filler words.
+- No answer that is only a person's first name.
 - Use as many different stories as you can. Take some answers from headlines and some from details inside the stories.
 - Choose nothing that makes light of death, violence or tragedy.
 

@@ -155,6 +155,9 @@ class Creator(unittest.TestCase):
         self.assertEqual([(c["answer"], c["where"]) for c in got.values()], [("MUMBAI", "body"), ("ACTOR", "headline")])
         self.assertEqual(got["MUMBAI"]["source"]["published_date"], "2026-12-08")
 
+    def test_writer_is_told_to_avoid_first_names(self):
+        self.assertIn("only a person's first name", creator.WRITE)
+
     def test_bad_words_are_rejected(self):
         self.assertEqual(self.tidy(self.word("DELHI"), self.word("MUMB"), self.word("AB"), self.word("MUMBAI FANS"),
                                    self.word(story=2), self.word(story=0), self.word("ACTOR", "An acting job")), {})
@@ -311,8 +314,10 @@ class Learning(unittest.TestCase):
             after, why = learn.learn(learn.new_brain(), self.sample, self.tags)
         self.assertEqual(after["rules"], [{"rule": "good", "evidence": ["ALBUM"]}])
         entry = learn.log_entry(1, self.sample, self.tags, learn.new_brain(), after, why)
-        for part in ("Round 1", "| sports fan | 5 of 8 | yes |", "Added: good (evidence: ALBUM)", "50% ->", "of the word is already filled in"):
+        for part in ("Round 1", "| sports fan | 5 of 8 | yes |", "- good (evidence: ALBUM)", "Why it changed them:** w", "50% ->", "of the word is already filled in"):
             self.assertIn(part, entry)
+        for word in ("Added", "Dropped"):
+            self.assertNotIn(word, entry)
 
     def test_trained_creator_avoids_puzzles_that_are_too_easy(self):
         """Everyone solves headline words and nobody solves body words: it should learn to mix 5 or 6 with the rest."""

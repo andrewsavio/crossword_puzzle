@@ -190,9 +190,7 @@ def log_entry(number, puzzle, tags, before, after, why):
     for w in puzzle["words"]:
         key = f"{w['topic'].replace('_', ' ')} {tags[w['answer']]['where']}"
         mix[key] = mix.get(key, 0) + 1
-    old, new = ({r["rule"] for r in b["rules"]} for b in (before, after))
-    changes = [f"- Added: {r['rule']} (evidence: {', '.join(r['evidence'])})" for r in after["rules"] if r["rule"] not in old]
-    changes += [f"- Dropped: {r['rule']}" for r in before["rules"] if r["rule"] not in new]
+    rules = [f"- {r['rule']} (evidence: {', '.join(r['evidence'])})" for r in after["rules"]]
     return "\n".join([
         f"## Round {number}: news of {puzzle['news_date']}", "",
         "| Persona | Words solved | Gave up |", "|---|---|---|",
@@ -202,4 +200,4 @@ def log_entry(number, puzzle, tags, before, after, why):
         "**What the creator now believes** (chance of solving, before -> after this round):", "", table_rows(before, after), "",
         f"\"Enough letters\" means at least {after['cut']:.0%} of the word is already filled in by crossing words "
         f"(before this round: {before['cut']:.0%}). The creator works this out from the plays.", "",
-        "**Changes to its clue rules:**", "", *(changes or ["- None"]), "", f"**Its reason:** {why}", ""])
+        "**Its clue rules now:**", "", *(rules or ["- None"]), "", f"**Why it changed them:** {why}", ""])
