@@ -1,5 +1,5 @@
 """Run: python -m unittest   (no AI calls, no internet)"""
-import json, random, re, subprocess, tempfile, unittest
+import inspect, json, random, re, subprocess, tempfile, types, unittest
 from pathlib import Path
 from unittest import mock
 
@@ -396,7 +396,7 @@ class Evaluation(unittest.TestCase):
     def test_report_counts(self):
         text = run.report(self.rows([4, 8, 5, 4, 8, 6], [5, 6, 7, 5, 6, 6]))
         for part in ("| **33%** | **83%** |", "| 1.00 | 0.17 |", "| 5.8 | 5.8 |", "sports fan | 0% | 100% |",
-                     "current affairs fan | 100% | 50% |", "10 puzzles each", "the lowest possible figure is 3%"):
+                     "current affairs fan | 100% | 50% |", "10 puzzles each", "the lowest possible figure is 3.1%"):
             self.assertIn(part, text)
 
     def test_same_days_for_both_and_the_brain_is_left_alone(self):
@@ -423,6 +423,44 @@ class Evaluation(unittest.TestCase):
         self.assertEqual({b: sum(x == b for x in brains_seen) for b in brains_seen},
                          {(day, t, False): 2 for day in run.TEST_DAYS for t in (True, False)})
         self.assertFalse(set(run.TEST_DAYS) & set(run.TRAIN_DAYS))
+
+    def test_compare_gives_each_creator_its_own_code_and_brain(self):
+        sample, made = json.loads((HERE / "sample_puzzle.json").read_text("utf-8")), []
+
+        def code(version):
+            """A stand-in for one version of creator.py that notes what it was asked to do."""
+            def make(puzzle_id, day, words, rng, brain, explore):
+                made.append((day, version, brain["rules"][0]["rule"], words[0], explore))
+                return {**sample, "plays": []}, {}
+            return types.SimpleNamespace(candidates=lambda stories, rules: [f"{version} word, {rules[0]}"], make_puzzle=make)
+
+        new = code("new")
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(run, "HERE", Path(d)), mock.patch("builtins.print"), \
+                mock.patch.object(run, "creator_at", return_value=code("old")), mock.patch.object(run, "stories_for", return_value=[]), \
+                mock.patch.object(creator, "candidates", new.candidates), mock.patch.object(creator, "make_puzzle", new.make_puzzle), \
+                mock.patch.object(player, "play_all", return_value=sample["plays"]):
+            for name in ("runs", "myrun"):
+                run.step(Path(d) / name / "train" / "round-5" / "brain.json", lambda: [{**learn.new_brain(), "rules": [{"rule": f"rule from {name}"}]}, "why"])
+            rows = run.compare(Path(d) / "myrun")
+            self.assertEqual(run.compare(Path(d) / "myrun"), rows)  # reads the saved results back
+            self.assertRaises(SystemExit, run.compare, Path(d) / "runs")  # would overwrite the results of evaluate()
+            self.assertEqual([p.name for p in (Path(d) / "runs").iterdir()], ["train"])
+            self.assertIn("| | Current | Improved |", (Path(d) / "myrun" / "evaluation.md").read_text("utf-8"))
+        self.assertEqual(sorted(made), sorted([(day, "old", "rule from runs", "old word, rule from runs", False) for day in run.COMPARE_DAYS] * 2 +
+                                              [(day, "new", "rule from myrun", "new word, rule from myrun", False) for day in run.COMPARE_DAYS] * 2))
+        self.assertEqual([r["creator"] for r in rows], ["current", "improved"] * 16)
+
+    @unittest.skipUnless((HERE / ".git").exists(), "needs the Git history")
+    def test_creator_in_use_runs_its_old_code(self):
+        tries = lambda code: inspect.signature(code.make_puzzle).parameters["count"].default
+        self.assertEqual((tries(run.creator_at(run.IN_USE)), tries(creator)), (400, 1600))
+        self.assertRaises(SystemExit, run.creator_at, "3efe7b2")  # the player was different then
+
+    def test_compare_days_are_unused(self):
+        used = {p.name[:10] for old in ("runs", "runs-v2") for p in (HERE / old / "evaluate").iterdir()} | set(run.TRAIN_DAYS)
+        practice, reserved = {"2026-12-08", "2026-12-10"}, {"2026-12-05", "2026-12-30", "2027-01-01", "2027-01-02"}
+        self.assertEqual(len(set(run.COMPARE_DAYS)), 8)
+        self.assertFalse(set(run.COMPARE_DAYS) & (used | practice | reserved))
 
 
 if __name__ == "__main__":
