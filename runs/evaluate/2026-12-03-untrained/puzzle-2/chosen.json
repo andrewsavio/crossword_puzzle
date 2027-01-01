@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-03-untrained-2",
+  "news_date": "2026-12-03",
+  "grid": [
+   "#TASHKENT",
+   "#####A###",
+   "#QUARTET#",
+   "###S#H#O#",
+   "##FILM#U#",
+   "###A#A#R#",
+   "#HEN#N#I#",
+   "#####D#S#",
+   "####MURMU"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 2,
+    "answer": "TASHKENT",
+    "clue": "Uzbek capital where India's women boxers won four World Boxing Cup silvers",
+    "topic": "sports",
+    "source": {
+     "title": "Indian women boxers clinch four silver medals at World Cup finals",
+     "url": "https://newsonair.gov.in/findian-women-boxers-clinch-four-silver-medals-at-world-cup-finals/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "KATHMANDU",
+    "clue": "Valley city needing around two billion dollars for its clean, organised future",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Nepal launches Kathmandu Valley Vision 2040 for sustainable urban development",
+     "url": "https://newsonair.gov.in/nepal-launches-kathmandu-valley-vision-2040-for-sustainable-urban-development/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 2,
+    "answer": "QUARTET",
+    "clue": "Group of four conspirators around Abhishek, less entertaining than Bhushan's gang",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: The weakest arc dominates ‘Panchayat’ season 5",
+     "url": "https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "answer": "ASIAN",
+    "clue": "Atiqa Mir is the first person of this description to win the FIA honour",
+    "topic": "sports",
+    "source": {
+     "title": "Indian racer Atiqa Mir wins 2026 FIA Girls on Track Rising Stars programme in junior category",
+     "url": "https://newsonair.gov.in/indian-racer-atiqa-mir-wins-2026-fia-girls-on-track-rising-stars-programme-in-junior-category/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 8,
+    "answer": "TOURISM",
+    "clue": "Shekhawat's portfolio alongside Culture, with a global summit due in September 2027",
+    "topic": "current_affairs",
+    "source": {
+     "title": "World Travel and Tourism Global Summit 2027 to be held in New Delhi",
+     "url": "https://newsonair.gov.in/world-travel-and-tourism-global-summit-2027-to-be-held-in-new-delhi/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 3,
+    "answer": "FILM",
+    "clue": "Big-screen spin-off rumoured to follow the fifth season set in Phulera",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: The weakest arc dominates ‘Panchayat’ season 5",
+     "url": "https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 2,
+    "answer": "HEN",
+    "clue": "Brijbhushan's ruffled feathers after defeat bring this mother to mind",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: The weakest arc dominates ‘Panchayat’ season 5",
+     "url": "https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 5,
+    "answer": "MURMU",
+    "clue": "First citizen with 32 honours to give, but no 'favours' where access is concerned",
+    "topic": "current_affairs",
+    "source": {
+     "title": "President Murmu confers National Awards for Empowerment of Persons with Disabilities in New Delhi",
+     "url": "https://newsonair.gov.in/president-murmu-to-confer-national-awards-for-empowerment-of-persons-with-disabilities-in-new-delhi/",
+     "published_date": "2026-12-03"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "KATHMANDU": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "QUARTET": {
+   "where": "body",
+   "level": "direct"
+  },
+  "MURMU": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "ASIAN": {
+   "where": "body",
+   "level": "medium"
+  },
+  "TASHKENT": {
+   "where": "body",
+   "level": "direct"
+  },
+  "FILM": {
+   "where": "body",
+   "level": "direct"
+  },
+  "TOURISM": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "HEN": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]

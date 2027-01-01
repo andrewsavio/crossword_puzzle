@@ -1,0 +1,718 @@
+[
+ {
+  "answer": "CHINA",
+  "clues": {
+   "direct": "Great Wall country beaten 3-1 by India in the women's Asian hockey final.",
+   "medium": "This country led India 1-0 at half-time, but its great wall then crumbled.",
+   "oblique": "India were the bull in this shop, smashing three goals after half-time."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time",
+   "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "BHOPAL",
+  "clues": {
+   "direct": "Madhya Pradesh capital where India won the women's Asian hockey final 3-1.",
+   "oblique": "Deepika's double lit up this lakeside city, once ruled by powerful Begums."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time",
+   "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "BRONZE",
+  "clues": {
+   "direct": "Medal for third place, won by Japan's women in Asian hockey.",
+   "medium": "Japan's 5-2 hockey win earned this alloy of copper and tin.",
+   "oblique": "Five goals gave Japan's hockey women a tanned glow, two steps below gold."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time",
+   "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "MALAYSIA",
+  "clues": {
+   "direct": "Kuala Lumpur's country, which lost 5-2 to Japan in women's Asian hockey.",
+   "medium": "Beaten 5-2 by Japan, this hockey team represents the Petronas Towers' homeland.",
+   "oblique": "Five Japanese goals towered over this twin-towered nation, leaving it without a medal."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time",
+   "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "PUNJAB",
+  "clues": {
+   "direct": "Amritsar's state, whose khaki-clad force won the Surjit hockey title.",
+   "medium": "Bhangra's home state, whose khaki-clad team won a 7-6 hockey shootout.",
+   "oblique": "Five rivers name this state, but seven Surjit trophies now flow there."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+   "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "POLICE",
+  "clues": {
+   "direct": "Law-enforcement force whose team won its seventh Surjit hockey title.",
+   "medium": "Harmanpreet Singh's title-winning Surjit side belongs to this khaki-clad force.",
+   "oblique": "Usually catching thieves, this force stole the Surjit title in a shootout."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+   "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "OLYMPIAN",
+  "clues": {
+   "direct": "Summer Games athlete, such as Harmanpreet Singh, the Surjit tournament's best player.",
+   "medium": "Surjit tournament star Harmanpreet Singh earns this label for competing under five rings.",
+   "oblique": "Word shared by mountain-dwelling Zeus and Harmanpreet Singh, the Surjit tournament's best player."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+   "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "DELHI",
+  "clues": {
+   "direct": "Red Fort city whose CAG team lost the Surjit hockey final.",
+   "medium": "CAG's beaten Surjit finalists carry the name of this Qutub Minar city.",
+   "oblique": "Proverbially big-hearted city whose CAG team suffered Surjit final heartbreak in a shootout."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+   "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "CRICKET",
+  "clues": {
+   "direct": "Bat-and-ball sport India are playing against New Zealand in Christchurch.",
+   "medium": "Christchurch is hosting India in this game of wickets and overs.",
+   "oblique": "Chirping insect that shares its name with India's contest in Christchurch."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Men’s Cricket: New Zealand take 243-run lead against India on third day of second Test",
+   "url": "https://newsonair.gov.in/mens-cricket-new-zealand-take-243-run-lead-against-india-on-third-day-of-second-test/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "BUMRAH",
+  "clues": {
+   "direct": "Surname of Jasprit, India's pace spearhead, who took two wickets in Christchurch.",
+   "medium": "India's yorker king from Ahmedabad took two wickets as New Zealand reached 133-3.",
+   "oblique": "India's 'Boom Boom' bowler went off twice in New Zealand's second innings."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Men’s Cricket: New Zealand take 243-run lead against India on third day of second Test",
+   "url": "https://newsonair.gov.in/mens-cricket-new-zealand-take-243-run-lead-against-india-on-third-day-of-second-test/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "CONWAY",
+  "clues": {
+   "direct": "Surname of Devon, the New Zealand opener who made 51 against India.",
+   "medium": "Born in Johannesburg, this New Zealand opener scored 51 off 97 balls.",
+   "oblique": "Trick plus path gives the Kiwi opener who made 51 in Christchurch."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Men’s Cricket: New Zealand take 243-run lead against India on third day of second Test",
+   "url": "https://newsonair.gov.in/mens-cricket-new-zealand-take-243-run-lead-against-india-on-third-day-of-second-test/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "STUMPS",
+  "clues": {
+   "direct": "Close of a Test day, when New Zealand were 133 for three.",
+   "medium": "New Zealand led by 243 at this point, named after a wicket's uprights.",
+   "oblique": "Word meaning 'baffles' that sent Ravindra and Mitchell off unbeaten in Christchurch."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Men’s Cricket: New Zealand take 243-run lead against India on third day of second Test",
+   "url": "https://newsonair.gov.in/mens-cricket-new-zealand-take-243-run-lead-against-india-on-third-day-of-second-test/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "LUCKNOW",
+  "clues": {
+   "direct": "Uttar Pradesh capital that hosted the Syed Modi International badminton finals.",
+   "medium": "City of Nawabs where Tanvi, 17, finished as badminton runner-up.",
+   "oblique": "Fortune plus the present: Indian finalists needed both in this badminton host city."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Badminton: India’s Tanvi Sharma, Treesa-Gayatri end campaign as runners-up in Lucknow",
+   "url": "https://newsonair.gov.in/badminton-indias-tanvi-sharma-treesa-gayatri-end-campaign-as-runners-up-in-lucknow/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "SHARMA",
+  "clues": {
+   "direct": "Surname of Tanvi, 17, women's singles runner-up at the Syed Modi International.",
+   "medium": "Teenage badminton finalist Tanvi shares this surname with cricketer Rohit.",
+   "oblique": "Anushka acts under this surname; teenager Tanvi took it to a badminton final."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Badminton: India’s Tanvi Sharma, Treesa-Gayatri end campaign as runners-up in Lucknow",
+   "url": "https://newsonair.gov.in/badminton-indias-tanvi-sharma-treesa-gayatri-end-campaign-as-runners-up-in-lucknow/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "GOPICHAND",
+  "clues": {
+   "direct": "Surname of Gayatri, Treesa's partner in the Syed Modi women's doubles final.",
+   "medium": "Beaten doubles finalist Gayatri shares this surname with her father, coach Pullela.",
+   "oblique": "All England champion's surname, carried by his daughter into the Syed Modi final."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Badminton: India’s Tanvi Sharma, Treesa-Gayatri end campaign as runners-up in Lucknow",
+   "url": "https://newsonair.gov.in/badminton-indias-tanvi-sharma-treesa-gayatri-end-campaign-as-runners-up-in-lucknow/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "JOLLY",
+  "clues": {
+   "direct": "Surname of Treesa, runner-up with Gayatri in the Syed Modi women's doubles.",
+   "medium": "Treesa, beaten 21-19 in the deciding doubles game, has this cheerful surname.",
+   "oblique": "Santa's mood, and the surname of Gayatri's partner in a narrow doubles defeat."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Badminton: India’s Tanvi Sharma, Treesa-Gayatri end campaign as runners-up in Lucknow",
+   "url": "https://newsonair.gov.in/badminton-indias-tanvi-sharma-treesa-gayatri-end-campaign-as-runners-up-in-lucknow/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "BLING",
+  "clues": {
+   "direct": "This slang for flashy jewellery describes the showy glitz criticised at Goa's film festival.",
+   "oblique": "Rappers wear it proudly, but one critic finds too much at Goa's festival."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "At the International Film Festival of India in Goa, some great films but plenty of bling and bloat",
+   "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "BLOAT",
+  "clues": {
+   "direct": "This word for puffy swelling describes the excess a critic sees at IFFI.",
+   "medium": "Celebrity culture has left IFFI with this overstuffed excess, says a critic.",
+   "oblique": "IFFI's critic diagnoses what your tummy suffers after a heavy wedding feast."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "At the International Film Festival of India in Goa, some great films but plenty of bling and bloat",
+   "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "LANYARDS",
+  "clues": {
+   "direct": "These neck cords for ID passes were likened to rosaries at Goa's festival.",
+   "medium": "Festival-goers in Goa wear these round their necks, like a pilgrim's rosary beads.",
+   "oblique": "Cinema's faithful in Goa hang their passes, not prayers, on these rosary stand-ins."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "At the International Film Festival of India in Goa, some great films but plenty of bling and bloat",
+   "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "TECHNO",
+  "clues": {
+   "direct": "This electronic dance music genre blared all day outside IFFI's main Panaji venue.",
+   "medium": "Loud beats of this Detroit-born genre greeted film lovers outside IFFI's main venue.",
+   "oblique": "Add 'logy' to the thumping music outside IFFI's main venue and get modern gadgetry."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "At the International Film Festival of India in Goa, some great films but plenty of bling and bloat",
+   "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "GOWARIKER",
+  "clues": {
+   "direct": "Lagaan director Ashutosh, artistic director of IFFI's 57th edition, has this surname.",
+   "medium": "Swades film-maker Ashutosh, with this surname, steered the 57th IFFI in Goa.",
+   "oblique": "Surname the man who once directed Aamir's cricketing villagers and now directs IFFI."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "At the International Film Festival of India in Goa, some great films but plenty of bling and bloat",
+   "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "CEREMONY",
+  "clues": {
+   "direct": "This formal event, with awards and performances, brought the 57th IFFI to a close.",
+   "medium": "IFFI in Goa ended with a grand closing one of these formal occasions.",
+   "oblique": "Weddings have one, the Olympics have two, and IFFI's closing one crowned Aquí."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+   "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "KANTARA",
+  "clues": {
+   "direct": "Rishab Shetty won IFFI's Best Actor for the prequel in this Kannada film series.",
+   "medium": "Rishab Shetty's IFFI prize came for this film, subtitled 'A Legend: Chapter 1'.",
+   "oblique": "This forest tale of Bhoota Kola spirits brought Rishab Shetty glory in Goa."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+   "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "PEACOCK",
+  "clues": {
+   "direct": "India's national bird gives its name to IFFI's golden trophy, won by Aquí.",
+   "medium": "Aquí won a golden one of these birds for Best Film at IFFI.",
+   "oblique": "IFFI's winners carried home a proud bird that famously dances in the rain."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+   "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "SPAIN",
+  "clues": {
+   "direct": "This European nation, with Madrid as capital, was IFFI's Country of Honour.",
+   "medium": "Flamenco's homeland was the Country of Honour at the 57th IFFI."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+   "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "DOCUDRAMA",
+  "clues": {
+   "direct": "This genre acts out real events, like IFFI's award-winning web series about Titan.",
+   "medium": "IFFI's best web series, about Titan's rise, belongs to this fact-meets-fiction genre.",
+   "oblique": "Half fact-file, half theatre, this hybrid form won Titan's tale an IFFI prize."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+   "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "MOHANLAL",
+  "clues": {
+   "direct": "Kerala's superstar of the original Drishyam received All India Radio's Top Grade honour.",
+   "medium": "Kerala's 'Complete Actor' earned a Top Grade certificate for his radio plays.",
+   "oblique": "Drishyam's original Georgekutty needed only his voice to score a Top Grade."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+   "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "AKASHVANI",
+  "clues": {
+   "direct": "India's public radio broadcaster gave a Kerala film superstar its Top Grade certificate.",
+   "medium": "This broadcaster, whose name means 'voice from the sky', honoured a Drishyam star.",
+   "oblique": "A heavenly voice, in name at least, gave Kerala's superstar top marks for speaking."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+   "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "MALAYALAM",
+  "clues": {
+   "direct": "Kerala's main language is the one in which radio's Top Grade star acts.",
+   "medium": "The film star given radio's Top Grade certificate works mainly in this southern language.",
+   "oblique": "Radio's newest Top Grade star speaks a language that reads the same backwards."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+   "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "KOCHI",
+  "clues": {
+   "direct": "A superstar received radio's Top Grade in this Kerala port city with a metro.",
+   "medium": "A superstar collected radio's Top Grade certificate in the 'Queen of the Arabian Sea'.",
+   "oblique": "Chinese fishing nets are this city's icon, but a superstar netted radio honours there."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+   "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "HIATUS",
+  "clues": {
+   "direct": "This word means a long break, like the radio drama festival's eight-year gap.",
+   "medium": "Kerala's radio drama festival returned after an eight-year one of these pauses.",
+   "oblique": "Say 'hi' to start this eight-year silence at Kerala's radio drama festival."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+   "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "AUDITION",
+  "clues": {
+   "direct": "This performance test for actors was waived before a superstar's Top Grade radio honour.",
+   "medium": "Radio gave a Kerala superstar its Top Grade without this usual tryout.",
+   "oblique": "Newcomers sweat through one, but a superstar got radio's Top Grade without it."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+   "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "DEHRADUN",
+  "clues": {
+   "direct": "This Uttarakhand capital is hosting the World Disaster Management Conference.",
+   "medium": "Experts from over 50 countries are discussing disasters in this Himalayan foothill city.",
+   "oblique": "Famous for boarding schools, this city now gives disaster experts three days of lessons."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "World Disaster Management Conference begins in Dehradun with participation from over 50 countries",
+   "url": "https://newsonair.gov.in/world-disaster-management-conference-begins-in-dehradun-with-participation-from-over-50-countries/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "MAJORITY",
+  "clues": {
+   "direct": "The government claims a two-thirds one, meaning the larger share, for its Constitution bill.",
+   "medium": "With over 370 MPs claimed, the government says it has this for delimitation.",
+   "oblique": "Turning 18 brings you this; the government needs 360 MPs for its special version."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Govt claims two-thirds majority support for Constitution Amendment & Delimitation bills in Parliament",
+   "url": "https://newsonair.gov.in/govt-claims-two-thirds-majority-support-for-constitution-amendment-delimitation-bills-in-parliament/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "HAZARIKA",
+  "clues": {
+   "direct": "Bhupen, Assam's legendary singer, had this surname; his birth centenary celebrations just closed.",
+   "medium": "PM Modi closed centenary celebrations for this Bard of the Brahmaputra.",
+   "oblique": "Sadiya's 1926 baby, later called Sudhakantha, got a grand Delhi finale at Bharat Mandapam."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "PM Modi to participate in Closing Ceremony of Dr Bhupen Hazarika’s Birth Centenary Celebrations in New Delhi",
+   "url": "https://newsonair.gov.in/pm-modi-to-participate-in-closing-ceremony-of-dr-bhupen-hazarikas-birth-centenary-celebrations-in-new-delhi/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "ISRAEL",
+  "clues": {
+   "direct": "Netanyahu is caretaker Prime Minister of this country, where coalition talks have collapsed.",
+   "medium": "Netanyahu and Eisenkot could not agree on a unity government for this country.",
+   "oblique": "'Is real' gets scrambled in this country, where Netanyahu's unity talks have collapsed."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Government formation in Israel uncertain as coalition talks collapse",
+   "url": "https://newsonair.gov.in/government-formation-in-israel-uncertain-as-coalition-talks-collapse/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "MIZORAM",
+  "clues": {
+   "direct": "President Murmu visited a tribal freedom fighter museum in this state, capital Aizawl.",
+   "medium": "President Murmu planted a Herhse, the state tree, in this northeastern state.",
+   "oblique": "Murmu put down roots in this state, wedged between Bangladesh and Myanmar, planting saplings."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "President Murmu visits tribal freedom fighter museum in Mizoram",
+   "url": "https://newsonair.gov.in/president-murmu-visits-tribal-freedom-fighter-museum-in-mizoram/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "CYCLE",
+  "clues": {
+   "direct": "Fit India's Sunday event, now 100 editions old, has people pedalling this two-wheeler.",
+   "medium": "Mansukh Mandaviya joined a five-kilometre Pune ride on this for Fit India's 100th Sunday.",
+   "oblique": "Water has one, and Fit India's hundredth Sunday rode on one too."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Sports Minister Dr Mansukh Mandaviya leads 100th Fit India Sunday on Cycle event in Pune",
+   "url": "https://newsonair.gov.in/sports-minister-dr-mansukh-mandaviya-leads-100th-fit-india-sunday-on-cycle-event-in-pune/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "JAGGERY",
+  "clues": {
+   "direct": "Erode's organic palmyra version of this unrefined sweetener has reached Europe.",
+   "medium": "Erode in Tamil Nadu has sent Europe its first organic palmyra batch of this.",
+   "oblique": "Europe gets a sweet lump from Tamil Nadu's palms, no sugar refinery needed."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi highlights growing public participation in fight against drug abuse in 140th Mann Ki Baat",
+   "url": "https://newsonair.gov.in/pm-narendra-modi-to-address-140th-episode-of-mann-ki-baat-at-11-am-today/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "BIENNALE",
+  "clues": {
+   "direct": "This two-yearly Venice art exhibition drew four and a half lakh to India's pavilion.",
+   "medium": "Delhi will soon host one, a 108-day festival of art, architecture and design.",
+   "oblique": "Kochi has one too, but visitors voted India's pavilion best at the Venetian version."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi highlights growing public participation in fight against drug abuse in 140th Mann Ki Baat",
+   "url": "https://newsonair.gov.in/pm-narendra-modi-to-address-140th-episode-of-mann-ki-baat-at-11-am-today/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "ALGEBRA",
+  "clues": {
+   "direct": "Rajnath Singh cited this branch of maths, using x and y, to praise teamwork.",
+   "medium": "Rajnath Singh took a teamwork example from this school subject at DIAT's convocation.",
+   "oblique": "Rajnath Singh found the value of teamwork where others find the value of x."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Defence Minister Rajnath Singh calls on DIAT to take lead in defence technology research",
+   "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-calls-for-research-and-innovation-in-defence-technology/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "SQUADRON",
+  "clues": {
+   "direct": "Charlie, this kind of military unit, won the Chief of Staff Banner at NDA.",
+   "medium": "Charlie was the NDA's best one, taking home the Chief of Staff Banner.",
+   "oblique": "Fighter jets fly in one; NDA cadets called Charlie won a banner as one."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Defence Minister Rajnath Singh stresses need to adapt to changing nature of modern warfare",
+   "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-stresses-need-to-adapt-to-changing-nature-of-modern-warfare/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "ANDRETTA",
+  "clues": {
+   "direct": "Sobha Singh's family, thrilled by PM Modi's mention, lives in this Kangra village.",
+   "medium": "Himachal's pottery village is home to the painter's family Modi made proud on radio.",
+   "oblique": "Agassi's first name opens this Himachal village, proud of its painter's radio mention."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi’s mention of artist Sardar Sobha Singh brings pride to family and art fraternity",
+   "url": "https://newsonair.gov.in/pm-modis-mention-of-artist-sardar-sobha-singh-brings-pride-to-family-and-art-fraternity/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "ZUMBA",
+  "clues": {
+   "direct": "BSF personnel in Tripura marked Fit India's 100th Sunday with this Latin dance workout.",
+   "medium": "BSF personnel in Tripura added a session of this dance to their rally."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Sports Minister Dr Mansukh Mandaviya leads 100th Fit India Sunday on Cycle event in Pune",
+   "url": "https://newsonair.gov.in/sports-minister-dr-mansukh-mandaviya-leads-100th-fit-india-sunday-on-cycle-event-in-pune/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "GUWAHATI",
+  "clues": {
+   "direct": "Assam's largest city launched the Brahmaputra bard's birth centenary celebrations, which ended in Delhi.",
+   "medium": "Singer Bhupen's centenary celebrations began in this Brahmaputra city and ended in Delhi.",
+   "oblique": "Kamakhya Temple's city sang first for Bhupen's centenary; Delhi sang last."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi says, Govt ensuring every family in Northeast progresses with cooperation, harmony & positive energy",
+   "url": "https://newsonair.gov.in/pm-modi-says-govt-ensuring-every-family-in-northeast-progresses-with-cooperation-harmony-positive-energy/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "AUDITING",
+  "clues": {
+   "direct": "Om Birla said chartered accountants do more than this official checking of accounts.",
+   "medium": "Om Birla said chartered accountants go beyond this and bookkeeping to guide businesses.",
+   "oblique": "Birla told CAs their talents go beyond this, professionally doubting other people's books."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "LS Speaker Om Birla says chartered accountants play vital role in strengthening India’s economy",
+   "url": "https://newsonair.gov.in/ls-speaker-om-birla-says-chartered-accountants-play-vital-role-in-strengthening-indias-economy/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "LIKUD",
+  "clues": {
+   "direct": "Netanyahu leads this party, whose talks with Eisenkot's Yashar appear to have collapsed.",
+   "medium": "Yashar's unity talks with this party, once led by Ariel Sharon, apparently collapsed.",
+   "oblique": "Its name means 'consolidation' in Hebrew, but its unity talks with Yashar apparently collapsed."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Government formation in Israel uncertain as coalition talks collapse",
+   "url": "https://newsonair.gov.in/government-formation-in-israel-uncertain-as-coalition-talks-collapse/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "HORNBILL",
+  "clues": {
+   "direct": "Nagaland's festival at Kisama, which President Murmu will attend, is named after this bird.",
+   "medium": "President Murmu heads to Kisama for the 27th festival named after this bird.",
+   "oblique": "Car's honker plus restaurant's demand gives the Nagaland festival awaiting President Murmu."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "President Murmu visits tribal freedom fighter museum in Mizoram",
+   "url": "https://newsonair.gov.in/president-murmu-visits-tribal-freedom-fighter-museum-in-mizoram/",
+   "published_date": "2026-11-29"
+  }
+ }
+]

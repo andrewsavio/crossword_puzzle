@@ -1,0 +1,260 @@
+{
+ "puzzle_id": "test-2026-12-06-trained-1",
+ "news_date": "2026-12-06",
+ "grid": [
+  "##VIBHUTI",
+  "#S###Y###",
+  "#E###D##D",
+  "#N#T#R##A",
+  "#G#A#O##P",
+  "POEM#GALO",
+  "#L#I#E##D",
+  "##CLAN##I",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "VIBHUTI",
+   "clue": "With a green dhoti, Modi wore this on his forehead to honour Lord Murugan.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi arrives in Madurai, offers prayers at Arulmigu Subramania Swamy Temple",
+    "url": "https://newsonair.gov.in/pm-modi-arrives-in-madurai-offers-prayers-at-arulmigu-subramania-swamy-temple/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "HYDROGEN",
+   "clue": "This lightest element powers a new Indian train featured in Modi's year-end slides.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi shares ‘2026 Wrapped’, highlighting India’s major achievements across sectors",
+    "url": "https://newsonair.gov.in/pm-modi-shares-2026-wrapped-highlighting-indias-major-achievements-across-sectors/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "answer": "SENGOL",
+   "clue": "Modi said blessings from this ceremonial object accompanied the Women's Reservation Bill's passage.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "No previous Centre government did as much to promote Tamil culture as NDA: PM Modi in Madurai",
+    "url": "https://newsonair.gov.in/no-previous-centre-government-did-as-much-to-promote-tamil-culture-as-nda-pm-modi-in-madurai/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "answer": "DAPODI",
+   "clue": "This Pune locality is the venue for the Asian Under-19 and Under-23 rowing championships.",
+   "topic": "sports",
+   "source": {
+    "title": "India wins seven medals, including two gold, at Asian Rowing Championships",
+    "url": "https://newsonair.gov.in/india-wins-seven-medals-including-two-gold-at-asian-rowing-championships/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "answer": "TAMIL",
+   "clue": "Sikkalana Kudumbathin Uruppinargal is a film title in this classical language.",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+    "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "POEM",
+   "clue": "Gowtham's film title first appeared in this, perhaps with rhyme and metre.",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+    "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 6,
+   "answer": "GALO",
+   "clue": "Moge Doji enriched the folk music of this Arunachal Pradesh tribe.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Arunachal Pradesh mourns demise of renowned Galo singer Moge Doji",
+    "url": "https://newsonair.gov.in/arunachal-pradesh-mourns-demise-of-renowned-galo-singer-moge-doji/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 3,
+   "answer": "CLAN",
+   "clue": "This four-letter word means an extended family, like the one unravelling in Gowtham's film.",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+    "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+    "published_date": "2026-12-06"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "7A",
+     "guess": "GALO"
+    },
+    {
+     "word": "8A",
+     "guess": "CLAN"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "HYDROGEN"
+    },
+    {
+     "word": "6A",
+     "guess": "POEM"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "7A",
+     "guess": "GALO"
+    },
+    {
+     "word": "8A",
+     "guess": "CLAN"
+    },
+    {
+     "word": "6A",
+     "guess": "POEM"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "HYDROGEN"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "HYDROGEN"
+    },
+    {
+     "word": "3D",
+     "guess": "SENGOL"
+    },
+    {
+     "word": "5D",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "8A",
+     "guess": "CLAN"
+    },
+    {
+     "word": "7A",
+     "guess": "GALO"
+    },
+    {
+     "word": "1A",
+     "guess": "VIBHUTI"
+    },
+    {
+     "word": "6A",
+     "guess": "POEM"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

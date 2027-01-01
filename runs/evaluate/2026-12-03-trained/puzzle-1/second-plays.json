@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "6A",
+    "guess": "SILVER"
+   },
+   {
+    "word": "4D",
+    "guess": "TREASURER"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": "RACER"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "3A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "6A",
+    "guess": "SILVER"
+   },
+   {
+    "word": "3A",
+    "guess": "GUPTA"
+   },
+   {
+    "word": "1A",
+    "guess": "HEN"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "NAGALAND"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "6A",
+    "guess": "SILVER"
+   },
+   {
+    "word": "7A",
+    "guess": "SINGAPORE"
+   },
+   {
+    "word": "2D",
+    "guess": "NAGALAND"
+   },
+   {
+    "word": "3A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": "HEN"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+ }
+]

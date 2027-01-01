@@ -1,0 +1,264 @@
+{
+ "puzzle_id": "test-2026-12-03-untrained-1",
+ "news_date": "2026-12-03",
+ "grid": [
+  "##T#SUDAN",
+  "BIRLA#R#O",
+  "##E#R#A#V",
+  "##A#P#W#E",
+  "#ASIAN##M",
+  "##U#N###B",
+  "##R#C###E",
+  "##E#HEN#R",
+  "##R######"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "TREASURER",
+   "clue": "From table tennis to balancing the tables: Kamlesh Mehta's next IOA job",
+   "topic": "sports",
+   "source": {
+    "title": "Olympic medallist Gagan Narang set to become president of Indian Olympic Association",
+    "url": "https://newsonair.gov.in/olympic-medallist-gagan-narang-set-to-become-president-of-indian-olympic-association/",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "answer": "SUDAN",
+   "clue": "African country whose Quad peace group the UAE has decided to leave",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UAE withdraws from Quad on Sudan, cites differences over approach to resolving conflict",
+    "url": "https://newsonair.gov.in/uae-withdraws-from-quad-on-sudan-cites-differences-over-approach-to-resolving-conflict/",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "SARPANCH",
+   "clue": "Village head's post that Kranti Devi won from Manju Devi",
+   "topic": "entertainment",
+   "source": {
+    "title": "Review: The weakest arc dominates ‘Panchayat’ season 5",
+    "url": "https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "DRAW",
+   "clue": "Half a point each: Gukesh pressed for more but had to settle for this",
+   "topic": "sports",
+   "source": {
+    "title": "World Chess Championship: India’s D Gukesh and Uzbekistan’s Sindarov play out a draw in the 7th game",
+    "url": "https://newsonair.gov.in/world-chess-championship-indias-d-gukesh-and-uzbekistans-sindarov-play-out-a-draw-in-the-7th-game/",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "NOVEMBER",
+   "clue": "Eleventh of twelve, yet the best of five for India's services growth",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India’s service sector growth reaches five month-high in November",
+    "url": "https://newsonair.gov.in/indias-service-sector-growth-reaches-five-month-high-in-november/",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "BIRLA",
+   "clue": "He tallied 39 hours of work as the Lok Sabha closed",
+   "topic": "current_affairs",
+   "source": {
+    "title": "These legislative measures mark turning point in India’s democratic journey says RS Chairman Radhakrishnan",
+    "url": "https://newsonair.gov.in/these-legislative-measures-mark-turning-point-in-indias-democratic-journey-says-rs-chairman-radhakrishnan/",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "answer": "ASIAN",
+   "clue": "Atiqa Mir is the first person of this description to win the FIA honour",
+   "topic": "sports",
+   "source": {
+    "title": "Indian racer Atiqa Mir wins 2026 FIA Girls on Track Rising Stars programme in junior category",
+    "url": "https://newsonair.gov.in/indian-racer-atiqa-mir-wins-2026-fia-girls-on-track-rising-stars-programme-in-junior-category/",
+    "published_date": "2026-12-03"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 5,
+   "answer": "HEN",
+   "clue": "Sulking Brijbhushan is likened to this creature, parted from her eggs",
+   "topic": "entertainment",
+   "source": {
+    "title": "Review: The weakest arc dominates ‘Panchayat’ season 5",
+    "url": "https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5",
+    "published_date": "2026-12-03"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "SUDAN"
+    },
+    {
+     "word": "3D",
+     "guess": "DRAW"
+    },
+    {
+     "word": "4D",
+     "guess": "NOVEMBER"
+    },
+    {
+     "word": "1D",
+     "guess": "TREASURER"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "ASIAN"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "SARPANCH"
+    },
+    {
+     "word": "7A",
+     "guess": "HEN"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "SUDAN"
+    },
+    {
+     "word": "4D",
+     "guess": "NOVEMBER"
+    },
+    {
+     "word": "2D",
+     "guess": "SARPANCH"
+    },
+    {
+     "word": "3D",
+     "guess": "DRAW"
+    },
+    {
+     "word": "7A",
+     "guess": "HEN"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "SUDAN"
+    },
+    {
+     "word": "3D",
+     "guess": "DRAW"
+    },
+    {
+     "word": "4D",
+     "guess": "NOVEMBER"
+    },
+    {
+     "word": "6A",
+     "guess": "WOMAN"
+    },
+    {
+     "word": "5A",
+     "guess": "BIRLA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "SARPANCH"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "HEN"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

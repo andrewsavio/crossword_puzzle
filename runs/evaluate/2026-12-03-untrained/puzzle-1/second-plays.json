@@ -1,0 +1,135 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "SUDAN"
+   },
+   {
+    "word": "4D",
+    "guess": "NOVEMBER"
+   },
+   {
+    "word": "3D",
+    "guess": "DRAW"
+   },
+   {
+    "word": "1D",
+    "guess": "TREASURER"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": "ASIAN"
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "SARPANCH"
+   },
+   {
+    "word": "7A",
+    "guess": "HEN"
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "SUDAN"
+   },
+   {
+    "word": "2D",
+    "guess": "SARPANCH"
+   },
+   {
+    "word": "4D",
+    "guess": "NOVEMBER"
+   },
+   {
+    "word": "3D",
+    "guess": "DRAW"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "HEN"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "SUDAN"
+   },
+   {
+    "word": "3D",
+    "guess": "DRAW"
+   },
+   {
+    "word": "4D",
+    "guess": "NOVEMBER"
+   },
+   {
+    "word": "5A",
+    "guess": "BIRLA"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "SARPANCH"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "HEN"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

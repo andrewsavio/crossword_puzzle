@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "CONCLAVE"
+   },
+   {
+    "word": "6A",
+    "guess": "ARUNACHAL"
+   },
+   {
+    "word": "7A",
+    "guess": "INDIE"
+   },
+   {
+    "word": "5D",
+    "guess": "EIGHT"
+   },
+   {
+    "word": "1D",
+    "guess": "TIRUPATI"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "6A",
+    "guess": "ARUNACHAL"
+   },
+   {
+    "word": "7A",
+    "guess": "INDIE"
+   },
+   {
+    "word": "2D",
+    "guess": "CONCLAVE"
+   },
+   {
+    "word": "1D",
+    "guess": "TIRUPATI"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 4
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "CONCLAVE"
+   },
+   {
+    "word": "3D",
+    "guess": "SENGOL"
+   },
+   {
+    "word": "6A",
+    "guess": "ARUNACHAL"
+   },
+   {
+    "word": "1D",
+    "guess": "TIRUPATI"
+   },
+   {
+    "word": "7A",
+    "guess": "INDIE"
+   },
+   {
+    "word": "2A",
+    "guess": "CHESS"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

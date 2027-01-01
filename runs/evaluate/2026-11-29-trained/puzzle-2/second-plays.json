@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "PUNJAB"
+   },
+   {
+    "word": "3D",
+    "guess": "BHOPAL"
+   },
+   {
+    "word": "7A",
+    "guess": "CHINA"
+   },
+   {
+    "word": "8A",
+    "guess": "DELHI"
+   },
+   {
+    "word": "2D",
+    "guess": "BIENNALE"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "4D",
+    "guess": "SPAIN"
+   },
+   {
+    "word": "1A",
+    "guess": "PUNJAB"
+   },
+   {
+    "word": "7A",
+    "guess": "CHINA"
+   },
+   {
+    "word": "8A",
+    "guess": "DELHI"
+   },
+   {
+    "word": "2D",
+    "guess": "BIENNALE"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "BIENNALE"
+   },
+   {
+    "word": "1A",
+    "guess": "PUNJAB"
+   },
+   {
+    "word": "5D",
+    "guess": "LIKUD"
+   },
+   {
+    "word": "7A",
+    "guess": "CHINA"
+   },
+   {
+    "word": "8A",
+    "guess": "DELHI"
+   },
+   {
+    "word": "6D",
+    "guess": "KOCHI"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

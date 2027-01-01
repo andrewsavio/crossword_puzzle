@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-03-trained-2",
+  "news_date": "2026-12-03",
+  "grid": [
+   "#SARPANCH",
+   "#E#######",
+   "#C#GENEVA",
+   "#R#E#A###",
+   "DEMOCRATS",
+   "#T#R#A##U",
+   "#A#G#N##D",
+   "#R#E#G##A",
+   "#Y####HEN"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 2,
+    "answer": "SARPANCH",
+    "clue": "Post that Manju Devi lost to Kranti Devi in Phulera",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: The weakest arc dominates ‘Panchayat’ season 5",
+     "url": "https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 2,
+    "answer": "SECRETARY",
+    "clue": "Abhishek's administrative post in Phulera, which his MBA plans may leave vacant",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: The weakest arc dominates ‘Panchayat’ season 5",
+     "url": "https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 3,
+    "col": 4,
+    "answer": "GENEVA",
+    "clue": "This Swiss city is hosting the 2026 World Chess Championship.",
+    "topic": "sports",
+    "source": {
+     "title": "World Chess Championship: India’s D Gukesh and Uzbekistan’s Sindarov play out a draw in the 7th game",
+     "url": "https://newsonair.gov.in/world-chess-championship-indias-d-gukesh-and-uzbekistans-sindarov-play-out-a-draw-in-the-7th-game/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "answer": "GEORGE",
+    "clue": "Badminton's Kiran, beaten in Assam, shares this surname with long jumper Anju Bobby.",
+    "topic": "sports",
+    "source": {
+     "title": "Top seed Tanvi Sharma defeats UAE’s Prakriti Bharath to enter pre-quarterfinals at Guwahati Masters",
+     "url": "https://newsonair.gov.in/top-seed-tanvi-sharma-defeats-uaes-prakriti-bharath-to-enter-pre-quarterfinals-at-guwahati-masters/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 6,
+    "answer": "NARANG",
+    "clue": "Gagan, the Olympic shooting medallist, is set to head India's Olympic body unopposed.",
+    "topic": "sports",
+    "source": {
+     "title": "Olympic medallist Gagan Narang set to become president of Indian Olympic Association",
+     "url": "https://newsonair.gov.in/olympic-medallist-gagan-narang-set-to-become-president-of-indian-olympic-association/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "DEMOCRATS",
+    "clue": "A donkey is their symbol, and both chambers of US Congress their new stable.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India widens its outreach among US lawmakers as Democrats take control of US Congress next month",
+     "url": "https://newsonair.gov.in/india-widens-its-outreach-among-us-lawmakers-as-democrats-take-control-of-us-congress-next-month/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 5,
+    "col": 9,
+    "answer": "SUDAN",
+    "clue": "Khartoum's country, whose future the UAE says belongs to its people alone.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "UAE withdraws from Quad on Sudan, cites differences over approach to resolving conflict",
+     "url": "https://newsonair.gov.in/uae-withdraws-from-quad-on-sudan-cites-differences-over-approach-to-resolving-conflict/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 9,
+    "col": 7,
+    "answer": "HEN",
+    "clue": "Rooster's partner whose lost eggs explain how Brijbhushan sounds after the election",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: The weakest arc dominates ‘Panchayat’ season 5",
+     "url": "https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5",
+     "published_date": "2026-12-03"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "NARANG": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "DEMOCRATS": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "SECRETARY": {
+   "where": "body",
+   "level": "medium"
+  },
+  "SARPANCH": {
+   "where": "body",
+   "level": "medium"
+  },
+  "GEORGE": {
+   "where": "body",
+   "level": "medium"
+  },
+  "SUDAN": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "HEN": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "GENEVA": {
+   "where": "body",
+   "level": "direct"
+  }
+ }
+]

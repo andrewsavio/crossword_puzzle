@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-01-untrained-2",
+  "news_date": "2026-12-01",
+  "grid": [
+   "####C#P##",
+   "###NEPAL#",
+   "D###N#D#M",
+   "R#KASHI#I",
+   "A###U#K#R",
+   "WAVES#K#R",
+   "######A#O",
+   "#THRILLER",
+   "########S"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "CENSUS",
+    "clue": "Gaurav Gogoi objected to tying women's reservation to delimitation and this exercise",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Lok Sabha to resume discussion on three key Bills today; voting this evening",
+     "url": "https://newsonair.gov.in/lok-sabha-to-resume-discussion-on-three-key-bills-today-voting-this-evening/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "PADIKKAL",
+    "clue": "Left stranded on 59, this Devdutt had only the clouds to blame",
+    "topic": "sports",
+    "source": {
+     "title": "Rain washes out final day’s play as India-New Zealand second Test ends in draw",
+     "url": "https://newsonair.gov.in/rain-washes-out-final-days-play-as-india-new-zealand-second-test-ends-in-draw/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 2,
+    "col": 4,
+    "answer": "NEPAL",
+    "clue": "Himalayan country that announced a 25-point economic reform programme",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Nepal announces 25-point economic reform programme to boost investment",
+     "url": "https://newsonair.gov.in/nepal-announces-25-point-economic-reform-programme-to-boost-investment/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 1,
+    "answer": "DRAW",
+    "clue": "Result with no winner, as in both India-New Zealand Tests this series",
+    "topic": "sports",
+    "source": {
+     "title": "Rain washes out final day’s play as India-New Zealand second Test ends in draw",
+     "url": "https://newsonair.gov.in/rain-washes-out-final-days-play-as-india-new-zealand-second-test-ends-in-draw/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 9,
+    "answer": "MIRRORS",
+    "clue": "The Holmes film is described as a dizzying hall of these",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘You Can See Everything’: The manipulative, deceptive and riveting documentary that is making waves",
+     "url": "https://scroll.in/reel/1097442/you-can-see-everything-the-manipulative-deceptive-and-riveting-documentary-that-is-making-waves",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 4,
+    "col": 3,
+    "answer": "KASHI",
+    "clue": "Ancient name for Varanasi, linked with Tamil Nadu in a Sangamam Modi praised",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Kashi Tamil Sangamam reaffirms India’s civilisational unity: PM Modi",
+     "url": "https://newsonair.gov.in/kashi-tamil-sangamam-reaffirms-indias-civilisational-unity-pm-modi/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "WAVES",
+    "clue": "Sea swells that the hit Elizabeth Holmes documentary is figuratively making",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘You Can See Everything’: The manipulative, deceptive and riveting documentary that is making waves",
+     "url": "https://scroll.in/reel/1097442/you-can-see-everything-the-manipulative-deceptive-and-riveting-documentary-that-is-making-waves",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 8,
+    "col": 2,
+    "answer": "THRILLER",
+    "clue": "Michael Jackson hit that describes Abhay's five-game comeback against Makin",
+    "topic": "sports",
+    "source": {
+     "title": "India’s Abhay Singh stuns world No. 7 Joel Makin to reach Hong Kong Squash Open quarterfinals",
+     "url": "https://newsonair.gov.in/indias-abhay-singh-stuns-world-no-7-joel-makin-to-reach-hong-kong-squash-open-quarterfinals/",
+     "published_date": "2026-12-01"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "CENSUS": {
+   "where": "body",
+   "level": "medium"
+  },
+  "KASHI": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "NEPAL": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "PADIKKAL": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "THRILLER": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "MIRRORS": {
+   "where": "body",
+   "level": "medium"
+  },
+  "WAVES": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "DRAW": {
+   "where": "headline",
+   "level": "direct"
+  }
+ }
+]

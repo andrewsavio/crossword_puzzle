@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-04-untrained-2",
+  "news_date": "2026-12-04",
+  "grid": [
+   "#P#######",
+   "ROME####T",
+   "#E##C#G#R",
+   "#TIRUPATI",
+   "#R##T#N#L",
+   "#Y##T#G#L",
+   "###LAVANI",
+   "####C###O",
+   "LADAKH##N"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 2,
+    "answer": "POETRY",
+    "clue": "Literary form, often rhyming, heard in the voiceover of O Saathi Re",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘O Saathi Re’ review: A lot is said and little is clear as a marriage is tested by infidelity",
+     "url": "https://scroll.in/reel/1097512/o-saathi-re-review-a-lot-is-said-and-little-is-clear-as-a-marriage-is-tested-by-infidelity",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "ROME",
+    "clue": "Nine Indian shooters are taking aim in this European capital",
+    "topic": "sports",
+    "source": {
+     "title": "India’s nine-member shooting contingent is set to begin ISSF World Cup Final campaign in Rome",
+     "url": "https://newsonair.gov.in/indias-nine-member-shooting-contingent-is-set-to-begin-issf-world-cup-final-campaign-in-rome/",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "answer": "TRILLION",
+    "clue": "A dozen zeros, yet Goyal sees plenty of value in it for exporters",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India targets one trillion dollars in exports in current financial year, says Commerce Minister Piyush Goyal",
+     "url": "https://newsonair.gov.in/india-targets-one-trillion-dollars-in-exports-in-current-financial-year-says-commerce-minister-piyush-goyal/",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 5,
+    "answer": "CUTTACK",
+    "clue": "Odisha city hosting a T20I between India and Sri Lanka",
+    "topic": "sports",
+    "source": {
+     "title": "BCCI announces India’s squads for upcoming white-ball home series against Sri Lanka",
+     "url": "https://newsonair.gov.in/bcci-announces-indias-squads-for-upcoming-white-ball-home-series-against-sri-lanka/",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "GANGA",
+    "clue": "Holy river whose water treaty with Bangladesh came up at the MEA briefing",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Safety and security of our seafarers are of prime importance: MEA",
+     "url": "https://newsonair.gov.in/safety-and-security-of-our-seafarers-are-of-prime-importance-mea/",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 4,
+    "col": 2,
+    "answer": "TIRUPATI",
+    "clue": "Hosted Modi's first engagement outside Delhi since the women's quota Bills passed",
+    "topic": "current_affairs",
+    "source": {
+     "title": "33% reservation in LS and assemblies will strengthen women’s role in nation-building, says PM Modi",
+     "url": "https://newsonair.gov.in/pm-modi-reaches-andhra-pradesh-to-participate-in-nari-shakti-harathi-and-police-conference/",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 4,
+    "answer": "LAVANI",
+    "clue": "Eetha's steps, polished over decades by countless artists who never got a credit",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: The real stars of ‘Eetha’ are behind the scenes",
+     "url": "https://scroll.in/reel/1097393/review-the-real-stars-of-eetha-are-behind-the-scenes",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "LADAKH",
+    "clue": "Sandeep drops his vacation plans and heads to its upper reaches in Maatrubhumi",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Maatrubhumi: May War Rest In Peace’ review: Salman Khan brings an ‘It’s done, bro’ vibe to conflict",
+     "url": "https://scroll.in/reel/1097401/maatrubhumi-may-war-rest-in-peace-review-salman-khan-brings-an-its-done-bro-vibe-to-conflict",
+     "published_date": "2026-12-04"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "TIRUPATI": {
+   "where": "body",
+   "level": "medium"
+  },
+  "GANGA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "LAVANI": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "TRILLION": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "CUTTACK": {
+   "where": "body",
+   "level": "direct"
+  },
+  "LADAKH": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "POETRY": {
+   "where": "body",
+   "level": "direct"
+  },
+  "ROME": {
+   "where": "headline",
+   "level": "medium"
+  }
+ }
+]

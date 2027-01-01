@@ -1,0 +1,139 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "MURMU"
+   },
+   {
+    "word": "5A",
+    "guess": "PANCHAYAT"
+   },
+   {
+    "word": "4D",
+    "guess": "KUNO"
+   },
+   {
+    "word": "4A",
+    "guess": "KERALA"
+   },
+   {
+    "word": "1D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "MARATHI"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "MURMU"
+   },
+   {
+    "word": "4D",
+    "guess": "KUNO"
+   },
+   {
+    "word": "5A",
+    "guess": "PANCHAYAT"
+   },
+   {
+    "word": "3D",
+    "guess": "MARATHI"
+   },
+   {
+    "word": "6A",
+    "guess": "MUSSOORIE"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "KERALA"
+   },
+   {
+    "word": "1D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "4D",
+    "guess": "KUNO"
+   },
+   {
+    "word": "2A",
+    "guess": "MURMU"
+   },
+   {
+    "word": "5A",
+    "guess": "PANCHAYAT"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": "BONDS"
+   },
+   {
+    "word": "4A",
+    "guess": "KERALA"
+   },
+   {
+    "word": "3D",
+    "guess": "MARATHI"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

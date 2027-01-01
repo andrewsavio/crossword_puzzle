@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "7A",
+    "guess": "GOA"
+   },
+   {
+    "word": "1D",
+    "guess": "SHOOTOUT"
+   },
+   {
+    "word": "6A",
+    "guess": "THAILAND"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "ZUMBA"
+   },
+   {
+    "word": "3D",
+    "guess": "BARD"
+   },
+   {
+    "word": "5D",
+    "guess": "KANGRA"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "GOA"
+   },
+   {
+    "word": "8A",
+    "guess": "CANNES"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "GOA"
+   },
+   {
+    "word": "3D",
+    "guess": "BARD"
+   },
+   {
+    "word": "2D",
+    "guess": "ZUMBA"
+   },
+   {
+    "word": "5D",
+    "guess": "KANGRA"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "6A",
+    "guess": "THAILAND"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-04-untrained-1",
+  "news_date": "2026-12-04",
+  "grid": [
+   "####BONDS",
+   "MURMU####",
+   "####M##M#",
+   "##KERALA#",
+   "##U#A##R#",
+   "PANCHAYAT",
+   "##O####T#",
+   "#######H#",
+   "MUSSOORIE"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 5,
+    "answer": "BONDS",
+    "clue": "RBI helps NRIs strengthen their ties with Indian companies, with interest",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Central Bank eases Foreign Investment Rules in corporate debt market",
+     "url": "https://newsonair.gov.in/rbi-announces-additional-measures-to-ease-foreign-investment-in-india/",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "BUMRAH",
+    "clue": "Rested for the New Zealand tour, he returns for the Sri Lanka ODIs",
+    "topic": "sports",
+    "source": {
+     "title": "BCCI announces India’s squads for upcoming white-ball home series against Sri Lanka",
+     "url": "https://newsonair.gov.in/bcci-announces-indias-squads-for-upcoming-white-ball-home-series-against-sri-lanka/",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "MURMU",
+    "clue": "President Droupadi, who greeted naval personnel and veterans on their special day",
+    "topic": "current_affairs",
+    "source": {
+     "title": "President Murmu, Vice President, PM Modi greet Indian Navy personnel on Navy Day",
+     "url": "https://newsonair.gov.in/president-murmu-pm-modi-and-defence-minister-greet-navy-personnel-on-navy-day/",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 8,
+    "answer": "MARATHI",
+    "clue": "Language of Yougiraj Bagul's biography of Vithabai, the basis for Eetha",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: The real stars of ‘Eetha’ are behind the scenes",
+     "url": "https://scroll.in/reel/1097393/review-the-real-stars-of-eetha-are-behind-the-scenes",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 4,
+    "col": 3,
+    "answer": "KERALA",
+    "clue": "Civilian rifle champion Ron George Valiyaveettil represents this state",
+    "topic": "sports",
+    "source": {
+     "title": "Akhil Sheoran wins gold in men’s 50-metre rifle prone event at National Shooting Championship",
+     "url": "https://newsonair.gov.in/akhil-sheoran-wins-gold-in-mens-50-metre-rifle-prone-event-at-national-shooting-championship/",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 3,
+    "answer": "KUNO",
+    "clue": "Park where KOMG 2 became a mother of four",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Four cheetah cubs born at Kuno National Park on International Cheetah Day",
+     "url": "https://newsonair.gov.in/four-cheetah-cubs-born-at-kuno-national-park-on-international-cheetah-day/",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "PANCHAYAT",
+    "clue": "Village council whose progress is measured by the new Advancement Index 3.0 portal",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Government launches Panchayat Advancement Index 3.0 portal to strengthen data-driven grassroots governance",
+     "url": "https://newsonair.gov.in/government-launches-panchayat-advancement-index-3-0-portal-to-strengthen-data-driven-grassroots-governance/",
+     "published_date": "2026-12-04"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "MUSSOORIE",
+    "clue": "Love takes the high road here before O Saathi Re heads downhill to Mumbai",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘O Saathi Re’ review: A lot is said and little is clear as a marriage is tested by infidelity",
+     "url": "https://scroll.in/reel/1097512/o-saathi-re-review-a-lot-is-said-and-little-is-clear-as-a-marriage-is-tested-by-infidelity",
+     "published_date": "2026-12-04"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "KERALA": {
+   "where": "body",
+   "level": "medium"
+  },
+  "BUMRAH": {
+   "where": "body",
+   "level": "medium"
+  },
+  "MARATHI": {
+   "where": "body",
+   "level": "direct"
+  },
+  "MUSSOORIE": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "BONDS": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "PANCHAYAT": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "MURMU": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "KUNO": {
+   "where": "headline",
+   "level": "medium"
+  }
+ }
+]

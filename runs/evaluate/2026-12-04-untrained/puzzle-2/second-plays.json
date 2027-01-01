@@ -1,0 +1,111 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "ROME"
+   },
+   {
+    "word": "4D",
+    "guess": "CUTTACK"
+   },
+   {
+    "word": "3D",
+    "guess": "TRILLION"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "ROME"
+   },
+   {
+    "word": "3D",
+    "guess": "TRILLION"
+   },
+   {
+    "word": "8A",
+    "guess": "LADAKH"
+   },
+   {
+    "word": "1D",
+    "guess": "POETRY"
+   },
+   {
+    "word": "7A",
+    "guess": "LAVANI"
+   },
+   {
+    "word": "4D",
+    "guess": "CUTTACK"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": "ROME"
+   },
+   {
+    "word": "3D",
+    "guess": "TRILLION"
+   },
+   {
+    "word": "5D",
+    "guess": "GANGA"
+   },
+   {
+    "word": "6A",
+    "guess": "TIRUPATI"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": "POETRY"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-12-06-untrained-1",
+ "news_date": "2026-12-06",
+ "grid": [
+  "#########",
+  "T###CHESS",
+  "I#J#O###E",
+  "R#A#N#E#N",
+  "U#M#C#I#G",
+  "P#M#L#G#O",
+  "ARUNACHAL",
+  "T###V#T##",
+  "INDIE####"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "TIRUPATI",
+   "clue": "Andhra city where Modi sought a ten-year plan to modernise police forces",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi calls for comprehensive 10-year roadmap to modernise police forces, strengthen India’s internal security",
+    "url": "https://newsonair.gov.in/pm-modi-calls-for-comprehensive-10-year-roadmap-to-modernise-police-forces-strengthen-indias-internal-security/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "answer": "CHESS",
+   "clue": "Gukesh must mind his knights and days in Geneva, two points behind",
+   "topic": "sports",
+   "source": {
+    "title": "D Gukesh to take on Uzbekistan’s Javokhir Sindarov in World Chess Championship in Geneva today",
+    "url": "https://newsonair.gov.in/indias-d-gukesh-to-take-on-uzbekistans-javokhir-sindarov-in-world-chess-championship-today/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "answer": "CONCLAVE",
+   "clue": "No white smoke expected when Mandaviya chairs this gathering of sports academies",
+   "topic": "sports",
+   "source": {
+    "title": "Khelo India National Conclave for Sports Academies to be held in New Delhi on Dec 8",
+    "url": "https://newsonair.gov.in/khelo-india-national-conclave-for-sports-academies-to-be-held-in-new-delhi-on-dec-8/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "answer": "SENGOL",
+   "clue": "Historic sceptre in new Parliament building, cited by Modi as honouring Tamil culture",
+   "topic": "current_affairs",
+   "source": {
+    "title": "No previous Centre government did as much to promote Tamil culture as NDA: PM Modi in Madurai",
+    "url": "https://newsonair.gov.in/no-previous-centre-government-did-as-much-to-promote-tamil-culture-as-nda-pm-modi-in-madurai/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "JAMMU",
+   "clue": "Jitendra Singh opened a Solar Radiation Station here to sharpen Himalayan forecasts",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India’s first advanced Microwave Radiometer inaugurated in Jammu to strengthen weather forecasting",
+    "url": "https://newsonair.gov.in/indias-first-advanced-microwave-radiometer-inaugurated-in-jammu-to-strengthen-weather-forecasting/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "answer": "EIGHT",
+   "clue": "Twice India's tally of World Cup bids, and how many states are keen",
+   "topic": "sports",
+   "source": {
+    "title": "India to bid for next year’s FIH Junior Men’s & Women’s World Cups as well as 2030 Senior Men’s and Women’s World Cups",
+    "url": "https://newsonair.gov.in/india-to-bid-for-next-years-fih-junior-mens-womens-world-cups-as-well-as-2030-senior-mens-and-womens-world-cups/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "ARUNACHAL",
+   "clue": "With Pradesh, the north-eastern state that singer Moge Doji called home",
+   "topic": "entertainment",
+   "source": {
+    "title": "Arunachal Pradesh mourns demise of renowned Galo singer Moge Doji",
+    "url": "https://newsonair.gov.in/arunachal-pradesh-mourns-demise-of-renowned-galo-singer-moge-doji/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "INDIE",
+   "clue": "Word for films made outside big studios, like Gowtham's modestly budgeted drama",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+    "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+    "published_date": "2026-12-06"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "ARUNACHAL"
+    },
+    {
+     "word": "7A",
+     "guess": "INDIE"
+    },
+    {
+     "word": "2D",
+     "guess": "CONCLAVE"
+    },
+    {
+     "word": "2A",
+     "guess": "CHASE"
+    },
+    {
+     "word": "1D",
+     "guess": "TIRUPATI"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "INDIE"
+    },
+    {
+     "word": "6A",
+     "guess": "ARUNACHAL"
+    },
+    {
+     "word": "2D",
+     "guess": "CONCLAVE"
+    },
+    {
+     "word": "1D",
+     "guess": "TIRUPATI"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "INDIE"
+    },
+    {
+     "word": "2D",
+     "guess": "CONCLAVE"
+    },
+    {
+     "word": "3D",
+     "guess": "SENGOL"
+    },
+    {
+     "word": "1D",
+     "guess": "TIRUPATI"
+    },
+    {
+     "word": "6A",
+     "guess": "ARUNACHAL"
+    },
+    {
+     "word": "2A",
+     "guess": "CHESS"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-29-untrained-1",
+  "news_date": "2026-11-29",
+  "grid": [
+   "####T###V",
+   "####I###E",
+   "##B#T#C#N",
+   "#GUWAHATI",
+   "##M#N#P#C",
+   "##R###T#E",
+   "#KANGRA##",
+   "##H#O#I##",
+   "###CANNES"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "TITAN",
+    "clue": "Indian watch brand whose tale won IFFI's Best Web Series award",
+    "topic": "entertainment",
+    "source": {
+     "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+     "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "VENICE",
+    "clue": "European host of the Biennale where visitors voted India's pavilion the best",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi highlights growing public participation in fight against drug abuse in 140th Mann Ki Baat",
+     "url": "https://newsonair.gov.in/pm-narendra-modi-to-address-140th-episode-of-mann-ki-baat-at-11-am-today/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 3,
+    "answer": "BUMRAH",
+    "clue": "Jasprit, who struck twice in New Zealand's second innings",
+    "topic": "sports",
+    "source": {
+     "title": "Men’s Cricket: New Zealand take 243-run lead against India on third day of second Test",
+     "url": "https://newsonair.gov.in/mens-cricket-new-zealand-take-243-run-lead-against-india-on-third-day-of-second-test/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "CAPTAIN",
+    "clue": "Harmanpreet Singh's role in the Indian hockey team",
+    "topic": "sports",
+    "source": {
+     "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+     "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 4,
+    "col": 2,
+    "answer": "GUWAHATI",
+    "clue": "Northeastern city where Hazarika's centenary celebrations opened before closing in Delhi",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi says, Govt ensuring every family in Northeast progresses with cooperation, harmony & positive energy",
+     "url": "https://newsonair.gov.in/pm-modi-says-govt-ensuring-every-family-in-northeast-progresses-with-cooperation-harmony-positive-energy/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 7,
+    "col": 2,
+    "answer": "KANGRA",
+    "clue": "Tea-growing Himachal district where a Mann Ki Baat mention painted smiles",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi’s mention of artist Sardar Sobha Singh brings pride to family and art fraternity",
+     "url": "https://newsonair.gov.in/pm-modis-mention-of-artist-sardar-sobha-singh-brings-pride-to-family-and-art-fraternity/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "7D",
+    "direction": "down",
+    "row": 7,
+    "col": 5,
+    "answer": "GOA",
+    "clue": "India's smallest state by area, host of the 57th IFFI",
+    "topic": "entertainment",
+    "source": {
+     "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+     "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 4,
+    "answer": "CANNES",
+    "clue": "French resort whose film festival balances glamour and great cinema better than IFFI",
+    "topic": "entertainment",
+    "source": {
+     "title": "At the International Film Festival of India in Goa, some great films but plenty of bling and bloat",
+     "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+     "published_date": "2026-11-29"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "KANGRA": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "CAPTAIN": {
+   "where": "body",
+   "level": "direct"
+  },
+  "GUWAHATI": {
+   "where": "body",
+   "level": "medium"
+  },
+  "GOA": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "BUMRAH": {
+   "where": "body",
+   "level": "medium"
+  },
+  "VENICE": {
+   "where": "body",
+   "level": "medium"
+  },
+  "CANNES": {
+   "where": "body",
+   "level": "direct"
+  },
+  "TITAN": {
+   "where": "body",
+   "level": "direct"
+  }
+ }
+]

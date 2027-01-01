@@ -1,0 +1,115 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "BARODA"
+   },
+   {
+    "word": "6A",
+    "guess": "TAMIL"
+   },
+   {
+    "word": "3D",
+    "guess": "GUWAHATI"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "GUWAHATI"
+   },
+   {
+    "word": "6A",
+    "guess": "TAMIL"
+   },
+   {
+    "word": "4A",
+    "guess": "BARODA"
+   },
+   {
+    "word": "7A",
+    "guess": "THREAD"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": "AMBEDKAR"
+   },
+   {
+    "word": "2D",
+    "guess": "CHRISTMAS"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": "AUCTION"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "AMBEDKAR"
+   },
+   {
+    "word": "3D",
+    "guess": "GUWAHATI"
+   },
+   {
+    "word": "2D",
+    "guess": "CHRISTMAS"
+   },
+   {
+    "word": "4A",
+    "guess": "BARODA"
+   },
+   {
+    "word": "1A",
+    "guess": "AUCTION"
+   },
+   {
+    "word": "5D",
+    "guess": "CLONE"
+   },
+   {
+    "word": "6A",
+    "guess": "TAMIL"
+   },
+   {
+    "word": "7A",
+    "guess": "THREAD"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 8
+ }
+]

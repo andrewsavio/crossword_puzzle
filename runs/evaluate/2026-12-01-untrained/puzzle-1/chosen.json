@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-01-untrained-1",
+  "news_date": "2026-12-01",
+  "grid": [
+   "###SHOWER",
+   "##R#I##G#",
+   "#GANGA#Y#",
+   "##H#H##P#",
+   "##U#W##T#",
+   "GULIA##I#",
+   "####YOGA#",
+   "WAVES##N#",
+   "#########"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 4,
+    "answer": "SHOWER",
+    "clue": "Bathroom spray under which Billy Evans is filmed in the Holmes documentary",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘You Can See Everything’: The manipulative, deceptive and riveting documentary that is making waves",
+     "url": "https://scroll.in/reel/1097442/you-can-see-everything-the-manipulative-deceptive-and-riveting-documentary-that-is-making-waves",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "answer": "HIGHWAYS",
+    "clue": "Arunish Chawla suggests InvITs are already cruising along these",
+    "topic": "current_affairs",
+    "source": {
+     "title": "InvITs & REITs can play role in channelising household savings with productive infrastructure assets: DIPAM Secretary",
+     "url": "https://newsonair.gov.in/invits-reits-can-play-role-in-channelising-household-savings-with-productive-infrastructure-assets-dipam-secretary/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 8,
+    "answer": "EGYPTIAN",
+    "clue": "Nationality of world No. 1 Mostafa Asal, Abhay Singh's next opponent",
+    "topic": "sports",
+    "source": {
+     "title": "India’s Abhay Singh stuns world No. 7 Joel Makin to reach Hong Kong Squash Open quarterfinals",
+     "url": "https://newsonair.gov.in/indias-abhay-singh-stuns-world-no-7-joel-makin-to-reach-hong-kong-squash-open-quarterfinals/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 3,
+    "answer": "RAHUL",
+    "clue": "He had 62 not out when the weather halted India's chase of 418",
+    "topic": "sports",
+    "source": {
+     "title": "Rain washes out final day’s play as India-New Zealand second Test ends in draw",
+     "url": "https://newsonair.gov.in/rain-washes-out-final-days-play-as-india-new-zealand-second-test-ends-in-draw/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 2,
+    "answer": "GANGA",
+    "clue": "Holy river whose India-Bangladesh water treaty came up at the MEA briefing",
+    "topic": "current_affairs",
+    "source": {
+     "title": "MEA says India-US Bilateral Trade Agreement is at advanced stage",
+     "url": "https://newsonair.gov.in/mea-says-india-us-bilateral-trade-agreement-is-at-advanced-stage/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "GULIA",
+    "clue": "Indian boxer who beat Fatima Herrera 5-0 to reach the Tashkent final",
+    "topic": "sports",
+    "source": {
+     "title": "Four Indian women boxers deliver impressive performance at World Boxing Cup Finals in Tashkent",
+     "url": "https://newsonair.gov.in/four-indian-women-boxers-deliver-impressive-performance-at-world-boxing-cup-finals-in-tashkent/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 5,
+    "answer": "YOGA",
+    "clue": "Diplomats took up new positions on a Dubai beach, with no negotiation needed",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Indian Consulate in Dubai organises fitness activities to promote healthy living, inclusivity and India-UAE friendship",
+     "url": "https://newsonair.gov.in/indian-consulate-in-dubai-organises-fitness-activities-to-promote-healthy-living-inclusivity-and-india-uae-friendship/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 8,
+    "col": 1,
+    "answer": "WAVES",
+    "clue": "What the Holmes documentary is making, though nowhere near a beach",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘You Can See Everything’: The manipulative, deceptive and riveting documentary that is making waves",
+     "url": "https://scroll.in/reel/1097442/you-can-see-everything-the-manipulative-deceptive-and-riveting-documentary-that-is-making-waves",
+     "published_date": "2026-12-01"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "HIGHWAYS": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "YOGA": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "EGYPTIAN": {
+   "where": "body",
+   "level": "direct"
+  },
+  "SHOWER": {
+   "where": "body",
+   "level": "direct"
+  },
+  "GANGA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "RAHUL": {
+   "where": "body",
+   "level": "medium"
+  },
+  "WAVES": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "GULIA": {
+   "where": "body",
+   "level": "medium"
+  }
+ }
+]

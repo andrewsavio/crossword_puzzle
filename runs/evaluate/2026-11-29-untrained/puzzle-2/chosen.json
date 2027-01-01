@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-11-29-untrained-2",
+  "news_date": "2026-11-29",
+  "grid": [
+   "S####Z###",
+   "H####U#B#",
+   "O##BUMRAH",
+   "O#K##B#R#",
+   "THAILAND#",
+   "O#N######",
+   "U#GOA####",
+   "T#R######",
+   "#CANNES##"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "SHOOTOUT",
+    "clue": "Penalty decider that settled the Surjit Hockey Tournament final 7-6",
+    "topic": "sports",
+    "source": {
+     "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+     "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "ZUMBA",
+    "clue": "Latin-inspired dance workout BSF personnel did in Tripura at Sundays on Cycle's 100th edition",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Sports Minister Dr Mansukh Mandaviya leads 100th Fit India Sunday on Cycle event in Pune",
+     "url": "https://newsonair.gov.in/sports-minister-dr-mansukh-mandaviya-leads-100th-fit-india-sunday-on-cycle-event-in-pune/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 8,
+    "answer": "BARD",
+    "clue": "Shakespeare is Avon's; centenary star Hazarika is the Brahmaputra's",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi to participate in Closing Ceremony of Dr Bhupen Hazarika’s Birth Centenary Celebrations in New Delhi",
+     "url": "https://newsonair.gov.in/pm-modi-to-participate-in-closing-ceremony-of-dr-bhupen-hazarikas-birth-centenary-celebrations-in-new-delhi/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 3,
+    "col": 4,
+    "answer": "BUMRAH",
+    "clue": "Jasprit, who struck twice in New Zealand's second innings",
+    "topic": "sports",
+    "source": {
+     "title": "Men’s Cricket: New Zealand take 243-run lead against India on third day of second Test",
+     "url": "https://newsonair.gov.in/mens-cricket-new-zealand-take-243-run-lead-against-india-on-third-day-of-second-test/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 3,
+    "answer": "KANGRA",
+    "clue": "Himachal district where painter Sobha Singh's family lives, in Andretta village",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi’s mention of artist Sardar Sobha Singh brings pride to family and art fraternity",
+     "url": "https://newsonair.gov.in/pm-modis-mention-of-artist-sardar-sobha-singh-brings-pride-to-family-and-art-fraternity/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "THAILAND",
+    "clue": "Bangkok had reason to smile when Tanvi's final slipped away in three games",
+    "topic": "sports",
+    "source": {
+     "title": "Badminton: India’s Tanvi Sharma, Treesa-Gayatri end campaign as runners-up in Lucknow",
+     "url": "https://newsonair.gov.in/badminton-indias-tanvi-sharma-treesa-gayatri-end-campaign-as-runners-up-in-lucknow/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 3,
+    "answer": "GOA",
+    "clue": "India's smallest state by area, host of the 57th IFFI",
+    "topic": "entertainment",
+    "source": {
+     "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+     "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+     "published_date": "2026-11-29"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 2,
+    "answer": "CANNES",
+    "clue": "French resort whose film festival balances glamour and great cinema better than IFFI",
+    "topic": "entertainment",
+    "source": {
+     "title": "At the International Film Festival of India in Goa, some great films but plenty of bling and bloat",
+     "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+     "published_date": "2026-11-29"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "KANGRA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "CANNES": {
+   "where": "body",
+   "level": "direct"
+  },
+  "THAILAND": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "ZUMBA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "SHOOTOUT": {
+   "where": "body",
+   "level": "direct"
+  },
+  "BUMRAH": {
+   "where": "body",
+   "level": "medium"
+  },
+  "BARD": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "GOA": {
+   "where": "headline",
+   "level": "direct"
+  }
+ }
+]

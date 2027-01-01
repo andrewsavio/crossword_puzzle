@@ -1,0 +1,260 @@
+{
+ "puzzle_id": "test-2026-12-06-untrained-2",
+ "news_date": "2026-12-06",
+ "grid": [
+  "##AUCTION",
+  "G#M#H####",
+  "U#BARODA#",
+  "W#E#I####",
+  "A#D#S###C",
+  "H#K#TAMIL",
+  "A#A#M###O",
+  "THREAD##N",
+  "I###S###E"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "AUCTION",
+   "clue": "Bidding process, now cut to ten minutes, that sets closing prices of shares",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Revised CAS timings, F&O settlement rules to take effect from Dec 7",
+    "url": "https://newsonair.gov.in/revised-cas-timings-fo-settlement-rules-to-take-effect-from-tomorrow/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "AMBEDKAR",
+   "clue": "Floral tributes at Prerna Sthal were planned for this Bharat Ratna",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nation pays homage to Bharat Ratna Dr BR Ambedkar on his 71st Mahaparinirvan Diwas today",
+    "url": "https://newsonair.gov.in/nation-pays-homage-to-bharat-ratna-dr-br-ambedkar-on-his-71st-mahaparinirvan-diwas-today/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "CHRISTMAS",
+   "clue": "Santa's big day gets a nod in Parliament's year-end timetable",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Winter Session of Parliament to begin on December 21",
+    "url": "https://newsonair.gov.in/winter-session-of-parliament-to-begin-on-december-21/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "GUWAHATI",
+   "clue": "Brahmaputra-side city where Isharani ruled the court and Rounak fell just short",
+   "topic": "sports",
+   "source": {
+    "title": "Badminton: Isharani Baruah clinches women’s singles title at Guwahati Masters",
+    "url": "https://newsonair.gov.in/badminton-isharani-baruah-clinches-womens-singles-title-at-guwahati-masters/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "answer": "BARODA",
+   "clue": "They chased 151 in 17 overs to lift a third T20 title",
+   "topic": "sports",
+   "source": {
+    "title": "Cricket: Baroda lift Syed Mushtaq Ali trophy beating Andhra Pradesh in Final",
+    "url": "https://newsonair.gov.in/cricket-baroda-lift-syed-mushtaq-ali-trophy-beating-andhra-pradesh-in-final/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "CLONE",
+   "clue": "Do a Dolly on someone's voice: the AI fraud trick worrying the PM",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi calls for comprehensive 10-year roadmap to modernise police forces, strengthen India’s internal security",
+    "url": "https://newsonair.gov.in/pm-modi-calls-for-comprehensive-10-year-roadmap-to-modernise-police-forces-strengthen-indias-internal-security/",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "TAMIL",
+   "clue": "Tongue shared by Thiruvalluvar and Gowtham's problematic screen clan",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+    "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+    "published_date": "2026-12-06"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "answer": "THREAD",
+   "clue": "A needle's companion, or what Gowtham's plot resembles as it keeps unspooling",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+    "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+    "published_date": "2026-12-06"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "BARODA"
+    },
+    {
+     "word": "3D",
+     "guess": "GUWAHATI"
+    },
+    {
+     "word": "6A",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "AMBEDKAR"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "THREAD"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "CHRISTMAS"
+    },
+    {
+     "word": "1A",
+     "guess": "AUCTION"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "GUWAHATI"
+    },
+    {
+     "word": "6A",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "7A",
+     "guess": "THREAD"
+    },
+    {
+     "word": "4A",
+     "guess": "BARODA"
+    },
+    {
+     "word": "1D",
+     "guess": "AMBEDKAR"
+    },
+    {
+     "word": "2D",
+     "guess": "CHRISTMAS"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "AUCTION"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "AMBEDKAR"
+    },
+    {
+     "word": "2D",
+     "guess": "CHRISTMAS"
+    },
+    {
+     "word": "1A",
+     "guess": "AUCTION"
+    },
+    {
+     "word": "3D",
+     "guess": "GUWAHATI"
+    },
+    {
+     "word": "4A",
+     "guess": "BARODA"
+    },
+    {
+     "word": "6A",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "5D",
+     "guess": "CLONE"
+    },
+    {
+     "word": "7A",
+     "guess": "THREAD"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

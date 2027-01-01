@@ -1,0 +1,127 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "GUKESH"
+   },
+   {
+    "word": "5A",
+    "guess": "SHEORAN"
+   },
+   {
+    "word": "3A",
+    "guess": "KUNO"
+   },
+   {
+    "word": "4D",
+    "guess": "LADAKH"
+   },
+   {
+    "word": "3D",
+    "guess": "KUSALE"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "BONDS"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "3A",
+    "guess": "KUNO"
+   },
+   {
+    "word": "4D",
+    "guess": "LADAKH"
+   },
+   {
+    "word": "5A",
+    "guess": "SHEORAN"
+   },
+   {
+    "word": "7A",
+    "guess": "GUKESH"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "BONDS"
+   },
+   {
+    "word": "6A",
+    "guess": "BAPAT"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "3A",
+    "guess": "KUNO"
+   },
+   {
+    "word": "5A",
+    "guess": "SHEORAN"
+   },
+   {
+    "word": "7A",
+    "guess": "GUKESH"
+   },
+   {
+    "word": "1A",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "4D",
+    "guess": "LADAKH"
+   },
+   {
+    "word": "2D",
+    "guess": "BONDS"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

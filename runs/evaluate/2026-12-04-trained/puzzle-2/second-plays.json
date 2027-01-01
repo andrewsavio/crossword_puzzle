@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "4D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "2D",
+    "guess": "CUBS"
+   },
+   {
+    "word": "5A",
+    "guess": "GUKESH"
+   },
+   {
+    "word": "1A",
+    "guess": "CUTTACK"
+   },
+   {
+    "word": "8A",
+    "guess": "LADAKH"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "7D",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "GUKESH"
+   },
+   {
+    "word": "6D",
+    "guess": "EETHA"
+   },
+   {
+    "word": "8A",
+    "guess": "LADAKH"
+   },
+   {
+    "word": "2D",
+    "guess": "CUBS"
+   },
+   {
+    "word": "7D",
+    "guess": "HOODA"
+   },
+   {
+    "word": "4D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "GUKESH"
+   },
+   {
+    "word": "2D",
+    "guess": "CUBS"
+   },
+   {
+    "word": "3D",
+    "guess": "SCROLL"
+   },
+   {
+    "word": "8A",
+    "guess": "LADAKH"
+   },
+   {
+    "word": "4D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "7D",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

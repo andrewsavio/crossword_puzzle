@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "TASHKENT"
+   },
+   {
+    "word": "2A",
+    "guess": "RAHUL"
+   },
+   {
+    "word": "5A",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "3A",
+    "guess": "KASHI"
+   },
+   {
+    "word": "2D",
+    "guess": "RAIN"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "TASHKENT"
+   },
+   {
+    "word": "6A",
+    "guess": "FIELDER"
+   },
+   {
+    "word": "5A",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "3A",
+    "guess": "KASHI"
+   },
+   {
+    "word": "2D",
+    "guess": "RAIN"
+   },
+   {
+    "word": "4D",
+    "guess": "BLOOD"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "TASHKENT"
+   },
+   {
+    "word": "7A",
+    "guess": "TAMLUK"
+   },
+   {
+    "word": "2A",
+    "guess": "RAHUL"
+   },
+   {
+    "word": "5A",
+    "guess": "NEPAL"
+   },
+   {
+    "word": "3A",
+    "guess": "KASHI"
+   },
+   {
+    "word": "2D",
+    "guess": "RAIN"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

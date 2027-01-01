@@ -1,0 +1,718 @@
+[
+ {
+  "answer": "BHOPAL",
+  "clues": {
+   "direct": "Madhya Pradesh capital where India won the Women's Asian Champions Trophy hockey final",
+   "medium": "City of lakes that saw India's women lift a fourth Asian Champions Trophy",
+   "oblique": "Lakeside city where Deepika's double made a splash in the hockey final"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time",
+   "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "CHINA",
+  "clues": {
+   "direct": "Country beaten 3-1 by India in the Women's Asian Champions Trophy final",
+   "medium": "Chen Yujun's goal put this team ahead of India at half-time",
+   "oblique": "Great Wall nation whose defence was breached three times by India's women"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time",
+   "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "COMEBACK",
+  "clues": {
+   "direct": "Recovery from behind, as India's women staged against China in the third quarter",
+   "medium": "What India managed after trailing 1-0 at half-time in the hockey final",
+   "oblique": "Deepika and Ishika's reply to being a goal down at the break"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time",
+   "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "BRONZE",
+  "clues": {
+   "direct": "Medal Japan won by beating Malaysia 5-2 in women's hockey",
+   "medium": "Japan's reward for putting five goals past Malaysia",
+   "oblique": "Malaysia missed this metal as Japan struck five times"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time",
+   "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "POLICE",
+  "clues": {
+   "direct": "Punjab's law enforcers, who won the Surjit Hockey Tournament for the seventh time",
+   "medium": "Punjab's uniformed force that beat CAG Delhi 7-6 for the Surjit hockey title",
+   "oblique": "They made no arrests, but Punjab's force did capture a seventh Surjit trophy"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+   "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "SHOOTOUT",
+  "clues": {
+   "direct": "Penalty decider that settled the Surjit Hockey Tournament final 7-6",
+   "medium": "Punjab's men in uniform beat CAG Delhi in this 'sudden death' finish",
+   "oblique": "Sounds like a Wild West ending, but it settled the Surjit hockey final"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+   "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "DELHI",
+  "clues": {
+   "direct": "Capital city in the name of the CAG team beaten in Surjit hockey's final",
+   "medium": "CAG's side from here took home 2.50 lakh rupees as Surjit hockey runners-up",
+   "oblique": "Capital side that fell one short, 7-6, in the Surjit hockey final"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+   "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "CAPTAIN",
+  "clues": {
+   "direct": "Harmanpreet Singh's role in the Indian hockey team",
+   "medium": "Harmanpreet, Surjit hockey's Player of the Tournament, holds this post for India",
+   "oblique": "Ships have one; so do India's hockey men, in prize-winning Harmanpreet"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+   "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "BUMRAH",
+  "clues": {
+   "direct": "India's pace spearhead, who took two New Zealand wickets in Christchurch",
+   "medium": "Jasprit, who struck twice in New Zealand's second innings",
+   "oblique": "Spearhead who found two Kiwi targets on day three in Christchurch"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Men’s Cricket: New Zealand take 243-run lead against India on third day of second Test",
+   "url": "https://newsonair.gov.in/mens-cricket-new-zealand-take-243-run-lead-against-india-on-third-day-of-second-test/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "STUMPS",
+  "clues": {
+   "direct": "Close of a Test day, when New Zealand were 133 for three in Christchurch",
+   "medium": "New Zealand led India by 243 when this was called on day three",
+   "oblique": "Wooden trio that signalled bedtime with New Zealand 243 ahead"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Men’s Cricket: New Zealand take 243-run lead against India on third day of second Test",
+   "url": "https://newsonair.gov.in/mens-cricket-new-zealand-take-243-run-lead-against-india-on-third-day-of-second-test/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "CONWAY",
+  "clues": {
+   "direct": "New Zealand opener Devon, who made 51 against India in Christchurch",
+   "medium": "Devon, whose 97-ball fifty helped stretch New Zealand's lead over India",
+   "oblique": "Kiwi opener who went just one past fifty against India in Christchurch"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Men’s Cricket: New Zealand take 243-run lead against India on third day of second Test",
+   "url": "https://newsonair.gov.in/mens-cricket-new-zealand-take-243-run-lead-against-india-on-third-day-of-second-test/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "JUREL",
+  "clues": {
+   "direct": "India batter Dhruv, who scored a gritty 88 in the Christchurch Test",
+   "medium": "Dhruv, who faced 170 balls to lead India's fightback against New Zealand",
+   "oblique": "Gritty Indian left a dozen short of a hundred in Christchurch"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Men’s Cricket: New Zealand take 243-run lead against India on third day of second Test",
+   "url": "https://newsonair.gov.in/mens-cricket-new-zealand-take-243-run-lead-against-india-on-third-day-of-second-test/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "LUCKNOW",
+  "clues": {
+   "direct": "Uttar Pradesh capital that hosted the Syed Modi International badminton finals",
+   "medium": "City where Tanvi Sharma finished runner-up at the Syed Modi International",
+   "oblique": "City of 'pehle aap', where Tanvi, Treesa and Gayatri let rivals finish first"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Badminton: India’s Tanvi Sharma, Treesa-Gayatri end campaign as runners-up in Lucknow",
+   "url": "https://newsonair.gov.in/badminton-indias-tanvi-sharma-treesa-gayatri-end-campaign-as-runners-up-in-lucknow/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "BADMINTON",
+  "clues": {
+   "direct": "Racket sport in which Tanvi Sharma was runner-up at the Syed Modi International",
+   "medium": "Treesa and Gayatri's sport, in which they lost a close three-game final",
+   "oblique": "Feathers flew in this game as 17-year-old Tanvi finished second"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Badminton: India’s Tanvi Sharma, Treesa-Gayatri end campaign as runners-up in Lucknow",
+   "url": "https://newsonair.gov.in/badminton-indias-tanvi-sharma-treesa-gayatri-end-campaign-as-runners-up-in-lucknow/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "THAILAND",
+  "clues": {
+   "direct": "Southeast Asian country of Supanida Katethong, who beat Tanvi Sharma in the final",
+   "medium": "Home of the fourth seed who denied Tanvi Sharma the Syed Modi title",
+   "oblique": "Bangkok had reason to smile when Tanvi's final slipped away in three games"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Badminton: India’s Tanvi Sharma, Treesa-Gayatri end campaign as runners-up in Lucknow",
+   "url": "https://newsonair.gov.in/badminton-indias-tanvi-sharma-treesa-gayatri-end-campaign-as-runners-up-in-lucknow/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "INDONESIA",
+  "clues": {
+   "direct": "Country whose pair beat Treesa Jolly and Gayatri Gopichand in the doubles final",
+   "medium": "Nastine and Meida won the Syed Modi women's doubles for this nation",
+   "oblique": "Island nation whose duo left Treesa far from Jolly, winning the decider 21-19"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Badminton: India’s Tanvi Sharma, Treesa-Gayatri end campaign as runners-up in Lucknow",
+   "url": "https://newsonair.gov.in/badminton-indias-tanvi-sharma-treesa-gayatri-end-campaign-as-runners-up-in-lucknow/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "PANAJI",
+  "clues": {
+   "direct": "Goa's capital, permanent home of India's international film festival since 2004",
+   "medium": "City that ended IFFI's decades of touring in 2004",
+   "oblique": "After decades on the road, IFFI finally unpacked its reels here"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "At the International Film Festival of India in Goa, some great films but plenty of bling and bloat",
+   "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "LANYARDS",
+  "clues": {
+   "direct": "Neck cords for ID badges, likened to rosaries at the IFFI film festival",
+   "medium": "Festival-goers' neckwear, compared to rosaries in a report on IFFI",
+   "oblique": "Rosaries for IFFI's cinema pilgrims, though they hold passes rather than prayers"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "At the International Film Festival of India in Goa, some great films but plenty of bling and bloat",
+   "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "TECHNO",
+  "clues": {
+   "direct": "Electronic dance music blasted all day outside IFFI's main venue",
+   "medium": "Loud genre that greeted delegates outside IFFI's PVR Inox venue",
+   "oblique": "It beat constantly outside IFFI's main venue, but mercifully never got in"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "At the International Film Festival of India in Goa, some great films but plenty of bling and bloat",
+   "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "RAMAYANA",
+  "clues": {
+   "direct": "Epic attributed to Valmiki, whose Part 1 film got a prime IFFI slot",
+   "medium": "Epic whose Part 1 screened at IFFI while still running in cinemas",
+   "oblique": "Valmiki might have smiled: Part 1 earned a prime slot at IFFI"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "At the International Film Festival of India in Goa, some great films but plenty of bling and bloat",
+   "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "CANNES",
+  "clues": {
+   "direct": "French resort whose film festival balances glamour and great cinema better than IFFI",
+   "medium": "Festival whose balance of glam and great cinema has bypassed IFFI, says critic",
+   "oblique": "Riviera role model: its red carpet doesn't upstage the films, unlike IFFI's"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "At the International Film Festival of India in Goa, some great films but plenty of bling and bloat",
+   "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "GOA",
+  "clues": {
+   "direct": "India's smallest state by area, host of the 57th IFFI",
+   "medium": "Pramod Sawant's state, where IFFI's closing ceremony was held"
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+   "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "PEACOCK",
+  "clues": {
+   "direct": "India's national bird, given in gold to IFFI's Best Film, Aquí",
+   "medium": "Golden bird that Tiago Guedes's Aquí took home from IFFI",
+   "oblique": "Rishab Shetty's silver one won't dance in the rain"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+   "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "SPAIN",
+  "clues": {
+   "direct": "European nation with Madrid as its capital, IFFI 2026's Country of Honour",
+   "medium": "Iberian nation named Country of Honour at the 57th IFFI"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+   "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "TITAN",
+  "clues": {
+   "direct": "Indian watch brand whose tale won IFFI's Best Web Series award",
+   "medium": "Consumer brand at the heart of Robbie Grewal's award-winning web series",
+   "oblique": "Time was on this brand's side when IFFI picked its best web series"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+   "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "GANDHI",
+  "clues": {
+   "direct": "Mahatma whose name is on the ICFT-UNESCO medal won by Rahma",
+   "medium": "Leader honoured in the name of the medal Turkish film Rahma won",
+   "oblique": "Apostle of peace whose medal went to Faysal Soysal's Turkish film"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+   "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "MELTDOWN",
+  "clues": {
+   "direct": "Emotional collapse; with 'The', film that won Maya O'Rourke Best Actress",
+   "medium": "Maya O'Rourke's Best Actress film, titled like a total collapse",
+   "oblique": "Sounds like losing one's cool, yet it won Maya O'Rourke an IFFI prize"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "57th International Film Festival of India concludes in Goa with grand closing ceremony",
+   "url": "https://newsonair.gov.in/adieu-iffi-nine-day-gala-film-festival-comes-to-an-end/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "MOHANLAL",
+  "clues": {
+   "direct": "Malayalam star of Drishyam, given Akashvani's Top Grade in Drama",
+   "medium": "Actor awarded Akashvani's Top Grade for two radio plays",
+   "oblique": "Screen superstar who made Akashvani's top grade without showing his face"
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+   "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "AKASHVANI",
+  "clues": {
+   "direct": "India's public radio broadcaster, which gave Mohanlal its Top Grade certificate",
+   "medium": "Broadcaster that rated Mohanlal Top Grade in Drama",
+   "oblique": "Voice from the sky that gave Mohanlal top marks"
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+   "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "KOCHI",
+  "clues": {
+   "direct": "Kerala port city where Mohanlal received his Top Grade certificate",
+   "medium": "City where Mohanlal collected his Akashvani honour",
+   "oblique": "Queen of the Arabian Sea, where Mohanlal was crowned Top Grade"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+   "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "RADIO",
+  "clues": {
+   "direct": "Sound-only broadcasting medium whose Kerala drama festival returned after eight years",
+   "medium": "Medium of the two plays that earned Mohanlal a Top Grade",
+   "oblique": "Mohanlal's acting here won Top Grade, though nobody could see him"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+   "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "AUDITION",
+  "clues": {
+   "direct": "Performer's tryout, which Akashvani waived before giving Mohanlal Top Grade",
+   "medium": "Usual test that Mohanlal skipped on the way to Top Grade",
+   "oblique": "Hurdle Akashvani spared Mohanlal; after all, who would ask him to prove himself?"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+   "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "JAGGERY",
+  "clues": {
+   "direct": "Unrefined sweetener from Erode's palmyra palms that has reached Europe for the first time",
+   "medium": "Erode's organic palmyra product, newly arrived in Europe",
+   "oblique": "Tamil Nadu's sweet talk with Europe starts with this lump"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi highlights growing public participation in fight against drug abuse in 140th Mann Ki Baat",
+   "url": "https://newsonair.gov.in/pm-narendra-modi-to-address-140th-episode-of-mann-ki-baat-at-11-am-today/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "CAMEL",
+  "clues": {
+   "direct": "Desert animal whose milk collection at Sarhad Dairy has grown fourfold",
+   "medium": "Its milk, supplied by Kutch herders, goes into Amul's rajbhog ice cream",
+   "oblique": "Kutch's humped contributor to Amul's chocolate-saffron drink"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi highlights growing public participation in fight against drug abuse in 140th Mann Ki Baat",
+   "url": "https://newsonair.gov.in/pm-narendra-modi-to-address-140th-episode-of-mann-ki-baat-at-11-am-today/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "VENICE",
+  "clues": {
+   "direct": "Italian canal city whose Art Biennale drew lakhs to India's pavilion",
+   "medium": "European host of the Biennale where visitors voted India's pavilion the best",
+   "oblique": "India's pavilion won hearts where gondolas glide"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi highlights growing public participation in fight against drug abuse in 140th Mann Ki Baat",
+   "url": "https://newsonair.gov.in/pm-narendra-modi-to-address-140th-episode-of-mann-ki-baat-at-11-am-today/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "ALGEBRA",
+  "clues": {
+   "direct": "Branch of maths Rajnath Singh used to explain teamwork to DIAT students",
+   "medium": "Rajnath Singh's teamwork example at DIAT came from this school subject",
+   "oblique": "Where x meets y, Rajnath Singh found DIAT students a lesson in teamwork"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Defence Minister Rajnath Singh calls on DIAT to take lead in defence technology research",
+   "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-calls-for-research-and-innovation-in-defence-technology/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "DEHRADUN",
+  "clues": {
+   "direct": "Uttarakhand's capital, hosting the World Disaster Management Conference",
+   "medium": "Himalayan foothill city where over 50 countries are discussing disaster management",
+   "oblique": "Delegates from 50-plus countries head for the hills here to talk preparedness"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "World Disaster Management Conference begins in Dehradun with participation from over 50 countries",
+   "url": "https://newsonair.gov.in/world-disaster-management-conference-begins-in-dehradun-with-participation-from-over-50-countries/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "PARADE",
+  "clues": {
+   "direct": "Ceremonial march of passing-out NDA cadets, reviewed by Rajnath Singh",
+   "medium": "Cadet Sartakraj Sagar Patil commanded this NDA event at Khadakwasla",
+   "oblique": "How 369 cadets left the NDA, every step in time"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Defence Minister Rajnath Singh stresses need to adapt to changing nature of modern warfare",
+   "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-stresses-need-to-adapt-to-changing-nature-of-modern-warfare/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "COIN",
+  "clues": {
+   "direct": "Metal piece of money, worth 125 rupees, issued to honour painter Sobha Singh",
+   "medium": "Commemorative 125-rupee issue marking artist Sobha Singh's 125th birth anniversary",
+   "oblique": "Painter Sobha Singh gets change for his 125th: all 125 rupees of it"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi’s mention of artist Sardar Sobha Singh brings pride to family and art fraternity",
+   "url": "https://newsonair.gov.in/pm-modis-mention-of-artist-sardar-sobha-singh-brings-pride-to-family-and-art-fraternity/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "KANGRA",
+  "clues": {
+   "direct": "Himachal district where painter Sobha Singh's family lives, in Andretta village",
+   "oblique": "Tea-growing Himachal district where a Mann Ki Baat mention painted smiles"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi’s mention of artist Sardar Sobha Singh brings pride to family and art fraternity",
+   "url": "https://newsonair.gov.in/pm-modis-mention-of-artist-sardar-sobha-singh-brings-pride-to-family-and-art-fraternity/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "WOMEN",
+  "clues": {
+   "medium": "Group in line for 33 per cent of Lok Sabha seats in 2029",
+   "oblique": "They hold up half the sky; bills offer 33 per cent of seats"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Govt claims two-thirds majority support for Constitution Amendment & Delimitation bills in Parliament",
+   "url": "https://newsonair.gov.in/govt-claims-two-thirds-majority-support-for-constitution-amendment-delimitation-bills-in-parliament/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "ZUMBA",
+  "clues": {
+   "direct": "Latin-inspired dance workout BSF personnel did in Tripura at Sundays on Cycle's 100th edition",
+   "medium": "Besides cycling, BSF personnel in Tripura joined a session of this dance",
+   "oblique": "Border guards in Tripura added Latin steps to their Sunday pedalling"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Sports Minister Dr Mansukh Mandaviya leads 100th Fit India Sunday on Cycle event in Pune",
+   "url": "https://newsonair.gov.in/sports-minister-dr-mansukh-mandaviya-leads-100th-fit-india-sunday-on-cycle-event-in-pune/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "GUWAHATI",
+  "clues": {
+   "direct": "Assam's largest city, where Bhupen Hazarika's birth centenary celebrations began",
+   "medium": "Northeastern city where Hazarika's centenary celebrations opened before closing in Delhi",
+   "oblique": "Hazarika's centenary song struck its first note here and its last in Delhi"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi says, Govt ensuring every family in Northeast progresses with cooperation, harmony & positive energy",
+   "url": "https://newsonair.gov.in/pm-modi-says-govt-ensuring-every-family-in-northeast-progresses-with-cooperation-harmony-positive-energy/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "AUDITING",
+  "clues": {
+   "direct": "Official checking of accounts, one job of the chartered accountants Om Birla praised",
+   "medium": "Chartered accountants do more than this and bookkeeping, Om Birla said",
+   "oblique": "Checking the books is only one chapter for CAs, says Lok Sabha Speaker"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "LS Speaker Om Birla says chartered accountants play vital role in strengthening India’s economy",
+   "url": "https://newsonair.gov.in/ls-speaker-om-birla-says-chartered-accountants-play-vital-role-in-strengthening-indias-economy/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "BARD",
+  "clues": {
+   "direct": "Poet or minstrel, as in centenary icon Bhupen Hazarika's Brahmaputra title",
+   "medium": "Centenary icon Bhupen Hazarika is fondly remembered as this 'of the Brahmaputra'",
+   "oblique": "Shakespeare is Avon's; centenary star Hazarika is the Brahmaputra's"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi to participate in Closing Ceremony of Dr Bhupen Hazarika’s Birth Centenary Celebrations in New Delhi",
+   "url": "https://newsonair.gov.in/pm-modi-to-participate-in-closing-ceremony-of-dr-bhupen-hazarikas-birth-centenary-celebrations-in-new-delhi/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "ISRAEL",
+  "clues": {
+   "direct": "Country where Netanyahu and Eisenkot's unity government talks appear to have collapsed",
+   "medium": "Nation still awaiting a new government as Likud and Yashar fail to agree",
+   "oblique": "Likud and Yashar were 'businesslike' here, but closed no deal"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Government formation in Israel uncertain as coalition talks collapse",
+   "url": "https://newsonair.gov.in/government-formation-in-israel-uncertain-as-coalition-talks-collapse/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "MIZORAM",
+  "clues": {
+   "direct": "State with capital Aizawl, where President Murmu visited a tribal freedom fighters' museum",
+   "medium": "Northeastern state where President Murmu planted a Herhse sapling",
+   "oblique": "A university turning silver here awaits Murmu before she heads to Nagaland"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "President Murmu visits tribal freedom fighter museum in Mizoram",
+   "url": "https://newsonair.gov.in/president-murmu-visits-tribal-freedom-fighter-museum-in-mizoram/",
+   "published_date": "2026-11-29"
+  }
+ },
+ {
+  "answer": "HORNBILL",
+  "clues": {
+   "direct": "Large-beaked bird that names the Nagaland festival President Murmu will attend",
+   "medium": "Nagaland's 27th festival of this name opens at Kisama with President Murmu attending",
+   "oblique": "Big-beaked namesake of the Kisama festivities on President Murmu's itinerary"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "President Murmu visits tribal freedom fighter museum in Mizoram",
+   "url": "https://newsonair.gov.in/president-murmu-visits-tribal-freedom-fighter-museum-in-mizoram/",
+   "published_date": "2026-11-29"
+  }
+ }
+]

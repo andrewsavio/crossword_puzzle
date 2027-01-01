@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-12-04-trained-2",
+ "news_date": "2026-12-04",
+ "grid": [
+  "##CUTTACK",
+  "#######U#",
+  "#S##B##B#",
+  "#C#GUKESH",
+  "#R##M#E#O",
+  "#O##R#T#O",
+  "#LADAKH#D",
+  "#L##H#A#A",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "CUTTACK",
+   "clue": "This Odisha city will host a T20I between India and Sri Lanka.",
+   "topic": "sports",
+   "source": {
+    "title": "BCCI announces India’s squads for upcoming white-ball home series against Sri Lanka",
+    "url": "https://newsonair.gov.in/bcci-announces-indias-squads-for-upcoming-white-ball-home-series-against-sri-lanka/",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "answer": "CUBS",
+   "clue": "India's young cheetahs, known by this word, have a 69 per cent survival rate.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Project Cheetah reflects India’s commitment to biodiversity conservation, says Environment Minister Bhupender Yadav",
+    "url": "https://newsonair.gov.in/project-cheetah-reflects-indias-commitment-to-biodiversity-conservation-says-environment-minister-bhupender-yadav/",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "answer": "SCROLL",
+   "clue": "A rare eighteenth-century Mahabharata in this rolled-up format is displayed at India Biennale.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India Biennale 2026 provides platform to artists, architects, designers, artisans and cultural institutions",
+    "url": "https://newsonair.gov.in/india-biennale-2026-creates-opportunities-for-emerging-talent-and-international-cultural-exchange/",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "answer": "BUMRAH",
+   "clue": "This yorker specialist skipped New Zealand but returns for the Sri Lanka ODIs.",
+   "topic": "sports",
+   "source": {
+    "title": "BCCI announces India’s squads for upcoming white-ball home series against Sri Lanka",
+    "url": "https://newsonair.gov.in/bcci-announces-indias-squads-for-upcoming-white-ball-home-series-against-sri-lanka/",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "GUKESH",
+   "clue": "This Chennai grandmaster tried 2.b3 in Game 8 but only drew.",
+   "topic": "sports",
+   "source": {
+    "title": "India’s D Gukesh draws with Uzbekistan’s Javokhir Sindarov in Game 8 of World Chess Championship",
+    "url": "https://newsonair.gov.in/indias-d-gukesh-draws-with-uzbekistans-javokhir-sindarov-in-game-8-of-world-chess-championship/",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "answer": "EETHA",
+   "clue": "It is the Hindi film starring Shraddha Kapoor as a famed Tamasha performer.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Review: The real stars of ‘Eetha’ are behind the scenes",
+    "url": "https://scroll.in/reel/1097393/review-the-real-stars-of-eetha-are-behind-the-scenes",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "HOODA",
+   "clue": "Haryana's former chief minister Bhupinder shares his surname with Shraddha Kapoor's on-screen Maruti.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Review: The real stars of ‘Eetha’ are behind the scenes",
+    "url": "https://scroll.in/reel/1097393/review-the-real-stars-of-eetha-are-behind-the-scenes",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "answer": "LADAKH",
+   "clue": "Pangong lake's home is where Salman Khan's Sandeep goes instead of on holiday.",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Maatrubhumi: May War Rest In Peace’ review: Salman Khan brings an ‘It’s done, bro’ vibe to conflict",
+    "url": "https://scroll.in/reel/1097401/maatrubhumi-may-war-rest-in-peace-review-salman-khan-brings-an-its-done-bro-vibe-to-conflict",
+    "published_date": "2026-12-04"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "CUBS"
+    },
+    {
+     "word": "4D",
+     "guess": "BUMRAH"
+    },
+    {
+     "word": "5A",
+     "guess": "GUKESH"
+    },
+    {
+     "word": "1A",
+     "guess": "CUTTACK"
+    },
+    {
+     "word": "8A",
+     "guess": "LADAKH"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "GUKESH"
+    },
+    {
+     "word": "6D",
+     "guess": "EETHA"
+    },
+    {
+     "word": "8A",
+     "guess": "LADAKH"
+    },
+    {
+     "word": "2D",
+     "guess": "CUBS"
+    },
+    {
+     "word": "7D",
+     "guess": "HOODA"
+    },
+    {
+     "word": "4D",
+     "guess": "BUMRAH"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "CUBS"
+    },
+    {
+     "word": "3D",
+     "guess": "SCROLL"
+    },
+    {
+     "word": "5A",
+     "guess": "GUKESH"
+    },
+    {
+     "word": "8A",
+     "guess": "LADAKH"
+    },
+    {
+     "word": "4D",
+     "guess": "BUMRAH"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

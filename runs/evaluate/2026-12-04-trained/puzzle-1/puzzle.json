@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "test-2026-12-04-trained-1",
+ "news_date": "2026-12-04",
+ "grid": [
+  "DUBAI####",
+  "##O######",
+  "KUNO#####",
+  "U#D####L#",
+  "S#SHEORAN",
+  "A######D#",
+  "L###BAPAT",
+  "E######K#",
+  "##GUKESH#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "answer": "DUBAI",
+   "clue": "A Pakistani bank's manager sanctioned by the US worked in this Emirati city.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "US targets Pakistani bank’s dollar operations in UAE over alleged Iran sanctions evasion",
+    "url": "https://newsonair.gov.in/us-targets-pakistani-banks-dollar-operations-in-uae-over-alleged-iran-sanctions-evasion/",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "BONDS",
+   "clue": "The RBI is giving overseas Indians wider access to these corporate IOUs.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Central Bank eases Foreign Investment Rules in corporate debt market",
+    "url": "https://newsonair.gov.in/rbi-announces-additional-measures-to-ease-foreign-investment-in-india/",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "KUNO",
+   "clue": "Four cheetah cubs were born at this Madhya Pradesh national park.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Four cheetah cubs born at Kuno National Park on International Cheetah Day",
+    "url": "https://newsonair.gov.in/four-cheetah-cubs-born-at-kuno-national-park-on-international-cheetah-day/",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 1,
+   "answer": "KUSALE",
+   "clue": "Swapnil, the Paris Olympic medallist with this surname, took rifle bronze in Pune.",
+   "topic": "sports",
+   "source": {
+    "title": "Akhil Sheoran wins gold in men’s 50-metre rifle prone event at National Shooting Championship",
+    "url": "https://newsonair.gov.in/akhil-sheoran-wins-gold-in-mens-50-metre-rifle-prone-event-at-national-shooting-championship/",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "answer": "LADAKH",
+   "clue": "Salman Khan's officer Sandeep is posted to this high-altitude union territory, home to Leh.",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Maatrubhumi: May War Rest In Peace’ review: Salman Khan brings an ‘It’s done, bro’ vibe to conflict",
+    "url": "https://scroll.in/reel/1097401/maatrubhumi-may-war-rest-in-peace-review-salman-khan-brings-an-its-done-bro-vibe-to-conflict",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "SHEORAN",
+   "clue": "Akhil of this surname scored 623.8 in Pune to win rifle gold.",
+   "topic": "sports",
+   "source": {
+    "title": "Akhil Sheoran wins gold in men’s 50-metre rifle prone event at National Shooting Championship",
+    "url": "https://newsonair.gov.in/akhil-sheoran-wins-gold-in-mens-50-metre-rifle-prone-event-at-national-shooting-championship/",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 5,
+   "answer": "BAPAT",
+   "clue": "An arts degree and a gentle tap name the actress playing Inspector Nimisha.",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Dalimb’ review: An unconvincing thriller about a missing child and a fugitive madman",
+    "url": "https://scroll.in/reel/1097402/dalimb-review-an-unconvincing-thriller-about-a-missing-child-and-a-fugitive-madman",
+    "published_date": "2026-12-04"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "GUKESH",
+   "clue": "This Chennai grandmaster tried 2.b3 in Game 8 but only drew.",
+   "topic": "sports",
+   "source": {
+    "title": "India’s D Gukesh draws with Uzbekistan’s Javokhir Sindarov in Game 8 of World Chess Championship",
+    "url": "https://newsonair.gov.in/indias-d-gukesh-draws-with-uzbekistans-javokhir-sindarov-in-game-8-of-world-chess-championship/",
+    "published_date": "2026-12-04"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "KUNO"
+    },
+    {
+     "word": "7A",
+     "guess": "GUKESH"
+    },
+    {
+     "word": "5A",
+     "guess": "SHEORAN"
+    },
+    {
+     "word": "3D",
+     "guess": "KUSALE"
+    },
+    {
+     "word": "4D",
+     "guess": "LADAKH"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "BONDS"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "KUNO"
+    },
+    {
+     "word": "4D",
+     "guess": "LADAKH"
+    },
+    {
+     "word": "7A",
+     "guess": "GUKESH"
+    },
+    {
+     "word": "5A",
+     "guess": "SHEORAN"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "BONDS"
+    },
+    {
+     "word": "6A",
+     "guess": "BAPAT"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "KUNO"
+    },
+    {
+     "word": "1A",
+     "guess": "DUBAI"
+    },
+    {
+     "word": "2D",
+     "guess": "BONDS"
+    },
+    {
+     "word": "4D",
+     "guess": "LADAKH"
+    },
+    {
+     "word": "5A",
+     "guess": "SHEORAN"
+    },
+    {
+     "word": "7A",
+     "guess": "GUKESH"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

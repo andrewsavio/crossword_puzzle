@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-01-trained-1",
+  "news_date": "2026-12-01",
+  "grid": [
+   "#########",
+   "##T#RAHUL",
+   "##A#A####",
+   "KASHI###B",
+   "##H#NEPAL",
+   "##K#####O",
+   "FIELDER#O",
+   "##N#####D",
+   "##TAMLUK#"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 2,
+    "col": 3,
+    "answer": "TASHKENT",
+    "clue": "This Uzbek capital hosted the World Boxing Cup Finals.",
+    "topic": "sports",
+    "source": {
+     "title": "Four Indian women boxers deliver impressive performance at World Boxing Cup Finals in Tashkent",
+     "url": "https://newsonair.gov.in/four-indian-women-boxers-deliver-impressive-performance-at-world-boxing-cup-finals-in-tashkent/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 2,
+    "col": 5,
+    "answer": "RAHUL",
+    "clue": "KL, the India batter unbeaten on 62 in Christchurch, has this surname.",
+    "topic": "sports",
+    "source": {
+     "title": "Rain washes out final day’s play as India-New Zealand second Test ends in draw",
+     "url": "https://newsonair.gov.in/rain-washes-out-final-days-play-as-india-new-zealand-second-test-ends-in-draw/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 5,
+    "answer": "RAIN",
+    "clue": "It fell from the sky and stopped India's chase at 150 for one.",
+    "topic": "sports",
+    "source": {
+     "title": "Rain washes out final day’s play as India-New Zealand second Test ends in draw",
+     "url": "https://newsonair.gov.in/rain-washes-out-final-days-play-as-india-new-zealand-second-test-ends-in-draw/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "KASHI",
+    "clue": "PM Modi says this holy city and Tamil Nadu share traditions, knowledge and history.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Kashi Tamil Sangamam reaffirms India’s civilisational unity: PM Modi",
+     "url": "https://newsonair.gov.in/kashi-tamil-sangamam-reaffirms-indias-civilisational-unity-pm-modi/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "BLOOD",
+    "clue": "Donors give it, and the convicted founder claimed a revolutionary way to test it.",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘You Can See Everything’: The manipulative, deceptive and riveting documentary that is making waves",
+     "url": "https://scroll.in/reel/1097442/you-can-see-everything-the-manipulative-deceptive-and-riveting-documentary-that-is-making-waves",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 5,
+    "answer": "NEPAL",
+    "clue": "Himalayan country whose Finance Ministry announced a 25-point economic reform programme.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Nepal announces 25-point economic reform programme to boost investment",
+     "url": "https://newsonair.gov.in/nepal-announces-25-point-economic-reform-programme-to-boost-investment/",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 7,
+    "col": 1,
+    "answer": "FIELDER",
+    "clue": "Nathan, co-director of the hit documentary, has this surname, like a cricketer not batting.",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘You Can See Everything’: The manipulative, deceptive and riveting documentary that is making waves",
+     "url": "https://scroll.in/reel/1097442/you-can-see-everything-the-manipulative-deceptive-and-riveting-documentary-that-is-making-waves",
+     "published_date": "2026-12-01"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 3,
+    "answer": "TAMLUK",
+    "clue": "West Bengal constituency represented by the late BJP MP Abhijit Gangopadhyay.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "BJP MP Abhijit Gangopadhyay passes away; PM, Home Minister condole his demise",
+     "url": "https://newsonair.gov.in/bjp-mp-abhijit-gangopadhyay-passes-away-pm-home-minister-condole-his-demise/",
+     "published_date": "2026-12-01"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "TASHKENT": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "FIELDER": {
+   "where": "body",
+   "level": "direct"
+  },
+  "KASHI": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "RAIN": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "RAHUL": {
+   "where": "body",
+   "level": "direct"
+  },
+  "NEPAL": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "TAMLUK": {
+   "where": "body",
+   "level": "direct"
+  },
+  "BLOOD": {
+   "where": "body",
+   "level": "medium"
+  }
+ }
+]

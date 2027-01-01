@@ -1,0 +1,717 @@
+[
+ {
+  "answer": "BARODA",
+  "clues": {
+   "direct": "This Gujarat city's cricket team beat Andhra Pradesh to win the 2026 SMAT title.",
+   "medium": "The Gaekwads' old capital now shares Tamil Nadu's record of three SMAT titles.",
+   "oblique": "A bank is 'of' this place, whose cricketers just deposited a third SMAT trophy."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Cricket: Baroda lift Syed Mushtaq Ali trophy beating Andhra Pradesh in Final",
+   "url": "https://newsonair.gov.in/cricket-baroda-lift-syed-mushtaq-ali-trophy-beating-andhra-pradesh-in-final/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "ROWING",
+  "clues": {
+   "direct": "This boat-racing sport with oars brought India seven medals at Pune's Asian championships.",
+   "medium": "Over 450 athletes from 17 Asian countries pulled their oars in this Pune sport.",
+   "oblique": "Indians won seven medals in this sport while facing away from the finish line."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "India wins seven medals, including two gold, at Asian Rowing Championships",
+   "url": "https://newsonair.gov.in/india-wins-seven-medals-including-two-gold-at-asian-rowing-championships/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "PUNE",
+  "clues": {
+   "direct": "This Maharashtra city is hosting the 2026 Asian championships for young oarsmen and oarswomen.",
+   "medium": "The former Peshwa capital saw Saksham win single sculls silver on its water.",
+   "oblique": "The Oxford of the East has fittingly been staging boat races for Asia's youngsters."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Asian Rowing Championships 2026: Indian rowers continue impressive medal-winning run today in Pune",
+   "url": "https://newsonair.gov.in/asian-rowing-championships-2026-indian-rowers-continue-impressive-medal-winning-run-today-in-pune/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "CONCLAVE",
+  "clues": {
+   "direct": "This formal gathering brings India's sports academies together in New Delhi on December 8.",
+   "medium": "Over 200 sports stakeholders are expected at this, also a papal election meeting.",
+   "oblique": "Cardinals await white smoke at one; Khelo India's academies will discuss biomechanics at theirs."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Khelo India National Conclave for Sports Academies to be held in New Delhi on Dec 8",
+   "url": "https://newsonair.gov.in/khelo-india-national-conclave-for-sports-academies-to-be-held-in-new-delhi-on-dec-8/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "GENEVA",
+  "clues": {
+   "direct": "Gukesh and Sindarov are playing for the world chess crown in this Swiss city.",
+   "medium": "Gukesh trails 5.5-3.5 in this lakeside city, home to the Red Cross headquarters.",
+   "oblique": "Famous conventions were signed here, but Gukesh needs unconventional ideas to catch Sindarov."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "D Gukesh to take on Uzbekistan’s Javokhir Sindarov in World Chess Championship in Geneva today",
+   "url": "https://newsonair.gov.in/indias-d-gukesh-to-take-on-uzbekistans-javokhir-sindarov-in-world-chess-championship-today/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "GUWAHATI",
+  "clues": {
+   "direct": "Assam's largest city hosted the badminton Masters where Isharani Baruah won the women's singles.",
+   "medium": "Isharani Baruah won her maiden Super 100 title in this city on the Brahmaputra.",
+   "oblique": "Kamakhya Temple's city saw Isharani Baruah blessed with her first Super 100 crown."
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Badminton: Isharani Baruah clinches women’s singles title at Guwahati Masters",
+   "url": "https://newsonair.gov.in/badminton-isharani-baruah-clinches-womens-singles-title-at-guwahati-masters/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "PANDYA",
+  "clues": {
+   "direct": "Krunal, Baroda's captain in the SMAT final, has this surname.",
+   "medium": "Hardik's elder brother led Baroda into the Nagpur final under this family name.",
+   "oblique": "An ancient Madurai dynasty shares its name with Baroda's captain in the SMAT final."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Cricket: Baroda to take on Andhra Pradesh in final of Syed Mushtaq Ali Trophy 2026 today",
+   "url": "https://newsonair.gov.in/cricket-baroda-to-take-on-andhra-pradesh-in-final-of-syed-mushtaq-ali-trophy-2026-today/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "NAGPUR",
+  "clues": {
+   "direct": "This Maharashtra city, famous for oranges, hosted the 2026 Syed Mushtaq Ali Trophy final.",
+   "medium": "Baroda and Andhra Pradesh met for the SMAT final in this Vidarbha city.",
+   "oblique": "Baroda and Andhra squeezed in a T20 final in the Orange City."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Cricket: Baroda to take on Andhra Pradesh in final of Syed Mushtaq Ali Trophy 2026 today",
+   "url": "https://newsonair.gov.in/cricket-baroda-to-take-on-andhra-pradesh-in-final-of-syed-mushtaq-ali-trophy-2026-today/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "REDDY",
+  "clues": {
+   "direct": "Nitish Kumar, Andhra Pradesh's all-rounder in the SMAT final, has this surname.",
+   "medium": "Andhra's all-rounder Nitish Kumar shares this surname with former President Neelam Sanjiva.",
+   "oblique": "Andhra's all-rounder Nitish Kumar sounds 'prepared' for the final with this surname."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Cricket: Baroda to take on Andhra Pradesh in final of Syed Mushtaq Ali Trophy 2026 today",
+   "url": "https://newsonair.gov.in/cricket-baroda-to-take-on-andhra-pradesh-in-final-of-syed-mushtaq-ali-trophy-2026-today/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "DAPODI",
+  "clues": {
+   "direct": "This Pune locality is the venue for the Asian Under-19 and Under-23 rowing championships.",
+   "medium": "This Pune locality, starting like 'dapper', welcomed young rowers from 17 Asian countries.",
+   "oblique": "Rearrange 'do paid' to find the Pune locality where India's rowers struck gold."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India wins seven medals, including two gold, at Asian Rowing Championships",
+   "url": "https://newsonair.gov.in/india-wins-seven-medals-including-two-gold-at-asian-rowing-championships/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "COXLESS",
+  "clues": {
+   "direct": "This word describes a boat without a steersperson, like India's silver-winning women's lightweight four.",
+   "medium": "India's silver-winning U23 women's four was this, having nobody aboard to call strokes.",
+   "oblique": "No one barked orders at India's silver-winning women's four, thanks to this seven-letter adjective."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India wins seven medals, including two gold, at Asian Rowing Championships",
+   "url": "https://newsonair.gov.in/india-wins-seven-medals-including-two-gold-at-asian-rowing-championships/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "MANDAVIYA",
+  "clues": {
+   "direct": "Sports Minister Mansukh, who will chair the Khelo India academies meeting, has this surname.",
+   "medium": "India's former health minister, first name Mansukh, will chair the Khelo India academies gathering."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Khelo India National Conclave for Sports Academies to be held in New Delhi on Dec 8",
+   "url": "https://newsonair.gov.in/khelo-india-national-conclave-for-sports-academies-to-be-held-in-new-delhi-on-dec-8/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "BHUI",
+  "clues": {
+   "direct": "Ricky, Andhra Pradesh's captain and top scorer in the SMAT final, has this surname.",
+   "medium": "Andhra's captain Ricky, with this four-letter surname, hit 42 off 22 balls in defeat.",
+   "oblique": "Ricky isn't Ponting here, but the Andhra captain whose 42 couldn't stop Baroda."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Cricket: Baroda lift Syed Mushtaq Ali trophy beating Andhra Pradesh in Final",
+   "url": "https://newsonair.gov.in/cricket-baroda-lift-syed-mushtaq-ali-trophy-beating-andhra-pradesh-in-final/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "PODIUM",
+  "clues": {
+   "direct": "Medallists stand on this platform, which India's young rowers reached repeatedly in Pune.",
+   "medium": "India's U19 and U23 rowers kept earning places on this three-step stand in Pune.",
+   "oblique": "After sitting down to race in Pune, India's rowers kept stepping up onto this."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Asian Rowing Championships 2026: Indian rowers continue impressive medal-winning run today in Pune",
+   "url": "https://newsonair.gov.in/asian-rowing-championships-2026-indian-rowers-continue-impressive-medal-winning-run-today-in-pune/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "CHOUHAN",
+  "clues": {
+   "direct": "Rounak, runner-up in the men's singles at the Guwahati Masters, has this surname.",
+   "medium": "Beaten Guwahati finalist Rounak shares this surname with Madhya Pradesh politician Shivraj Singh.",
+   "oblique": "Prithviraj's clan name, spelt with an O, belongs to Guwahati's beaten men's finalist."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Badminton: Isharani Baruah clinches women’s singles title at Guwahati Masters",
+   "url": "https://newsonair.gov.in/badminton-isharani-baruah-clinches-womens-singles-title-at-guwahati-masters/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "HOCKEY",
+  "clues": {
+   "direct": "India will bid to host four World Cups in this stick-and-ball sport.",
+   "medium": "Dhyan Chand's sport could bring its 2030 World Cups to India if bids succeed.",
+   "oblique": "Eight states are sticking their hands up to host this sport's World Cups."
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India to bid for next year’s FIH Junior Men’s & Women’s World Cups as well as 2030 Senior Men’s and Women’s World Cups",
+   "url": "https://newsonair.gov.in/india-to-bid-for-next-years-fih-junior-mens-womens-world-cups-as-well-as-2030-senior-mens-and-womens-world-cups/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "INDIE",
+  "clues": {
+   "direct": "This word describes small-budget, non-studio films like R Gowtham's family drama.",
+   "medium": "Gowtham says you can't remain this kind of filmmaker for too long.",
+   "oblique": "Swap India's last letter for E to label Gowtham's studio-free cinema."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+   "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "CLAN",
+  "clues": {
+   "direct": "This four-letter word means an extended family, like the one unravelling in Gowtham's film.",
+   "medium": "Scottish Highlanders with a shared tartan form one; Gowtham's film shows one unravelling.",
+   "oblique": "Put C before an office computer network's abbreviation to find Gowtham's unravelling relatives."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+   "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "CRITICISM",
+  "clues": {
+   "direct": "This word means fault-finding, which Gowtham says the family always escapes.",
+   "medium": "Gowtham says we question every institution, yet families never face this disapproval.",
+   "oblique": "Film reviewers deal in this, but Gowtham says families dodge every form of it."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+   "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "ARUNACHAL",
+  "clues": {
+   "direct": "Pema Khandu is Chief Minister of this Pradesh, which is mourning singer Moge Doji.",
+   "medium": "India's easternmost state, this Pradesh, is remembering Galo musician Moge Doji.",
+   "oblique": "Moge Doji cherished the traditions of this 'land of the dawn-lit mountains'."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Arunachal Pradesh mourns demise of renowned Galo singer Moge Doji",
+   "url": "https://newsonair.gov.in/arunachal-pradesh-mourns-demise-of-renowned-galo-singer-moge-doji/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "GALO",
+  "clues": {
+   "direct": "Moge Doji enriched the folk music of this Arunachal Pradesh tribe.",
+   "medium": "Moge Doji helped preserve this four-letter Arunachal community's language and ancestral narratives.",
+   "oblique": "Change the last letter of GALA to name Moge Doji's community."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Arunachal Pradesh mourns demise of renowned Galo singer Moge Doji",
+   "url": "https://newsonair.gov.in/arunachal-pradesh-mourns-demise-of-renowned-galo-singer-moge-doji/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "SINGER",
+  "clues": {
+   "direct": "This word describes Moge Doji, a renowned vocal performer from Arunachal Pradesh.",
+   "medium": "Moge Doji was this by calling, like Lata Mangeshkar or Bhupen Hazarika.",
+   "oblique": "A famous sewing machine brand shares its name with Moge Doji's profession."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Arunachal Pradesh mourns demise of renowned Galo singer Moge Doji",
+   "url": "https://newsonair.gov.in/arunachal-pradesh-mourns-demise-of-renowned-galo-singer-moge-doji/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "TOLSTOY",
+  "clues": {
+   "direct": "A write-up of Gowtham's film misquotes this Russian author of Anna Karenina.",
+   "medium": "Leo, the War and Peace novelist, is misquoted about Gowtham's problematic family.",
+   "oblique": "His line on unhappy families gets a 'problematic' twist in describing Gowtham's film."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+   "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "BERLIN",
+  "clues": {
+   "direct": "Members of the Problematic Family began its journey at this German capital's film festival.",
+   "medium": "Gowtham's film began travelling in February in the city of the Golden Bear.",
+   "oblique": "A wall once split this city, where Gowtham's film about a divided family began."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+   "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "KERALA",
+  "clues": {
+   "direct": "This southern state's international festival in Thiruvananthapuram picked Gowtham's film for competition.",
+   "medium": "Gowtham's film was chosen for a December festival in this state of backwaters.",
+   "oblique": "From Berlin, Gowtham's festival trail leads to God's Own Country."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+   "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "TAMIL",
+  "clues": {
+   "direct": "Gowtham's Members of the Problematic Family is in this language, widely spoken in Chennai.",
+   "medium": "Sikkalana Kudumbathin Uruppinargal is a film title in this classical language.",
+   "oblique": "Kollywood's language also has a growing small-budget strain, with films like To Let."
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+   "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "EXURB",
+  "clues": {
+   "direct": "This word means a settlement beyond a city's outskirts, like Gowtham's setting near Chennai.",
+   "medium": "Gowtham's drama unfolds in this five-letter kind of commuter settlement, well outside Chennai proper.",
+   "oblique": "Neither city nor village, Gowtham's Chennai setting begins with a former lover."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+   "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "ENSEMBLE",
+  "clues": {
+   "direct": "This French-derived word describes a cast acting as a group, as in Gowtham's film.",
+   "oblique": "It can mean a coordinated outfit, or Gowtham's mix of actors and relatives."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+   "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "POEM",
+  "clues": {
+   "direct": "Gowtham took his film's title from this piece of verse he wrote.",
+   "medium": "Gowtham's film title first appeared in this, perhaps with rhyme and metre.",
+   "oblique": "Like a haiku or sonnet, Gowtham's source for his film title is this."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "‘The family escapes every form of criticism’: Behind an indie film about an unravelling clan",
+   "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "SIANG",
+  "clues": {
+   "direct": "Moge Doji's home district adds 'West' to the name of this Arunachal river.",
+   "medium": "Doji Jeko village's district is named after the Brahmaputra's main stream in Arunachal.",
+   "oblique": "Tibet's Yarlung Tsangpo takes this name on entering Moge Doji's home state."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Arunachal Pradesh mourns demise of renowned Galo singer Moge Doji",
+   "url": "https://newsonair.gov.in/arunachal-pradesh-mourns-demise-of-renowned-galo-singer-moge-doji/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "KHANDU",
+  "clues": {
+   "direct": "Pema, this Chief Minister of Arunachal Pradesh, offered condolences for Moge Doji.",
+   "medium": "This Chief Minister said Moge Doji's music would forever remain in people's hearts.",
+   "oblique": "Father Dorjee and son Pema, who honoured Moge Doji, share this surname."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Arunachal Pradesh mourns demise of renowned Galo singer Moge Doji",
+   "url": "https://newsonair.gov.in/arunachal-pradesh-mourns-demise-of-renowned-galo-singer-moge-doji/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "FOLK",
+  "clues": {
+   "direct": "This is the traditional, community-rooted type of music that Moge Doji enriched.",
+   "medium": "Moge Doji enriched this Galo music, a genre that includes Baul and Lavani.",
+   "oblique": "This word goes before 'lore' and 'tale', and describes Moge Doji's music."
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Arunachal Pradesh mourns demise of renowned Galo singer Moge Doji",
+   "url": "https://newsonair.gov.in/arunachal-pradesh-mourns-demise-of-renowned-galo-singer-moge-doji/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "MADURAI",
+  "clues": {
+   "direct": "This Tamil Nadu temple city hosted Modi's public meeting on promoting Tamil culture.",
+   "oblique": "Meenakshi's home city put up colourful banners to welcome the Prime Minister."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "No previous Centre government did as much to promote Tamil culture as NDA: PM Modi in Madurai",
+   "url": "https://newsonair.gov.in/no-previous-centre-government-did-as-much-to-promote-tamil-culture-as-nda-pm-modi-in-madurai/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "SENGOL",
+  "clues": {
+   "direct": "This is the historic Tamil sceptre Modi cited as installed in the new Parliament.",
+   "medium": "Modi said blessings from this ceremonial object accompanied the Women's Reservation Bill's passage.",
+   "oblique": "Royal rod in the new House, it was credited with blessing a women's bill."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "No previous Centre government did as much to promote Tamil culture as NDA: PM Modi in Madurai",
+   "url": "https://newsonair.gov.in/no-previous-centre-government-did-as-much-to-promote-tamil-culture-as-nda-pm-modi-in-madurai/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "TIRUPATI",
+  "clues": {
+   "direct": "This Andhra Pradesh temple city hosted the three-day national conference of police chiefs.",
+   "oblique": "Famous for laddus, it fed India's police chiefs three days of security talk."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi calls for comprehensive 10-year roadmap to modernise police forces, strengthen India’s internal security",
+   "url": "https://newsonair.gov.in/pm-modi-calls-for-comprehensive-10-year-roadmap-to-modernise-police-forces-strengthen-indias-internal-security/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "JAMMU",
+  "clues": {
+   "direct": "This city, J&K's winter capital, got India's first advanced Microwave Radiometer.",
+   "medium": "Jitendra Singh opened a Solar Radiation Station in this city on the Tawi.",
+   "oblique": "Kashmir's partner in name now has a new instrument for reading Himalayan skies."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "India’s first advanced Microwave Radiometer inaugurated in Jammu to strengthen weather forecasting",
+   "url": "https://newsonair.gov.in/indias-first-advanced-microwave-radiometer-inaugurated-in-jammu-to-strengthen-weather-forecasting/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "BIENNALE",
+  "clues": {
+   "direct": "This is a two-yearly art event, with India's 2026 edition based at Purana Qila.",
+   "medium": "Delhi's 108-day arts festival goes by this Italian-derived name.",
+   "oblique": "Venice made this word famous, and now Purana Qila has borrowed it for art."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "PM Modi to inaugurate India Biennale 2026 at Purana Qila in New Delhi on Dec 7",
+   "url": "https://newsonair.gov.in/pm-modi-to-inaugurate-india-biennale-2026-at-purana-qila-in-new-delhi-on-dec-7/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "BAOLI",
+  "clues": {
+   "direct": "This is a stepwell, like Agrasen's in Delhi, now hosting a national art show.",
+   "medium": "Delhi's art festival reaches Agrasen's old water structure, known by this Hindi word.",
+   "oblique": "Take steps down towards water here, where Delhi's 22-venue art festival also descends."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi to inaugurate India Biennale 2026 at Purana Qila in New Delhi on Dec 7",
+   "url": "https://newsonair.gov.in/pm-modi-to-inaugurate-india-biennale-2026-at-purana-qila-in-new-delhi-on-dec-7/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "AUCTION",
+  "clues": {
+   "direct": "This bidding process sets closing share prices, and its session now lasts ten minutes.",
+   "oblique": "It's going, going, gone in ten minutes, not twenty, at the stock market's close."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Revised CAS timings, F&O settlement rules to take effect from Dec 7",
+   "url": "https://newsonair.gov.in/revised-cas-timings-fo-settlement-rules-to-take-effect-from-tomorrow/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "AYUSHMAN",
+  "clues": {
+   "direct": "This word, meaning long-lived, names the health cards that have crossed 50 crore.",
+   "medium": "Fifty crore health cards now carry this name, which precedes Bharat in the scheme.",
+   "oblique": "Drop an N from actor Khurrana's first name to get this 50-crore health card."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "AB PM-JAY achieves historic milestone of 50 crore Ayushman cards; Reinforcing India’s commitment to universal health coverage",
+   "url": "https://newsonair.gov.in/ab-pm-jay-achieves-historic-milestone-of-50-crore-ayushman-cards-reinforcing-indias-commitment-to-universal-health-coverage/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "TRIPURA",
+  "clues": {
+   "direct": "This northeastern state, capital Agartala, has almost 24 lakh PM-JAY health cards.",
+   "medium": "Bordering Bangladesh, this smaller state ranks just behind Uttarakhand in PM-JAY health cards.",
+   "oblique": "A journey starts this smaller state's name; its health cards number almost 24 lakh."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "AB PM-JAY achieves historic milestone of 50 crore Ayushman cards; Reinforcing India’s commitment to universal health coverage",
+   "url": "https://newsonair.gov.in/ab-pm-jay-achieves-historic-milestone-of-50-crore-ayushman-cards-reinforcing-indias-commitment-to-universal-health-coverage/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "VIBHUTI",
+  "clues": {
+   "direct": "This is the sacred ash Modi wore on his forehead at the Murugan temple.",
+   "medium": "With a green dhoti, Modi wore this on his forehead to honour Lord Murugan.",
+   "oblique": "Fire leaves it behind, and devotion put it on the Prime Minister's forehead."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi arrives in Madurai, offers prayers at Arulmigu Subramania Swamy Temple",
+   "url": "https://newsonair.gov.in/pm-modi-arrives-in-madurai-offers-prayers-at-arulmigu-subramania-swamy-temple/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "WRAPPED",
+  "clues": {
+   "direct": "This word, meaning covered in paper, followed 2026 in Modi's year-end presentation title.",
+   "medium": "Modi's 18-slide review of India's achievements shares this word with Spotify's yearly recap.",
+   "oblique": "Like a gift, Modi's 2026 came this way, in 18 slides."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "PM Modi shares ‘2026 Wrapped’, highlighting India’s major achievements across sectors",
+   "url": "https://newsonair.gov.in/pm-modi-shares-2026-wrapped-highlighting-indias-major-achievements-across-sectors/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "HYDROGEN",
+  "clues": {
+   "direct": "This lightest element powers a new Indian train featured in Modi's year-end slides.",
+   "medium": "India's first train running on this gas made the Prime Minister's list of milestones.",
+   "oblique": "Number one in the periodic table, it also drives an Indian railway first."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi shares ‘2026 Wrapped’, highlighting India’s major achievements across sectors",
+   "url": "https://newsonair.gov.in/pm-modi-shares-2026-wrapped-highlighting-indias-major-achievements-across-sectors/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "BUDDHIST",
+  "clues": {
+   "direct": "This word for a follower of Gautama describes monks chanting at Ambedkar's Parliament tribute.",
+   "medium": "Ambedkar became one in 1956, and such monks were part of Parliament's tribute programme.",
+   "oblique": "Like Ashoka after Kalinga, the monks at Ambedkar's Parliament tribute fit this description."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Nation pays homage to Bharat Ratna Dr BR Ambedkar on his 71st Mahaparinirvan Diwas today",
+   "url": "https://newsonair.gov.in/nation-pays-homage-to-bharat-ratna-dr-br-ambedkar-on-his-71st-mahaparinirvan-diwas-today/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "DRONES",
+  "clues": {
+   "direct": "These unmanned flying machines were banned around Tiruparankundram for the Prime Minister's visit.",
+   "medium": "Officials grounded these remote-controlled fliers before Modi's temple visit in Tamil Nadu.",
+   "oblique": "Male bees share their name with gadgets kept from buzzing near Modi's temple visit."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi to offer prayers at Subramania Swamy temple in Tiruparankundram & address public meeting near Madurai in Tamil Nadu",
+   "url": "https://newsonair.gov.in/pm-modi-to-offer-prayers-at-subramania-swamy-temple-in-tiruparankundram-address-public-meeting-in-tamil-nadu/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "RIJIJU",
+  "clues": {
+   "direct": "This is Parliamentary Affairs Minister Kiren's surname; he announced the Winter Session dates.",
+   "medium": "Arunachal's Kiren, with this surname, said Parliament would sit from December 21 to 30.",
+   "oblique": "Two Js sit in this minister's surname; seven sittings await in his Winter Session."
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Winter Session of Parliament to begin on December 21",
+   "url": "https://newsonair.gov.in/winter-session-of-parliament-to-begin-on-december-21/",
+   "published_date": "2026-12-06"
+  }
+ },
+ {
+  "answer": "JERUSALEM",
+  "clues": {
+   "direct": "This holy city hosted the resumed India-Israel free trade talks.",
+   "medium": "After two rounds in New Delhi, trade negotiators moved to this ancient city.",
+   "oblique": "Home of the Western Wall, it hosted talks on bringing trade walls down."
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "India & Israel to resume FTA negotiations in Jerusalem today focusing on tariff cuts, market access and services trade",
+   "url": "https://newsonair.gov.in/india-israel-to-resume-fta-negotiations-in-jerusalem-today-focusing-on-tariff-cuts-market-access-and-services-trade/",
+   "published_date": "2026-12-06"
+  }
+ }
+]

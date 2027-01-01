@@ -1,0 +1,127 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "CONCLAVE"
+   },
+   {
+    "word": "4D",
+    "guess": "PUNE"
+   },
+   {
+    "word": "6A",
+    "guess": "GENEVA"
+   },
+   {
+    "word": "1A",
+    "guess": "CHOUHAN"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": "VIBHUTI"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "4D",
+    "guess": "PUNE"
+   },
+   {
+    "word": "2D",
+    "guess": "SIANG"
+   },
+   {
+    "word": "6A",
+    "guess": "GENEVA"
+   },
+   {
+    "word": "1D",
+    "guess": "CONCLAVE"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": "SENGOL"
+   },
+   {
+    "word": "5A",
+    "guess": "VIBHUTI"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "CONCLAVE"
+   },
+   {
+    "word": "2A",
+    "guess": "SENGOL"
+   },
+   {
+    "word": "4D",
+    "guess": "PUNE"
+   },
+   {
+    "word": "6A",
+    "guess": "GENEVA"
+   },
+   {
+    "word": "3D",
+    "guess": "BAOLI"
+   },
+   {
+    "word": "5A",
+    "guess": "VIBHUTI"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "test-2026-12-01-trained-2",
+ "news_date": "2026-12-01",
+ "grid": [
+  "###R#G###",
+  "##RANAUT#",
+  "#F#I#N###",
+  "#I#N#G#B#",
+  "#E##WAVES",
+  "#L#####R#",
+  "#D#JUREL#",
+  "#E#####I#",
+  "#RIVETING"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "RAIN",
+   "clue": "An uninvited visitor from the clouds ended India's chase of 418 in Christchurch.",
+   "topic": "sports",
+   "source": {
+    "title": "Rain washes out final day’s play as India-New Zealand second Test ends in draw",
+    "url": "https://newsonair.gov.in/rain-washes-out-final-days-play-as-india-new-zealand-second-test-ends-in-draw/",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "GANGA",
+   "clue": "Holy river whose water treaty with Bangladesh came up at the MEA briefing.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "MEA says India-US Bilateral Trade Agreement is at advanced stage",
+    "url": "https://newsonair.gov.in/mea-says-india-us-bilateral-trade-agreement-is-at-advanced-stage/",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "answer": "RANAUT",
+   "clue": "Kangana, actor and BJP MP, who accused the Opposition over the Delimitation debate.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Parliamentary Affairs Minister denies allegations of MPs being barred from Lok Sabha",
+    "url": "https://newsonair.gov.in/parliamentary-affairs-minister-denies-allegations-of-mps-being-barred-from-lok-sabha/",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "answer": "FIELDER",
+   "clue": "Slip or gully could describe this Nathan, who questions a convicted founder on camera.",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘You Can See Everything’: The manipulative, deceptive and riveting documentary that is making waves",
+    "url": "https://scroll.in/reel/1097442/you-can-see-everything-the-manipulative-deceptive-and-riveting-documentary-that-is-making-waves",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "answer": "BERLIN",
+   "clue": "German capital where India's Embassy is in close contact over Baby Ariha.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "MEA says India-US Bilateral Trade Agreement is at advanced stage",
+    "url": "https://newsonair.gov.in/mea-says-india-us-bilateral-trade-agreement-is-at-advanced-stage/",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 5,
+   "answer": "WAVES",
+   "clue": "It's no seaside tale, yet A24's hit documentary is making what surfers want.",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘You Can See Everything’: The manipulative, deceptive and riveting documentary that is making waves",
+    "url": "https://scroll.in/reel/1097442/you-can-see-everything-the-manipulative-deceptive-and-riveting-documentary-that-is-making-waves",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "JUREL",
+   "clue": "Dhruv, India's wicketkeeper-batter who made 79 and 88 in New Zealand, has this surname.",
+   "topic": "sports",
+   "source": {
+    "title": "Rain washes out final day’s play as India-New Zealand second Test ends in draw",
+    "url": "https://newsonair.gov.in/rain-washes-out-final-days-play-as-india-new-zealand-second-test-ends-in-draw/",
+    "published_date": "2026-12-01"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "RIVETING",
+   "clue": "Like steelwork being fastened, A24's 174-minute documentary is described as this: utterly gripping.",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘You Can See Everything’: The manipulative, deceptive and riveting documentary that is making waves",
+    "url": "https://scroll.in/reel/1097442/you-can-see-everything-the-manipulative-deceptive-and-riveting-documentary-that-is-making-waves",
+    "published_date": "2026-12-01"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "RIVETING"
+    },
+    {
+     "word": "6A",
+     "guess": "WAVES"
+    },
+    {
+     "word": "1D",
+     "guess": "RAIN"
+    },
+    {
+     "word": "7A",
+     "guess": "JUREL"
+    },
+    {
+     "word": "5D",
+     "guess": "BERLIN"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "RAIN"
+    },
+    {
+     "word": "6A",
+     "guess": "WAVES"
+    },
+    {
+     "word": "4D",
+     "guess": "FIELDER"
+    },
+    {
+     "word": "8A",
+     "guess": "RIVETING"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "BERLIN"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "RAIN"
+    },
+    {
+     "word": "2D",
+     "guess": "GANGA"
+    },
+    {
+     "word": "3A",
+     "guess": "RANAUT"
+    },
+    {
+     "word": "5D",
+     "guess": "BERLIN"
+    },
+    {
+     "word": "6A",
+     "guess": "WAVES"
+    },
+    {
+     "word": "8A",
+     "guess": "RIVETING"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

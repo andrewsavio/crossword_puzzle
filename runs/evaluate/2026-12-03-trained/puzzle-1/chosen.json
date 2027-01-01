@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-03-trained-1",
+  "news_date": "2026-12-03",
+  "grid": [
+   "HEN#GUPTA",
+   "##A####R#",
+   "##GEORGE#",
+   "##A####A#",
+   "SILVER#S#",
+   "##A####U#",
+   "SINGAPORE",
+   "##D####E#",
+   "###RACER#"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "HEN",
+    "clue": "Rooster's partner whose lost eggs explain how Brijbhushan sounds after the election",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: The weakest arc dominates ‘Panchayat’ season 5",
+     "url": "https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "NAGALAND",
+    "clue": "North-eastern state whose Chief Minister Neiphiu Rio urged an inclusive, accessible society.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "International Day of Persons with Disabilities observed with focus on inclusion and equal opportunities",
+     "url": "https://newsonair.gov.in/international-day-of-persons-with-disabilities-observed-with-focus-on-inclusion-and-equal-opportunities/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 1,
+    "col": 5,
+    "answer": "GUPTA",
+    "clue": "Surname shared by an ancient Indian dynasty and the actor playing dethroned Manju Devi",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: The weakest arc dominates ‘Panchayat’ season 5",
+     "url": "https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 1,
+    "col": 8,
+    "answer": "TREASURER",
+    "clue": "Kamlesh Mehta is set for this IOA post, looking after the association's money.",
+    "topic": "sports",
+    "source": {
+     "title": "Olympic medallist Gagan Narang set to become president of Indian Olympic Association",
+     "url": "https://newsonair.gov.in/olympic-medallist-gagan-narang-set-to-become-president-of-indian-olympic-association/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 3,
+    "answer": "GEORGE",
+    "clue": "Kiran, the Indian shuttler, lost to compatriot Tankara Gnana Dattu Talasila in Assam.",
+    "topic": "sports",
+    "source": {
+     "title": "Top seed Tanvi Sharma defeats UAE’s Prakriti Bharath to enter pre-quarterfinals at Guwahati Masters",
+     "url": "https://newsonair.gov.in/top-seed-tanvi-sharma-defeats-uaes-prakriti-bharath-to-enter-pre-quarterfinals-at-guwahati-masters/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "SILVER",
+    "clue": "Four Indian women boxers took home this metal from the World Cup finals.",
+    "topic": "sports",
+    "source": {
+     "title": "Indian women boxers clinch four silver medals at World Cup finals",
+     "url": "https://newsonair.gov.in/findian-women-boxers-clinch-four-silver-medals-at-world-cup-finals/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 1,
+    "answer": "SINGAPORE",
+    "clue": "South-East Asian city-state among the markets showing more interest in India's service firms.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India’s service sector growth reaches five month-high in November",
+     "url": "https://newsonair.gov.in/indias-service-sector-growth-reaches-five-month-high-in-november/",
+     "published_date": "2026-12-03"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 4,
+    "answer": "RACER",
+    "clue": "Read it backwards and Atiqa Mir, the FIA's rising star, is still this.",
+    "topic": "sports",
+    "source": {
+     "title": "Indian racer Atiqa Mir wins 2026 FIA Girls on Track Rising Stars programme in junior category",
+     "url": "https://newsonair.gov.in/indian-racer-atiqa-mir-wins-2026-fia-girls-on-track-rising-stars-programme-in-junior-category/",
+     "published_date": "2026-12-03"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "NAGALAND": {
+   "where": "body",
+   "level": "direct"
+  },
+  "HEN": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "SILVER": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "SINGAPORE": {
+   "where": "body",
+   "level": "direct"
+  },
+  "GEORGE": {
+   "where": "body",
+   "level": "direct"
+  },
+  "TREASURER": {
+   "where": "body",
+   "level": "direct"
+  },
+  "GUPTA": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "RACER": {
+   "where": "headline",
+   "level": "oblique"
+  }
+ }
+]

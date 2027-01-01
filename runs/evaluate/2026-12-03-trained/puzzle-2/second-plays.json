@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "5D",
+    "guess": "SUDAN"
+   },
+   {
+    "word": "2A",
+    "guess": "GENEVA"
+   },
+   {
+    "word": "2D",
+    "guess": "GEORGE"
+   },
+   {
+    "word": "4A",
+    "guess": "DEMOCRATS"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": "HEN"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "SARPANCH"
+   },
+   {
+    "word": "1D",
+    "guess": "SECRETARY"
+   },
+   {
+    "word": "4A",
+    "guess": "DEMOCRATS"
+   },
+   {
+    "word": "5D",
+    "guess": "SUDAN"
+   },
+   {
+    "word": "6A",
+    "guess": "HEN"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "5D",
+    "guess": "SUDAN"
+   },
+   {
+    "word": "4A",
+    "guess": "DEMOCRATS"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "NARANG"
+   },
+   {
+    "word": "6A",
+    "guess": "HEN"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+ }
+]

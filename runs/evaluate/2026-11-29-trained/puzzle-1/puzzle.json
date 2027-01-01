@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "test-2026-11-29-trained-1",
+ "news_date": "2026-11-29",
+ "grid": [
+  "MIZORAM##",
+  "##U###A#M",
+  "##M###J#A",
+  "##B#P#O#L",
+  "K#A#O#R#A",
+  "O###L#I#Y",
+  "C##HIATUS",
+  "H###C#Y#I",
+  "ISRAEL##A"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "answer": "MIZORAM",
+   "clue": "Murmu put down roots in this state, wedged between Bangladesh and Myanmar, planting saplings.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "President Murmu visits tribal freedom fighter museum in Mizoram",
+    "url": "https://newsonair.gov.in/president-murmu-visits-tribal-freedom-fighter-museum-in-mizoram/",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "ZUMBA",
+   "clue": "BSF personnel in Tripura marked Fit India's 100th Sunday with this Latin dance workout.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Sports Minister Dr Mansukh Mandaviya leads 100th Fit India Sunday on Cycle event in Pune",
+    "url": "https://newsonair.gov.in/sports-minister-dr-mansukh-mandaviya-leads-100th-fit-india-sunday-on-cycle-event-in-pune/",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "MAJORITY",
+   "clue": "Turning 18 brings you this; the government needs 360 MPs for its special version.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Govt claims two-thirds majority support for Constitution Amendment & Delimitation bills in Parliament",
+    "url": "https://newsonair.gov.in/govt-claims-two-thirds-majority-support-for-constitution-amendment-delimitation-bills-in-parliament/",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "answer": "MALAYSIA",
+   "clue": "Kuala Lumpur's country, which lost 5-2 to Japan in women's Asian hockey.",
+   "topic": "sports",
+   "source": {
+    "title": "India defeat China 3-1 to win Women’s Asian Champions Trophy for fourth time",
+    "url": "https://newsonair.gov.in/india-defeat-china-3-1-to-win-womens-asian-champions-trophy-for-fourth-time/",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "answer": "POLICE",
+   "clue": "Law-enforcement force whose team won its seventh Surjit hockey title.",
+   "topic": "sports",
+   "source": {
+    "title": "Punjab Police clinch 43rd Indian Oil Servo Surjit Hockey Tournament title",
+    "url": "https://newsonair.gov.in/punjab-police-clinch-43rd-indian-oil-servo-surjit-hockey-tournament-title/",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 1,
+   "answer": "KOCHI",
+   "clue": "Chinese fishing nets are this city's icon, but a superstar netted radio honours there.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+    "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "HIATUS",
+   "clue": "Kerala's radio drama festival returned after an eight-year one of these pauses.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Malayalam actor Mohanlal receives Akashvani’s prestigious Top Grade recognition in Drama",
+    "url": "https://newsonair.gov.in/malayalam-actor-mohanlal-receives-akashvanis-prestigious-top-grade-recognition-in-drama/",
+    "published_date": "2026-11-29"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "ISRAEL",
+   "clue": "'Is real' gets scrambled in this country, where Netanyahu's unity talks have collapsed.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Government formation in Israel uncertain as coalition talks collapse",
+    "url": "https://newsonair.gov.in/government-formation-in-israel-uncertain-as-coalition-talks-collapse/",
+    "published_date": "2026-11-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ISRAEL"
+    },
+    {
+     "word": "4D",
+     "guess": "MALAYSIA"
+    },
+    {
+     "word": "5D",
+     "guess": "POLICE"
+    },
+    {
+     "word": "1A",
+     "guess": "MIZORAM"
+    },
+    {
+     "word": "3D",
+     "guess": "MAJORITY"
+    },
+    {
+     "word": "7A",
+     "guess": "HIATUS"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ISRAEL"
+    },
+    {
+     "word": "1A",
+     "guess": "MIZORAM"
+    },
+    {
+     "word": "5D",
+     "guess": "POLICE"
+    },
+    {
+     "word": "6D",
+     "guess": "KOCHI"
+    },
+    {
+     "word": "7A",
+     "guess": "HIATUS"
+    },
+    {
+     "word": "3D",
+     "guess": "MAJORITY"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ISRAEL"
+    },
+    {
+     "word": "2D",
+     "guess": "ZUMBA"
+    },
+    {
+     "word": "5D",
+     "guess": "POLICE"
+    },
+    {
+     "word": "1A",
+     "guess": "MIZORAM"
+    },
+    {
+     "word": "3D",
+     "guess": "MAJORITY"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "HIATUS"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}
