@@ -1,0 +1,1817 @@
+[
+ {
+  "results": [
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.143,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.167,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.143,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.333,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.286,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.4,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "share": 0.4,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.143,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.6,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.333,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.125,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.4,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.333,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.167,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.125,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.143,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.4,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.333,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.167,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.5,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.2,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.4,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.5,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.143,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.4,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.143,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.333,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.143,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.333,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.5,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.333,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.2,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.143,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.143,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "medium",
+    "share": 0.286,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "share": 0.111,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.167,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.2,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "share": 0.111,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.143,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.333,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "medium",
+    "share": 0.429,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "share": 0.222,
+    "solved": false
+   }
+  ],
+  "cut": 0.25,
+  "rules": [
+   {
+    "rule": "Take about 18 of the 48 words from headlines, about 6 per section. These are the safe words: all readers have solved every one so far, at every clue level, including unusual names.",
+    "evidence": [
+     "BRONZE",
+     "DHOKHA",
+     "NAMIBIA",
+     "GILL",
+     "GURUGRAM",
+     "BEST",
+     "GULF",
+     "ACTOR",
+     "KASHMIR",
+     "BENONI",
+     "PUNJAB",
+     "THROWBALL",
+     "HORNBILL",
+     "WATER",
+     "SWEEP"
+    ]
+   },
+   {
+    "rule": "Take the other 30 or so from article bodies, split evenly at about 10 per section. A section's own fan has solved all its body words, and misses fall on the other two, so an even split spreads misses fairly. Don't let sports dominate.",
+    "evidence": [
+     "BRITS",
+     "DIPTYCH",
+     "GOKUL",
+     "CARLSEN",
+     "SHANAKA",
+     "ALUMNUS",
+     "PANCHAYAT",
+     "SACHET"
+    ]
+   },
+   {
+    "rule": "For sports body words, offer athletes' surnames, names for competitors and venue words. The sports fan gets them, while the other two usually both miss. Keep score and title words to one or two, since everyone solves them.",
+    "evidence": [
+     "JUDOKA",
+     "STADIUM",
+     "BRITS",
+     "CARLSEN",
+     "SHANAKA",
+     "TIED",
+     "SLAM"
+    ]
+   },
+   {
+    "rule": "For entertainment body words, mix two kinds: arts, film-craft and formal terms that can also stretch the current affairs fan, and general words or names from entertainment stories that tend to stop only the sports fan.",
+    "evidence": [
+     "DEBUT",
+     "DIPTYCH",
+     "PANCHAYAT",
+     "ALUMNUS",
+     "CROW",
+     "TIHAR",
+     "NOVEL"
+    ]
+   },
+   {
+    "rule": "For current affairs body words, offer places, institutions, scheme names and trade or technical nouns. They often stop the sports fan and sometimes the entertainment fan. Limit familiar practices, crops and animals, which everyone solves.",
+    "evidence": [
+     "PHARMACY",
+     "MIAMI",
+     "GOKUL",
+     "NEGEV",
+     "CATAMARAN",
+     "SACHET",
+     "YOGA",
+     "BARLEY",
+     "MULE"
+    ]
+   },
+   {
+    "rule": "Control difficulty by word choice, not by vague clues: direct clues get missed and oblique ones get solved by all. At every level, write one complete sentence with a single answer and a fair route beyond the story, such as a definition, general fact, wordplay, or a first name plus role for surnames.",
+    "evidence": [
+     "STADIUM",
+     "PHARMACY",
+     "CARLSEN",
+     "SHANAKA",
+     "SWEEP",
+     "WATER",
+     "MULE",
+     "BARLEY",
+     "HORNBILL"
+    ]
+   }
+  ],
+  "words": [
+   {
+    "day": "2026-12-18",
+    "answer": "CROW",
+    "clue": "Boast, as the winner of IFFK's golden bird might tonight",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "CATAMARAN",
+    "clue": "Twin-hulled type of vessel, like the Navy's new diving craft DSC A22",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": null,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": null,
+     "entertainment_fan": 3,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "PHARMACY",
+    "clue": "Medicine shop; India is the world's, but Om Birla wants a \"powerhouse\"",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": false,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "BRONZE",
+    "clue": "Third-rate metal? Not for India's squash men, who made history with it",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "TIHAR",
+    "clue": "Delhi jail where Sukesh Chandrasekhar is lodged",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": null,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": null,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 2
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "DHOKHA",
+    "clue": "It follows \"Love Scam Aur\" on screen, and misplaced trust in life",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "MIAMI",
+    "clue": "Florida city that hosted the G20 Summit attended by PM Modi",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": false,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 2
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "NAMIBIA",
+    "clue": "Desert nation left high and dry, eight runs adrift in the Himalayas",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 2
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "JUDOKA",
+    "clue": "Martial artist in a white or blue gi, like Youth Games champion Ridhum Sharma",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "GILL",
+    "clue": "Surname of Shubman, India captain who kept a top-two ODI batting ranking",
+    "topic": "sports",
+    "where": "headline",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "GURUGRAM",
+    "clue": "Cyber City's home, named after Dronacharya, where Indian and German business leaders met.",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 2,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "BARLEY",
+    "clue": "Crop that opens with a bar, yet featured in the PM's Farmers' Day prayer.",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 2,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 2
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "BEST",
+    "clue": "Finest of all, like the ten web series Scroll picked from 2026",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "GULF",
+    "clue": "Region of many Malayali expats whose conflict has the PM reassuring farmers on supplies.",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "ACTOR",
+    "clue": "Clint Eastwood was one, playing roles; his other job was calling the shots",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 3,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 2
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "KASHMIR",
+    "clue": "Dal Lake's valley, paired with Jammu in winning ten Khelo India medals",
+    "topic": "sports",
+    "where": "headline",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "STADIUM",
+    "clue": "Large sports venue, like Kolkata's Vivekananda Yuba Bharati one hosting tomorrow's hockey final",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "TIED",
+    "clue": "Level on score, as Odisha and Maharashtra were at 0-0 in regulation time",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 2,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "BENONI",
+    "clue": "Gauteng city, home to Willowmore Park, staging tonight's first India-South Africa women's T20I",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "NEGEV",
+    "clue": "Desert in southern Israel, named in the title of IIT Madras's partner university",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "DEBUT",
+    "clue": "A Test cap marks a cricketer's; Play Misty For Me marked director Eastwood's",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": true,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "YOGA",
+    "clue": "Practice of postures and breathing, featured during INS Ikshak's visit to Mozambique",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "NOVEL",
+    "clue": "Fresh and original, yet the source of two films called The Beguiled",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 2
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "PUNJAB",
+    "clue": "State with Amritsar and Ludhiana that beat Madhya Pradesh 2-0 in hockey semi-final",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-27",
+    "answer": "BRITS",
+    "clue": "South Africa's Tazmin, who top-scored with 51 against India, has this surname.",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-27",
+    "answer": "DIPTYCH",
+    "clue": "Two hinged panels make one; so do Aditya Dhar's two Dhurandhar films.",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": true,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-27",
+    "answer": "YOGA",
+    "clue": "Armed forces in nearly 25 countries are taking up this Indian practice of asanas.",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-27",
+    "answer": "GOKUL",
+    "clue": "The cowherd god grew up here, so a livestock mission borrowed the name.",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": false,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-27",
+    "answer": "SLAM",
+    "clue": "Kothari completed a rare Grand one of these, a term for sweeping major titles.",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-27",
+    "answer": "THROWBALL",
+    "clue": "India's men and women both beat Bangladesh in this net sport of catching.",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-27",
+    "answer": "BENONI",
+    "clue": "Willowmoore Park, where India chased 158, is in this city east of Johannesburg.",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 2,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 2
+    }
+   },
+   {
+    "day": "2026-12-27",
+    "answer": "HORNBILL",
+    "clue": "Nagaland's festival named after this large-beaked bird sorted its waste for recycling.",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-28",
+    "answer": "CARLSEN",
+    "clue": "Norwegian chess great Magnus, with this surname, drew with Arjun Erigaisi in Istanbul.",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-28",
+    "answer": "SHANAKA",
+    "clue": "Sri Lankan all-rounder Dasun has this surname and top-scored with 76 in Pune.",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-28",
+    "answer": "WATER",
+    "clue": "Uttar Pradesh came first by managing what falls, flows and fills wells.",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-28",
+    "answer": "MULE",
+    "clue": "Its parents are a donkey and a mare, yet it carries cyber fraudsters' cash.",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-28",
+    "answer": "ALUMNUS",
+    "clue": "Sumit is one of NYU's, using a Latin word that once meant foster child.",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 2,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 3
+    }
+   },
+   {
+    "day": "2026-12-28",
+    "answer": "SACHET",
+    "clue": "Shampoo comes in this small packet; complaints about loan apps go to its namesake.",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-28",
+    "answer": "SWEEP",
+    "clue": "Brooms do this to floors; India's T20 side did it to Sri Lanka.",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-28",
+    "answer": "PANCHAYAT",
+    "clue": "Jahir's post is likened to president of this Indian village council.",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": true,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 2
+    }
+   }
+  ]
+ },
+ "I replaced \"make sports the largest group\" with an even split of body words, because hard sports words make both other readers miss: the latest puzzle paired two with two hard entertainment words and left the current affairs fan on 4 of 8, while the day before, one hard word per section gave everyone 6. I kept the headline and fair-clue rules, which the results still support, and made the word types for each section more specific."
+]

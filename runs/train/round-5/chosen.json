@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-28",
+  "grid": [
+   "##CARLSEN",
+   "######H##",
+   "##W#M#A##",
+   "##ALUMNUS",
+   "S#T#L#A#A",
+   "W#E#E#K#C",
+   "E#R###A#H",
+   "E#######E",
+   "PANCHAYAT"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "answer": "CARLSEN",
+    "clue": "Norwegian chess great Magnus, with this surname, drew with Arjun Erigaisi in Istanbul.",
+    "topic": "sports",
+    "source": {
+     "title": "Chess: Indian Grandmaster R. Praggnanandhaa draws against Alexey in 12th round",
+     "url": "https://newsonair.gov.in/chess-indian-grandmaster-r-praggnanandhaa-draws-against-alexey-in-12th-round/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "SHANAKA",
+    "clue": "Sri Lankan all-rounder Dasun has this surname and top-scored with 76 in Pune.",
+    "topic": "sports",
+    "source": {
+     "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+     "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 3,
+    "answer": "WATER",
+    "clue": "Uttar Pradesh came first by managing what falls, flows and fills wells.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "President confers National Water Awards; Calls for comprehensive and collective approach to water conservation",
+     "url": "https://newsonair.gov.in/president-to-confer-7th-national-water-awards-for-2025-in-new-delhi-today/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 5,
+    "answer": "MULE",
+    "clue": "Its parents are a donkey and a mare, yet it carries cyber fraudsters' cash.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "RBI operationalises public directory of Digital Lending Applications to curb frauds",
+     "url": "https://newsonair.gov.in/rbi-operationalises-public-directory-of-digital-lending-applications-to-curb-frauds/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 4,
+    "col": 3,
+    "answer": "ALUMNUS",
+    "clue": "Sumit is one of NYU's, using a Latin word that once meant foster child.",
+    "topic": "entertainment",
+    "source": {
+     "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+     "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "SACHET",
+    "clue": "Shampoo comes in this small packet; complaints about loan apps go to its namesake.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Govt says Over 15,900 complaints received against digital lending apps since 2024 up to November this year",
+     "url": "https://newsonair.gov.in/govt-says-over-15900-complaints-received-against-digital-lending-apps-since-2024-up-to-november-this-year/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "7D",
+    "direction": "down",
+    "row": 5,
+    "col": 1,
+    "answer": "SWEEP",
+    "clue": "Brooms do this to floors; India's T20 side did it to Sri Lanka.",
+    "topic": "sports",
+    "source": {
+     "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+     "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "PANCHAYAT",
+    "clue": "Jahir's post is likened to president of this Indian village council.",
+    "topic": "entertainment",
+    "source": {
+     "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+     "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+     "published_date": "2026-12-28"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "ALUMNUS": {
+   "where": "body",
+   "level": "medium"
+  },
+  "MULE": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "WATER": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "SHANAKA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "CARLSEN": {
+   "where": "body",
+   "level": "direct"
+  },
+  "SACHET": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "PANCHAYAT": {
+   "where": "body",
+   "level": "direct"
+  },
+  "SWEEP": {
+   "where": "headline",
+   "level": "oblique"
+  }
+ }
+]

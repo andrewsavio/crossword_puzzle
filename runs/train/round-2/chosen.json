@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-23",
+  "grid": [
+   "#J###GILL",
+   "#U###U###",
+   "#D#BARLEY",
+   "#O#E#U###",
+   "#K#S#GULF",
+   "#ACTOR###",
+   "#####A###",
+   "#KASHMIR#",
+   "#########"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 2,
+    "answer": "JUDOKA",
+    "clue": "Martial artist in a white or blue gi, like Youth Games champion Ridhum Sharma",
+    "topic": "sports",
+    "source": {
+     "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+     "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 1,
+    "col": 6,
+    "answer": "GILL",
+    "clue": "Surname of Shubman, India captain who kept a top-two ODI batting ranking",
+    "topic": "sports",
+    "source": {
+     "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
+     "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "GURUGRAM",
+    "clue": "Cyber City's home, named after Dronacharya, where Indian and German business leaders met.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Indo-German Summit 2026 was held in Gurugram",
+     "url": "https://newsonair.gov.in/indo-german-summit-2026-was-held-in-gurugram/",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 4,
+    "answer": "BARLEY",
+    "clue": "Crop that opens with a bar, yet featured in the PM's Farmers' Day prayer.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Vice President, PM pay tributes to former Prime Minister Chaudhary Charan Singh",
+     "url": "https://newsonair.gov.in/vice-president-pm-pay-tributes-to-former-prime-minister-chaudhary-charan-singh/",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "answer": "BEST",
+    "clue": "Finest of all, like the ten web series Scroll picked from 2026",
+    "topic": "entertainment",
+    "source": {
+     "title": "The best streaming shows of 2026",
+     "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 5,
+    "col": 6,
+    "answer": "GULF",
+    "clue": "Region of many Malayali expats whose conflict has the PM reassuring farmers on supplies.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi assures farmers of uninterrupted availability of essential commodities despite Gulf conflicts",
+     "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 6,
+    "col": 2,
+    "answer": "ACTOR",
+    "clue": "Clint Eastwood was one, playing roles; his other job was calling the shots",
+    "topic": "entertainment",
+    "source": {
+     "title": "Oscar-winning Hollywood actor and filmmaker Clint Eastwood dies at 96",
+     "url": "https://newsonair.gov.in/oscar-winning-hollywood-actor-and-filmmaker-clint-eastwood-dies-at-96/",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 8,
+    "col": 2,
+    "answer": "KASHMIR",
+    "clue": "Dal Lake's valley, paired with Jammu in winning ten Khelo India medals",
+    "topic": "sports",
+    "source": {
+     "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+     "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+     "published_date": "2026-12-23"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "GURUGRAM": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "BARLEY": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "GILL": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "GULF": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "ACTOR": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "JUDOKA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "BEST": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "KASHMIR": {
+   "where": "headline",
+   "level": "direct"
+  }
+ }
+]

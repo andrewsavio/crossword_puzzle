@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-18",
+  "grid": [
+   "##CROW###",
+   "P#A###B##",
+   "H#TIHAR##",
+   "A#A###O#D",
+   "R#M###N#H",
+   "MIAMI#Z#O",
+   "A#R###E#K",
+   "C#A#####H",
+   "Y#NAMIBIA"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "answer": "CROW",
+    "clue": "Boast, as the winner of IFFK's golden bird might tonight",
+    "topic": "entertainment",
+    "source": {
+     "title": "31st International Film Festival of Keralam to conclude today",
+     "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "CATAMARAN",
+    "clue": "Twin-hulled type of vessel, like the Navy's new diving craft DSC A22",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Indian Navy commissions indigenous INS Amini & DSC A22 to strengthen underwater warfare capabilities",
+     "url": "https://newsonair.gov.in/indian-navy-commissions-indigenous-ins-amini-dsc-a22-to-strengthen-underwater-warfare-capabilities/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 1,
+    "answer": "PHARMACY",
+    "clue": "Medicine shop; India is the world's, but Om Birla wants a \"powerhouse\"",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India must become global pharma powerhouse by 2047: LS Speaker Om Birla",
+     "url": "https://newsonair.gov.in/india-must-become-global-pharma-powerhouse-by-2047-ls-speaker-om-birla/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "answer": "BRONZE",
+    "clue": "Third-rate metal? Not for India's squash men, who made history with it",
+    "topic": "sports",
+    "source": {
+     "title": "India Men’s squash team scripts history with maiden World Championships bronze",
+     "url": "https://newsonair.gov.in/india-mens-squash-team-scripts-history-with-maiden-world-championships-bronze/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 3,
+    "col": 3,
+    "answer": "TIHAR",
+    "clue": "Delhi jail where Sukesh Chandrasekhar is lodged",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+     "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "DHOKHA",
+    "clue": "It follows \"Love Scam Aur\" on screen, and misplaced trust in life",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+     "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "answer": "MIAMI",
+    "clue": "Florida city that hosted the G20 Summit attended by PM Modi",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi arrives in New Delhi after concluding his four nation visit to Czech Republic, Canada, US and Belgium",
+     "url": "https://newsonair.gov.in/pm-modi-arrives-in-new-delhi-after-concluding-his-four-nation-visit-to-czech-republic-canada-us-and-belgium/",
+     "published_date": "2026-12-18"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 3,
+    "answer": "NAMIBIA",
+    "clue": "Desert nation left high and dry, eight runs adrift in the Himalayas",
+    "topic": "sports",
+    "source": {
+     "title": "Nepal qualify for 2027 Cricket World Cup Qualifier, defeating Namibia in Kathmandu",
+     "url": "https://newsonair.gov.in/nepal-qualify-for-2027-cricket-world-cup-qualifier-defeating-namibia-in-kathmandu/",
+     "published_date": "2026-12-18"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "BRONZE": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "TIHAR": {
+   "where": "body",
+   "level": "direct"
+  },
+  "CATAMARAN": {
+   "where": "body",
+   "level": "direct"
+  },
+  "NAMIBIA": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "MIAMI": {
+   "where": "body",
+   "level": "direct"
+  },
+  "DHOKHA": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "PHARMACY": {
+   "where": "body",
+   "level": "direct"
+  },
+  "CROW": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]

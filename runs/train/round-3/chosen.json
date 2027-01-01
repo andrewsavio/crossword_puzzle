@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-26",
+  "grid": [
+   "##STADIUM",
+   "###I#####",
+   "##BENONI#",
+   "###D##E##",
+   "#D##Y#G##",
+   "#E#NOVEL#",
+   "#B##G#V##",
+   "PUNJAB###",
+   "#T#######"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "answer": "STADIUM",
+    "clue": "Large sports venue, like Kolkata's Vivekananda Yuba Bharati one hosting tomorrow's hockey final",
+    "topic": "sports",
+    "source": {
+     "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+     "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 4,
+    "answer": "TIED",
+    "clue": "Level on score, as Odisha and Maharashtra were at 0-0 in regulation time",
+    "topic": "sports",
+    "source": {
+     "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+     "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 3,
+    "answer": "BENONI",
+    "clue": "Gauteng city, home to Willowmore Park, staging tonight's first India-South Africa women's T20I",
+    "topic": "sports",
+    "source": {
+     "title": "Indian women’s team to take on hosts South Africa in a first T20I in Benoni today",
+     "url": "https://newsonair.gov.in/indian-womens-team-to-take-on-hosts-south-africa-in-first-t20i-in-benoni-today/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "NEGEV",
+    "clue": "Desert in southern Israel, named in the title of IIT Madras's partner university",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India and Israel to expand academic, scientific partnerships in 2027",
+     "url": "https://newsonair.gov.in/india-and-israel-to-expand-academic-scientific-partnerships-in-2027/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 5,
+    "col": 2,
+    "answer": "DEBUT",
+    "clue": "A Test cap marks a cricketer's; Play Misty For Me marked director Eastwood's",
+    "topic": "entertainment",
+    "source": {
+     "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+     "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 5,
+    "answer": "YOGA",
+    "clue": "Practice of postures and breathing, featured during INS Ikshak's visit to Mozambique",
+    "topic": "current_affairs",
+    "source": {
+     "title": "INS Ikshak conducts joint training, community outreach in Mozambique",
+     "url": "https://newsonair.gov.in/ins-ikshak-conducts-joint-training-community-outreach-in-mozambique/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 4,
+    "answer": "NOVEL",
+    "clue": "Fresh and original, yet the source of two films called The Beguiled",
+    "topic": "entertainment",
+    "source": {
+     "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+     "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 8,
+    "col": 1,
+    "answer": "PUNJAB",
+    "clue": "State with Amritsar and Ludhiana that beat Madhya Pradesh 2-0 in hockey semi-final",
+    "topic": "sports",
+    "source": {
+     "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+     "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+     "published_date": "2026-12-26"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "TIED": {
+   "where": "body",
+   "level": "direct"
+  },
+  "BENONI": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "STADIUM": {
+   "where": "body",
+   "level": "direct"
+  },
+  "NEGEV": {
+   "where": "body",
+   "level": "direct"
+  },
+  "NOVEL": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "YOGA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "PUNJAB": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "DEBUT": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]

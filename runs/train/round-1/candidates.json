@@ -1,0 +1,695 @@
+[
+ {
+  "answer": "TELANGANA",
+  "clues": {
+   "direct": "Southern Indian state hosting the 8th Khelo India Youth Games",
+   "medium": "Its sports minister, Vakiti Srihari, opened the Kho-Kho contests at the Youth Games",
+   "oblique": "Charminar's home state, playing host to young India's eighth big sporting party"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "8th Khelo India Youth Games 2026 progressing in full swing across Telangana",
+   "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-2026-progressing-in-full-swing-across-telangana/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "ARCHERY",
+  "clues": {
+   "direct": "Bow-and-arrow sport that drew 60 Youth Games competitors to Khammam",
+   "medium": "Joshitha of Hyderabad reached the Youth Games final in this precision sport",
+   "oblique": "Khammam event where 60 youngsters could take a bow before even winning"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "8th Khelo India Youth Games 2026 progressing in full swing across Telangana",
+   "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-2026-progressing-in-full-swing-across-telangana/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "KHAMMAM",
+  "clues": {
+   "direct": "Telangana city whose Sardar Patel Stadium is hosting the Youth Games archery",
+   "medium": "Joshitha shot her way into the Youth Games archery final in this city",
+   "oblique": "Where arrows, not tempers, are flying at the Sardar Patel Stadium"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "8th Khelo India Youth Games 2026 progressing in full swing across Telangana",
+   "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-2026-progressing-in-full-swing-across-telangana/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "OLYMPICS",
+  "clues": {
+   "direct": "Global sporting event of 2036 that Telangana has in view while funding sport",
+   "medium": "Telangana's Rs 1,450-crore sports allocation was made with this 2036 event in view",
+   "oblique": "Five-ringed dream for 2036 behind Telangana's sports spending"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "8th Khelo India Youth Games 2026 progressing in full swing across Telangana",
+   "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-2026-progressing-in-full-swing-across-telangana/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "NIZAMABAD",
+  "clues": {
+   "direct": "Telangana city where the five-day Youth Games table tennis tournament concluded",
+   "medium": "Rithvik Gupta and M. Hansini struck table tennis gold in this city"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "8th Khelo India Youth Games 2026 progressing in full swing across Telangana",
+   "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-2026-progressing-in-full-swing-across-telangana/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "BENCHMARK",
+  "clues": {
+   "direct": "Standard for comparison that the minister says Telangana's Youth Games have set",
+   "oblique": "Seat plus grade: what Telangana's Games have set for others, says minister"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "8th Khelo India Youth Games 2026 progressing in full swing across Telangana",
+   "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-2026-progressing-in-full-swing-across-telangana/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "SQUASH",
+  "clues": {
+   "direct": "Walled-court racquet sport in which India's men won a historic world team bronze",
+   "medium": "Ramit Tandon and Abhay Singh play this for India, now world medallists",
+   "oblique": "Vegetable-sounding sport that gave India a fresh world medal in South Korea"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "India Men’s squash team scripts history with maiden World Championships bronze",
+   "url": "https://newsonair.gov.in/india-mens-squash-team-scripts-history-with-maiden-world-championships-bronze/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "CHEONGJU",
+  "clues": {
+   "direct": "South Korean city hosting the World Squash Team Championships",
+   "medium": "India's squash men beat Switzerland, then lost to France, in this Asian city",
+   "oblique": "Not Seoul, but the Korean city where Indian racquets made history"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+   "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "GERMANY",
+  "clues": {
+   "direct": "European country India's women beat 2-0 in a world squash classification round",
+   "medium": "Maya Weishar and Saskia Beinhard's team, beaten by India's squash women",
+   "oblique": "Berlin had no answer to Akanksha Salunkhe and Joshna Chinappa on court"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+   "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "VETERAN",
+  "clues": {
+   "direct": "Long-experienced player, like Joshna Chinappa, who beat Saskia Beinhard",
+   "medium": "What Joshna Chinappa is to India's women's squash team, after many seasons",
+   "oblique": "Old hand whose racquet still had enough to beat Germany's Beinhard"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+   "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "NAMIBIA",
+  "clues": {
+   "direct": "African country that lost to Nepal by eight runs in Kathmandu",
+   "medium": "Visiting side beaten by eight runs in Kathmandu's World Cup Qualifier Play-off",
+   "oblique": "Desert nation left high and dry, eight runs adrift in the Himalayas"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Nepal qualify for 2027 Cricket World Cup Qualifier, defeating Namibia in Kathmandu",
+   "url": "https://newsonair.gov.in/nepal-qualify-for-2027-cricket-world-cup-qualifier-defeating-namibia-in-kathmandu/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "KATHMANDU",
+  "clues": {
+   "direct": "Nepal's capital, where the home side beat Namibia by eight runs",
+   "medium": "City where Namibia lost a World Cup Qualifier Play-off match by eight runs",
+   "oblique": "Himalayan capital where eight runs proved a mountain too high for Namibia"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Nepal qualify for 2027 Cricket World Cup Qualifier, defeating Namibia in Kathmandu",
+   "url": "https://newsonair.gov.in/nepal-qualify-for-2027-cricket-world-cup-qualifier-defeating-namibia-in-kathmandu/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "BRONZE",
+  "clues": {
+   "direct": "Medal colour India's men won at the World Squash Team Championships",
+   "medium": "Losing 1-2 to France still earned India's squash men this",
+   "oblique": "Third-rate metal? Not for India's squash men, who made history with it"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "India Men’s squash team scripts history with maiden World Championships bronze",
+   "url": "https://newsonair.gov.in/india-mens-squash-team-scripts-history-with-maiden-world-championships-bronze/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "FRANCE",
+  "clues": {
+   "direct": "European country that beat India 2-1 in the world team squash semi-finals",
+   "medium": "Second seeds who ended the Indian squash men's run in Cheongju",
+   "oblique": "Paris match? No, but its team stopped India's squash run in Korea"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India Men’s squash team scripts history with maiden World Championships bronze",
+   "url": "https://newsonair.gov.in/india-mens-squash-team-scripts-history-with-maiden-world-championships-bronze/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "PODIUM",
+  "clues": {
+   "direct": "Medallists' platform, where India's squash men earned a first world team place",
+   "medium": "Reaching the last four assured India's squash men of a finish here"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India Men’s squash team scripts history with maiden World Championships bronze",
+   "url": "https://newsonair.gov.in/india-mens-squash-team-scripts-history-with-maiden-world-championships-bronze/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "NETFLIX",
+  "clues": {
+   "direct": "Streaming platform that released the documentary on alleged fraudster Sukesh Chandrasekhar",
+   "medium": "India Today's 95-minute Chandrasekhar film skipped its own channels for this platform",
+   "oblique": "Red-lettered home for a made-for-TV tale of an alleged conman"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+   "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "TIHAR",
+  "clues": {
+   "direct": "Delhi jail where Sukesh Chandrasekhar is lodged",
+   "medium": "Chandrasekhar's current address, called his safe haven by some in a new documentary",
+   "oblique": "Capital lock-up that, documentary voices claim, hardly cramps Chandrasekhar's style"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+   "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "DRACULA",
+  "clues": {
+   "medium": "Chandrasekhar is likened to this fictional figure, but \"without teeth\"",
+   "oblique": "Transylvanian count invoked, minus the bite, to describe an alleged conman"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+   "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "RANBAXY",
+  "clues": {
+   "direct": "Pharmaceutical company whose heir's wife, Aditi Singh, was an alleged Chandrasekhar target",
+   "medium": "Aditi Singh, an alleged Chandrasekhar target, married an heir of this firm",
+   "oblique": "Medicine-maker whose family tree leads to alleged con target Aditi Singh"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+   "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "WHATSAPP",
+  "clues": {
+   "direct": "Messaging app where Chandrasekhar's lawyer has the status \"Better than Saul\"",
+   "oblique": "Two blue ticks for the place where Chandrasekhar's counsel claims to outdo Saul"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+   "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "LAWYER",
+  "clues": {
+   "direct": "Legal professional like Anant Malik, who defends Chandrasekhar in the new documentary",
+   "medium": "Adnan Sheikh's job, representing victims of an early Chandrasekhar scam"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+   "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "DHOKHA",
+  "clues": {
+   "direct": "Hindi word for betrayal that ends the title of the Sukesh Chandrasekhar documentary",
+   "medium": "Last word in the title of Moumita Sen and Niyantha Shekar's film",
+   "oblique": "It follows \"Love Scam Aur\" on screen, and misplaced trust in life"
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+   "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "MAGNETIC",
+  "clues": {
+   "direct": "Powerfully attractive, like iron-pulling metal: how testimonials describe Chandrasekhar's personality",
+   "oblique": "Like a compass needle, or an alleged swindler's charm in a new documentary"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+   "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "CELEBRITY",
+  "clues": {
+   "direct": "Fame or star status, whose cult Chandrasekhar exploited, says lawyer Adnan Sheikh",
+   "medium": "Chandrasekhar exploited the cult of this in designer clothes, says Adnan Sheikh",
+   "oblique": "Red-carpet quality whose cult served an alleged conman well, says a lawyer"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+   "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "KERALAM",
+  "clues": {
+   "direct": "Southern state whose 31st international film festival concludes today in Thiruvananthapuram",
+   "medium": "Host state of a 263-film festival that ends this evening",
+   "oblique": "God's Own Country, where the credits roll on 263 films today"
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "31st International Film Festival of Keralam to conclude today",
+   "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "CHAKORAM",
+  "clues": {
+   "direct": "Suvarna ___, the top film award being presented in Thiruvananthapuram today",
+   "medium": "Suvarna's partner in the name of the IFFK's prestigious prize",
+   "oblique": "Bird in Malayalam that one lucky IFFK film-maker takes home in gold"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "31st International Film Festival of Keralam to conclude today",
+   "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "PHEASANT",
+  "clues": {
+   "direct": "Long-tailed game bird that completes the name of IFFK's Golden Crow award",
+   "medium": "Golden Crow ___: English name of the prize given at Nishagandhi tonight",
+   "oblique": "Game bird that trails a crow to the IFFK winners' stage"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "31st International Film Festival of Keralam to conclude today",
+   "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "CROW",
+  "clues": {
+   "direct": "Black, cawing bird named between \"Golden\" and \"Pheasant\" in IFFK's top award",
+   "medium": "Golden ___ Pheasant, the award to be presented at Nishagandhi auditorium",
+   "oblique": "Boast, as the winner of IFFK's golden bird might tonight"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "31st International Film Festival of Keralam to conclude today",
+   "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "SATHEESAN",
+  "clues": {
+   "direct": "Surname of Keralam's Chief Minister, who inaugurates the IFFK closing ceremony today",
+   "medium": "V. D. ___, inaugurating the film festival's finale at Nishagandhi",
+   "oblique": "Chief Minister with initials V. D., opening an event that closes IFFK"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "31st International Film Festival of Keralam to conclude today",
+   "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "CINEMA",
+  "clues": {
+   "direct": "Art of the big screen; the \"World\" section of it had 92 IFFK films",
+   "medium": "\"She in ___\" was a 13-film section at the Thiruvananthapuram festival"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "31st International Film Festival of Keralam to conclude today",
+   "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "LATIN",
+  "clues": {
+   "direct": "Ancient Roman language that names the American section, with five films, at IFFK",
+   "medium": "___ American: IFFK section that showcased five films",
+   "oblique": "Caesar's tongue, sharing an IFFK section title with \"American\""
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "31st International Film Festival of Keralam to conclude today",
+   "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "TURMERIC",
+  "clues": {
+   "direct": "Yellow spice, of the Lakadong variety, shown at the India Women Trade Fair",
+   "medium": "Lakadong product that Anuha Sasna brought to the women's trade fair",
+   "oblique": "Golden ground-dweller that added colour to a women's trade fair in Delhi"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Women’s entrepreneurs can benefit entire communities: VP Radhakrishnan",
+   "url": "https://newsonair.gov.in/womens-entrepreneurs-can-benefit-entire-communities-vp-radhakrishnan/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "MEGHALAYA",
+  "clues": {
+   "direct": "North-eastern state of Anuha Sasna, entrepreneur at the India Women Trade Fair",
+   "medium": "Home state of trade fair entrepreneur Anuha Sasna",
+   "oblique": "\"Abode of clouds\" that sent a farm-produce entrepreneur to Delhi's women's fair"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Women’s entrepreneurs can benefit entire communities: VP Radhakrishnan",
+   "url": "https://newsonair.gov.in/womens-entrepreneurs-can-benefit-entire-communities-vp-radhakrishnan/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "AMINI",
+  "clues": {
+   "direct": "Lakshadweep island that gives the Navy's new anti-submarine craft its name",
+   "medium": "INS ___, submarine hunter commissioned at Visakhapatnam",
+   "oblique": "Island name back in naval service, after an earlier ship bowed out in 2002"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Indian Navy commissions indigenous INS Amini & DSC A22 to strengthen underwater warfare capabilities",
+   "url": "https://newsonair.gov.in/indian-navy-commissions-indigenous-ins-amini-dsc-a22-to-strengthen-underwater-warfare-capabilities/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "CATAMARAN",
+  "clues": {
+   "direct": "Twin-hulled type of vessel, like the Navy's new diving craft DSC A22",
+   "medium": "Hull design that gives the Navy's DSC A22 greater stability",
+   "oblique": "Proof that two hulls beat one, for the Navy's new diving support craft"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Indian Navy commissions indigenous INS Amini & DSC A22 to strengthen underwater warfare capabilities",
+   "url": "https://newsonair.gov.in/indian-navy-commissions-indigenous-ins-amini-dsc-a22-to-strengthen-underwater-warfare-capabilities/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "WINTER",
+  "clues": {
+   "direct": "Cold season that names the Parliament session beginning December 21",
+   "medium": "Parliament session with six new bills listed",
+   "oblique": "Chilly time for MPs to warm up to six new bills"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Govt lists 6 new bills, including stricter anti-doping law, for Winter Session of Parliament beginning Dec 21",
+   "url": "https://newsonair.gov.in/govt-lists-6-new-bills-including-stricter-anti-doping-law-for-winter-session-of-parliament-beginning-dec-21/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "MILLETS",
+  "clues": {
+   "direct": "Small-grained cereals such as ragi and bajra, given no concessions in trade deals",
+   "oblique": "Jowar and bajra's family, left out of India's give-and-take with three trade partners"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Union Minister Piyush Goyal describes three landmark FTAs with US, Canada and EU as “hat-trick”; Says deals will provide access to nearly 50% of global economy",
+   "url": "https://newsonair.gov.in/union-minister-piyush-goyal-describes-three-landmark-ftas-with-us-canada-and-eu-as-hat-trick-says-deals-will-provide-access-to-nearly-50-of-global-economy/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "GOYAL",
+  "clues": {
+   "direct": "Piyush, the Commerce Minister who called three trade pacts a \"hat-trick\"",
+   "medium": "Minister who claimed a \"hat-trick\" of trade deals",
+   "oblique": "Celebrated a hat-trick with US, Canada and EU, without bowling a ball"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Union Minister Piyush Goyal describes three landmark FTAs with US, Canada and EU as “hat-trick”; Says deals will provide access to nearly 50% of global economy",
+   "url": "https://newsonair.gov.in/union-minister-piyush-goyal-describes-three-landmark-ftas-with-us-canada-and-eu-as-hat-trick-says-deals-will-provide-access-to-nearly-50-of-global-economy/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "PRAGUE",
+  "clues": {
+   "direct": "Czech capital where PM Modi held talks with Andrej Babiš",
+   "medium": "City where Modi and Babiš met as ties became a Strategic Partnership"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi arrives in New Delhi after concluding his four nation visit to Czech Republic, Canada, US and Belgium",
+   "url": "https://newsonair.gov.in/pm-modi-arrives-in-new-delhi-after-concluding-his-four-nation-visit-to-czech-republic-canada-us-and-belgium/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "MIAMI",
+  "clues": {
+   "direct": "Florida city that hosted the G20 Summit attended by PM Modi",
+   "medium": "City where India and the US signed their Bilateral Trade Agreement",
+   "oblique": "Beach city where Modi talked growth and energy, not sun and surf"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi arrives in New Delhi after concluding his four nation visit to Czech Republic, Canada, US and Belgium",
+   "url": "https://newsonair.gov.in/pm-modi-arrives-in-new-delhi-after-concluding-his-four-nation-visit-to-czech-republic-canada-us-and-belgium/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "PHARMACY",
+  "clues": {
+   "direct": "Medicine shop; India is the world's, but Om Birla wants a \"powerhouse\"",
+   "medium": "India is this \"of the World\", but Om Birla wants more by 2047",
+   "oblique": "Global counter India has long manned; Om Birla now prescribes an upgrade"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "India must become global pharma powerhouse by 2047: LS Speaker Om Birla",
+   "url": "https://newsonair.gov.in/india-must-become-global-pharma-powerhouse-by-2047-ls-speaker-om-birla/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "FUEL",
+  "clues": {
+   "medium": "Sustainable Aviation ___, blended up to 1% on a landmark international flight",
+   "oblique": "Farm waste can become this, and help an international flight take off"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "India launches first International Commercial flight powered with indigenous Sustainable Aviation Fuel",
+   "url": "https://newsonair.gov.in/india-launches-first-international-commercial-flight-powered-with-indigenous-sustainable-aviation-fuel/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "AUROVILLE",
+  "clues": {
+   "direct": "Township near Puducherry where President Murmu addressed a literature festival",
+   "medium": "Literature festival venue where President Murmu spoke about AI and ethics",
+   "oblique": "\"City of Dawn\" where the President shed light on writing in the AI age"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "President Droupadi Murmu calls for greater ethical responsibility in using written word in the age of AI",
+   "url": "https://newsonair.gov.in/president-droupadi-murmu-to-inaugurate-53rd-rashtriya-bal-vigyanik-pradarshini/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "POVERTY",
+  "clues": {
+   "direct": "Severe lack of money, which nearly 50 crore people have escaped, says government",
+   "medium": "What nearly 50 crore people have moved out of, a Delhi event heard",
+   "oblique": "It has a line, and nearly 50 crore leaving it behind was celebrated"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "MoSJE organises Special Interaction Programme to Celebrate the Historic Achievement of Nearly 50 Crore People Moving Out of Poverty",
+   "url": "https://newsonair.gov.in/mosje-organises-special-interaction-programme-to-celebrate-the-historic-achievement-of-nearly-50-crore-people-moving-out-of-poverty/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "NEPAL",
+  "clues": {
+   "direct": "Himalayan country that beat Namibia to reach the 2027 Cricket World Cup Qualifier",
+   "medium": "Five wins in six matches took this team to cricket's 2027 Qualifier",
+   "oblique": "Everest's home side climbs one step closer to a first 50-over World Cup"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Nepal qualify for 2027 Cricket World Cup Qualifier, defeating Namibia in Kathmandu",
+   "url": "https://newsonair.gov.in/nepal-qualify-for-2027-cricket-world-cup-qualifier-defeating-namibia-in-kathmandu/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "AIRPORT",
+  "clues": {
+   "direct": "Place where planes land, and where PM Modi held the mine rescue review",
+   "medium": "Where the PM held his Asansol mine meeting immediately after returning from abroad"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi reviews ongoing rescue & recovery operations at Chinakuri No. 3 mine in West Bengal; Directs officials to expedite rescue operation",
+   "url": "https://newsonair.gov.in/pm-modi-reviews-ongoing-rescue-directs-officials-to-expedite-rescue-operation/",
+   "published_date": "2026-12-18"
+  }
+ },
+ {
+  "answer": "INDORE",
+  "clues": {
+   "direct": "Madhya Pradesh city where DRI officers seized over 16 kg of amphetamine",
+   "medium": "City where a bus from Delhi was stopped and drugs seized",
+   "oblique": "City where \"dog food\" on a Delhi bus failed the sniff test"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "DRI seizes over 16 kg of amphetamine in Indore; two drug traffickers arrested",
+   "url": "https://newsonair.gov.in/dri-seizes-over-16-kg-of-amphetamine-in-indore-two-drug-traffickers-arrested/",
+   "published_date": "2026-12-18"
+  }
+ }
+]

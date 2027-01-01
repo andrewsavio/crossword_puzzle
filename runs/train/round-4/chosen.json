@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-27",
+  "grid": [
+   "B#DIPTYCH",
+   "R#####O##",
+   "I##G##G#S",
+   "THROWBALL",
+   "S##K#E##A",
+   "###U#N##M",
+   "###L#O###",
+   "#####N###",
+   "HORNBILL#"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "BRITS",
+    "clue": "South Africa's Tazmin, who top-scored with 51 against India, has this surname.",
+    "topic": "sports",
+    "source": {
+     "title": "Women’s Cricket: India beat South Africa by 5 wickets in first T20I of 3-match series in Benoni",
+     "url": "https://newsonair.gov.in/india-defeat-south-africa-by-5-wickets-in-opening-match-of-womens-t20i-3-match-series/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "answer": "DIPTYCH",
+    "clue": "Two hinged panels make one; so do Aditya Dhar's two Dhurandhar films.",
+    "topic": "entertainment",
+    "source": {
+     "title": "2026 yearender: The Bollywood film releases that stood their ground",
+     "url": "https://scroll.in/reel/1097979/2026-yearender-the-bollywood-film-releases-that-stood-their-ground",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "YOGA",
+    "clue": "Armed forces in nearly 25 countries are taking up this Indian practice of asanas.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Indian farmers, artisans to gain wider access to global markets through recent trade pacts: PM on Mann Ki Baat",
+     "url": "https://newsonair.gov.in/pm-modi-to-address-141st-episode-of-mann-ki-baat-tomorrow/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "answer": "GOKUL",
+    "clue": "The cowherd god grew up here, so a livestock mission borrowed the name.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Animal husbandry sector plays key role in rural livelihoods, women’s empowerment: Rajiv Ranjan Singh",
+     "url": "https://newsonair.gov.in/animal-husbandry-sector-plays-key-role-in-rural-livelihoods-womens-empowerment-rajiv-ranjan-singh/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 9,
+    "answer": "SLAM",
+    "clue": "Kothari completed a rare Grand one of these, a term for sweeping major titles.",
+    "topic": "sports",
+    "source": {
+     "title": "India’s Sourav Kothari beat Min Sithu Tun of Myanmar 4-2 to clinch Asian billiards title in Bangkok",
+     "url": "https://newsonair.gov.in/indias-sourav-kothari-beat-min-sithu-tun-of-myanmar-4-2-to-clinch-asian-billiards-title-in-bangkok/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "answer": "THROWBALL",
+    "clue": "India's men and women both beat Bangladesh in this net sport of catching.",
+    "topic": "sports",
+    "source": {
+     "title": "Throwball International Cup 2026 begins in Itanagar; India defeat Bangladesh in men’s and women’s categories",
+     "url": "https://newsonair.gov.in/throwball-international-cup-2026-begins-in-itanagar-india-defeat-bangladesh-in-mens-and-womens-categories/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "7D",
+    "direction": "down",
+    "row": 4,
+    "col": 6,
+    "answer": "BENONI",
+    "clue": "Willowmoore Park, where India chased 158, is in this city east of Johannesburg.",
+    "topic": "sports",
+    "source": {
+     "title": "Women’s Cricket: India beat South Africa by 5 wickets in first T20I of 3-match series in Benoni",
+     "url": "https://newsonair.gov.in/india-defeat-south-africa-by-5-wickets-in-opening-match-of-womens-t20i-3-match-series/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "HORNBILL",
+    "clue": "Nagaland's festival named after this large-beaked bird sorted its waste for recycling.",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Mann Ki Baat: PM Modi lauds Nagaland’s waste management initiative during Hornbill Festival",
+     "url": "https://newsonair.gov.in/mann-ki-baat-pm-modi-lauds-nagalands-waste-management-initiative-during-hornbill-festival/",
+     "published_date": "2026-12-27"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "THROWBALL": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "BENONI": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "SLAM": {
+   "where": "body",
+   "level": "direct"
+  },
+  "GOKUL": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "HORNBILL": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "BRITS": {
+   "where": "body",
+   "level": "direct"
+  },
+  "YOGA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "DIPTYCH": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]
