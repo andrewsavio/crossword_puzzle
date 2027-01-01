@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-27",
+  "grid": [
+   "##T#####B",
+   "Z#E##B##R",
+   "O#L#DELHI",
+   "M#A##N##T",
+   "BANGKOK#S",
+   "I#G##N###",
+   "E#A#MILK#",
+   "S#N######",
+   "#SATLUJ##"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "TELANGANA",
+    "clue": "State with capital Hyderabad, entrusted with hosting the eighth Khelo India Games",
+    "topic": "sports",
+    "source": {
+     "title": "Telangana State Sports Minister expresses gratitude to PM for entrusting Telangana with responsibility to host 8th edition of Khelo India Games",
+     "url": "https://newsonair.gov.in/telangana-state-sports-minister-expresses-gratitude-to-pm-for-entrusting-telangana-with-responsibility-to-host-8th-edition-of-khelo-india-games/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "BRITS",
+    "clue": "Tazmin, South Africa's top scorer with 51 in the T20I loss to India",
+    "topic": "sports",
+    "source": {
+     "title": "Women’s Cricket: India beat South Africa by 5 wickets in first T20I of 3-match series in Benoni",
+     "url": "https://newsonair.gov.in/india-defeat-south-africa-by-5-wickets-in-opening-match-of-womens-t20i-3-match-series/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 1,
+    "answer": "ZOMBIES",
+    "clue": "The walking dead, who share a 2026 film title with an Indian Institute",
+    "topic": "entertainment",
+    "source": {
+     "title": "2026 yearender: The Bollywood film releases that stood their ground",
+     "url": "https://scroll.in/reel/1097979/2026-yearender-the-bollywood-film-releases-that-stood-their-ground",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 6,
+    "answer": "BENONI",
+    "clue": "South African city whose Willowmoore Park staged India's five-wicket T20I win",
+    "topic": "sports",
+    "source": {
+     "title": "Women’s Cricket: India beat South Africa by 5 wickets in first T20I of 3-match series in Benoni",
+     "url": "https://newsonair.gov.in/india-defeat-south-africa-by-5-wickets-in-opening-match-of-womens-t20i-3-match-series/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 5,
+    "answer": "DELHI",
+    "clue": "Proverbially 'still far away', yet chief secretaries made it to this capital",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi chairs National Conference of Chief Secretaries in New Delhi",
+     "url": "https://newsonair.gov.in/pm-modi-chairs-national-conference-of-chief-secretaries-in-new-delhi/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "BANGKOK",
+    "clue": "City of tuk-tuks and the Grand Palace, where an Indian won Asian billiards glory",
+    "topic": "sports",
+    "source": {
+     "title": "India’s Sourav Kothari beat Min Sithu Tun of Myanmar 4-2 to clinch Asian billiards title in Bangkok",
+     "url": "https://newsonair.gov.in/indias-sourav-kothari-beat-min-sithu-tun-of-myanmar-4-2-to-clinch-asian-billiards-title-in-bangkok/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 5,
+    "answer": "MILK",
+    "clue": "India tops the world in producing this, the main ingredient of paneer",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Animal husbandry sector plays key role in rural livelihoods, women’s empowerment: Rajiv Ranjan Singh",
+     "url": "https://newsonair.gov.in/animal-husbandry-sector-plays-key-role-in-rural-livelihoods-womens-empowerment-rajiv-ranjan-singh/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 2,
+    "answer": "SATLUJ",
+    "clue": "Long-censored film on Punjab's insurgency years that streamed briefly on Zee5",
+    "topic": "entertainment",
+    "source": {
+     "title": "2026 yearender: The Bollywood film releases that stood their ground",
+     "url": "https://scroll.in/reel/1097979/2026-yearender-the-bollywood-film-releases-that-stood-their-ground",
+     "published_date": "2026-12-27"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "TELANGANA": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "SATLUJ": {
+   "where": "body",
+   "level": "medium"
+  },
+  "BANGKOK": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "BENONI": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "DELHI": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "ZOMBIES": {
+   "where": "body",
+   "level": "medium"
+  },
+  "MILK": {
+   "where": "body",
+   "level": "medium"
+  },
+  "BRITS": {
+   "where": "body",
+   "level": "direct"
+  }
+ }
+]

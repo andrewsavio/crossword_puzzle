@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-26",
+  "grid": [
+   "#########",
+   "##PUNJAB#",
+   "#####U##B",
+   "##M##B##I",
+   "##UNION#R",
+   "##R#N###L",
+   "##M#DHAKA",
+   "##U#I####",
+   "###BATTER"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 2,
+    "col": 3,
+    "answer": "PUNJAB",
+    "clue": "Bhangra could break out if this state wins tomorrow's women's final",
+    "topic": "sports",
+    "source": {
+     "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+     "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 6,
+    "answer": "JUBO",
+    "clue": "Young BNP supporters put this before Dal; reports link them to a filmmaker's detention",
+    "topic": "entertainment",
+    "source": {
+     "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+     "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 9,
+    "answer": "BIRLA",
+    "clue": "Lok Sabha Speaker Om, who honoured the young Sahibzadas on Veer Bal Diwas",
+    "topic": "current_affairs",
+    "source": {
+     "title": "VP, PM Modi, HM Amit Shah & Defence Minister pay tribute to brave Sahibzades on Veer Baal Diwas",
+     "url": "https://newsonair.gov.in/pm-modi-pays-tribute-to-brave-sahibzades-and-mata-gujri-ji-on-the-occasion-of-veer-baal-diwas/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 3,
+    "answer": "MURMU",
+    "clue": "First citizen who'd rather see children on playgrounds than on phones",
+    "topic": "current_affairs",
+    "source": {
+     "title": "President Murmu confers Rashtriya Bal Puraskar on 22 children for their outstanding achievements in diverse fields",
+     "url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-today-for-outstanding-achievements-in-diverse-fields/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 3,
+    "answer": "UNION",
+    "clue": "Northern side in the American Civil War, for which Clint's 'Beguiled' soldier fought",
+    "topic": "entertainment",
+    "source": {
+     "title": "Weekend watch: ‘The Beguiled’ is one of Clint Eastwood’s most beguiling films",
+     "url": "https://scroll.in/reel/1097997/weekend-watch-the-beguiled-is-one-of-clint-eastwoods-most-beguiling-films",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 5,
+    "answer": "INDIA",
+    "clue": "Women in Blue hope to leave their hosts blue tonight for this country",
+    "topic": "sports",
+    "source": {
+     "title": "Indian women’s team to take on hosts South Africa in a first T20I in Benoni today",
+     "url": "https://newsonair.gov.in/indian-womens-team-to-take-on-hosts-south-africa-in-first-t20i-in-benoni-today/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 5,
+    "answer": "DHAKA",
+    "clue": "Fine muslin made its name; now a filmmaker's detention puts it in headlines",
+    "topic": "entertainment",
+    "source": {
+     "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+     "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 4,
+    "answer": "BATTER",
+    "clue": "Dosa mix, or the role of the visitors' star leader tonight",
+    "topic": "sports",
+    "source": {
+     "title": "Indian women to face hosts South Africa in 1st T20I of 3-match series",
+     "url": "https://newsonair.gov.in/indian-women-to-face-hosts-south-africa-in-1st-t20i-of-3-match-series/",
+     "published_date": "2026-12-26"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "DHAKA": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "INDIA": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "BATTER": {
+   "where": "body",
+   "level": "medium"
+  },
+  "UNION": {
+   "where": "body",
+   "level": "direct"
+  },
+  "BIRLA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "MURMU": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "JUBO": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "PUNJAB": {
+   "where": "headline",
+   "level": "oblique"
+  }
+ }
+]

@@ -1,0 +1,264 @@
+{
+ "puzzle_id": "train-5",
+ "news_date": "2026-12-28",
+ "grid": [
+  "#########",
+  "###MACRON",
+  "#S#O####I",
+  "#H#DUBE#R",
+  "#A#I#R##B",
+  "#N###O##A",
+  "TAIWAN##H",
+  "#K###Z##I",
+  "CARLSEN##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "answer": "MACRON",
+   "clue": "French President who condemned the US military strike against Cuba",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Worldwide condemnation of US military strike against Cuba",
+    "url": "https://newsonair.gov.in/worldwide-condemnation-of-us-military-strike-against-cuba/",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "answer": "MODI",
+   "clue": "PM who asked states for district-level plans to gain from trade pacts",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi calls for district-level and product-specific strategies to harness opportunities arising out of FTAs",
+    "url": "https://newsonair.gov.in/pm-modi-calls-for-district-level-and-product-specific-strategies-to-harness-opportunities-arising-out-of-ftas/",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "answer": "NIRBAHI",
+   "clue": "Bengali for 'executive', in the title of the UNO opposing Jahir in Master",
+   "topic": "entertainment",
+   "source": {
+    "title": "From Bangladesh, a relatable film about the corrosive effects of power",
+    "url": "https://scroll.in/reel/1098010/from-bangladesh-a-relatable-film-about-the-corrosive-effects-of-power",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 2,
+   "answer": "SHANAKA",
+   "clue": "Visiting all-rounder's 76 lit up Pune, but his side fell 17 short",
+   "topic": "sports",
+   "source": {
+    "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+    "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "DUBE",
+   "clue": "Known for clearing ropes, this Mumbai left-hander cleared two Sri Lankans with the ball",
+   "topic": "sports",
+   "source": {
+    "title": "India beat Sri Lanka in 3rd and final T20 International to complete 3-0 series sweep",
+    "url": "https://newsonair.gov.in/india-defeat-sri-lanka-in-3rd-and-final-t20-international-in-pune/",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 6,
+   "answer": "BRONZE",
+   "clue": "Third-place medal, won by Maharashtra's women at the national hockey championship",
+   "topic": "sports",
+   "source": {
+    "title": "Punjab win 16th Hockey India Senior Women National Championship 2026",
+    "url": "https://newsonair.gov.in/punjab-win-16th-hockey-india-senior-women-national-championship-2026/",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "TAIWAN",
+   "clue": "Taipei's island, which cleared antennas from rooftops over security fears",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Taiwan removes 47 satellite positioning antennas installed by company allegedly linked to China",
+    "url": "https://newsonair.gov.in/taiwan-removes-47-satellite-positioning-antennas-installed-by-company-allegedly-linked-to-china/",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "CARLSEN",
+   "clue": "Norway's king of the board found an Indian rival unbeatable in one Istanbul game",
+   "topic": "sports",
+   "source": {
+    "title": "Chess: Indian Grandmaster R. Praggnanandhaa draws against Alexey in 12th round",
+    "url": "https://newsonair.gov.in/chess-indian-grandmaster-r-praggnanandhaa-draws-against-alexey-in-12th-round/",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "MODI"
+    },
+    {
+     "word": "5D",
+     "guess": "BRONZE"
+    },
+    {
+     "word": "6A",
+     "guess": "TAIWAN"
+    },
+    {
+     "word": "7A",
+     "guess": "CARLSEN"
+    },
+    {
+     "word": "3D",
+     "guess": "SHANAKA"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "DUBE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "MODI"
+    },
+    {
+     "word": "6A",
+     "guess": "TAIWAN"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "NIRBAHI"
+    },
+    {
+     "word": "1A",
+     "guess": "MACRON"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "DUBE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "BRONZE"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "MACRON"
+    },
+    {
+     "word": "1D",
+     "guess": "MODI"
+    },
+    {
+     "word": "6A",
+     "guess": "TAIWAN"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "DUBE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "BRONZE"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

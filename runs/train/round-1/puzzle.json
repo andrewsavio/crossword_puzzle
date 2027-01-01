@@ -1,0 +1,280 @@
+{
+ "puzzle_id": "train-1",
+ "news_date": "2026-12-18",
+ "grid": [
+  "###K##M##",
+  "#L#H##U##",
+  "CATAMARAN",
+  "#T#M##M#E",
+  "MIAMI#U#P",
+  "#N#A####A",
+  "###M#SAUL",
+  "#####I###",
+  "#####X###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "KHAMMAM",
+   "clue": "Telangana city whose Sardar Patel Stadium is staging the Youth Games archery",
+   "topic": "sports",
+   "source": {
+    "title": "8th Khelo India Youth Games 2026 progressing in full swing across Telangana",
+    "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-2026-progressing-in-full-swing-across-telangana/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "MURMU",
+   "clue": "First citizen who wants the write thing done in the age of AI",
+   "topic": "current_affairs",
+   "source": {
+    "title": "President Droupadi Murmu calls for greater ethical responsibility in using written word in the age of AI",
+    "url": "https://newsonair.gov.in/president-droupadi-murmu-to-inaugurate-53rd-rashtriya-bal-vigyanik-pradarshini/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "answer": "LATIN",
+   "clue": "___ American cinema, the IFFK section that showed five films",
+   "topic": "entertainment",
+   "source": {
+    "title": "31st International Film Festival of Keralam to conclude today",
+    "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "CATAMARAN",
+   "clue": "Twin-hulled type of vessel, like the Navy's new diving craft DSC A22",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Indian Navy commissions indigenous INS Amini & DSC A22 to strengthen underwater warfare capabilities",
+    "url": "https://newsonair.gov.in/indian-navy-commissions-indigenous-ins-amini-dsc-a22-to-strengthen-underwater-warfare-capabilities/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "answer": "NEPAL",
+   "clue": "Everest's home side has one more peak to climb before the 2027 World Cup",
+   "topic": "sports",
+   "source": {
+    "title": "Nepal qualify for 2027 Cricket World Cup Qualifier, defeating Namibia in Kathmandu",
+    "url": "https://newsonair.gov.in/nepal-qualify-for-2027-cricket-world-cup-qualifier-defeating-namibia-in-kathmandu/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "MIAMI",
+   "clue": "Florida city that hosted the G20 Summit attended by PM Modi",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi arrives in New Delhi after concluding his four nation visit to Czech Republic, Canada, US and Belgium",
+    "url": "https://newsonair.gov.in/pm-modi-arrives-in-new-delhi-after-concluding-his-four-nation-visit-to-czech-republic-canada-us-and-belgium/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "answer": "SAUL",
+   "clue": "TV lawyer we had \"Better Call\", name-checked by Sukesh's advocate Anant Malik",
+   "topic": "entertainment",
+   "source": {
+    "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+    "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 7,
+   "col": 6,
+   "answer": "SIX",
+   "clue": "Number of films shown in IFFK's Asian Cinema section",
+   "topic": "entertainment",
+   "source": {
+    "title": "31st International Film Festival of Keralam to conclude today",
+    "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+    "published_date": "2026-12-18"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "KHAMMAM"
+    },
+    {
+     "word": "2D",
+     "guess": "MURMU"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "7A",
+     "guess": "SAUL"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "CATAMARAN"
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "MURMU"
+    },
+    {
+     "word": "5D",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "SAUL"
+    },
+    {
+     "word": "3D",
+     "guess": "LATIN"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "CATAMARAN"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "MURMU"
+    },
+    {
+     "word": "5D",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "CATAMARAN"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "SAUL"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  }
+ ]
+}
