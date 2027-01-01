@@ -3,7 +3,7 @@ import json, random, re, subprocess, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
-import check_puzzle, creator, grid, learn, llm, news, player
+import check_puzzle, creator, grid, learn, llm, news, player, run
 
 HERE = Path(__file__).parent
 
@@ -289,6 +289,51 @@ class Learning(unittest.TestCase):
                 for p in learn.PEOPLE for t in creator.TOPICS for w in ("headline", "body") for _ in range(20)]
         _, tags = creator.make_puzzle("t", "2026-12-08", found, random.Random(1), {"results": rows}, count=150)
         self.assertIn(sum(t["where"] == "headline" for t in tags.values()), (5, 6))
+
+
+class Training(unittest.TestCase):
+    def test_resumes_after_a_crash_without_repeating_anything(self):
+        sample = json.loads((HERE / "sample_puzzle.json").read_text("utf-8"))
+        tags = {w["answer"]: {"where": "body", "level": "direct"} for w in sample["words"]}
+        calls, crash = [], [True]
+
+        def fake(name, result):
+            def call(*args, **kw):
+                calls.append(name)
+                if name == "play" and calls.count("play") == 3 and crash.pop():
+                    raise llm.LimitReached("used up")
+                return result
+            return call
+
+        rules_seen = []
+
+        def candidates(stories, rules):
+            calls.append("write")
+            rules_seen.append(list(rules))
+            return []
+
+        def rewrite(brain):
+            calls.append("learn")
+            return [{"rule": f"rule after {len(brain['words'])} words", "evidence": ["ALBUM"]}], "because"
+
+        with tempfile.TemporaryDirectory() as d, \
+                mock.patch.object(run, "stories_for", return_value=[]), mock.patch("builtins.print"), \
+                mock.patch.object(creator, "candidates", candidates), mock.patch.object(learn, "rewrite_rules", rewrite), \
+                mock.patch.object(creator, "make_puzzle", fake("choose", ({**sample, "plays": []}, tags))), \
+                mock.patch.object(player, "play_all", fake("play", sample["plays"])):
+            self.assertRaises(llm.LimitReached, run.train, Path(d))
+            self.assertEqual(calls, ["write", "choose", "play", "learn"] * 2 + ["write", "choose", "play"])
+            calls.clear()
+            crash.append(False)
+            brain = run.train(Path(d))
+            self.assertEqual(calls, ["play", "learn"] + ["write", "choose", "play", "learn"] * 2)  # only what was left
+            calls.clear()
+            self.assertEqual(run.train(Path(d)), brain)  # a finished run is simply read back
+            self.assertEqual(calls, [])
+            log = (Path(d) / "improvement_log.md").read_text("utf-8")
+        self.assertEqual([log.count(f"## Round {n}:") for n in range(1, 7)], [1, 1, 1, 1, 1, 0])
+        self.assertEqual(rules_seen, [[], ["rule after 8 words"], ["rule after 16 words"], ["rule after 24 words"], ["rule after 32 words"]])
+        self.assertEqual(len(brain["words"]), 40)
 
 
 if __name__ == "__main__":
