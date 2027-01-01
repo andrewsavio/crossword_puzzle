@@ -3,7 +3,7 @@ import json, random, re, subprocess, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
-import check_puzzle, creator, grid, llm, news
+import check_puzzle, creator, grid, llm, news, player
 
 HERE = Path(__file__).parent
 
@@ -163,6 +163,82 @@ class Creator(unittest.TestCase):
         verdict = {"answer": "MUMBAI", "direct": "ok", "medium": "not in story", "oblique": "OK"}
         self.assertEqual(list(creator.keep_approved(self.tidy(self.word()), [verdict])[0]["clues"]), ["direct", "oblique"])
         self.assertEqual(creator.keep_approved(self.tidy(self.word()), []), [])
+
+
+class Player(unittest.TestCase):
+    def setUp(self):
+        self.sample = json.loads((HERE / "sample_puzzle.json").read_text("utf-8"))
+        self.answers = {w["id"]: w["answer"] for w in self.sample["words"]}
+
+    def game(self, limit=3, *attempts):
+        g = player.Game(self.sample, limit)
+        for word, guess in attempts:
+            g.attempt(word, guess)
+        return g
+
+    def test_referee_reproduces_the_sample(self):
+        for p in self.sample["plays"]:
+            g = self.game(player.PERSONAS[p["persona"]][2], *((a["word"], a["guess"]) for a in p["attempts"]))
+            self.assertEqual(g.result(p["persona"]), p)
+            self.assertTrue(g.over)
+
+    def test_miss_limit_and_reset(self):
+        g = self.game(3, ("2D", ""), ("5D", ""), ("3A", "ALBUM"), ("4D", ""), ("6D", ""))
+        self.assertFalse(g.gave_up)
+        g.attempt("8A", "")
+        self.assertTrue(g.gave_up)
+        self.assertRaises(ValueError, g.attempt, "1D", "TRAILER")
+
+    def test_retry_only_after_a_new_letter(self):
+        g = self.game(6, ("1D", "TRACTOR"))
+        self.assertNotIn("1D", g.open_words())
+        self.assertRaises(ValueError, g.attempt, "1D", "TRAILER")
+        g.attempt("3A", "ALBUM")  # crosses 1D at its third letter
+        self.assertIn("1D", g.open_words())
+        self.assertEqual(g.pattern("1D"), "__A____")
+        self.assertFalse(g.can_write("1D", "TRACTOR"))  # same wrong guess
+        self.assertFalse(g.can_write("1D", "TROLLEY"))  # clashes with the A
+        self.assertFalse(g.can_write("1D", "TRAIN"))    # wrong length
+        g.attempt("1D", "TRAILER")
+        self.assertRaises(ValueError, g.attempt, "1D", "TRAILER")  # solved words are locked
+
+    def run_with(self, reply, quiet="Nothing happened."):
+        """Play the sample with a fake AI; return (plays, every prompt it was sent)."""
+        prompts = []
+
+        def fake(prompt, system, model, schema=None, label="", effort=None):
+            prompts.append((label, prompt + system))
+            return {"tries": reply(prompt)} if schema else "I remember nothing much."
+        story = {"title": "Quiet day", "text": quiet, "topic": "sports"}
+        private = {"title": "Dull affair", "text": "ZEBRAFACT", "topic": "current_affairs"}
+        with mock.patch.object(llm, "ask", fake):
+            return player.play_all(self.sample, [story, private]), prompts
+
+    def test_answers_never_reach_the_player(self):
+        plays, prompts = self.run_with(lambda p: [{"word": "1D", "guess": "LONGNONSENSE"}, {"word": "99X", "guess": "A"}])
+        self.assertEqual(check_puzzle.check({**self.sample, "plays": plays}), [])
+        self.assertEqual([(p["words_solved"], len(p["attempts"]), p["gave_up"]) for p in plays], [(0, 3, True), (0, 4, True), (0, 6, True)])
+        for label, text in prompts:
+            for answer in self.answers.values():
+                self.assertNotIn(answer, text.upper(), label)
+
+    def test_second_look_uses_new_letters(self):
+        # First look: 3A is right, which gives 1D a letter, so the pass on 1D is not counted yet.
+        looks = [[{"word": "3A", "guess": "ALBUM"}, {"word": "1D", "guess": ""}], [{"word": "1D", "guess": "TRAILER"}]]
+        plays, _ = self.run_with(lambda p: looks["__A____" in p], "Trailer for an album.")  # the sports fan read both words
+        self.assertEqual(plays[0]["attempts"][0], {"word": "3A", "guess": "ALBUM"})
+        self.assertNotIn({"word": "1D", "guess": ""}, plays[0]["attempts"])
+        self.assertEqual(check_puzzle.check({**self.sample, "plays": plays}), [])
+
+    def test_unmet_words_need_letters(self):
+        self.assertTrue(player.comes_to_mind("TRAILER", "_______", {"TRAILER"}))
+        self.assertFalse(player.comes_to_mind("TRAILER", "__A____", set()))
+        self.assertTrue(player.comes_to_mind("TRAILER", "T_A____", set()))
+
+    def test_only_the_right_reader_sees_full_stories(self):
+        _, prompts = self.run_with(lambda p: [])
+        self.assertEqual({label for label, text in prompts if "ZEBRAFACT" in text}, {"read current_affairs_fan"})
+        self.assertTrue(all("Dull affair" in text for _, text in prompts))  # everyone sees headlines
 
 
 if __name__ == "__main__":
