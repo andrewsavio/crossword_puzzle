@@ -1,0 +1,240 @@
+{
+ "puzzle_id": "train-1",
+ "news_date": "2026-12-18",
+ "grid": [
+  "###PRAGUE",
+  "#K#H#####",
+  "TELANGANA",
+  "#R#R###A#",
+  "#A#M#M#M#",
+  "#L#AMINI#",
+  "#A#C#A#B#",
+  "#M#Y#M#I#",
+  "####TIHAR"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "PRAGUE",
+   "clue": "Czech capital where Modi held talks with Andrej Babiš",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi arrives in New Delhi after concluding his four nation visit to Czech Republic, Canada, US and Belgium",
+    "url": "https://newsonair.gov.in/pm-modi-arrives-in-new-delhi-after-concluding-his-four-nation-visit-to-czech-republic-canada-us-and-belgium/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "PHARMACY",
+   "clue": "Medicine shop; India is called the world's, but Om Birla wants a \"powerhouse\"",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India must become global pharma powerhouse by 2047: LS Speaker Om Birla",
+    "url": "https://newsonair.gov.in/india-must-become-global-pharma-powerhouse-by-2047-ls-speaker-om-birla/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "answer": "KERALAM",
+   "clue": "The K in IFFK, the film event ending today",
+   "topic": "entertainment",
+   "source": {
+    "title": "31st International Film Festival of Keralam to conclude today",
+    "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "TELANGANA",
+   "clue": "India's youngest state, fittingly, is playing host to the nation's young athletes",
+   "topic": "sports",
+   "source": {
+    "title": "8th Khelo India Youth Games 2026 progressing in full swing across Telangana",
+    "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-2026-progressing-in-full-swing-across-telangana/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "answer": "NAMIBIA",
+   "clue": "Windhoek's cricketers found Nepal eight runs too steep a climb",
+   "topic": "sports",
+   "source": {
+    "title": "Nepal qualify for 2027 Cricket World Cup Qualifier, defeating Namibia in Kathmandu",
+    "url": "https://newsonair.gov.in/nepal-qualify-for-2027-cricket-world-cup-qualifier-defeating-namibia-in-kathmandu/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "answer": "MIAMI",
+   "clue": "Florida city where Modi attended the G20 Summit",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi arrives in New Delhi after concluding his four nation visit to Czech Republic, Canada, US and Belgium",
+    "url": "https://newsonair.gov.in/pm-modi-arrives-in-new-delhi-after-concluding-his-four-nation-visit-to-czech-republic-canada-us-and-belgium/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 4,
+   "answer": "AMINI",
+   "clue": "Name retired by the Navy in 2002, now back to hunt in the shallows",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Indian Navy commissions indigenous INS Amini & DSC A22 to strengthen underwater warfare capabilities",
+    "url": "https://newsonair.gov.in/indian-navy-commissions-indigenous-ins-amini-dsc-a22-to-strengthen-underwater-warfare-capabilities/",
+    "published_date": "2026-12-18"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "answer": "TIHAR",
+   "clue": "Delhi jail where Sukesh Chandrasekhar is lodged",
+   "topic": "entertainment",
+   "source": {
+    "title": "Review: ‘Love Scam Aur Dhokha’ has little new to say about alleged fraudster Sukesh Chandrasekhar",
+    "url": "https://scroll.in/reel/1097836/review-love-scam-aur-dhokha-has-little-new-to-say-about-alleged-fraudster-sukesh-chandrasekhar",
+    "published_date": "2026-12-18"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "TELANGANA"
+    },
+    {
+     "word": "4D",
+     "guess": "NAMIBIA"
+    },
+    {
+     "word": "2D",
+     "guess": "KERALAM"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 3
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "TIHAR"
+    },
+    {
+     "word": "2D",
+     "guess": "KERALAM"
+    },
+    {
+     "word": "3A",
+     "guess": "TELANGANA"
+    },
+    {
+     "word": "4D",
+     "guess": "NAMIBIA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "TELANGANA"
+    },
+    {
+     "word": "1A",
+     "guess": "PRAGUE"
+    },
+    {
+     "word": "1D",
+     "guess": "PHARMACY"
+    },
+    {
+     "word": "2D",
+     "guess": "KERALAM"
+    },
+    {
+     "word": "4D",
+     "guess": "NAMIBIA"
+    },
+    {
+     "word": "5D",
+     "guess": "MIAMI"
+    },
+    {
+     "word": "7A",
+     "guess": "TIHAR"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

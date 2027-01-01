@@ -1,0 +1,1084 @@
+[
+ {
+  "results": [
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.143,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.143,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.111,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.286,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.125,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.143,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.143,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "share": 0.4,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.6,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.2,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.429,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "share": 0.429,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.333,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.2,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "share": 0.286,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.429,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.333,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "share": 0.143,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.111,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.2,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "share": 0.167,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.571,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "share": 0.2,
+    "solved": false
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.333,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "medium",
+    "share": 0.167,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.167,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.143,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.25,
+    "solved": true
+   },
+   {
+    "person": "sports_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.6,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.167,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.167,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.4,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.286,
+    "solved": true
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "medium",
+    "share": 0.167,
+    "solved": false
+   },
+   {
+    "person": "entertainment_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.167,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "share": 0.0,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "share": 0.167,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "medium",
+    "share": 0.167,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.0,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.4,
+    "solved": true
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "medium",
+    "share": 0.167,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.167,
+    "solved": false
+   },
+   {
+    "person": "current_affairs_fan",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "share": 0.286,
+    "solved": true
+   }
+  ],
+  "cut": 0.25,
+  "rules": [
+   {
+    "rule": "Make about 60% of the words ones all three readers know: states, countries, big Indian cities, superstars, major brands. Give each clue a general-knowledge hint (landmark, nickname, founding year, famous work) so it can be solved without the story.",
+    "evidence": [
+     "TELANGANA",
+     "KOHLI",
+     "KOLKATA",
+     "NETFLIX",
+     "EASTWOOD",
+     "DELHI",
+     "ISRAEL",
+     "AFRICA"
+    ]
+   },
+   {
+    "rule": "Make the other 40% 'home-subject' words, in equal numbers for sports, entertainment and current affairs. Each should suit a regular follower of that subject and be hard for the other two readers. Never let one subject supply most of them.",
+    "evidence": [
+     "BOXER",
+     "TROPHY",
+     "BATTER",
+     "PRAGUE",
+     "MIAMI",
+     "PHARMACY",
+     "TIHAR"
+    ]
+   },
+   {
+    "rule": "Check that entertainment and current affairs home words really are specialist: film, TV and music terms or people, and policy, diplomacy or institution terms. A universally known word filed under a subject is a common word, not a home word.",
+    "evidence": [
+     "POLICE",
+     "NETFLIX",
+     "EASTWOOD",
+     "DELHI",
+     "BARLEY",
+     "TIHAR"
+    ]
+   },
+   {
+    "rule": "Set difficulty by the choice of word, not only the clue level, since well-known words get solved even from oblique clues. Oblique clues should still have one fair pointer, such as a nickname, capital or definition.",
+    "evidence": [
+     "TELANGANA",
+     "NAMIBIA",
+     "KOLKATA",
+     "STADIUM",
+     "AWAMI",
+     "AFRICA",
+     "PRAGUE",
+     "MIAMI"
+    ]
+   },
+   {
+    "rule": "For a place, don't rely on a meeting, summit or visit. If it is meant for everyone, add a landmark, team, food or other familiar link. Skip ships, minor officials and obscure names that even followers of the subject would miss.",
+    "evidence": [
+     "PRAGUE",
+     "MIAMI",
+     "AMINI",
+     "DELHI",
+     "ISRAEL",
+     "AFRICA"
+    ]
+   },
+   {
+    "rule": "For short everyday nouns meant for everyone, lead with a plain definition and familiar use. Avoid double meanings, hints that could fit several words, half-finished phrases and little-known names.",
+    "evidence": [
+     "BARLEY",
+     "POLICE",
+     "YOGA",
+     "BATTER",
+     "TROPHY",
+     "BOXER",
+     "PHARMACY"
+    ]
+   }
+  ],
+  "words": [
+   {
+    "day": "2026-12-18",
+    "answer": "PRAGUE",
+    "clue": "Czech capital where Modi held talks with Andrej Babiš",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": false,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "PHARMACY",
+    "clue": "Medicine shop; India is called the world's, but Om Birla wants a \"powerhouse\"",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": null,
+     "entertainment_fan": false,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": null,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 2
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "KERALAM",
+    "clue": "The K in IFFK, the film event ending today",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "TELANGANA",
+    "clue": "India's youngest state, fittingly, is playing host to the nation's young athletes",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "NAMIBIA",
+    "clue": "Windhoek's cricketers found Nepal eight runs too steep a climb",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "MIAMI",
+    "clue": "Florida city where Modi attended the G20 Summit",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": false,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "AMINI",
+    "clue": "Name retired by the Navy in 2002, now back to hunt in the shallows",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": null,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": null,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 3
+    }
+   },
+   {
+    "day": "2026-12-18",
+    "answer": "TIHAR",
+    "clue": "Delhi jail where Sukesh Chandrasekhar is lodged",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": false,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 2
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "KOHLI",
+    "clue": "Former India captain, nicknamed 'King', who passed 100 twice against Sri Lanka",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "KOLKATA",
+    "clue": "Zimbabwe series opener should bring extra cheer to the 'City of Joy'",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 3,
+     "entertainment_fan": 3,
+     "current_affairs_fan": 4
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "TELANGANA",
+    "clue": "Southern state formed in 2014 that welcomed the eighth Khelo India Youth Games",
+    "topic": "sports",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "NETFLIX",
+    "clue": "Streaming platform that carries Akka, Kohrra and Operation Safed Sagar",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 3,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "EASTWOOD",
+    "clue": "Surname of Clint, the Million Dollar Baby director who has died at 96",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "DELHI",
+    "clue": "Red Fort city whose slums got four more years of protection from punitive action",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "BARLEY",
+    "clue": "Grain used to make beer, mentioned with rice in a Kisan Diwas message",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 2,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-23",
+    "answer": "BOXER",
+    "clue": "Gloved ring fighter, like J&K's Khelo India gold medallist Bareena",
+    "topic": "sports",
+    "where": "body",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "STADIUM",
+    "clue": "It has many stands but takes no sides between Punjab and Odisha tomorrow",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 2
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "AWAMI",
+    "clue": "Sheikh Mujib's League, not a cricket one; Morshedul Islam allegedly had links",
+    "topic": "entertainment",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 3,
+     "entertainment_fan": 2,
+     "current_affairs_fan": 2
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "ISRAEL",
+    "clue": "Country with Tel Aviv, planning wider academic ties with India in 2027",
+    "topic": "current_affairs",
+    "where": "headline",
+    "level": "direct",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 2,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 0
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "TROPHY",
+    "clue": "The Ranji is one; a new women's one is contested in February",
+    "topic": "sports",
+    "where": "body",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "BATTER",
+    "clue": "Pakora coating that describes Mandhana, India's T20I leader tonight",
+    "topic": "sports",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "AFRICA",
+    "clue": "Safari continent where Mandhana's women, 3-0 winners in the ODIs, play on tonight",
+    "topic": "sports",
+    "where": "headline",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 1,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "POLICE",
+    "clue": "Khaki-clad force in India; its Dhaka counterpart is examining cases against Morshedul Islam",
+    "topic": "entertainment",
+    "where": "headline",
+    "level": "medium",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": true,
+     "current_affairs_fan": true
+    },
+    "letters": {
+     "sports_fan": 0,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 1
+    }
+   },
+   {
+    "day": "2026-12-26",
+    "answer": "YOGA",
+    "clue": "Indian sailors' stretch ashore at Nacala, perhaps with a cobra and a downward dog",
+    "topic": "current_affairs",
+    "where": "body",
+    "level": "oblique",
+    "solved": {
+     "sports_fan": true,
+     "entertainment_fan": false,
+     "current_affairs_fan": false
+    },
+    "letters": {
+     "sports_fan": 1,
+     "entertainment_fan": 0,
+     "current_affairs_fan": 0
+    }
+   }
+  ]
+ },
+ "I cut the share of common words slightly and tightened the definition of home words, because the 23 December puzzle was too easy for everyone (7 or 8 solved) and on 26 December the sports fan solved all 8 while the others solved 5. I also shifted difficulty from clue level to word choice, because well-known words were solved even with oblique clues while several direct clues were missed."
+]

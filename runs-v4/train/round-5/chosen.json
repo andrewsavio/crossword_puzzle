@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-28",
+  "grid": [
+   "G########",
+   "U#BRONZE#",
+   "J#####O#M",
+   "A#####N#I",
+   "R###CHESS",
+   "A####I##S",
+   "TAIWAN##I",
+   "#####D##O",
+   "##MODI##N"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "answer": "GUJARAT",
+    "clue": "Statue of Unity's home came third among states for managing water",
+    "topic": "current_affairs",
+    "source": {
+     "title": "President confers National Water Awards; Calls for comprehensive and collective approach to water conservation",
+     "url": "https://newsonair.gov.in/president-to-confer-7th-national-water-awards-for-2025-in-new-delhi-today/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 2,
+    "col": 3,
+    "answer": "BRONZE",
+    "clue": "Neither gold nor silver, but Maharashtra's women hit three goals to get it",
+    "topic": "sports",
+    "source": {
+     "title": "Punjab win 16th Hockey India Senior Women National Championship 2026",
+     "url": "https://newsonair.gov.in/punjab-win-16th-hockey-india-senior-women-national-championship-2026/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "answer": "ZONE",
+    "clue": "Word after North or South in Duleep Trophy teams and water award rankings",
+    "topic": "current_affairs",
+    "source": {
+     "title": "President confers National Water Awards; Calls for comprehensive and collective approach to water conservation",
+     "url": "https://newsonair.gov.in/president-to-confer-7th-national-water-awards-for-2025-in-new-delhi-today/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 9,
+    "answer": "MISSION",
+    "clue": "Word before \"Impossible\" in Tom Cruise's films; India's national quantum push is one",
+    "topic": "current_affairs",
+    "source": {
+     "title": "DST provides technological solutions and accelerates progress across sectors, says Dr Jitendra Singh",
+     "url": "https://newsonair.gov.in/dst-provides-technological-solutions-and-accelerates-progress-across-sectors-says-dr-jitendra-singh/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 5,
+    "answer": "CHESS",
+    "clue": "Viswanathan Anand's game, in which Arjun Erigaisi held Magnus Carlsen to a draw",
+    "topic": "sports",
+    "source": {
+     "title": "Chess: Indian Grandmaster R. Praggnanandhaa draws against Alexey in 12th round",
+     "url": "https://newsonair.gov.in/chess-indian-grandmaster-r-praggnanandhaa-draws-against-alexey-in-12th-round/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 6,
+    "answer": "HINDI",
+    "clue": "Language in Devanagari script, used for RBI's \"Be Aware\" booklets",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Govt says Over 15,900 complaints received against digital lending apps since 2024 up to November this year",
+     "url": "https://newsonair.gov.in/govt-says-over-15900-complaints-received-against-digital-lending-apps-since-2024-up-to-november-this-year/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 1,
+    "answer": "TAIWAN",
+    "clue": "Bubble tea's birthplace finds 47 rooftop gadgets not to its taste",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Taiwan removes 47 satellite positioning antennas installed by company allegedly linked to China",
+     "url": "https://newsonair.gov.in/taiwan-removes-47-satellite-positioning-antennas-installed-by-company-allegedly-linked-to-china/",
+     "published_date": "2026-12-28"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 3,
+    "answer": "MODI",
+    "clue": "Once a Vadnagar tea-seller, he now wants districts selling to the world",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi calls for district-level and product-specific strategies to harness opportunities arising out of FTAs",
+     "url": "https://newsonair.gov.in/pm-modi-calls-for-district-level-and-product-specific-strategies-to-harness-opportunities-arising-out-of-ftas/",
+     "published_date": "2026-12-28"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "CHESS": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "HINDI": {
+   "where": "body",
+   "level": "direct"
+  },
+  "TAIWAN": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "MODI": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "MISSION": {
+   "where": "body",
+   "level": "direct"
+  },
+  "ZONE": {
+   "where": "body",
+   "level": "direct"
+  },
+  "GUJARAT": {
+   "where": "body",
+   "level": "medium"
+  },
+  "BRONZE": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]

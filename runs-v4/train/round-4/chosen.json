@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-27",
+  "grid": [
+   "###CANNES",
+   "########A",
+   "REDDY###R",
+   "###E#B##N",
+   "KHULNA##A",
+   "H##H#A##T",
+   "E#DIPTYCH",
+   "L########",
+   "O########"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 4,
+    "answer": "CANNES",
+    "clue": "Home of the Palme d'Or, though Fatherland left with a directing prize",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Fatherland’ review: An exquisitely crafted vignette of guilt and acceptance",
+     "url": "https://scroll.in/reel/1098009/fatherland-review-an-exquisitely-crafted-vignette-of-guilt-and-acceptance",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "SARNATH",
+    "clue": "Where the Buddha's first audience was five, UNESCO's list brings the whole world",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Indian farmers, artisans to gain wider access to global markets through recent trade pacts: PM on Mann Ki Baat",
+     "url": "https://newsonair.gov.in/pm-modi-to-address-141st-episode-of-mann-ki-baat-tomorrow/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "answer": "REDDY",
+    "clue": "Surname of the Congress chief minister whose Hyderabad government puts sport first",
+    "topic": "sports",
+    "source": {
+     "title": "Telangana State Sports Minister expresses gratitude to PM for entrusting Telangana with responsibility to host 8th edition of Khelo India Games",
+     "url": "https://newsonair.gov.in/telangana-state-sports-minister-expresses-gratitude-to-pm-for-entrusting-telangana-with-responsibility-to-host-8th-edition-of-khelo-india-games/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "answer": "DELHI",
+    "clue": "Red Fort city whose 'New' part hosted the sixth Chief Secretaries' conference",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi chairs 6th National Conference of Chief Secretaries in New Delhi",
+     "url": "https://newsonair.gov.in/pm-modi-chairs-6th-national-conference-of-chief-secretaries-in-new-delhi/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 6,
+    "answer": "BAAT",
+    "clue": "Sameer and Naina's TV romance shares this word with a games-praising broadcast",
+    "topic": "sports",
+    "source": {
+     "title": "Telangana State Sports Minister expresses gratitude to PM for entrusting Telangana with responsibility to host 8th edition of Khelo India Games",
+     "url": "https://newsonair.gov.in/telangana-state-sports-minister-expresses-gratitude-to-pm-for-entrusting-telangana-with-responsibility-to-host-8th-edition-of-khelo-india-games/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "KHULNA",
+    "clue": "The Tigers' BPL city, whose commuter trains to Benapole stopped until December 31",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Bangladesh witnesses heightened political tensions, violence & series of arrests ahead of former PM Hasina’s proposed return",
+     "url": "https://newsonair.gov.in/bangladesh-on-high-alert-krishak-dal-leader-killed-50-arrested-border-vigilance-intensified-ahead-of-hasinas-return/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 1,
+    "answer": "KHELO",
+    "clue": "A Hindi order to get playing, with an eighth edition due in Telangana",
+    "topic": "sports",
+    "source": {
+     "title": "Telangana State Sports Minister expresses gratitude to PM for entrusting Telangana with responsibility to host 8th edition of Khelo India Games",
+     "url": "https://newsonair.gov.in/telangana-state-sports-minister-expresses-gratitude-to-pm-for-entrusting-telangana-with-responsibility-to-host-8th-edition-of-khelo-india-games/",
+     "published_date": "2026-12-27"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 3,
+    "answer": "DIPTYCH",
+    "clue": "Dhurandhar and its sequel together form this, a term borrowed from hinged paintings",
+    "topic": "entertainment",
+    "source": {
+     "title": "2026 yearender: The Bollywood film releases that stood their ground",
+     "url": "https://scroll.in/reel/1097979/2026-yearender-the-bollywood-film-releases-that-stood-their-ground",
+     "published_date": "2026-12-27"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "DIPTYCH": {
+   "where": "body",
+   "level": "medium"
+  },
+  "BAAT": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "KHULNA": {
+   "where": "body",
+   "level": "medium"
+  },
+  "KHELO": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "DELHI": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "REDDY": {
+   "where": "body",
+   "level": "medium"
+  },
+  "SARNATH": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "CANNES": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]

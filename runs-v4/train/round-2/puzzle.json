@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "train-2",
+ "news_date": "2026-12-23",
+ "grid": [
+  "##KOHLI##",
+  "##O######",
+  "TELANGANA",
+  "##K#E####",
+  "#EASTWOOD",
+  "##T#F###E",
+  "#BARLEY#L",
+  "####I###H",
+  "##BOXER#I"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "answer": "KOHLI",
+   "clue": "Former India captain, nicknamed 'King', who passed 100 twice against Sri Lanka",
+   "topic": "sports",
+   "source": {
+    "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
+    "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "KOLKATA",
+   "clue": "Zimbabwe series opener should bring extra cheer to the 'City of Joy'",
+   "topic": "sports",
+   "source": {
+    "title": "Men’s squad for three-match ODI series against Zimbabwe announced; Shreyas Iyer to lead the side",
+    "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "TELANGANA",
+   "clue": "Southern state formed in 2014 that welcomed the eighth Khelo India Youth Games",
+   "topic": "sports",
+   "source": {
+    "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+    "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "answer": "NETFLIX",
+   "clue": "Streaming platform that carries Akka, Kohrra and Operation Safed Sagar",
+   "topic": "entertainment",
+   "source": {
+    "title": "The best streaming shows of 2026",
+    "url": "https://scroll.in/reel/1097935/the-best-streaming-shows-of-2026",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "answer": "EASTWOOD",
+   "clue": "Surname of Clint, the Million Dollar Baby director who has died at 96",
+   "topic": "entertainment",
+   "source": {
+    "title": "Oscar-winning Hollywood actor and filmmaker Clint Eastwood dies at 96",
+    "url": "https://newsonair.gov.in/oscar-winning-hollywood-actor-and-filmmaker-clint-eastwood-dies-at-96/",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "DELHI",
+   "clue": "Red Fort city whose slums got four more years of protection from punitive action",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Parliament passes bill protecting Delhi slums, unauthorised structures from punitive action",
+    "url": "https://newsonair.gov.in/key-bills-listed-for-consideration-and-passage-today-in-both-houses-of-parliament/",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "answer": "BARLEY",
+   "clue": "Grain used to make beer, mentioned with rice in a Kisan Diwas message",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Vice President, PM pay tributes to former Prime Minister Chaudhary Charan Singh",
+    "url": "https://newsonair.gov.in/vice-president-pm-pay-tributes-to-former-prime-minister-chaudhary-charan-singh/",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "BOXER",
+   "clue": "Gloved ring fighter, like J&K's Khelo India gold medallist Bareena",
+   "topic": "sports",
+   "source": {
+    "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+    "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+    "published_date": "2026-12-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "KOHLI"
+    },
+    {
+     "word": "4A",
+     "guess": "EASTWOOD"
+    },
+    {
+     "word": "2A",
+     "guess": "TELANGANA"
+    },
+    {
+     "word": "5D",
+     "guess": "DELHI"
+    },
+    {
+     "word": "7A",
+     "guess": "BOXER"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "KOLKATA"
+    },
+    {
+     "word": "3D",
+     "guess": "NETFLIX"
+    },
+    {
+     "word": "6A",
+     "guess": "BARLEY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "EASTWOOD"
+    },
+    {
+     "word": "2A",
+     "guess": "TELANGANA"
+    },
+    {
+     "word": "5D",
+     "guess": "DELHI"
+    },
+    {
+     "word": "3D",
+     "guess": "NETFLIX"
+    },
+    {
+     "word": "1A",
+     "guess": "KOHLI"
+    },
+    {
+     "word": "1D",
+     "guess": "KOLKATA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "BARLEY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "KOHLI"
+    },
+    {
+     "word": "4A",
+     "guess": "EASTWOOD"
+    },
+    {
+     "word": "3D",
+     "guess": "NETFLIX"
+    },
+    {
+     "word": "2A",
+     "guess": "TELANGANA"
+    },
+    {
+     "word": "5D",
+     "guess": "DELHI"
+    },
+    {
+     "word": "6A",
+     "guess": "BARLEY"
+    },
+    {
+     "word": "1D",
+     "guess": "KOLKATA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

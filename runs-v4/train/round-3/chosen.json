@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-26",
+  "grid": [
+   "#########",
+   "#########",
+   "#STADIUM#",
+   "T##W#S##B",
+   "R##AFRICA",
+   "O##M#A##T",
+   "POLICE##T",
+   "H####L##E",
+   "YOGA####R"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 3,
+    "col": 2,
+    "answer": "STADIUM",
+    "clue": "It has many stands but takes no sides between Punjab and Odisha tomorrow",
+    "topic": "sports",
+    "source": {
+     "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+     "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "answer": "AWAMI",
+    "clue": "Sheikh Mujib's League, not a cricket one; Morshedul Islam allegedly had links",
+    "topic": "entertainment",
+    "source": {
+     "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+     "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 6,
+    "answer": "ISRAEL",
+    "clue": "Country with Tel Aviv, planning wider academic ties with India in 2027",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India and Israel to expand academic, scientific partnerships in 2027",
+     "url": "https://newsonair.gov.in/india-and-israel-to-expand-academic-scientific-partnerships-in-2027/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "TROPHY",
+    "clue": "The Ranji is one; a new women's one is contested in February",
+    "topic": "sports",
+    "source": {
+     "title": "Indian women’s team to take on hosts South Africa in a first T20I in Benoni today",
+     "url": "https://newsonair.gov.in/indian-womens-team-to-take-on-hosts-south-africa-in-first-t20i-in-benoni-today/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "BATTER",
+    "clue": "Pakora coating that describes Mandhana, India's T20I leader tonight",
+    "topic": "sports",
+    "source": {
+     "title": "Indian women to face hosts South Africa in 1st T20I of 3-match series",
+     "url": "https://newsonair.gov.in/indian-women-to-face-hosts-south-africa-in-1st-t20i-of-3-match-series/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 4,
+    "answer": "AFRICA",
+    "clue": "Safari continent where Mandhana's women, 3-0 winners in the ODIs, play on tonight",
+    "topic": "sports",
+    "source": {
+     "title": "Indian women to face hosts South Africa in 1st T20I of 3-match series",
+     "url": "https://newsonair.gov.in/indian-women-to-face-hosts-south-africa-in-1st-t20i-of-3-match-series/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 1,
+    "answer": "POLICE",
+    "clue": "Khaki-clad force in India; its Dhaka counterpart is examining cases against Morshedul Islam",
+    "topic": "entertainment",
+    "source": {
+     "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+     "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "YOGA",
+    "clue": "Indian sailors' stretch ashore at Nacala, perhaps with a cobra and a downward dog",
+    "topic": "current_affairs",
+    "source": {
+     "title": "INS Ikshak conducts joint training, community outreach in Mozambique",
+     "url": "https://newsonair.gov.in/ins-ikshak-conducts-joint-training-community-outreach-in-mozambique/",
+     "published_date": "2026-12-26"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "POLICE": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "TROPHY": {
+   "where": "body",
+   "level": "medium"
+  },
+  "AWAMI": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "ISRAEL": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "AFRICA": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "STADIUM": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "YOGA": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "BATTER": {
+   "where": "body",
+   "level": "oblique"
+  }
+ }
+]
