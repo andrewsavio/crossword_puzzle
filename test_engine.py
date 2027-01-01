@@ -328,6 +328,12 @@ class Learning(unittest.TestCase):
         _, tags = creator.make_puzzle("t", "2026-12-08", found, random.Random(1), {**learn.new_brain(), "results": rows}, count=150)
         self.assertIn(sum(t["where"] == "headline" for t in tags.values()), (5, 6))
 
+    def test_search_is_wide_enough(self):
+        """With 400 tries there was sometimes no layout that suited all three personas."""
+        with mock.patch.object(grid, "layouts", return_value=[]) as search:
+            self.assertRaises(RuntimeError, creator.make_puzzle, "t", "2026-12-08", [], random.Random(1))
+        self.assertEqual(search.call_args.args[2], 1600)
+
 
 class Training(unittest.TestCase):
     def test_resumes_after_a_crash_without_repeating_anything(self):
