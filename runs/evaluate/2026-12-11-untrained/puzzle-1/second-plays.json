@@ -1,0 +1,123 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "ROMANIA"
+   },
+   {
+    "word": "3A",
+    "guess": "SINDAROV"
+   },
+   {
+    "word": "8A",
+    "guess": "FENCING"
+   },
+   {
+    "word": "5A",
+    "guess": "KERALA"
+   },
+   {
+    "word": "7A",
+    "guess": "BATA"
+   },
+   {
+    "word": "4D",
+    "guess": "DARCY"
+   },
+   {
+    "word": "6D",
+    "guess": "SLANG"
+   },
+   {
+    "word": "1D",
+    "guess": "SIKKIM"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 8
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "ROMANIA"
+   },
+   {
+    "word": "3A",
+    "guess": "SINDAROV"
+   },
+   {
+    "word": "4D",
+    "guess": "DARCY"
+   },
+   {
+    "word": "5A",
+    "guess": "KERALA"
+   },
+   {
+    "word": "7A",
+    "guess": "BATA"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": "SLANG"
+   },
+   {
+    "word": "1D",
+    "guess": "SIKKIM"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "ROMANIA"
+   },
+   {
+    "word": "3A",
+    "guess": "SINDAROV"
+   },
+   {
+    "word": "5A",
+    "guess": "KERALA"
+   },
+   {
+    "word": "7A",
+    "guess": "BATA"
+   },
+   {
+    "word": "4D",
+    "guess": "DARCY"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": "SIKKIM"
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

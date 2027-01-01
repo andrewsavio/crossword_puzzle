@@ -1,0 +1,232 @@
+{
+ "puzzle_id": "test-2026-12-11-trained-2",
+ "news_date": "2026-12-11",
+ "grid": [
+  "#CHAKRA#R",
+  "##I#####E",
+  "CARROM##V",
+  "##A###S#A",
+  "##N#N#I#N",
+  "#EISENKOT",
+  "####P#K#H",
+  "#ROMANIA#",
+  "####L#M##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "answer": "CHAKRA",
+   "clue": "Wheel, as on India's flag, that inspired the India AI Fest 2027 logo",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Official logo of India AI Fest 2027 unveiled",
+    "url": "https://newsonair.gov.in/official-logo-of-india-ai-fest-2027-unveiled/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "HIRANI",
+   "clue": "Rajkumar, whose directorial debut Munna Bhai MBBS is back in cinemas",
+   "topic": "entertainment",
+   "source": {
+    "title": "Review: In ‘Munna Bhai MBBS’, the healing touch of humour – and Mumbai slang",
+    "url": "https://scroll.in/reel/1097650/review-in-munna-bhai-mbbs-the-healing-touch-of-humour-and-mumbai-slang",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "REVANTH",
+   "clue": "First name of Telangana Chief Minister Reddy, who thanked Modi for the Games",
+   "topic": "sports",
+   "source": {
+    "title": "Khelo India Youth Games 2026 begins with grand ceremony in Hyderabad",
+    "url": "https://newsonair.gov.in/khelo-india-youth-games-2026-begins-with-grand-ceremony-in-hyderabad/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "CARROM",
+   "clue": "Munna Bhai MBBS's elder is fixated on this game of coins and queen",
+   "topic": "entertainment",
+   "source": {
+    "title": "Review: In ‘Munna Bhai MBBS’, the healing touch of humour – and Mumbai slang",
+    "url": "https://scroll.in/reel/1097650/review-in-munna-bhai-mbbs-the-healing-touch-of-humour-and-mumbai-slang",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 7,
+   "answer": "SIKKIM",
+   "clue": "Gangtok's state, where 76 km of roads will be upgraded with ADB money",
+   "topic": "current_affairs",
+   "source": {
+    "title": "ADB sanctions loan over 366-million-dollar for education and urban development",
+    "url": "https://newsonair.gov.in/adb-sanctions-loan-over-366-million-dollar-for-education-and-urban-development/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "answer": "NEPAL",
+   "clue": "It has the tallest peak, but India's basketballers still stood taller",
+   "topic": "sports",
+   "source": {
+    "title": "India clinches seventh SABA Championship title with 121-64 win over Bhutan",
+    "url": "https://newsonair.gov.in/india-clinches-seventh-saba-championship-title-with-121-64-win-over-bhutan/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "answer": "EISENKOT",
+   "clue": "Ex-general who followed Netanyahu into office and received Modi's good wishes",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Gadi Eisenkot becomes new PM of Israel; PM Modi congratulates him",
+    "url": "https://newsonair.gov.in/gadi-eisenkot-becomes-new-pm-of-israel-pm-modi-congratulates-him/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "answer": "ROMANIA",
+   "clue": "Dracula's homeland can sink its teeth into innovation with India in 2028",
+   "topic": "current_affairs",
+   "source": {
+    "title": "2028 to be celebrated as India-Romania Year of Innovation, says President Murmu",
+    "url": "https://newsonair.gov.in/2028-to-be-celebrated-as-india-romania-year-of-innovation-says-president-murmu/",
+    "published_date": "2026-12-11"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 0
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "EISENKOT"
+    },
+    {
+     "word": "8A",
+     "guess": "ROMANIA"
+    },
+    {
+     "word": "2D",
+     "guess": "HIRANI"
+    },
+    {
+     "word": "5D",
+     "guess": "SIKKIM"
+    },
+    {
+     "word": "4A",
+     "guess": "CARROM"
+    },
+    {
+     "word": "6D",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "EISENKOT"
+    },
+    {
+     "word": "8A",
+     "guess": "ROMANIA"
+    },
+    {
+     "word": "1A",
+     "guess": "CHAKRA"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "SIKKIM"
+    },
+    {
+     "word": "6D",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "2D",
+     "guess": "HIRANI"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

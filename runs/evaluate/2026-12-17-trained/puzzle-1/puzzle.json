@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "test-2026-12-17-trained-1",
+ "news_date": "2026-12-17",
+ "grid": [
+  "#GOYAL#N#",
+  "#O####LEH",
+  "#L#H###P#",
+  "#DRACULA#",
+  "###R###L#",
+  "###Y#####",
+  "ARRAKIS##",
+  "###N#####",
+  "#FRANCE##"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "answer": "GOYAL",
+   "clue": "Commerce minister Piyush, who signed the India-EU trade pact in Brussels",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi holds talks with Ukrainian President Zelenskyy in Brussels with emphasis on ending Russia-Ukraine conflict",
+    "url": "https://newsonair.gov.in/pm-modi-holds-talks-with-ukrainian-president-zelenskyy-in-brussels-with-emphasis-on-ending-russia-ukraine-conflict/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "answer": "GOLD",
+   "clue": "Yellow precious metal; swimmer Aditi Hegde won seven medals of it",
+   "topic": "sports",
+   "source": {
+    "title": "Maharashtra leads Khelo India Youth Games 2026 medal tally with 43 gold, Haryana remains second",
+    "url": "https://newsonair.gov.in/maharashtra-leads-khelo-india-youth-games-2026-medal-tally-with-43-gold-haryana-remains-second/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "answer": "NEPAL",
+   "clue": "Everest's home, now discussing farm and forest cooperation with India",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India and Nepal discuss ways to strengthen bilateral cooperation",
+    "url": "https://newsonair.gov.in/india-and-nepal-discuss-ways-to-strengthen-bilateral-cooperation/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 7,
+   "answer": "LEH",
+   "clue": "Manali highway's northern end plans separate routes for VIPs and winter athletes",
+   "topic": "sports",
+   "source": {
+    "title": "Ladakh Chief Secretary Ashish Kundra chairs review meeting to assess preparations for 7th Khelo India Winter Games 2027",
+    "url": "https://newsonair.gov.in/ladakh-chief-secretary-ashish-kundra-chairs-review-meeting-to-assess-preparations-for-7th-khelo-india-winter-games-2027/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "answer": "HARYANA",
+   "clue": "State bordering Delhi on three sides, winner of 11 youth games boxing titles",
+   "topic": "sports",
+   "source": {
+    "title": "Maharashtra leads Khelo India Youth Games 2026 medal tally with 43 gold, Haryana remains second",
+    "url": "https://newsonair.gov.in/maharashtra-leads-khelo-india-youth-games-2026-medal-tally-with-43-gold-haryana-remains-second/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "answer": "DRACULA",
+   "clue": "Bram Stoker's vampire count, whose screen accent is likened to Doctor Doom's",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Avengers: Doomsday’ review: Robert Downey Jr’s supervillain steals the show",
+    "url": "https://scroll.in/reel/1097795/avengers-doomsday-review-robert-downey-jrs-supervillain-steals-the-show",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "ARRAKIS",
+   "clue": "Desert planet, home of the Fremen, where Dune: Part Three's rebellion brews",
+   "topic": "entertainment",
+   "source": {
+    "title": "Review: War games and mind games in ‘Dune: Part Three’",
+    "url": "https://scroll.in/reel/1097797/review-war-games-and-mind-games-in-dune-part-three",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "FRANCE",
+   "clue": "Eiffel Tower country, India's semi-final opponent at the World Squash Team Championships",
+   "topic": "sports",
+   "source": {
+    "title": "India’s men’s team reaches semi-finals of World Squash Team Championships in South Korea; Assured of historic medal",
+    "url": "https://newsonair.gov.in/indias-mens-team-reaches-semi-finals-of-world-squash-team-championships-in-south-korea-assured-of-historic-medal/",
+    "published_date": "2026-12-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "GOLD"
+    },
+    {
+     "word": "4D",
+     "guess": "HARYANA"
+    },
+    {
+     "word": "5A",
+     "guess": "DRACULA"
+    },
+    {
+     "word": "7A",
+     "guess": "FRANCE"
+    },
+    {
+     "word": "2D",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "3A",
+     "guess": "LEH"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "ARRAKIS"
+    },
+    {
+     "word": "5A",
+     "guess": "DRACULA"
+    },
+    {
+     "word": "4D",
+     "guess": "HARYANA"
+    },
+    {
+     "word": "1D",
+     "guess": "GOLD"
+    },
+    {
+     "word": "2D",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "3A",
+     "guess": "LEH"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "GOYAL"
+    },
+    {
+     "word": "4D",
+     "guess": "HARYANA"
+    },
+    {
+     "word": "1D",
+     "guess": "GOLD"
+    },
+    {
+     "word": "2D",
+     "guess": "NEPAL"
+    },
+    {
+     "word": "5A",
+     "guess": "DRACULA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3A",
+     "guess": "LEH"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

@@ -1,0 +1,701 @@
+[
+ {
+  "answer": "HYDERABAD",
+  "clues": {
+   "direct": "City of the Charminar, where the Khelo India Youth Games have opened",
+   "medium": "Charminar's home city, now welcoming thousands of young athletes",
+   "oblique": "Biryani capital now serving up a feast of youth sport"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Khelo India Youth Games 2026 begins with grand ceremony in Hyderabad",
+   "url": "https://newsonair.gov.in/khelo-india-youth-games-2026-begins-with-grand-ceremony-in-hyderabad/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "CHENNAI",
+  "clues": {
+   "direct": "Tamil Nadu's capital, where India won the SABA basketball title",
+   "medium": "Marina Beach city where India's basketball men stayed unbeaten",
+   "oblique": "Once Madras, now the scene of a towering home basketball triumph"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India clinches seventh SABA Championship title with 121-64 win over Bhutan",
+   "url": "https://newsonair.gov.in/india-clinches-seventh-saba-championship-title-with-121-64-win-over-bhutan/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "NEPAL",
+  "clues": {
+   "direct": "Himalayan country, capital Kathmandu, beaten by India in SABA basketball",
+   "medium": "Mount Everest country that fell to India at SABA basketball",
+   "oblique": "It has the tallest peak, but India's basketballers still stood taller"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India clinches seventh SABA Championship title with 121-64 win over Bhutan",
+   "url": "https://newsonair.gov.in/india-clinches-seventh-saba-championship-title-with-121-64-win-over-bhutan/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "BHUTAN",
+  "clues": {
+   "direct": "Himalayan kingdom India beat 121-64 to complete its SABA basketball triumph",
+   "medium": "Thimphu's team, beaten by India in the last SABA basketball match",
+   "oblique": "Land of Gross National Happiness, less cheerful after India's basketball rout"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "India clinches seventh SABA Championship title with 121-64 win over Bhutan",
+   "url": "https://newsonair.gov.in/india-clinches-seventh-saba-championship-title-with-121-64-win-over-bhutan/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "CHESS",
+  "clues": {
+   "direct": "Board game whose world title Gukesh has lost to an Uzbek",
+   "oblique": "Gukesh no longer rules this black-and-white world of knights and castles"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Uzbekistan’s Javokhir Sindarov crowned new World Chess Champion",
+   "url": "https://newsonair.gov.in/uzbekistans-javokhir-sindarov-crowned-new-world-chess-champion/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "TORCH",
+  "clues": {
+   "direct": "Flaming stick lit to open the Khelo India Youth Games",
+   "medium": "Leaders lit this to start the Youth Games; campers carry a battery version"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Khelo India Youth Games 2026 begins with grand ceremony in Hyderabad",
+   "url": "https://newsonair.gov.in/khelo-india-youth-games-2026-begins-with-grand-ceremony-in-hyderabad/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "KASHMIR",
+  "clues": {
+   "direct": "Valley region paired with Jammu, together sending 90 athletes to the Youth Games",
+   "medium": "Jammu's partner in name, sending fencers and softballers to Telangana",
+   "oblique": "Dal Lake's valley, its young talent now heading south to Telangana"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "J&K athletes set to showcase talent at Khelo India Youth Games",
+   "url": "https://newsonair.gov.in/jk-athletes-set-to-showcase-talent-at-khelo-india-youth-games/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "SAILING",
+  "clues": {
+   "direct": "Wind-powered boat sport, a display event at the Khelo India Youth Games",
+   "medium": "Youth Games display event that needs water and a good breeze",
+   "oblique": "Khelo India is showing off this sport, if the wind agrees"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "8th Khelo India Youth Games to begin in Hyderabad today",
+   "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-to-begin-in-hyderabad-today/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "MASCOT",
+  "clues": {
+   "direct": "Lucky character representing an event, like Neelamani at the Khelo India Youth Games",
+   "medium": "Neelamani's cheerful role at the Youth Games, like Appu's at the 1982 Asiad",
+   "oblique": "Neelamani's job: bring the Youth Games luck without ever competing"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "8th Khelo India Youth Games to begin in Hyderabad today",
+   "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-to-begin-in-hyderabad-today/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "MANDAVIYA",
+  "clues": {
+   "direct": "Union Sports Minister Mansukh, who helped open the Khelo India Youth Games",
+   "medium": "Union Sports Minister who joined Telangana's leaders at the Youth Games opening",
+   "oblique": "Holder of India's sports portfolio, he helped get the Youth Games flame going"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Khelo India Youth Games 2026 begins with grand ceremony in Hyderabad",
+   "url": "https://newsonair.gov.in/khelo-india-youth-games-2026-begins-with-grand-ceremony-in-hyderabad/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "REVANTH",
+  "clues": {
+   "direct": "First name of Telangana Chief Minister Reddy, who thanked Modi for the Games",
+   "medium": "Given name of the Chief Minister who likened Fit India to Quit India",
+   "oblique": "Hyderabad's Games host, the Reddy in the state's top chair, on first-name terms"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Khelo India Youth Games 2026 begins with grand ceremony in Hyderabad",
+   "url": "https://newsonair.gov.in/khelo-india-youth-games-2026-begins-with-grand-ceremony-in-hyderabad/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "SHUKLA",
+  "clues": {
+   "direct": "Telangana Governor Shiv Pratap, chief guest at the Youth Games opening",
+   "medium": "Telangana's Governor, who hailed a golden era for Indian sport",
+   "oblique": "Telangana's constitutional head, who sees Indian sport turning golden"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "Khelo India Youth Games 2026 begins with grand ceremony in Hyderabad",
+   "url": "https://newsonair.gov.in/khelo-india-youth-games-2026-begins-with-grand-ceremony-in-hyderabad/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "KHADSE",
+  "clues": {
+   "direct": "Raksha, junior Union sports minister, named among the Youth Games inaugurators",
+   "medium": "Union Minister of State for Sports, billed to help inaugurate the Youth Games",
+   "oblique": "Number two at the Union sports ministry, on the Youth Games guest list"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "8th Khelo India Youth Games to begin in Hyderabad today",
+   "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-to-begin-in-hyderabad-today/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "SINDAROV",
+  "clues": {
+   "direct": "Uzbek player Javokhir, who beat Gukesh to become world chess champion",
+   "medium": "Uzbek grandmaster who took the world title from Gukesh",
+   "oblique": "His hard-fought draw with the white pieces ended Gukesh's reign"
+  },
+  "topic": "sports",
+  "where": "headline",
+  "source": {
+   "title": "Uzbekistan’s Javokhir Sindarov crowned new World Chess Champion",
+   "url": "https://newsonair.gov.in/uzbekistans-javokhir-sindarov-crowned-new-world-chess-champion/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "GATKA",
+  "clues": {
+   "direct": "Sikh martial art on J&K's list at the Khelo India Youth Games",
+   "medium": "Punjab's traditional stick-fighting art, among J&K's Youth Games events",
+   "oblique": "J&K's Youth Games team takes up sticks for this Nihang speciality"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "J&K athletes set to showcase talent at Khelo India Youth Games",
+   "url": "https://newsonair.gov.in/jk-athletes-set-to-showcase-talent-at-khelo-india-youth-games/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "VISHESH",
+  "clues": {
+   "direct": "First name of basketball's Bhriguvanshi, who has retired from international duty",
+   "medium": "First name of the former India basketball captain who just quit internationals"
+  },
+  "topic": "sports",
+  "where": "body",
+  "source": {
+   "title": "India clinches seventh SABA Championship title with 121-64 win over Bhutan",
+   "url": "https://newsonair.gov.in/india-clinches-seventh-saba-championship-title-with-121-64-win-over-bhutan/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "CARRIAGE",
+  "clues": {
+   "direct": "Horse-drawn vehicle Darcy helps Elizabeth into before his famous hand flex",
+   "medium": "Darcy's hand flex follows helping Elizabeth into this horse-drawn ride",
+   "oblique": "Cinderella's was once a pumpkin; Elizabeth boards hers with Darcy's helping hand"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "‘Pride and Prejudice’: Why Matthew Macfadyen is the best Mr Darcy",
+   "url": "https://scroll.in/reel/1097641/pride-and-prejudice-why-matthew-macfadyen-is-the-best-mr-darcy",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "LOWDEN",
+  "clues": {
+   "direct": "Jack, the Scottish actor playing Darcy in Netflix's new Pride and Prejudice",
+   "medium": "Slow Horses actor who is the latest Mr Darcy, opposite Emma Corrin",
+   "oblique": "River Cartwright's player trades spy work for brooding at Netherfield"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "‘Pride and Prejudice’: Why Matthew Macfadyen is the best Mr Darcy",
+   "url": "https://scroll.in/reel/1097641/pride-and-prejudice-why-matthew-macfadyen-is-the-best-mr-darcy",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "LONDON",
+  "clues": {
+   "direct": "British capital where Rahul and Anjali settle in Kabhi Khushi Kabhie Gham",
+   "medium": "Big Ben's city, where Rahul moves after upsetting his father Yash",
+   "oblique": "Rahul flees family trouble for the city whose bridge is falling down"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: ‘Kabhi Khushi Kabhie Gham’ is a throwback to unabashed cringe",
+   "url": "https://scroll.in/reel/1097626/review-kabhi-khushi-kabhie-gham-is-a-throwback-to-unabashed-cringe",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "MIRROR",
+  "clues": {
+   "direct": "Looking glass in which Kabhi Khushi Kabhie Gham's Poo admires herself",
+   "medium": "Poo loves what she sees in this glass on the wall",
+   "oblique": "It shows Poo her favourite person, but always swaps left and right"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: ‘Kabhi Khushi Kabhie Gham’ is a throwback to unabashed cringe",
+   "url": "https://scroll.in/reel/1097626/review-kabhi-khushi-kabhie-gham-is-a-throwback-to-unabashed-cringe",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "MALHOTRA",
+  "clues": {
+   "direct": "Manish, designer of the costumes in the re-released Kabhi Khushi Kabhie Gham",
+   "medium": "Designer who dressed Poo for Karan Johar's family drama, now back in cinemas",
+   "oblique": "Bollywood couturier behind Poo's shocking outfits, on show again after 25 years"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: ‘Kabhi Khushi Kabhie Gham’ is a throwback to unabashed cringe",
+   "url": "https://scroll.in/reel/1097626/review-kabhi-khushi-kabhie-gham-is-a-throwback-to-unabashed-cringe",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "DOCTOR",
+  "clues": {
+   "direct": "Medical professional that Munna pretends to be for his parents",
+   "oblique": "An apple a day keeps this away, but not Munna's pretending"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: In ‘Munna Bhai MBBS’, the healing touch of humour – and Mumbai slang",
+   "url": "https://scroll.in/reel/1097650/review-in-munna-bhai-mbbs-the-healing-touch-of-humour-and-mumbai-slang",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "CARROM",
+  "clues": {
+   "direct": "Board game of strikers and pockets loved by an elder in Munna Bhai MBBS",
+   "medium": "Munna Bhai MBBS's elder is fixated on this game of coins and queen",
+   "oblique": "Flicking fingers chase a queen in the pastime obsessing one Munna Bhai character"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: In ‘Munna Bhai MBBS’, the healing touch of humour – and Mumbai slang",
+   "url": "https://scroll.in/reel/1097650/review-in-munna-bhai-mbbs-the-healing-touch-of-humour-and-mumbai-slang",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "HIRANI",
+  "clues": {
+   "direct": "Rajkumar, whose directorial debut Munna Bhai MBBS is back in cinemas",
+   "medium": "3 Idiots director whose restored 2003 debut has returned to cinemas",
+   "oblique": "PK's director, whose first dose of laughter and tears is back in cinemas"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: In ‘Munna Bhai MBBS’, the healing touch of humour – and Mumbai slang",
+   "url": "https://scroll.in/reel/1097650/review-in-munna-bhai-mbbs-the-healing-touch-of-humour-and-mumbai-slang",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "CIRCUIT",
+  "clues": {
+   "direct": "Arshad Warsi's loyal sidekick role in the re-released Munna Bhai MBBS",
+   "medium": "Munna's right-hand man, back on the big screen in a restored 2003 comedy",
+   "oblique": "Arshad Warsi's scene-stealer, always ready with a 'Bhai', returns to theatres"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: In ‘Munna Bhai MBBS’, the healing touch of humour – and Mumbai slang",
+   "url": "https://scroll.in/reel/1097650/review-in-munna-bhai-mbbs-the-healing-touch-of-humour-and-mumbai-slang",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "OCTOPUS",
+  "clues": {
+   "direct": "Eight-armed sea creature that names the Tamil show remade as Model Colony",
+   "medium": "Model Colony's Tamil original shares its name with this eight-limbed animal",
+   "oblique": "Well-armed sea dweller lending its name to Model Colony's Tamil original"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "‘Model Colony’ review: Clever twists in a show about a missing woman",
+   "url": "https://scroll.in/reel/1097649/model-colony-review-clever-twists-in-a-show-about-a-missing-woman",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "LAWYER",
+  "clues": {
+   "direct": "Courtroom professional played by Purnanand Wandkar, representing Varun in Model Colony",
+   "medium": "Facing his neighbours' accusations, Model Colony's Varun turns to this black-coated professional",
+   "oblique": "Varun's hired defender in Model Colony, more at home with briefs than bats"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "‘Model Colony’ review: Clever twists in a show about a missing woman",
+   "url": "https://scroll.in/reel/1097649/model-colony-review-clever-twists-in-a-show-about-a-missing-woman",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "KERALA",
+  "clues": {
+   "direct": "Southern state whose international film festival opens in Thiruvananthapuram",
+   "medium": "State of backwaters and coconut palms, now screening over 250 films",
+   "oblique": "God's Own Country has 3 am film shows for its sleepless devotees"
+  },
+  "topic": "entertainment",
+  "where": "headline",
+  "source": {
+   "title": "Kerala International Film Festival to screen over 250 films across 19 venues",
+   "url": "https://newsonair.gov.in/kerala-international-film-festival-to-screen-over-250-films-across-19-venues/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "FJORD",
+  "clues": {
+   "direct": "Romanian director's Palme d'Or-winning film that opens the Kerala festival",
+   "medium": "This year's Palme d'Or winner, chosen to raise the curtain at Kerala's festival"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Kerala International Film Festival to screen over 250 films across 19 venues",
+   "url": "https://newsonair.gov.in/kerala-international-film-festival-to-screen-over-250-films-across-19-venues/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "MUNGIU",
+  "clues": {
+   "direct": "Cristian, the Romanian director whose Cannes winner opens Kerala's film festival",
+   "medium": "Romanian Palme d'Or winner whose latest work is the Kerala festival's opener",
+   "oblique": "Auteur of 4 Months, 3 Weeks and 2 Days, now opening Kerala's festival"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Kerala International Film Festival to screen over 250 films across 19 venues",
+   "url": "https://newsonair.gov.in/kerala-international-film-festival-to-screen-over-250-films-across-19-venues/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "ADOOR",
+  "clues": {
+   "direct": "Malayalam director Gopalakrishnan's first name, in Kerala's festival competition with Padayathra",
+   "medium": "Swayamvaram's director, competing at Kerala's film festival with Padayathra",
+   "oblique": "Elippathayam's maker swaps the rat trap for a long walk in Kerala's competition"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Kerala International Film Festival to screen over 250 films across 19 venues",
+   "url": "https://newsonair.gov.in/kerala-international-film-festival-to-screen-over-250-films-across-19-venues/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "PRAGUE",
+  "clues": {
+   "direct": "Czech capital where Modi and Babiš agreed to double trade by 2030",
+   "medium": "City of Charles Bridge that hosted Modi's talks on doubling trade by 2030",
+   "oblique": "Modi talked trade in Kafka's hometown, famed for its old astronomical clock"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "New Delhi and Prague decide to double bilateral trade by 2030 from $4bn annually",
+   "url": "https://newsonair.gov.in/new-delhi-and-prague-decide-to-double-bilateral-trade-by-2030-from-4bn-annually/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "SANSKRIT",
+  "clues": {
+   "direct": "Ancient Indian language studied for 175 years at Charles University, as Modi noted",
+   "medium": "Kalidasa's language, with a 175-year tradition of study at a Czech university",
+   "oblique": "Panini set its rules, and Charles University has studied it for 175 years"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "India and Czech Republic decide to elevate their relations to Strategic Partnership, says PM Modi",
+   "url": "https://newsonair.gov.in/pm-modi-arrives-in-prague-on-historic-visit-to-strengthen-india-czech-ties-focus-on-trade-investment-defence-science-and-technology/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "DUBAI",
+  "clues": {
+   "direct": "UAE city where Indian startups showed their wares alongside GITEX Global 2026",
+   "medium": "Burj Khalifa's city, where Indian tech firms exhibited at GITEX",
+   "oblique": "Indian startups aimed high in the city with the world's tallest building"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Indian participation at GITEX 2026, Dubai showcases growing technology capabilities",
+   "url": "https://newsonair.gov.in/indian-participation-at-gitex-2026-dubai-showcases-growing-technology-capabilities/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "CHAKRA",
+  "clues": {
+   "direct": "Wheel, as on India's flag, that inspired the India AI Fest 2027 logo",
+   "medium": "Spoked symbol on the Tricolour that shaped the AI Fest's new logo",
+   "oblique": "Ashoka's wheel takes a fresh turn, inspiring an AI festival's logo"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Official logo of India AI Fest 2027 unveiled",
+   "url": "https://newsonair.gov.in/official-logo-of-india-ai-fest-2027-unveiled/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "EGYPT",
+  "clues": {
+   "direct": "Country of the pyramids, where Karan Johar's 2001 family drama takes a detour",
+   "medium": "Land of the Nile that Karan Johar cuts to from Chandni Chowk",
+   "oblique": "From Chandni Chowk, Johar's film jumps to where mummies are all wrapped up"
+  },
+  "topic": "entertainment",
+  "where": "body",
+  "source": {
+   "title": "Review: ‘Kabhi Khushi Kabhie Gham’ is a throwback to unabashed cringe",
+   "url": "https://scroll.in/reel/1097626/review-kabhi-khushi-kabhie-gham-is-a-throwback-to-unabashed-cringe",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "JERUSALEM",
+  "clues": {
+   "direct": "Holy city where India and Israel held their third round of FTA talks",
+   "medium": "Western Wall city that hosted December's India-Israel free trade negotiations",
+   "oblique": "Trade negotiators gathered in a city sacred to three faiths for round three"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Third round of FTA talks between India and Israel concludes successfully",
+   "url": "https://newsonair.gov.in/third-round-of-fta-talks-between-india-and-israel-concludes-successfully/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "ROMANIA",
+  "clues": {
+   "direct": "East European country sharing a Year of Innovation with India in 2028",
+   "medium": "Home of Transylvania, joining India for a Year of Innovation in 2028",
+   "oblique": "Dracula's homeland can sink its teeth into innovation with India in 2028"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "2028 to be celebrated as India-Romania Year of Innovation, says President Murmu",
+   "url": "https://newsonair.gov.in/2028-to-be-celebrated-as-india-romania-year-of-innovation-says-president-murmu/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "SIKKIM",
+  "clues": {
+   "direct": "Himalayan state, capital Gangtok, getting an ADB loan to upgrade its roads",
+   "medium": "Gangtok's state, where 76 km of roads will be upgraded with ADB money",
+   "oblique": "ADB loan will smooth the drive in Kanchenjunga's Indian home state"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "ADB sanctions loan over 366-million-dollar for education and urban development",
+   "url": "https://newsonair.gov.in/adb-sanctions-loan-over-366-million-dollar-for-education-and-urban-development/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "MINES",
+  "clues": {
+   "direct": "Places where coal is dug; their Union ministry launched a Core Repository Programme",
+   "medium": "Coal and gold diggings whose ministry has launched a rock-core repository plan",
+   "oblique": "Kolar's were golden; the ministry concerned now plans to preserve rock core samples"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Ministry of Mines launches National Core Repository Programme",
+   "url": "https://newsonair.gov.in/mines-ministry-launches-national-core-repository-programme/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "VISEGRAD",
+  "clues": {
+   "direct": "Central European group of Czech Republic, Poland, Hungary and Slovakia, valued by India",
+   "medium": "Four-nation group that India hopes to engage through its Czech partnership",
+   "oblique": "India's new strategic partner in Prague sits in this Central European quartet"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi’s first-ever official visit provides fresh momentum to India, Czech relations, says MEA",
+   "url": "https://newsonair.gov.in/pm-modis-first-ever-official-visit-provides-fresh-momentum-to-india-czech-relations-says-mea/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "BRNO",
+  "clues": {
+   "direct": "Second-largest Czech city, where India partners the 2027 International Engineering Fair",
+   "medium": "Moravian city whose 2027 engineering fair has India as official partner"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "PM Modi’s first-ever official visit provides fresh momentum to India, Czech relations, says MEA",
+   "url": "https://newsonair.gov.in/pm-modis-first-ever-official-visit-provides-fresh-momentum-to-india-czech-relations-says-mea/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "EISENKOT",
+  "clues": {
+   "direct": "Former military chief sworn in as Israel's Prime Minister, succeeding Netanyahu",
+   "medium": "Yashar party leader who won a 58-50 confidence vote",
+   "oblique": "Ex-general who followed Netanyahu into office and received Modi's good wishes"
+  },
+  "topic": "current_affairs",
+  "where": "headline",
+  "source": {
+   "title": "Gadi Eisenkot becomes new PM of Israel; PM Modi congratulates him",
+   "url": "https://newsonair.gov.in/gadi-eisenkot-becomes-new-pm-of-israel-pm-modi-congratulates-him/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "KNESSET",
+  "clues": {
+   "direct": "Israel's parliament, which backed its new government by 58 votes to 50",
+   "medium": "120-seat Israeli chamber, hung after October's polls, that approved a new coalition",
+   "oblique": "House where Netanyahu's successor turned a minority coalition into a 58-50 win"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Gadi Eisenkot becomes new PM of Israel; PM Modi congratulates him",
+   "url": "https://newsonair.gov.in/gadi-eisenkot-becomes-new-pm-of-israel-pm-modi-congratulates-him/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "LAHIRI",
+  "clues": {
+   "direct": "NITI Aayog Vice Chairman who urged early checks on quantum cyber risks",
+   "medium": "Economist at NITI Aayog who spoke at its quantum risk framework launch",
+   "oblique": "Government think tank's number two, under Modi, wary of quantum-powered hackers"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "NITI Aayog launches Quantum Risk Assessment Framework to address cyber security risks",
+   "url": "https://newsonair.gov.in/niti-aayog-launches-quantum-risk-assessment-framework-to-address-cyber-security-risks/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "DUBEY",
+  "clues": {
+   "direct": "Junior coal minister who launched the National Core Repository Programme",
+   "medium": "Minister of State who linked focused mineral exploration to Aatmanirbhar Bharat",
+   "oblique": "Junior minister in the coal ministry, digging deep for India's self-reliance"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "Ministry of Mines launches National Core Repository Programme",
+   "url": "https://newsonair.gov.in/mines-ministry-launches-national-core-repository-programme/",
+   "published_date": "2026-12-11"
+  }
+ },
+ {
+  "answer": "FAHMY",
+  "clues": {
+   "direct": "Arab League Secretary-General who met Pabitra Margherita in Cairo",
+   "medium": "Arab League chief on whom India's junior foreign minister called",
+   "oblique": "Cairo-based diplomat speaking for the Arab states, who received an Indian visitor"
+  },
+  "topic": "current_affairs",
+  "where": "body",
+  "source": {
+   "title": "India’s reiterates its support for Palestinian cause & negotiated two-State solution",
+   "url": "https://newsonair.gov.in/indias-reiterates-its-support-for-palestinian-cause-negotiated-two-state-solution/",
+   "published_date": "2026-12-11"
+  }
+ }
+]

@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-11-trained-3",
+  "news_date": "2026-12-11",
+  "grid": [
+   "##MASCOT#",
+   "#####H###",
+   "C##CHESS#",
+   "H#M##N##P",
+   "A#I##N##R",
+   "K#ROMANIA",
+   "R#R##I##G",
+   "ADOOR###U",
+   "##R#####E"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "answer": "MASCOT",
+    "clue": "Lucky character representing an event, like Neelamani at the Khelo India Youth Games",
+    "topic": "sports",
+    "source": {
+     "title": "8th Khelo India Youth Games to begin in Hyderabad today",
+     "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-to-begin-in-hyderabad-today/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "CHENNAI",
+    "clue": "Once Madras, now the scene of a towering home basketball triumph",
+    "topic": "sports",
+    "source": {
+     "title": "India clinches seventh SABA Championship title with 121-64 win over Bhutan",
+     "url": "https://newsonair.gov.in/india-clinches-seventh-saba-championship-title-with-121-64-win-over-bhutan/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 1,
+    "answer": "CHAKRA",
+    "clue": "Wheel, as on India's flag, that inspired the India AI Fest 2027 logo",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Official logo of India AI Fest 2027 unveiled",
+     "url": "https://newsonair.gov.in/official-logo-of-india-ai-fest-2027-unveiled/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 3,
+    "col": 4,
+    "answer": "CHESS",
+    "clue": "Gukesh no longer rules this black-and-white world of knights and castles",
+    "topic": "sports",
+    "source": {
+     "title": "Uzbekistan’s Javokhir Sindarov crowned new World Chess Champion",
+     "url": "https://newsonair.gov.in/uzbekistans-javokhir-sindarov-crowned-new-world-chess-champion/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 3,
+    "answer": "MIRROR",
+    "clue": "Looking glass in which Kabhi Khushi Kabhie Gham's Poo admires herself",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: ‘Kabhi Khushi Kabhie Gham’ is a throwback to unabashed cringe",
+     "url": "https://scroll.in/reel/1097626/review-kabhi-khushi-kabhie-gham-is-a-throwback-to-unabashed-cringe",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "answer": "PRAGUE",
+    "clue": "City of Charles Bridge that hosted Modi's talks on doubling trade by 2030",
+    "topic": "current_affairs",
+    "source": {
+     "title": "New Delhi and Prague decide to double bilateral trade by 2030 from $4bn annually",
+     "url": "https://newsonair.gov.in/new-delhi-and-prague-decide-to-double-bilateral-trade-by-2030-from-4bn-annually/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 3,
+    "answer": "ROMANIA",
+    "clue": "East European country sharing a Year of Innovation with India in 2028",
+    "topic": "current_affairs",
+    "source": {
+     "title": "2028 to be celebrated as India-Romania Year of Innovation, says President Murmu",
+     "url": "https://newsonair.gov.in/2028-to-be-celebrated-as-india-romania-year-of-innovation-says-president-murmu/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 8,
+    "col": 1,
+    "answer": "ADOOR",
+    "clue": "Swayamvaram's director, competing at Kerala's film festival with Padayathra",
+    "topic": "entertainment",
+    "source": {
+     "title": "Kerala International Film Festival to screen over 250 films across 19 venues",
+     "url": "https://newsonair.gov.in/kerala-international-film-festival-to-screen-over-250-films-across-19-venues/",
+     "published_date": "2026-12-11"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "MIRROR": {
+   "where": "body",
+   "level": "direct"
+  },
+  "ROMANIA": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "CHENNAI": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "ADOOR": {
+   "where": "body",
+   "level": "medium"
+  },
+  "CHAKRA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "MASCOT": {
+   "where": "body",
+   "level": "direct"
+  },
+  "PRAGUE": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "CHESS": {
+   "where": "headline",
+   "level": "oblique"
+  }
+ }
+]

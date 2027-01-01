@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-13-trained-1",
+  "news_date": "2026-12-13",
+  "grid": [
+   "####MIAMI",
+   "#######O#",
+   "#S##PIANO",
+   "#H#####S#",
+   "#A#T#D#O#",
+   "#N#E#E#O#",
+   "#THAILAND",
+   "#I###H###",
+   "##MANIAR#"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 5,
+    "answer": "MIAMI",
+    "clue": "Modi's third stop, a Florida city known for sun, sand and Art Deco",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi to arrive in Miami tonight on third leg of four-nation tour",
+     "url": "https://newsonair.gov.in/pm-modi-to-arrive-in-miami-tonight-on-third-leg-of-four-nation-tour/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 8,
+    "answer": "MONSOON",
+    "clue": "Umbrella sellers love this season, and Ilaiyaraaja's strings swell like its clouds",
+    "topic": "entertainment",
+    "source": {
+     "title": "Scoring the breeze: Ilaiyaraaja and the inner acoustics of Tamil life",
+     "url": "https://scroll.in/reel/1097667/scoring-the-breeze-ilaiyaraaja-and-the-inner-acoustics-of-tamil-life",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 2,
+    "answer": "SHANTI",
+    "clue": "India's 2025 nuclear energy Act, opening a new chapter in cooperation with America",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi to arrive in Miami tonight on third leg of four-nation tour",
+     "url": "https://newsonair.gov.in/pm-modi-to-arrive-in-miami-tonight-on-third-leg-of-four-nation-tour/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 3,
+    "col": 5,
+    "answer": "PIANO",
+    "clue": "Its 88 keys drew CR Subburaman on foot from Mylapore to Triplicane",
+    "topic": "entertainment",
+    "source": {
+     "title": "Scoring the breeze: Ilaiyaraaja and the inner acoustics of Tamil life",
+     "url": "https://scroll.in/reel/1097667/scoring-the-breeze-ilaiyaraaja-and-the-inner-acoustics-of-tamil-life",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 5,
+    "col": 4,
+    "answer": "TEA",
+    "clue": "Chai in English, grown on estates where young Ilaiyaraaja performed",
+    "topic": "entertainment",
+    "source": {
+     "title": "Scoring the breeze: Ilaiyaraaja and the inner acoustics of Tamil life",
+     "url": "https://scroll.in/reel/1097667/scoring-the-breeze-ilaiyaraaja-and-the-inner-acoustics-of-tamil-life",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 6,
+    "answer": "DELHI",
+    "clue": "Qutub Minar's city, where Vinesh Phogat won a round before a judge",
+    "topic": "sports",
+    "source": {
+     "title": "Delhi High Court allows Vinesh Phogat to participate in Haryana wrestling trials",
+     "url": "https://newsonair.gov.in/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-wrestling-trials/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 2,
+    "answer": "THAILAND",
+    "clue": "Country with Bangkok as capital, beaten by Pakistan in the Under-19 Asia Cup",
+    "topic": "sports",
+    "source": {
+     "title": "India to face Pakistan in Under-19 Women’s T20 Asia Cup in Dubai today",
+     "url": "https://newsonair.gov.in/india-to-face-pakistan-in-under-19-womens-t20-asia-cup-in-dubai-today/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 3,
+    "answer": "MANIAR",
+    "clue": "Maitri, India Under-19 bowler who took three wickets against Pakistan",
+    "topic": "sports",
+    "source": {
+     "title": "India thrash Pakistan by 99 runs in Under-19 Women’s T20 Asia Cup to enter semifinals",
+     "url": "https://newsonair.gov.in/india-thrash-pakistan-by-99-runs-in-under-19-womens-t20-asia-cup/",
+     "published_date": "2026-12-13"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "THAILAND": {
+   "where": "body",
+   "level": "direct"
+  },
+  "MONSOON": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "MIAMI": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "PIANO": {
+   "where": "body",
+   "level": "medium"
+  },
+  "SHANTI": {
+   "where": "body",
+   "level": "direct"
+  },
+  "TEA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "DELHI": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "MANIAR": {
+   "where": "body",
+   "level": "direct"
+  }
+ }
+]

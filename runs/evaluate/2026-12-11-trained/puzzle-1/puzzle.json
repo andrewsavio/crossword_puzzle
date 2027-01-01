@@ -1,0 +1,260 @@
+{
+ "puzzle_id": "test-2026-12-11-trained-1",
+ "news_date": "2026-12-11",
+ "grid": [
+  "V##LAHIRI",
+  "I######O#",
+  "SIKKIM#M#",
+  "H######A#",
+  "EGYPT##N#",
+  "S###O##I#",
+  "H#KERALA#",
+  "####C####",
+  "###CHESS#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "VISHESH",
+   "clue": "First name of basketball's Bhriguvanshi, who has retired from international duty",
+   "topic": "sports",
+   "source": {
+    "title": "India clinches seventh SABA Championship title with 121-64 win over Bhutan",
+    "url": "https://newsonair.gov.in/india-clinches-seventh-saba-championship-title-with-121-64-win-over-bhutan/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "LAHIRI",
+   "clue": "Government think tank's number two, under Modi, wary of quantum-powered hackers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "NITI Aayog launches Quantum Risk Assessment Framework to address cyber security risks",
+    "url": "https://newsonair.gov.in/niti-aayog-launches-quantum-risk-assessment-framework-to-address-cyber-security-risks/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "answer": "ROMANIA",
+   "clue": "Home of Transylvania, joining India for a Year of Innovation in 2028",
+   "topic": "current_affairs",
+   "source": {
+    "title": "2028 to be celebrated as India-Romania Year of Innovation, says President Murmu",
+    "url": "https://newsonair.gov.in/2028-to-be-celebrated-as-india-romania-year-of-innovation-says-president-murmu/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "SIKKIM",
+   "clue": "Himalayan state, capital Gangtok, getting an ADB loan to upgrade its roads",
+   "topic": "current_affairs",
+   "source": {
+    "title": "ADB sanctions loan over 366-million-dollar for education and urban development",
+    "url": "https://newsonair.gov.in/adb-sanctions-loan-over-366-million-dollar-for-education-and-urban-development/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "EGYPT",
+   "clue": "Land of the Nile that Karan Johar cuts to from Chandni Chowk",
+   "topic": "entertainment",
+   "source": {
+    "title": "Review: ‘Kabhi Khushi Kabhie Gham’ is a throwback to unabashed cringe",
+    "url": "https://scroll.in/reel/1097626/review-kabhi-khushi-kabhie-gham-is-a-throwback-to-unabashed-cringe",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "answer": "TORCH",
+   "clue": "Flaming stick lit to open the Khelo India Youth Games",
+   "topic": "sports",
+   "source": {
+    "title": "Khelo India Youth Games 2026 begins with grand ceremony in Hyderabad",
+    "url": "https://newsonair.gov.in/khelo-india-youth-games-2026-begins-with-grand-ceremony-in-hyderabad/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "answer": "KERALA",
+   "clue": "Southern state whose international film festival opens in Thiruvananthapuram",
+   "topic": "entertainment",
+   "source": {
+    "title": "Kerala International Film Festival to screen over 250 films across 19 venues",
+    "url": "https://newsonair.gov.in/kerala-international-film-festival-to-screen-over-250-films-across-19-venues/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "CHESS",
+   "clue": "Gukesh no longer rules this black-and-white world of knights and castles",
+   "topic": "sports",
+   "source": {
+    "title": "Uzbekistan’s Javokhir Sindarov crowned new World Chess Champion",
+    "url": "https://newsonair.gov.in/uzbekistans-javokhir-sindarov-crowned-new-world-chess-champion/",
+    "published_date": "2026-12-11"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "ROMANIA"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "KERALA"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "TORCH"
+    },
+    {
+     "word": "8A",
+     "guess": "CHESS"
+    },
+    {
+     "word": "1D",
+     "guess": "VISHESH"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "EGYPT"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "EGYPT"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "KERALA"
+    },
+    {
+     "word": "3D",
+     "guess": "ROMANIA"
+    },
+    {
+     "word": "8A",
+     "guess": "CHESS"
+    },
+    {
+     "word": "6D",
+     "guess": "TORCH"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "ROMANIA"
+    },
+    {
+     "word": "4A",
+     "guess": "SIKKIM"
+    },
+    {
+     "word": "7A",
+     "guess": "KERALA"
+    },
+    {
+     "word": "5A",
+     "guess": "EGYPT"
+    },
+    {
+     "word": "6D",
+     "guess": "TORCH"
+    },
+    {
+     "word": "8A",
+     "guess": "CHESS"
+    },
+    {
+     "word": "1D",
+     "guess": "VISHESH"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

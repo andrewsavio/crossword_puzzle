@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-12-11-untrained-1",
+ "news_date": "2026-12-11",
+ "grid": [
+  "#S####R##",
+  "SINDAROV#",
+  "#K#A##M##",
+  "#KERALA##",
+  "#I#C##N#S",
+  "#M#Y##I#L",
+  "#####BATA",
+  "########N",
+  "##FENCING"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "answer": "SIKKIM",
+   "clue": "An ADB loan will give this state three permanent two-lane bridges",
+   "topic": "current_affairs",
+   "source": {
+    "title": "ADB sanctions loan over 366-million-dollar for education and urban development",
+    "url": "https://newsonair.gov.in/adb-sanctions-loan-over-366-million-dollar-for-education-and-urban-development/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "ROMANIA",
+   "clue": "Dracula's homeland and India will toast 80 years of ties with innovation",
+   "topic": "current_affairs",
+   "source": {
+    "title": "2028 to be celebrated as India-Romania Year of Innovation, says President Murmu",
+    "url": "https://newsonair.gov.in/2028-to-be-celebrated-as-india-romania-year-of-innovation-says-president-murmu/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "SINDAROV",
+   "clue": "Uzbekistan's Javokhir, newly crowned World Chess Champion",
+   "topic": "sports",
+   "source": {
+    "title": "Uzbekistan’s Javokhir Sindarov crowned new World Chess Champion",
+    "url": "https://newsonair.gov.in/uzbekistans-javokhir-sindarov-crowned-new-world-chess-champion/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "answer": "DARCY",
+   "clue": "Austen hero played by Jack Lowden in the new Pride and Prejudice series",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Pride and Prejudice’: Why Matthew Macfadyen is the best Mr Darcy",
+    "url": "https://scroll.in/reel/1097641/pride-and-prejudice-why-matthew-macfadyen-is-the-best-mr-darcy",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "answer": "KERALA",
+   "clue": "Southern state whose 31st international film festival opens in Thiruvananthapuram",
+   "topic": "entertainment",
+   "source": {
+    "title": "Kerala International Film Festival to screen over 250 films across 19 venues",
+    "url": "https://newsonair.gov.in/kerala-international-film-festival-to-screen-over-250-films-across-19-venues/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "SLANG",
+   "clue": "Informal street language of Mumbai that powers Munna Bhai MBBS",
+   "topic": "entertainment",
+   "source": {
+    "title": "Review: In ‘Munna Bhai MBBS’, the healing touch of humour – and Mumbai slang",
+    "url": "https://scroll.in/reel/1097650/review-in-munna-bhai-mbbs-the-healing-touch-of-humour-and-mumbai-slang",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "answer": "BATA",
+   "clue": "Footwear brand Modi cited as a Czech partner in India's pre-Independence industrial development",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India and Czech Republic decide to elevate their relations to Strategic Partnership, says PM Modi",
+    "url": "https://newsonair.gov.in/pm-modi-arrives-in-prague-on-historic-visit-to-strengthen-india-czech-ties-focus-on-trade-investment-defence-science-and-technology/",
+    "published_date": "2026-12-11"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "FENCING",
+   "clue": "J&K's second-largest Youth Games group, 12 strong, competes in this",
+   "topic": "sports",
+   "source": {
+    "title": "J&K athletes set to showcase talent at Khelo India Youth Games",
+    "url": "https://newsonair.gov.in/jk-athletes-set-to-showcase-talent-at-khelo-india-youth-games/",
+    "published_date": "2026-12-11"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "SINDAROV"
+    },
+    {
+     "word": "2D",
+     "guess": "ROMANIA"
+    },
+    {
+     "word": "5A",
+     "guess": "KERALA"
+    },
+    {
+     "word": "7A",
+     "guess": "BATA"
+    },
+    {
+     "word": "8A",
+     "guess": "FENCING"
+    },
+    {
+     "word": "4D",
+     "guess": "DARCY"
+    },
+    {
+     "word": "6D",
+     "guess": "SLANG"
+    },
+    {
+     "word": "1D",
+     "guess": "SIKKIM"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ROMANIA"
+    },
+    {
+     "word": "3A",
+     "guess": "SINDAROV"
+    },
+    {
+     "word": "4D",
+     "guess": "DARCY"
+    },
+    {
+     "word": "5A",
+     "guess": "KERALA"
+    },
+    {
+     "word": "7A",
+     "guess": "BATA"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "SINDAROV"
+    },
+    {
+     "word": "2D",
+     "guess": "ROMANIA"
+    },
+    {
+     "word": "5A",
+     "guess": "KERALA"
+    },
+    {
+     "word": "1D",
+     "guess": "SIKKIM"
+    },
+    {
+     "word": "7A",
+     "guess": "BATA"
+    },
+    {
+     "word": "4D",
+     "guess": "DARCY"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

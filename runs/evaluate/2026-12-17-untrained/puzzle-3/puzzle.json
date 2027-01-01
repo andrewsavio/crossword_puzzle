@@ -1,0 +1,260 @@
+{
+ "puzzle_id": "test-2026-12-17-untrained-3",
+ "news_date": "2026-12-17",
+ "grid": [
+  "####TOSS#",
+  "##F###Y##",
+  "#MOTHER##",
+  "##N###I##",
+  "#ODISHA##",
+  "##U##E###",
+  "#BELGIUM#",
+  "#####S###",
+  "##WINTER#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "answer": "TOSS",
+   "clue": "Coin flip that Sri Lanka won before bowling first in the second ODI",
+   "topic": "sports",
+   "source": {
+    "title": "Men’s Cricket: India beat Sri Lanka by 96 runs in second ODI in Bengaluru",
+    "url": "https://newsonair.gov.in/mens-cricket-india-beat-sri-lanka-by-96-runs-in-second-odi-in-bengaluru/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "SYRIA",
+   "clue": "Damascus's land, where Nepal's blue helmets serve and Balendra Shah seeks answers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nepal PM Balendra Shah condemns attack on Nepali UN peacekeepers in Syria, calls for impartial probe",
+    "url": "https://newsonair.gov.in/nepal-pm-balendra-shah-condemns-attack-on-nepali-un-peacekeepers-in-syria-calls-for-impartial-probe/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "answer": "FONDUE",
+   "clue": "Dip into this, schezwan-style, for a taste of Marvel's latest franchise mash-up",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Avengers: Doomsday’ review: Robert Downey Jr’s supervillain steals the show",
+    "url": "https://scroll.in/reel/1097795/avengers-doomsday-review-robert-downey-jrs-supervillain-steals-the-show",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "answer": "MOTHER",
+   "clue": "Family word in von der Leyen's grand nickname for the India-EU pact",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India-EU sign landmark free trade agreement; PM Modi says pact marks beginning of new golden chapter in bilateral ties",
+    "url": "https://newsonair.gov.in/india-eu-sign-landmark-free-trade-agreement-pm-modi-says-pact-marks-beginning-of-new-golden-chapter-in-bilateral-ties/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "answer": "ODISHA",
+   "clue": "Coastal state whose boys will cross sticks with Madhya Pradesh for gold",
+   "topic": "sports",
+   "source": {
+    "title": "Haryana shooters Shubham Chauhan, Himanshi win gold at Khelo India Youth Games",
+    "url": "https://newsonair.gov.in/haryana-shooters-shubham-chauhan-himanshi-win-gold-at-khelo-india-youth-games/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "answer": "HEIST",
+   "clue": "Ocean's Eleven-type genre for Yami Gautam Dhar's new sequel",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Chor Nikal Ke Bhaga 2’ review: Heist thriller runs ground as it sails towards franchise territory",
+    "url": "https://scroll.in/reel/1097819/chor-nikal-ke-bhaga-2-review-heist-thriller-runs-ground-as-it-sails-towards-franchise-territory",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "answer": "BELGIUM",
+   "clue": "Land of chocolates and waffles sweetens its India ties with eight agreements",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi, Belgian PM hold talks to deepen bilateral ties; eight agreements signed",
+    "url": "https://newsonair.gov.in/pm-modi-belgian-pm-hold-talks-to-deepen-bilateral-ties-eight-agreements-signed/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "WINTER",
+   "clue": "Coldest season, naming the Khelo India Games set for Leh in January",
+   "topic": "sports",
+   "source": {
+    "title": "Ladakh Chief Secretary Ashish Kundra chairs review meeting to assess preparations for 7th Khelo India Winter Games 2027",
+    "url": "https://newsonair.gov.in/ladakh-chief-secretary-ashish-kundra-chairs-review-meeting-to-assess-preparations-for-7th-khelo-india-winter-games-2027/",
+    "published_date": "2026-12-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": "WINTER"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "SYRIA"
+    },
+    {
+     "word": "1A",
+     "guess": "TOSS"
+    },
+    {
+     "word": "6D",
+     "guess": "HEIST"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "SYRIA"
+    },
+    {
+     "word": "6D",
+     "guess": "HEIST"
+    },
+    {
+     "word": "8A",
+     "guess": "WINTER"
+    },
+    {
+     "word": "5A",
+     "guess": "ODISHA"
+    },
+    {
+     "word": "1A",
+     "guess": "TOSS"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "MOTHER"
+    },
+    {
+     "word": "7A",
+     "guess": "BELGIUM"
+    },
+    {
+     "word": "8A",
+     "guess": "WINTER"
+    },
+    {
+     "word": "2D",
+     "guess": "SYRIA"
+    },
+    {
+     "word": "6D",
+     "guess": "HEIST"
+    },
+    {
+     "word": "5A",
+     "guess": "ODISHA"
+    },
+    {
+     "word": "1A",
+     "guess": "TOSS"
+    },
+    {
+     "word": "3D",
+     "guess": "NOODLE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

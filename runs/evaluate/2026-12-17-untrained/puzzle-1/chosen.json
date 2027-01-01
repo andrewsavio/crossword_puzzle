@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-17-untrained-1",
+  "news_date": "2026-12-17",
+  "grid": [
+   "TOSS####B",
+   "##I###H#O",
+   "##D#CROWN",
+   "L#D###R#D",
+   "A#H#M#I#S",
+   "D#A#I#Z##",
+   "A#R#A#O##",
+   "KATHMANDU",
+   "H#H#I####"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "TOSS",
+    "clue": "Sri Lanka won this, but lost the second ODI by 96 runs",
+    "topic": "sports",
+    "source": {
+     "title": "Men’s Cricket: India beat Sri Lanka by 96 runs in second ODI in Bengaluru",
+     "url": "https://newsonair.gov.in/mens-cricket-india-beat-sri-lanka-by-96-runs-in-second-odi-in-bengaluru/",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "SIDDHARTH",
+    "clue": "Actor who plays Amit, Parul's first love, in Unaccustomed Earth",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Unaccustomed Earth’ review: Relationship drama about hidden desires leaves too much said",
+     "url": "https://scroll.in/reel/1097809/unaccustomed-earth-review-relationship-drama-about-hidden-desires-leaves-too-much-said",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "BONDS",
+    "clue": "Government debt securities Sri Lanka left unpaid, prompting Hamilton Reserve Bank's US case",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Sri Lanka seeks legal advice after US court rules in favour of Hamilton Reserve Bank over unpaid sovereign bonds",
+     "url": "https://newsonair.gov.in/sri-lanka-seeks-legal-advice-after-us-court-rules-in-favour-of-hamilton-reserve-bank-over-unpaid-sovereign-bonds/",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "answer": "HORIZON",
+    "clue": "Where earth meets sky; India is now associated with this \"Europe\" research programme",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India-EU trade pact will liberalise over 99% of Indian exports to the European Union",
+     "url": "https://newsonair.gov.in/india-eu-trade-pact-will-liberalise-over-99-of-indian-exports-to-the-european-union/",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 5,
+    "answer": "CROWN",
+    "clue": "Royal headpiece Neha must steal in Chor Nikal Ke Bhaga 2",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Chor Nikal Ke Bhaga 2’ review: Heist thriller runs ground as it sails towards franchise territory",
+     "url": "https://scroll.in/reel/1097819/chor-nikal-ke-bhaga-2-review-heist-thriller-runs-ground-as-it-sails-towards-franchise-territory",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "LADAKH",
+    "clue": "Chief Secretary Ashish Kundra is readying this mountain region for January's national games",
+    "topic": "sports",
+    "source": {
+     "title": "Ladakh Chief Secretary Ashish Kundra chairs review meeting to assess preparations for 7th Khelo India Winter Games 2027",
+     "url": "https://newsonair.gov.in/ladakh-chief-secretary-ashish-kundra-chairs-review-meeting-to-assess-preparations-for-7th-khelo-india-winter-games-2027/",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "7D",
+    "direction": "down",
+    "row": 5,
+    "col": 5,
+    "answer": "MIAMI",
+    "clue": "American city that hosted the 21st G20 Leaders' Summit",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi holds talks with Ukrainian President Zelenskyy in Brussels with emphasis on ending Russia-Ukraine conflict",
+     "url": "https://newsonair.gov.in/pm-modi-holds-talks-with-ukrainian-president-zelenskyy-in-brussels-with-emphasis-on-ending-russia-ukraine-conflict/",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 8,
+    "col": 1,
+    "answer": "KATHMANDU",
+    "clue": "Valley capital where Dalela's talks turned to livestock and forests, not temples",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India and Nepal discuss ways to strengthen bilateral cooperation",
+     "url": "https://newsonair.gov.in/india-and-nepal-discuss-ways-to-strengthen-bilateral-cooperation/",
+     "published_date": "2026-12-17"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "HORIZON": {
+   "where": "body",
+   "level": "direct"
+  },
+  "KATHMANDU": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "SIDDHARTH": {
+   "where": "body",
+   "level": "direct"
+  },
+  "CROWN": {
+   "where": "body",
+   "level": "direct"
+  },
+  "BONDS": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "TOSS": {
+   "where": "body",
+   "level": "medium"
+  },
+  "LADAKH": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "MIAMI": {
+   "where": "body",
+   "level": "medium"
+  }
+ }
+]

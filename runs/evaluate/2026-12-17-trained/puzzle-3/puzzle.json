@@ -1,0 +1,276 @@
+{
+ "puzzle_id": "test-2026-12-17-trained-3",
+ "news_date": "2026-12-17",
+ "grid": [
+  "#####B###",
+  "BELGIUM#R",
+  "#####M##U",
+  "##BATRA#S",
+  "##A##A##S",
+  "##N#KHELO",
+  "##K####E#",
+  "###ODISHA",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "BUMRAH",
+   "clue": "Jasprit, India's pace spearhead, who took two wickets in the second ODI",
+   "topic": "sports",
+   "source": {
+    "title": "Men’s Cricket: India beat Sri Lanka by 96 runs in second ODI in Bengaluru",
+    "url": "https://newsonair.gov.in/mens-cricket-india-beat-sri-lanka-by-96-runs-in-second-odi-in-bengaluru/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "BELGIUM",
+   "clue": "Country of waffles and chocolates, now India's Strategic Partner after talks in Brussels",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi, Belgian PM hold talks to deepen bilateral ties; eight agreements signed",
+    "url": "https://newsonair.gov.in/pm-modi-belgian-pm-hold-talks-to-deepen-bilateral-ties-eight-agreements-signed/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "answer": "RUSSO",
+   "clue": "Sibling directors' surname, back with Marvel for Doomsday after Infinity War and Endgame",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Avengers: Doomsday’ review: Robert Downey Jr’s supervillain steals the show",
+    "url": "https://scroll.in/reel/1097795/avengers-doomsday-review-robert-downey-jrs-supervillain-steals-the-show",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "answer": "BATRA",
+   "clue": "Ritesh, The Lunchbox director who is among those directing Netflix's Unaccustomed Earth",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Unaccustomed Earth’ review: Relationship drama about hidden desires leaves too much said",
+    "url": "https://scroll.in/reel/1097809/unaccustomed-earth-review-relationship-drama-about-hidden-desires-leaves-too-much-said",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "answer": "BANK",
+   "clue": "River's edge, or the winner of a bond case against Sri Lanka",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Sri Lanka seeks legal advice after US court rules in favour of Hamilton Reserve Bank over unpaid sovereign bonds",
+    "url": "https://newsonair.gov.in/sri-lanka-seeks-legal-advice-after-us-court-rules-in-favour-of-hamilton-reserve-bank-over-unpaid-sovereign-bonds/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "KHELO",
+   "clue": "Hindi \"play\" that begins the name of the youth games led by Maharashtra",
+   "topic": "sports",
+   "source": {
+    "title": "Haryana shooters Shubham Chauhan, Himanshi win gold at Khelo India Youth Games",
+    "url": "https://newsonair.gov.in/haryana-shooters-shubham-chauhan-himanshi-win-gold-at-khelo-india-youth-games/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 6,
+   "col": 8,
+   "answer": "LEH",
+   "clue": "Manali highway's northern end plans separate routes for VIPs and winter athletes",
+   "topic": "sports",
+   "source": {
+    "title": "Ladakh Chief Secretary Ashish Kundra chairs review meeting to assess preparations for 7th Khelo India Winter Games 2027",
+    "url": "https://newsonair.gov.in/ladakh-chief-secretary-ashish-kundra-chairs-review-meeting-to-assess-preparations-for-7th-khelo-india-winter-games-2027/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "answer": "ODISHA",
+   "clue": "The Rath Yatra state rolls on to a boys' title clash with Madhya Pradesh",
+   "topic": "sports",
+   "source": {
+    "title": "Haryana shooters Shubham Chauhan, Himanshi win gold at Khelo India Youth Games",
+    "url": "https://newsonair.gov.in/haryana-shooters-shubham-chauhan-himanshi-win-gold-at-khelo-india-youth-games/",
+    "published_date": "2026-12-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "BUMRAH"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "KHELO"
+    },
+    {
+     "word": "7A",
+     "guess": "ODISHA"
+    },
+    {
+     "word": "6D",
+     "guess": "LEH"
+    },
+    {
+     "word": "4D",
+     "guess": "BANK"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "BATRA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "KHELO"
+    },
+    {
+     "word": "3D",
+     "guess": "RUSSO"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "BATRA"
+    },
+    {
+     "word": "4D",
+     "guess": "BANK"
+    },
+    {
+     "word": "6D",
+     "guess": "LEH"
+    },
+    {
+     "word": "1D",
+     "guess": "BUMRAH"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "BELGIUM"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "KHELO"
+    },
+    {
+     "word": "1D",
+     "guess": "BUMRAH"
+    },
+    {
+     "word": "4D",
+     "guess": "BANK"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "BATRA"
+    },
+    {
+     "word": "6D",
+     "guess": "LEH"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

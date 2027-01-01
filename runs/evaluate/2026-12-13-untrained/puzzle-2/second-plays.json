@@ -1,0 +1,135 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "INDONESIA"
+   },
+   {
+    "word": "6D",
+    "guess": "GILL"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "7A",
+    "guess": "BACH"
+   },
+   {
+    "word": "8A",
+    "guess": "CATHEDRAL"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": "GILL"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "COURAGE"
+   },
+   {
+    "word": "4D",
+    "guess": "LEATHER"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "5A",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": "TIRANGA"
+   },
+   {
+    "word": "6D",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "COURAGE"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "BACH"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": "LEATHER"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

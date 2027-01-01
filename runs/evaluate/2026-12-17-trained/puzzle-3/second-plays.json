@@ -1,0 +1,151 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": "KHELO"
+   },
+   {
+    "word": "4D",
+    "guess": "BANK"
+   },
+   {
+    "word": "7A",
+    "guess": "ODISHA"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "BATRA"
+   },
+   {
+    "word": "6D",
+    "guess": "LEH"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "RUSSO"
+   },
+   {
+    "word": "5A",
+    "guess": "KHELO"
+   },
+   {
+    "word": "4A",
+    "guess": "BATRA"
+   },
+   {
+    "word": "6D",
+    "guess": "LEH"
+   },
+   {
+    "word": "4D",
+    "guess": "BANK"
+   },
+   {
+    "word": "1D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": "BELGIUM"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": "BANK"
+   },
+   {
+    "word": "5A",
+    "guess": "KHELO"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "BATRA"
+   },
+   {
+    "word": "6D",
+    "guess": "LEH"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-13-untrained-2",
+  "news_date": "2026-12-13",
+  "grid": [
+   "TIRANGA##",
+   "#N#######",
+   "#D##C#L##",
+   "#O##O#E##",
+   "#N#DUBAI#",
+   "#E##R#T#G",
+   "#S#BACH#I",
+   "#I##G#E#L",
+   "CATHEDRAL"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "answer": "TIRANGA",
+    "clue": "Indian national flag, carried by the diaspora greeting Modi in Ottawa",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi reaches Ottawa; accorded grand welcome by Indian diaspora",
+     "url": "https://newsonair.gov.in/pm-modi-reaches-ottawa-accorded-grand-welcome-by-indian-diaspora/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 2,
+    "answer": "INDONESIA",
+    "clue": "Southeast Asian archipelago nation beaten by India in their Under-19 Asia Cup opener",
+    "topic": "sports",
+    "source": {
+     "title": "India to face Pakistan in Under-19 Women’s T20 Asia Cup in Dubai today",
+     "url": "https://newsonair.gov.in/india-to-face-pakistan-in-under-19-womens-t20-asia-cup-in-dubai-today/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 5,
+    "answer": "COURAGE",
+    "clue": "Quality Murmu praised, alongside devotion to duty, in Parliament's 2001 defenders",
+    "topic": "current_affairs",
+    "source": {
+     "title": "President Murmu, VP Radhakrishnan, PM Modi pay tribute to Parliament attack martyrs",
+     "url": "https://newsonair.gov.in/president-murmu-vp-radhakrishnan-pm-modi-pay-tribute-to-parliament-attack-martyrs/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "answer": "LEATHER",
+    "clue": "Exporters of this won't hide their joy over the Canada deal",
+    "topic": "current_affairs",
+    "source": {
+     "title": "FIEO welcomes conclusion of India-Canada CEPA negotiations",
+     "url": "https://newsonair.gov.in/fieo-welcomes-conclusion-of-india-canada-cepa-negotiations/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 5,
+    "col": 4,
+    "answer": "DUBAI",
+    "clue": "Gulf host of the Under-19 Women's T20 Asia Cup",
+    "topic": "sports",
+    "source": {
+     "title": "India thrash Pakistan by 99 runs in Under-19 Women’s T20 Asia Cup to enter semifinals",
+     "url": "https://newsonair.gov.in/india-thrash-pakistan-by-99-runs-in-under-19-womens-t20-asia-cup/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 6,
+    "col": 9,
+    "answer": "GILL",
+    "clue": "Captain whose team won 3-1 in New Zealand before hosting Sri Lanka",
+    "topic": "sports",
+    "source": {
+     "title": "India to take on Sri Lanka in opening ODI of three-match series in Visakhapatnam",
+     "url": "https://newsonair.gov.in/india-to-take-on-sri-lanka-in-opening-odi-of-three-match-series-in-visakhapatnam/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 4,
+    "answer": "BACH",
+    "clue": "German Baroque composer whose work Ilaiyaraaja absorbed alongside folk ballads in Madras",
+    "topic": "entertainment",
+    "source": {
+     "title": "Scoring the breeze: Ilaiyaraaja and the inner acoustics of Tamil life",
+     "url": "https://scroll.in/reel/1097667/scoring-the-breeze-ilaiyaraaja-and-the-inner-acoustics-of-tamil-life",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "CATHEDRAL",
+    "clue": "Grand church to which the counterpoint beneath S Janaki's voice is likened",
+    "topic": "entertainment",
+    "source": {
+     "title": "Scoring the breeze: Ilaiyaraaja and the inner acoustics of Tamil life",
+     "url": "https://scroll.in/reel/1097667/scoring-the-breeze-ilaiyaraaja-and-the-inner-acoustics-of-tamil-life",
+     "published_date": "2026-12-13"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "DUBAI": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "COURAGE": {
+   "where": "body",
+   "level": "medium"
+  },
+  "LEATHER": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "BACH": {
+   "where": "body",
+   "level": "direct"
+  },
+  "CATHEDRAL": {
+   "where": "body",
+   "level": "direct"
+  },
+  "INDONESIA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "GILL": {
+   "where": "body",
+   "level": "medium"
+  },
+  "TIRANGA": {
+   "where": "body",
+   "level": "direct"
+  }
+ }
+]

@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "test-2026-12-17-untrained-2",
+ "news_date": "2026-12-17",
+ "grid": [
+  "####SIRAJ",
+  "SYRIA####",
+  "####N#F##",
+  "#WARDROBE",
+  "#I##W#N##",
+  "#N#BONDS#",
+  "#T##R#U##",
+  "#E##M#E##",
+  "CRUISE###"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 5,
+   "answer": "SIRAJ",
+   "clue": "Indian pacer Mohammed, who took three Sri Lankan wickets in the second ODI",
+   "topic": "sports",
+   "source": {
+    "title": "Men’s Cricket: India beat Sri Lanka by 96 runs in second ODI in Bengaluru",
+    "url": "https://newsonair.gov.in/mens-cricket-india-beat-sri-lanka-by-96-runs-in-second-odi-in-bengaluru/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "SANDWORMS",
+   "clue": "Giant desert creatures whose backs host a ferocious battle in Dune: Part Three",
+   "topic": "entertainment",
+   "source": {
+    "title": "Review: War games and mind games in ‘Dune: Part Three’",
+    "url": "https://scroll.in/reel/1097797/review-war-games-and-mind-games-in-dune-part-three",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "SYRIA",
+   "clue": "Nepal wants an impartial probe into an attack on its peacekeepers in this country",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nepal PM Balendra Shah condemns attack on Nepali UN peacekeepers in Syria, calls for impartial probe",
+    "url": "https://newsonair.gov.in/nepal-pm-balendra-shah-condemns-attack-on-nepali-un-peacekeepers-in-syria-calls-for-impartial-probe/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "answer": "FONDUE",
+   "clue": "Swiss melted-cheese dish, given a schezwan twist to describe the new Avengers film",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Avengers: Doomsday’ review: Robert Downey Jr’s supervillain steals the show",
+    "url": "https://scroll.in/reel/1097795/avengers-doomsday-review-robert-downey-jrs-supervillain-steals-the-show",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "answer": "WARDROBE",
+   "clue": "Bae's is apparently bottomless, and has clearer direction than her love life",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Call Me Bae’ season 2 review: Beneath the gloss are flashes of a sharper show",
+    "url": "https://scroll.in/reel/1097800/call-me-bae-season-2-review-beneath-the-gloss-are-flashes-of-a-sharper-show",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "answer": "WINTER",
+   "clue": "Khelo India's seventh Games of this kind open in Leh on January 19",
+   "topic": "sports",
+   "source": {
+    "title": "Ladakh Chief Secretary Ashish Kundra chairs review meeting to assess preparations for 7th Khelo India Winter Games 2027",
+    "url": "https://newsonair.gov.in/ladakh-chief-secretary-ashish-kundra-chairs-review-meeting-to-assess-preparations-for-7th-khelo-india-winter-games-2027/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 6,
+   "col": 4,
+   "answer": "BONDS",
+   "clue": "Hamilton Reserve Bank won a US ruling over these unpaid Sri Lankan investments",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Sri Lanka seeks legal advice after US court rules in favour of Hamilton Reserve Bank over unpaid sovereign bonds",
+    "url": "https://newsonair.gov.in/sri-lanka-seeks-legal-advice-after-us-court-rules-in-favour-of-hamilton-reserve-bank-over-unpaid-sovereign-bonds/",
+    "published_date": "2026-12-17"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "CRUISE",
+   "clue": "Pleasure voyage by ship, setting for the theft in Chor Nikal Ke Bhaga 2",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Chor Nikal Ke Bhaga 2’ review: Heist thriller runs ground as it sails towards franchise territory",
+    "url": "https://scroll.in/reel/1097819/chor-nikal-ke-bhaga-2-review-heist-thriller-runs-ground-as-it-sails-towards-franchise-territory",
+    "published_date": "2026-12-17"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "SIRAJ"
+    },
+    {
+     "word": "2A",
+     "guess": "SYRIA"
+    },
+    {
+     "word": "4D",
+     "guess": "WINTER"
+    },
+    {
+     "word": "5A",
+     "guess": "BONDS"
+    },
+    {
+     "word": "1D",
+     "guess": "SANDWORMS"
+    },
+    {
+     "word": "6A",
+     "guess": "CRUISE"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "WARDROBE"
+    },
+    {
+     "word": "3D",
+     "guess": "FONDUE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "WINTER"
+    },
+    {
+     "word": "1D",
+     "guess": "SANDWORMS"
+    },
+    {
+     "word": "2A",
+     "guess": "SYRIA"
+    },
+    {
+     "word": "1A",
+     "guess": "SIRAJ"
+    },
+    {
+     "word": "6A",
+     "guess": "CRUISE"
+    },
+    {
+     "word": "5A",
+     "guess": "BONDS"
+    },
+    {
+     "word": "3D",
+     "guess": "FONDUE"
+    },
+    {
+     "word": "4A",
+     "guess": "WARDROBE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "WINTER"
+    },
+    {
+     "word": "5A",
+     "guess": "BONDS"
+    },
+    {
+     "word": "2A",
+     "guess": "SYRIA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 3
+  }
+ ]
+}

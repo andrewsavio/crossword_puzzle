@@ -1,0 +1,127 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": "GUKESH"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "DARCY"
+   },
+   {
+    "word": "7A",
+    "guess": "CORE"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "FENCING"
+   },
+   {
+    "word": "2D",
+    "guess": "KNESSET"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": "CORE"
+   },
+   {
+    "word": "3D",
+    "guess": "DARCY"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "8A",
+    "guess": "CAIRO"
+   },
+   {
+    "word": "7A",
+    "guess": "CORE"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "KNESSET"
+   },
+   {
+    "word": "5D",
+    "guess": "CHAKRA"
+   },
+   {
+    "word": "3D",
+    "guess": "DARCY"
+   },
+   {
+    "word": "4A",
+    "guess": "FENCERS"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": "SAALA"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

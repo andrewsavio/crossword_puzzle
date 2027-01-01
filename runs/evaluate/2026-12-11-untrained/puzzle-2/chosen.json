@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-11-untrained-2",
+  "news_date": "2026-12-11",
+  "grid": [
+   "#########",
+   "#GUKESH##",
+   "###N#####",
+   "D#FENCING",
+   "A##S#H###",
+   "R##SLANG#",
+   "CORE#K###",
+   "Y##T#R###",
+   "####CAIRO"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 2,
+    "col": 2,
+    "answer": "GUKESH",
+    "clue": "Indian chess star D., who lost his world title to an Uzbek challenger",
+    "topic": "sports",
+    "source": {
+     "title": "Uzbekistan’s Javokhir Sindarov crowned new World Chess Champion",
+     "url": "https://newsonair.gov.in/uzbekistans-javokhir-sindarov-crowned-new-world-chess-champion/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 4,
+    "answer": "KNESSET",
+    "clue": "Israel's 120-seat parliament, which backed its new government 58 to 50",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Gadi Eisenkot becomes new PM of Israel; PM Modi congratulates him",
+     "url": "https://newsonair.gov.in/gadi-eisenkot-becomes-new-pm-of-israel-pm-modi-congratulates-him/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "answer": "DARCY",
+    "clue": "Role that has fans debating Macfadyen versus Lowden, and Firth before them",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Pride and Prejudice’: Why Matthew Macfadyen is the best Mr Darcy",
+     "url": "https://scroll.in/reel/1097641/pride-and-prejudice-why-matthew-macfadyen-is-the-best-mr-darcy",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 4,
+    "col": 3,
+    "answer": "FENCING",
+    "clue": "Twelve from J&K will make their point at the Games, with blades",
+    "topic": "sports",
+    "source": {
+     "title": "J&K athletes set to showcase talent at Khelo India Youth Games",
+     "url": "https://newsonair.gov.in/jk-athletes-set-to-showcase-talent-at-khelo-india-youth-games/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 6,
+    "answer": "CHAKRA",
+    "clue": "Wheel motif that inspired the India AI Fest 2027 logo",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Official logo of India AI Fest 2027 unveiled",
+     "url": "https://newsonair.gov.in/official-logo-of-india-ai-fest-2027-unveiled/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 6,
+    "col": 4,
+    "answer": "SLANG",
+    "clue": "Abbas Tyrewala's dialogue for Munna is celebrated for this salty Mumbai speech",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: In ‘Munna Bhai MBBS’, the healing touch of humour – and Mumbai slang",
+     "url": "https://scroll.in/reel/1097650/review-in-munna-bhai-mbbs-the-healing-touch-of-humour-and-mumbai-slang",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 1,
+    "answer": "CORE",
+    "clue": "Apple's middle, or what Dubey's new national repository keeps from deep underground",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Ministry of Mines launches National Core Repository Programme",
+     "url": "https://newsonair.gov.in/mines-ministry-launches-national-core-repository-programme/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 5,
+    "answer": "CAIRO",
+    "clue": "Egyptian capital where a global parliamentary initiative supporting Palestine was launched",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India’s reiterates its support for Palestinian cause & negotiated two-State solution",
+     "url": "https://newsonair.gov.in/indias-reiterates-its-support-for-palestinian-cause-negotiated-two-state-solution/",
+     "published_date": "2026-12-11"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "KNESSET": {
+   "where": "body",
+   "level": "direct"
+  },
+  "GUKESH": {
+   "where": "body",
+   "level": "direct"
+  },
+  "FENCING": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "SLANG": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "CHAKRA": {
+   "where": "body",
+   "level": "direct"
+  },
+  "CAIRO": {
+   "where": "body",
+   "level": "direct"
+  },
+  "CORE": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "DARCY": {
+   "where": "headline",
+   "level": "medium"
+  }
+ }
+]

@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-11-untrained-3",
+  "news_date": "2026-12-11",
+  "grid": [
+   "#P#######",
+   "#E#G#####",
+   "BATA#P#C#",
+   "#R#TORCH#",
+   "#L#K#A#E#",
+   "#SLANG#N#",
+   "#####U#N#",
+   "##CORE#A#",
+   "#######I#"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 2,
+    "answer": "PEARLS",
+    "clue": "Stringable gems that Johar's weeping stars seem to drop from their eyes",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: ‘Kabhi Khushi Kabhie Gham’ is a throwback to unabashed cringe",
+     "url": "https://scroll.in/reel/1097626/review-kabhi-khushi-kabhie-gham-is-a-throwback-to-unabashed-cringe",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 4,
+    "answer": "GATKA",
+    "clue": "Traditional fighting form on J&K's Games list, alongside Kalaripayattu and Thang-Ta",
+    "topic": "sports",
+    "source": {
+     "title": "J&K athletes set to showcase talent at Khelo India Youth Games",
+     "url": "https://newsonair.gov.in/jk-athletes-set-to-showcase-talent-at-khelo-india-youth-games/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "answer": "BATA",
+    "clue": "Footwear brand Modi cited as a Czech partner in India's pre-Independence industrial development",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India and Czech Republic decide to elevate their relations to Strategic Partnership, says PM Modi",
+     "url": "https://newsonair.gov.in/pm-modi-arrives-in-prague-on-historic-visit-to-strengthen-india-czech-ties-focus-on-trade-investment-defence-science-and-technology/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 6,
+    "answer": "PRAGUE",
+    "clue": "Where two leaders Czeched their sums and aimed to turn $4bn into $8bn",
+    "topic": "current_affairs",
+    "source": {
+     "title": "New Delhi and Prague decide to double bilateral trade by 2030 from $4bn annually",
+     "url": "https://newsonair.gov.in/new-delhi-and-prague-decide-to-double-bilateral-trade-by-2030-from-4bn-annually/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 8,
+    "answer": "CHENNAI",
+    "clue": "Marina Beach city where India's hoopsters made waves, topping 100 every match",
+    "topic": "sports",
+    "source": {
+     "title": "India clinches seventh SABA Championship title with 121-64 win over Bhutan",
+     "url": "https://newsonair.gov.in/india-clinches-seventh-saba-championship-title-with-121-64-win-over-bhutan/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 4,
+    "col": 4,
+    "answer": "TORCH",
+    "clue": "Flaming sports symbol lit jointly by Shukla, Reddy and Mandaviya at Games opening",
+    "topic": "sports",
+    "source": {
+     "title": "Khelo India Youth Games 2026 begins with grand ceremony in Hyderabad",
+     "url": "https://newsonair.gov.in/khelo-india-youth-games-2026-begins-with-grand-ceremony-in-hyderabad/",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 6,
+    "col": 2,
+    "answer": "SLANG",
+    "clue": "Informal street language of Mumbai that powers Munna Bhai MBBS",
+    "topic": "entertainment",
+    "source": {
+     "title": "Review: In ‘Munna Bhai MBBS’, the healing touch of humour – and Mumbai slang",
+     "url": "https://scroll.in/reel/1097650/review-in-munna-bhai-mbbs-the-healing-touch-of-humour-and-mumbai-slang",
+     "published_date": "2026-12-11"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 8,
+    "col": 3,
+    "answer": "CORE",
+    "clue": "National ___ Repository Programme: geological samples scheme launched by minister Satish Chandra Dubey",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Ministry of Mines launches National Core Repository Programme",
+     "url": "https://newsonair.gov.in/mines-ministry-launches-national-core-repository-programme/",
+     "published_date": "2026-12-11"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "TORCH": {
+   "where": "body",
+   "level": "direct"
+  },
+  "CHENNAI": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "PRAGUE": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "SLANG": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "PEARLS": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "GATKA": {
+   "where": "body",
+   "level": "medium"
+  },
+  "CORE": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "BATA": {
+   "where": "body",
+   "level": "direct"
+  }
+ }
+]

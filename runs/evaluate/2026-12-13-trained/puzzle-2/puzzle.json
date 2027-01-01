@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "test-2026-12-13-trained-2",
+ "news_date": "2026-12-13",
+ "grid": [
+  "###KISHAN",
+  "#####A###",
+  "#DELHI###",
+  "#####K#A#",
+  "##MANIAR#",
+  "##I##A#B#",
+  "PIANO##O#",
+  "##M####U#",
+  "##I#AHIRE"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "KISHAN",
+   "clue": "Bhojpuri actor Ravi, named a special invitee to the BJP's national executive",
+   "topic": "current_affairs",
+   "source": {
+    "title": "BJP announces 95-member National Executive Committee",
+    "url": "https://newsonair.gov.in/bjp-announces-95-member-national-executive-committee/",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "SAIKIA",
+   "clue": "Devajit, BCCI Secretary who issued the 15-point media advisory to players",
+   "topic": "sports",
+   "source": {
+    "title": "BCCI issues 15-point advisory to players, support staff on media interactions",
+    "url": "https://newsonair.gov.in/bcci-issues-15-point-advisory-to-players-support-staff-on-media-interactions/",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 2,
+   "answer": "DELHI",
+   "clue": "Red Fort city whose High Court let Vinesh Phogat attend a trials weigh-in",
+   "topic": "sports",
+   "source": {
+    "title": "Delhi High Court allows Vinesh Phogat to participate in Haryana wrestling trials",
+    "url": "https://newsonair.gov.in/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-wrestling-trials/",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "answer": "ARBOUR",
+   "clue": "Louise, Canada's Governor General, who met Modi in Ottawa",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi meets Governor General of Canada Louise Arbour during his visit to Ottawa",
+    "url": "https://newsonair.gov.in/pm-modi-meets-governor-general-of-canada-louise-arbour-during-his-visit-to-ottawa/",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "MANIAR",
+   "clue": "Pakistan's Under-19 chase collapsed, and this India bowler did the most damage",
+   "topic": "sports",
+   "source": {
+    "title": "India thrash Pakistan by 99 runs in Under-19 Women’s T20 Asia Cup to enter semifinals",
+    "url": "https://newsonair.gov.in/india-thrash-pakistan-by-99-runs-in-under-19-womens-t20-asia-cup/",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 3,
+   "answer": "MIAMI",
+   "clue": "Modi's third stop, a Florida city known for sun, sand and Art Deco",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi to arrive in Miami tonight on third leg of four-nation tour",
+    "url": "https://newsonair.gov.in/pm-modi-to-arrive-in-miami-tonight-on-third-leg-of-four-nation-tour/",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "PIANO",
+   "clue": "Its 88 keys drew CR Subburaman on foot from Mylapore to Triplicane",
+   "topic": "entertainment",
+   "source": {
+    "title": "Scoring the breeze: Ilaiyaraaja and the inner acoustics of Tamil life",
+    "url": "https://scroll.in/reel/1097667/scoring-the-breeze-ilaiyaraaja-and-the-inner-acoustics-of-tamil-life",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 5,
+   "answer": "AHIRE",
+   "clue": "India's Under-19 women's skipper, unbeaten on 86 in the Asia Cup",
+   "topic": "sports",
+   "source": {
+    "title": "India thrash Pakistan by 99 runs in Under-19 Women’s T20 Asia Cup to enter semifinals",
+    "url": "https://newsonair.gov.in/india-thrash-pakistan-by-99-runs-in-under-19-womens-t20-asia-cup/",
+    "published_date": "2026-12-13"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "DELHI"
+    },
+    {
+     "word": "5D",
+     "guess": "MIAMI"
+    },
+    {
+     "word": "4D",
+     "guess": "ARBOUR"
+    },
+    {
+     "word": "2D",
+     "guess": "SAIKIA"
+    },
+    {
+     "word": "7A",
+     "guess": "AHIRE"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "DELHI"
+    },
+    {
+     "word": "5D",
+     "guess": "MIAMI"
+    },
+    {
+     "word": "6A",
+     "guess": "PIANO"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "ARBOUR"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "DELHI"
+    },
+    {
+     "word": "5D",
+     "guess": "MIAMI"
+    },
+    {
+     "word": "4D",
+     "guess": "ARBOUR"
+    },
+    {
+     "word": "1A",
+     "guess": "KISHAN"
+    },
+    {
+     "word": "2D",
+     "guess": "SAIKIA"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

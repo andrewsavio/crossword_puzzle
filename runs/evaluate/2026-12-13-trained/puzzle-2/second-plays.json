@@ -1,0 +1,115 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "3A",
+    "guess": "DELHI"
+   },
+   {
+    "word": "5D",
+    "guess": "MIAMI"
+   },
+   {
+    "word": "2D",
+    "guess": "SAIKIA"
+   },
+   {
+    "word": "4D",
+    "guess": "ARBOUR"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 4
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "3A",
+    "guess": "DELHI"
+   },
+   {
+    "word": "5D",
+    "guess": "MIAMI"
+   },
+   {
+    "word": "6A",
+    "guess": "PIANO"
+   },
+   {
+    "word": "4D",
+    "guess": "ARBOUR"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 4
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "3A",
+    "guess": "DELHI"
+   },
+   {
+    "word": "5D",
+    "guess": "MIAMI"
+   },
+   {
+    "word": "4D",
+    "guess": "ARBOUR"
+   },
+   {
+    "word": "1A",
+    "guess": "KISHAN"
+   },
+   {
+    "word": "2D",
+    "guess": "SAIKIA"
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

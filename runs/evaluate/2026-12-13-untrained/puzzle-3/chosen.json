@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-13-untrained-3",
+  "news_date": "2026-12-13",
+  "grid": [
+   "######C#C",
+   "HARYANA#H",
+   "##A#R#R#A",
+   "##A#T#N#M",
+   "JASMINE#P",
+   "A#A#S#Y#A",
+   "M#Y#A###G",
+   "M#Y#NABIN",
+   "U#A#S###E"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "CARNEY",
+    "clue": "Modi's Ottawa host, who hailed India as the fastest-growing major economy",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India and Canada conclude negotiations on Comprehensive Economic Partnership Agreement; Canada to offer duty-free access to over 97% of tariff lines",
+     "url": "https://newsonair.gov.in/india-and-canada-conclude-negotiations-on-comprehensive-economic-partnership-agreement-canada-to-offer-duty-free-access-to-over-97-of-tariff-lines/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "CHAMPAGNE",
+    "clue": "Canadian minister with a sparkling surname who greeted Modi at the airport",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi reaches Ottawa; accorded grand welcome by Indian diaspora",
+     "url": "https://newsonair.gov.in/pm-modi-reaches-ottawa-accorded-grand-welcome-by-indian-diaspora/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 2,
+    "col": 1,
+    "answer": "HARYANA",
+    "clue": "State whose wrestling trials Vinesh Phogat may join, says Delhi High Court",
+    "topic": "sports",
+    "source": {
+     "title": "Delhi High Court allows Vinesh Phogat to participate in Haryana wrestling trials",
+     "url": "https://newsonair.gov.in/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-wrestling-trials/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 3,
+    "answer": "RAASAYYA",
+    "clue": "Gnanathesigan's second key signature, before Dhanraj Master changed the tune",
+    "topic": "entertainment",
+    "source": {
+     "title": "Scoring the breeze: Ilaiyaraaja and the inner acoustics of Tamil life",
+     "url": "https://scroll.in/reel/1097667/scoring-the-breeze-ilaiyaraaja-and-the-inner-acoustics-of-tamil-life",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 2,
+    "col": 5,
+    "answer": "ARTISANS",
+    "clue": "Canada pact could prove handy for those who live by their hands",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Industry leaders hail CEPA agreement as major opportunity for businesses",
+     "url": "https://newsonair.gov.in/industry-leaders-hail-cepa-agreement-as-major-opportunity-for-businesses/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "answer": "JASMINE",
+    "clue": "Fragrant white flower whose riverside scent is likened to Ilaiyaraaja's biography",
+    "topic": "entertainment",
+    "source": {
+     "title": "Scoring the breeze: Ilaiyaraaja and the inner acoustics of Tamil life",
+     "url": "https://scroll.in/reel/1097667/scoring-the-breeze-ilaiyaraaja-and-the-inner-acoustics-of-tamil-life",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 5,
+    "col": 1,
+    "answer": "JAMMU",
+    "clue": "Where runners, not cars, rule the BSF's route until 9 AM",
+    "topic": "sports",
+    "source": {
+     "title": "Jammu BSF to organise second edition of marathon under Khelo India initiative",
+     "url": "https://newsonair.gov.in/jammu-bsf-to-organise-second-edition-of-marathon-under-khelo-india-initiative/",
+     "published_date": "2026-12-13"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 8,
+    "col": 5,
+    "answer": "NABIN",
+    "clue": "Party chief who picked the BJP's new 95-member national team",
+    "topic": "current_affairs",
+    "source": {
+     "title": "BJP announces 95-member National Executive Committee",
+     "url": "https://newsonair.gov.in/bjp-announces-95-member-national-executive-committee/",
+     "published_date": "2026-12-13"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "JASMINE": {
+   "where": "body",
+   "level": "direct"
+  },
+  "ARTISANS": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "RAASAYYA": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "CARNEY": {
+   "where": "body",
+   "level": "medium"
+  },
+  "JAMMU": {
+   "where": "headline",
+   "level": "oblique"
+  },
+  "NABIN": {
+   "where": "body",
+   "level": "medium"
+  },
+  "CHAMPAGNE": {
+   "where": "body",
+   "level": "medium"
+  },
+  "HARYANA": {
+   "where": "headline",
+   "level": "direct"
+  }
+ }
+]

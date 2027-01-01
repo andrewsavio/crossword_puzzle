@@ -1,0 +1,119 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "ROMANIA"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "KERALA"
+   },
+   {
+    "word": "6D",
+    "guess": "TORCH"
+   },
+   {
+    "word": "8A",
+    "guess": "CHESS"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 4
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "5A",
+    "guess": "EGYPT"
+   },
+   {
+    "word": "7A",
+    "guess": "KERALA"
+   },
+   {
+    "word": "8A",
+    "guess": "CHESS"
+   },
+   {
+    "word": "3D",
+    "guess": "ROMANIA"
+   },
+   {
+    "word": "6D",
+    "guess": "TORCH"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "ROMANIA"
+   },
+   {
+    "word": "4A",
+    "guess": "SIKKIM"
+   },
+   {
+    "word": "7A",
+    "guess": "KERALA"
+   },
+   {
+    "word": "5A",
+    "guess": "EGYPT"
+   },
+   {
+    "word": "8A",
+    "guess": "CHESS"
+   },
+   {
+    "word": "1D",
+    "guess": "VISHESH"
+   },
+   {
+    "word": "6D",
+    "guess": "TORCH"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

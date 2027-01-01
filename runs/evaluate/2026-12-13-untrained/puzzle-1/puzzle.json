@@ -1,0 +1,268 @@
+{
+ "puzzle_id": "test-2026-12-13-untrained-1",
+ "news_date": "2026-12-13",
+ "grid": [
+  "####M####",
+  "THAVIL###",
+  "##R#A#H##",
+  "F#BUMRAH#",
+  "L#O#I#R##",
+  "U#U###Y##",
+  "TIRANGA##",
+  "E#####N##",
+  "###DUBAI#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "MIAMI",
+   "clue": "Heat, Vice and now G20 leaders: this city has hosted them all",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi to arrive in Miami tonight on third leg of four-nation tour",
+    "url": "https://newsonair.gov.in/pm-modi-to-arrive-in-miami-tonight-on-third-leg-of-four-nation-tour/",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "THAVIL",
+   "clue": "Nadaswaram's usual partner, no longer beaten by studio hierarchy, thanks to Ilaiyaraaja",
+   "topic": "entertainment",
+   "source": {
+    "title": "Scoring the breeze: Ilaiyaraaja and the inner acoustics of Tamil life",
+    "url": "https://scroll.in/reel/1097667/scoring-the-breeze-ilaiyaraaja-and-the-inner-acoustics-of-tamil-life",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "answer": "ARBOUR",
+   "clue": "Vice-regal figure Modi met in Ottawa has a shady garden nook's name",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi meets Governor General of Canada Louise Arbour during his visit to Ottawa",
+    "url": "https://newsonair.gov.in/pm-modi-meets-governor-general-of-canada-louise-arbour-during-his-visit-to-ottawa/",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "answer": "HARYANA",
+   "clue": "Panipat's state, where court-cleared Vinesh hopes to fight a battle of her own",
+   "topic": "sports",
+   "source": {
+    "title": "Delhi High Court allows Vinesh Phogat to participate in Haryana wrestling trials",
+    "url": "https://newsonair.gov.in/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-wrestling-trials/",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "answer": "FLUTE",
+   "clue": "Woodwind instrument that answers the guitar in Ilaiyaraaja's Senthoora Poove",
+   "topic": "entertainment",
+   "source": {
+    "title": "Scoring the breeze: Ilaiyaraaja and the inner acoustics of Tamil life",
+    "url": "https://scroll.in/reel/1097667/scoring-the-breeze-ilaiyaraaja-and-the-inner-acoustics-of-tamil-life",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "answer": "BUMRAH",
+   "clue": "Yorker expert's comeback gives Sri Lanka's toes something to worry about in Visakhapatnam",
+   "topic": "sports",
+   "source": {
+    "title": "India to take on Sri Lanka in opening ODI of three-match series in Visakhapatnam",
+    "url": "https://newsonair.gov.in/india-to-take-on-sri-lanka-in-opening-odi-of-three-match-series-in-visakhapatnam/",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "TIRANGA",
+   "clue": "Saffron, white and green brightened a hotel welcome for Modi in Ottawa",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi reaches Ottawa; accorded grand welcome by Indian diaspora",
+    "url": "https://newsonair.gov.in/pm-modi-reaches-ottawa-accorded-grand-welcome-by-indian-diaspora/",
+    "published_date": "2026-12-13"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "DUBAI",
+   "clue": "Burj Khalifa's city, where India's Under-19 women also stood tall over Pakistan",
+   "topic": "sports",
+   "source": {
+    "title": "India thrash Pakistan by 99 runs in Under-19 Women’s T20 Asia Cup to enter semifinals",
+    "url": "https://newsonair.gov.in/india-thrash-pakistan-by-99-runs-in-under-19-womens-t20-asia-cup/",
+    "published_date": "2026-12-13"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "DUBAI"
+    },
+    {
+     "word": "4D",
+     "guess": "HARYANA"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "BUMRAH"
+    },
+    {
+     "word": "3D",
+     "guess": "ARBOUR"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "TIRANGA"
+    },
+    {
+     "word": "1D",
+     "guess": "MIAMI"
+    },
+    {
+     "word": "2A",
+     "guess": "THAVIL"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "THAVIL"
+    },
+    {
+     "word": "3D",
+     "guess": "ARBOUR"
+    },
+    {
+     "word": "4D",
+     "guess": "HARYANA"
+    },
+    {
+     "word": "7A",
+     "guess": "TIRANGA"
+    },
+    {
+     "word": "8A",
+     "guess": "DUBAI"
+    },
+    {
+     "word": "5D",
+     "guess": "FLUTE"
+    },
+    {
+     "word": "1D",
+     "guess": "MIAMI"
+    },
+    {
+     "word": "6A",
+     "guess": "BUMRAH"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "DELHI"
+    },
+    {
+     "word": "8A",
+     "guess": "DUBAI"
+    },
+    {
+     "word": "4D",
+     "guess": "HARYANA"
+    },
+    {
+     "word": "3D",
+     "guess": "ARBOUR"
+    },
+    {
+     "word": "7A",
+     "guess": "TIRANGA"
+    },
+    {
+     "word": "2A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "BUMRAH"
+    },
+    {
+     "word": "1D",
+     "guess": "MIAMI"
+    },
+    {
+     "word": "2A",
+     "guess": "THAVIL"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 0
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "3D",
+    "guess": "MURMU"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "2A",
+    "guess": "MADURAI"
+   },
+   {
+    "word": "6A",
+    "guess": "MARATHON"
+   },
+   {
+    "word": "5D",
+    "guess": "ARBOUR"
+   },
+   {
+    "word": "4A",
+    "guess": "TEA"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "MITHUN"
+   },
+   {
+    "word": "6A",
+    "guess": "MARATHON"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "MURMU"
+   },
+   {
+    "word": "5D",
+    "guess": "ARBOUR"
+   },
+   {
+    "word": "4A",
+    "guess": "TEA"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

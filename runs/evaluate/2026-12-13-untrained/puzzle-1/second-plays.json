@@ -1,0 +1,131 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "8A",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "4D",
+    "guess": "HARYANA"
+   },
+   {
+    "word": "2A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": "ARBOUR"
+   },
+   {
+    "word": "6A",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": "TIRANGA"
+   },
+   {
+    "word": "1D",
+    "guess": "MIAMI"
+   },
+   {
+    "word": "2A",
+    "guess": "THAVIL"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "8A",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "4D",
+    "guess": "HARYANA"
+   },
+   {
+    "word": "2A",
+    "guess": "THAVIL"
+   },
+   {
+    "word": "3D",
+    "guess": "ARBOUR"
+   },
+   {
+    "word": "5D",
+    "guess": "FLUTE"
+   },
+   {
+    "word": "1D",
+    "guess": "MIAMI"
+   },
+   {
+    "word": "7A",
+    "guess": "TIRANGA"
+   },
+   {
+    "word": "6A",
+    "guess": "BUMRAH"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 8
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "MIAMI"
+   },
+   {
+    "word": "8A",
+    "guess": "DUBAI"
+   },
+   {
+    "word": "4D",
+    "guess": "HARYANA"
+   },
+   {
+    "word": "3D",
+    "guess": "ARBOUR"
+   },
+   {
+    "word": "2A",
+    "guess": "THAVIL"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": "BUMRAH"
+   },
+   {
+    "word": "7A",
+    "guess": "TIRANGA"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+ }
+]

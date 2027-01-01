@@ -1,0 +1,166 @@
+[
+ {
+  "puzzle_id": "test-2026-12-17-trained-2",
+  "news_date": "2026-12-17",
+  "grid": [
+   "#NEPAL###",
+   "#####E###",
+   "BUMRAH#B#",
+   "E######A#",
+   "L###B##N#",
+   "G##LADAKH",
+   "I###T####",
+   "U###R####",
+   "MITHALI##"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 2,
+    "answer": "NEPAL",
+    "clue": "Everest's home, now discussing farm and forest cooperation with India",
+    "topic": "current_affairs",
+    "source": {
+     "title": "India and Nepal discuss ways to strengthen bilateral cooperation",
+     "url": "https://newsonair.gov.in/india-and-nepal-discuss-ways-to-strengthen-bilateral-cooperation/",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "answer": "LEH",
+    "clue": "Manali highway's northern end plans separate routes for VIPs and winter athletes",
+    "topic": "sports",
+    "source": {
+     "title": "Ladakh Chief Secretary Ashish Kundra chairs review meeting to assess preparations for 7th Khelo India Winter Games 2027",
+     "url": "https://newsonair.gov.in/ladakh-chief-secretary-ashish-kundra-chairs-review-meeting-to-assess-preparations-for-7th-khelo-india-winter-games-2027/",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "answer": "BUMRAH",
+    "clue": "Jasprit, India's pace spearhead, who took two wickets in the second ODI",
+    "topic": "sports",
+    "source": {
+     "title": "Men’s Cricket: India beat Sri Lanka by 96 runs in second ODI in Bengaluru",
+     "url": "https://newsonair.gov.in/mens-cricket-india-beat-sri-lanka-by-96-runs-in-second-odi-in-bengaluru/",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 1,
+    "answer": "BELGIUM",
+    "clue": "Sweet deal! Famous chocolate maker becomes India's Strategic Partner",
+    "topic": "current_affairs",
+    "source": {
+     "title": "PM Modi, Belgian PM hold talks to deepen bilateral ties; eight agreements signed",
+     "url": "https://newsonair.gov.in/pm-modi-belgian-pm-hold-talks-to-deepen-bilateral-ties-eight-agreements-signed/",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 8,
+    "answer": "BANK",
+    "clue": "Lender such as Hamilton Reserve, which won a US ruling over Sri Lankan bonds",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Sri Lanka seeks legal advice after US court rules in favour of Hamilton Reserve Bank over unpaid sovereign bonds",
+     "url": "https://newsonair.gov.in/sri-lanka-seeks-legal-advice-after-us-court-rules-in-favour-of-hamilton-reserve-bank-over-unpaid-sovereign-bonds/",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 5,
+    "col": 5,
+    "answer": "BATRA",
+    "clue": "The Lunchbox director, now sharing directing duties on Netflix's Unaccustomed Earth",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Unaccustomed Earth’ review: Relationship drama about hidden desires leaves too much said",
+     "url": "https://scroll.in/reel/1097809/unaccustomed-earth-review-relationship-drama-about-hidden-desires-leaves-too-much-said",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 6,
+    "col": 4,
+    "answer": "LADAKH",
+    "clue": "Union Territory of Pangong Lake, preparing to host January's national winter games",
+    "topic": "sports",
+    "source": {
+     "title": "Ladakh Chief Secretary Ashish Kundra chairs review meeting to assess preparations for 7th Khelo India Winter Games 2027",
+     "url": "https://newsonair.gov.in/ladakh-chief-secretary-ashish-kundra-chairs-review-meeting-to-assess-preparations-for-7th-khelo-india-winter-games-2027/",
+     "published_date": "2026-12-17"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "MITHALI",
+    "clue": "First name of India's 2017 Women's World Cup final captain, seen in Bae",
+    "topic": "entertainment",
+    "source": {
+     "title": "‘Call Me Bae’ season 2 review: Beneath the gloss are flashes of a sharper show",
+     "url": "https://scroll.in/reel/1097800/call-me-bae-season-2-review-beneath-the-gloss-are-flashes-of-a-sharper-show",
+     "published_date": "2026-12-17"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "BATRA": {
+   "where": "body",
+   "level": "medium"
+  },
+  "MITHALI": {
+   "where": "body",
+   "level": "medium"
+  },
+  "LADAKH": {
+   "where": "headline",
+   "level": "direct"
+  },
+  "BANK": {
+   "where": "headline",
+   "level": "medium"
+  },
+  "BELGIUM": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "BUMRAH": {
+   "where": "body",
+   "level": "direct"
+  },
+  "LEH": {
+   "where": "body",
+   "level": "oblique"
+  },
+  "NEPAL": {
+   "where": "headline",
+   "level": "medium"
+  }
+ }
+]

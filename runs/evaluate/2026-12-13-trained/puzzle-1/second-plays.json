@@ -1,0 +1,139 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "MIAMI"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": "DELHI"
+   },
+   {
+    "word": "7A",
+    "guess": "THAILAND"
+   },
+   {
+    "word": "2D",
+    "guess": "MONSOON"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": "TEA"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "MIAMI"
+   },
+   {
+    "word": "2D",
+    "guess": "MONSOON"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "PIANO"
+   },
+   {
+    "word": "5D",
+    "guess": "TEA"
+   },
+   {
+    "word": "6D",
+    "guess": "DELHI"
+   },
+   {
+    "word": "7A",
+    "guess": "THAILAND"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": "MIAMI"
+   },
+   {
+    "word": "3D",
+    "guess": "SHANTI"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": "DELHI"
+   },
+   {
+    "word": "7A",
+    "guess": "THAILAND"
+   },
+   {
+    "word": "2D",
+    "guess": "MONSOON"
+   },
+   {
+    "word": "5D",
+    "guess": "TEA"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ }
+]

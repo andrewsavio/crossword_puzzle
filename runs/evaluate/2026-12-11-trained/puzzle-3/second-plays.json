@@ -1,0 +1,135 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "6D",
+    "guess": "PRAGUE"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": "MASCOT"
+   },
+   {
+    "word": "4A",
+    "guess": "CHESS"
+   },
+   {
+    "word": "7A",
+    "guess": "ROMANIA"
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "CHENNAI"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "6D",
+    "guess": "PRAGUE"
+   },
+   {
+    "word": "7A",
+    "guess": "ROMANIA"
+   },
+   {
+    "word": "5D",
+    "guess": "MIRROR"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "CHESS"
+   },
+   {
+    "word": "8A",
+    "guess": "ADOOR"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "CHENNAI"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "4A",
+    "guess": "CHESS"
+   },
+   {
+    "word": "7A",
+    "guess": "ROMANIA"
+   },
+   {
+    "word": "6D",
+    "guess": "PRAGUE"
+   },
+   {
+    "word": "3D",
+    "guess": "CHAKRA"
+   },
+   {
+    "word": "2D",
+    "guess": "CHENNAI"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ }
+]

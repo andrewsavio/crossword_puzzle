@@ -1,0 +1,135 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "SYRIA"
+   },
+   {
+    "word": "8A",
+    "guess": "WINTER"
+   },
+   {
+    "word": "1A",
+    "guess": "TOSS"
+   },
+   {
+    "word": "6D",
+    "guess": "HEIST"
+   },
+   {
+    "word": "5A",
+    "guess": "ODISHA"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 5
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "2D",
+    "guess": "SYRIA"
+   },
+   {
+    "word": "8A",
+    "guess": "WINTER"
+   },
+   {
+    "word": "6D",
+    "guess": "HEIST"
+   },
+   {
+    "word": "5A",
+    "guess": "ODISHA"
+   },
+   {
+    "word": "1A",
+    "guess": "TOSS"
+   },
+   {
+    "word": "4A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "4A",
+    "guess": "MOTHER"
+   },
+   {
+    "word": "7A",
+    "guess": "BELGIUM"
+   },
+   {
+    "word": "2D",
+    "guess": "SYRIA"
+   },
+   {
+    "word": "8A",
+    "guess": "WINTER"
+   },
+   {
+    "word": "6D",
+    "guess": "HEIST"
+   },
+   {
+    "word": "5A",
+    "guess": "ODISHA"
+   },
+   {
+    "word": "1A",
+    "guess": "TOSS"
+   },
+   {
+    "word": "3D",
+    "guess": "FONDUE"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 8
+ }
+]
