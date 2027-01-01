@@ -1,9 +1,9 @@
 """Run: python -m unittest   (no AI calls, no internet)"""
-import json, subprocess, tempfile, unittest
+import json, random, re, subprocess, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
-import check_puzzle, llm, news
+import check_puzzle, grid, llm, news
 
 HERE = Path(__file__).parent
 
@@ -82,6 +82,49 @@ class News(unittest.TestCase):
         self.assertFalse(news.enough(base + [self.story("entertainment", 100)])[0])
         self.assertTrue(news.enough(base + [self.story("entertainment", 500)])[0])
         self.assertFalse(news.enough(base[1:] + [self.story("entertainment", 500)])[0])
+
+
+class Grid(unittest.TestCase):
+    WORDS = sorted({w.upper() for w in re.findall(r"[A-Za-z]{3,9}", " ".join((grid.build.__doc__, grid.fits.__doc__,
+        """minister cricket budget parliament railway festival actor director singer album trailer medal wicket captain
+        squad series champion hockey chess tariff market election governor visa embassy drone missile rescue avalanche
+        monsoon solar airport metro tribunal verdict strike union wages export rupee shares bank merger startup robot
+        satellite vaccine hospital school exam flood bridge tunnel temple museum novel poem drama comedy thriller
+        sequel villain hero studio camera oscar premiere ticket concert guitar tabla raga final league goal penalty
+        umpire spinner bowler batter century innings stadium marathon archer squash tennis racket serve title crown""")))})
+
+    def problems(self, layout, words):
+        """Judge a layout with the supplied checker, ignoring that nobody has played it yet."""
+        self.assertLessEqual(set(layout), set(words))
+        entry = {"clue": "-", "topic": "other", "source": {"url": "http://x", "published_date": "2026-12-08"}}
+        puzzle = grid.to_puzzle("t", "2026-12-08", layout, {w: entry for w in layout})
+        return [e for e in check_puzzle.check(puzzle) if e != "need one play per persona"]
+
+    def test_100_random_word_sets_pass_the_checker(self):
+        rng, checked = random.Random(1), 0
+        for n in range(100):
+            size = (8, 12, 30, 40)[n % 4]  # short lists often have no answer; long ones always should
+            words = rng.sample(self.WORDS, size)
+            found = grid.layouts(words, rng, 10)
+            checked += len(found)
+            self.assertTrue(found or size < 30)
+            for layout in found:
+                self.assertEqual(self.problems(layout, words), [])
+        self.assertGreater(checked, 300)
+
+    def test_no_fit_is_clean(self):
+        self.assertEqual(grid.layouts(["AAA", "BBB", "CCC", "DDD", "EEE", "FFF", "GGG", "HHH"], random.Random(1), 5), [])
+        self.assertEqual(grid.layouts(["CAT", "CAT", "TOOLONGWORD"], random.Random(1), 5), [])
+
+    def test_same_seed_same_puzzle(self):
+        self.assertEqual(*(grid.layouts(self.WORDS, random.Random(7), 3) for _ in range(2)))
+
+    def test_export_reproduces_the_sample(self):
+        sample = json.loads((HERE / "sample_puzzle.json").read_text("utf-8"))
+        layout = {w["answer"]: (w["row"] - 1, w["col"] - 1, w["direction"]) for w in reversed(sample["words"])}
+        made = grid.to_puzzle(sample["puzzle_id"], sample["news_date"], layout, {w["answer"]: w for w in sample["words"]})
+        self.assertEqual(made, {**sample, "plays": []})
+        self.assertEqual(grid.crossings(layout), 7)
 
 
 if __name__ == "__main__":
