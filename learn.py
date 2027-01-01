@@ -1,6 +1,6 @@
 """How the creator learns. Its "brain" is a small JSON-friendly dict:
 
-    results  one row per attempt: who, topic, headline or body, clue level, how much of the word was filled in, solved or not
+    results  one row per attempt: who, news sections that mention the word, headline or body, clue level, how much of the word was filled in, solved or not
     cut      how much of a word has to be filled in before the letters really help, worked out from the results
     rules    a few clue-writing lessons the AI rewrites after every round, each tied to real plays
     words    every clue used so far and how it went, as evidence for the rules
@@ -59,7 +59,7 @@ def tries(puzzle):
 def best_cut(results):
     """Try each cut and keep the one that best separates solved from missed (highest likelihood)."""
     def fit(cut):
-        n = collections.Counter(((r["person"], r["where"], r["topic"]), r["share"] >= cut, r["solved"]) for r in results)
+        n = collections.Counter(((r["person"], r["where"], *r["sections"]), r["share"] >= cut, r["solved"]) for r in results)
         return sum(k * math.log((k + 0.5) / (k + n[group, helped, not solved] + 1)) for (group, helped, solved), k in n.items())
     return max(CUTS, key=fit)
 
@@ -76,7 +76,7 @@ def observe(brain, puzzle, tags):
     for person, i, letters, solved in tries(puzzle):
         w = words[i]
         w["solved"][person], w["letters"][person] = solved, letters  # the last try is the one that counts
-        results.append({"person": person, "topic": w["topic"], "where": w["where"], "level": w["level"],
+        results.append({"person": person, "sections": w["sections"], "where": w["where"], "level": w["level"],
                         "share": round(letters / len(w["answer"]), 3), "solved": solved})
     return {**brain, "results": results, "cut": best_cut(results), "words": brain["words"] + list(words.values())}
 
@@ -86,6 +86,7 @@ def belief(brain, person, **group):
 
     Starts from a plain 50/50 and narrows step by step: person, headline or body, enough letters filled in or not,
     topic, clue level. Each narrower group leans on the broader one until it has enough results of its own.
+    For a topic, only words from that section alone count: with two sections, nobody can tell which one helped.
     """
     rows = [{**r, "helped": r["share"] >= brain["cut"]} for r in brain["results"] if r["person"] == person]
     good, bad = 1.0, 1.0
@@ -93,7 +94,7 @@ def belief(brain, person, **group):
         if narrow:
             if narrow not in group:
                 continue
-            rows = [r for r in rows if r[narrow] == group[narrow]]
+            rows = [r for r in rows if (r["sections"] == [group["topic"]] if narrow == "topic" else r[narrow] == group[narrow])]
             share = good / (good + bad)
             good, bad = DOUBT * share, DOUBT * (1 - share)
         wins = sum(r["solved"] for r in rows)
@@ -107,15 +108,17 @@ def chance(brain, person, **group):
 
 
 def beliefs(brain, groups, rng=None):
-    """{(person, topic, where, level): (chance with few letters filled in, chance with enough)}.
+    """{(person, sections, where, level): (chance with few letters filled in, chance with enough)}.
 
-    With rng, draw from the doubt so training rounds explore.
+    A word in several sections is as easy as in the one this person does best with. With rng, draw from the doubt so training rounds explore.
     """
     def guess(good, bad):
         return rng.betavariate(good, bad) if rng else good / (good + bad)
-    return {(p, topic, where, level): tuple(guess(*belief(brain, p, where=where, topic=topic, level=level, helped=h))
-                                            for h in (False, True))
-            for topic, where, level in groups for p in PEOPLE}
+    def easiest(*options):
+        return max(options, key=lambda o: o[0] / sum(o))
+    return {(p, sections, where, level): tuple(guess(*easiest(*(belief(brain, p, where=where, topic=t, level=level, helped=h)
+                                                                for t in sections))) for h in (False, True))
+            for sections, where, level in groups for p in PEOPLE}
 
 
 def on_target(chances, spots, cut, luck):

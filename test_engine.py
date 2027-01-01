@@ -132,14 +132,15 @@ class Creator(unittest.TestCase):
                 "url": "http://x", "published_date": "2026-12-08"}]
 
     def word(self, answer="MUMBAI", clue="City whose fans were thanked", story=1):
-        return {"story": story, "answer": answer, "direct": clue, "medium": clue, "oblique": clue}
+        return {"story": story, "answer": answer, "kind": "other", "direct": clue, "medium": clue, "oblique": clue}
 
     def tidy(self, *words):
-        return creator.tidy(words, self.STORIES, "Actor wins award")
+        return creator.tidy(words, self.STORIES, self.STORIES)
 
     def test_bad_clues_are_rejected(self):
         for clue, answer in [("", "ACTOR"), ("Person acting on stage", "ACTOR"), ("An actor by trade", "ACTOR"),
-                             ("Will sing errors away", "SINGER"), ("Indian side", "INDIA"), ("Championship winner", "CHAMPION")]:
+                             ("Will sing errors away", "SINGER"), ("Indian side", "INDIA"), ("Championship winner", "CHAMPION"),
+                             ("Shubman's surname, seen on the scoreboard", "GILL"), ("Last name of the captain", "GILL")]:
             self.assertFalse(creator.clue_ok(clue, answer), (clue, answer))
         for clue, answer in [("Performer making a directing debut", "ACTOR"), ("City whose fans were thanked", "MUMBAI"),
                              ("It fell on the last ball", "WICKET")]:
@@ -154,6 +155,35 @@ class Creator(unittest.TestCase):
         got = self.tidy(self.word(), self.word("Actor", "Performer on a winning night"))
         self.assertEqual([(c["answer"], c["where"]) for c in got.values()], [("MUMBAI", "body"), ("ACTOR", "headline")])
         self.assertEqual(got["MUMBAI"]["source"]["published_date"], "2026-12-08")
+
+    def test_every_section_that_mentions_a_word_is_recorded(self):
+        more = [{**self.STORIES[0], "title": "Match report", "text": "Mumbai won.", "topic": "sports"},
+                {**self.STORIES[0], "title": "Poll", "text": "Nobody voted.", "topic": "current_affairs"}]
+        got = creator.tidy([self.word()], self.STORIES, self.STORIES + more)
+        self.assertEqual(got["MUMBAI"]["sections"], ["sports", "entertainment"])
+
+    def test_checker_rejects_unknown_answers(self):
+        self.assertIn("would recognise the answer", creator.CHECK)
+        self.assertEqual(creator.listing("kind")["properties"]["words"]["items"]["properties"]["kind"], {"enum": ["place", "person", "other"]})
+
+    def found(self, kinds):
+        return [{"answer": w, "clues": {"direct": "-"}, "kind": kinds[n % len(kinds)], "topic": creator.TOPICS[n % 3], "sections": [creator.TOPICS[n % 3]],
+                 "where": "body", "source": {"title": "t", "url": f"u{n}", "published_date": "2026-12-08"}} for n, w in enumerate(Grid.WORDS[:60])]
+
+    def test_places_and_people_are_limited(self):
+        found = self.found(("place", "person", "place", "person", "other"))
+        kind = {c["answer"]: c["kind"] for c in found}
+        for seed in range(5):
+            puzzle, _ = creator.make_puzzle("t", "2026-12-08", found, random.Random(seed), count=100)
+            used = [kind[w["answer"]] for w in puzzle["words"]]
+            self.assertLessEqual(used.count("place"), 3)
+            self.assertLessEqual(used.count("person"), 2)
+
+    def test_thin_day_still_gives_a_puzzle(self):
+        with mock.patch("builtins.print") as said:
+            puzzle, _ = creator.make_puzzle("t", "2026-12-08", self.found(("place",)), random.Random(1), count=50)
+        self.assertEqual(len(puzzle["words"]), 8)
+        self.assertIn("Warning", said.call_args.args[0])
 
     def test_writer_is_told_to_avoid_first_names(self):
         self.assertIn("only a person's first name", creator.WRITE)
@@ -256,7 +286,7 @@ class Player(unittest.TestCase):
 class Learning(unittest.TestCase):
     def setUp(self):
         self.sample = json.loads((HERE / "sample_puzzle.json").read_text("utf-8"))
-        self.tags = {w["answer"]: {"where": "headline", "level": "direct"} for w in self.sample["words"]}
+        self.tags = {w["answer"]: {"where": "headline", "level": "direct", "sections": [w["topic"]]} for w in self.sample["words"]}
         self.brain = learn.observe(learn.new_brain(), self.sample, self.tags)
 
     def test_table_moves_the_right_way(self):
@@ -288,14 +318,23 @@ class Learning(unittest.TestCase):
         self.assertEqual((album["solved"]["sports_fan"], album["letters"]["sports_fan"]), (True, 1))
 
     def test_learns_how_many_letters_help(self):
-        rows = [{"person": "sports_fan", "where": "body", "topic": "sports", "level": "direct", "share": n / 20, "solved": n >= 8}
+        rows = [{"person": "sports_fan", "where": "body", "sections": ["sports"], "level": "direct", "share": n / 20, "solved": n >= 8}
                 for n in range(20)]
         self.assertEqual(learn.best_cut(rows), 0.4)
         self.assertEqual(learn.best_cut([]), learn.CUTS[0])
         brain = {**learn.new_brain(), "results": rows, "cut": 0.4}
-        few, enough = learn.beliefs(brain, [("sports", "body", "direct")])["sports_fan", "sports", "body", "direct"]
+        few, enough = learn.beliefs(brain, [(("sports",), "body", "direct")])["sports_fan", ("sports",), "body", "direct"]
         self.assertLess(few, 0.2)
         self.assertGreater(enough, 0.8)
+
+    def test_word_in_two_sections_is_as_easy_as_in_the_better_one(self):
+        rows = [{"person": "sports_fan", "where": "body", "sections": [t], "level": "direct", "share": 0, "solved": t == "sports"}
+                for t in ("sports", "entertainment") for _ in range(9)]
+        both, sports, films = ("sports", "entertainment"), ("sports",), ("entertainment",)
+        got = learn.beliefs({**learn.new_brain(), "results": rows}, [(s, "body", "direct") for s in (both, sports, films)])
+        chance = {s: got["sports_fan", s, "body", "direct"][0] for s in (both, sports, films)}
+        self.assertEqual(chance[both], chance[sports])
+        self.assertGreater(chance[both], chance[films] + 0.5)
 
     def test_imagined_plays(self):
         luck = [[random.Random(8 * n + k).random() for k in range(8)] for n in range(4000)]
@@ -321,9 +360,9 @@ class Learning(unittest.TestCase):
 
     def test_trained_creator_avoids_puzzles_that_are_too_easy(self):
         """Everyone solves headline words and nobody solves body words: it should learn to mix 5 or 6 with the rest."""
-        found = [{"answer": w, "clues": {"direct": "-"}, "topic": creator.TOPICS[n % 3], "where": ("headline", "body")[n % 2],
+        found = [{"answer": w, "clues": {"direct": "-"}, "kind": "other", "topic": creator.TOPICS[n % 3], "sections": [creator.TOPICS[n % 3]], "where": ("headline", "body")[n % 2],
                   "source": {"title": "t", "url": f"u{n}", "published_date": "2026-12-08"}} for n, w in enumerate(Grid.WORDS[:60])]
-        rows = [{"person": p, "topic": t, "where": w, "level": "direct", "share": 0, "solved": w == "headline"}
+        rows = [{"person": p, "sections": [t], "where": w, "level": "direct", "share": 0, "solved": w == "headline"}
                 for p in learn.PEOPLE for t in creator.TOPICS for w in ("headline", "body") for _ in range(20)]
         _, tags = creator.make_puzzle("t", "2026-12-08", found, random.Random(1), {**learn.new_brain(), "results": rows}, count=150)
         self.assertIn(sum(t["where"] == "headline" for t in tags.values()), (5, 6))
@@ -332,7 +371,7 @@ class Learning(unittest.TestCase):
 class Training(unittest.TestCase):
     def test_resumes_after_a_crash_without_repeating_anything(self):
         sample = json.loads((HERE / "sample_puzzle.json").read_text("utf-8"))
-        tags = {w["answer"]: {"where": "body", "level": "direct"} for w in sample["words"]}
+        tags = {w["answer"]: {"where": "body", "level": "direct", "sections": [w["topic"]]} for w in sample["words"]}
         calls, crash = [], [True]
 
         def fake(name, result):
