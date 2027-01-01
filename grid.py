@@ -36,40 +36,47 @@ def fits(word, row, col, direction, letters, used):
     return crossings > 0
 
 
-def spots(word, letters, used):
-    """Every place the word could legally go."""
-    found = {}  # a dict keeps a fixed order, so the same seed gives the same puzzle
-    for (r, c), letter in letters.items():
-        for i, own in enumerate(word):
-            if own == letter:
-                for d, (dr, dc) in STEP.items():
-                    spot = (r - i * dr, c - i * dc, d)
-                    if spot not in found and fits(word, *spot, letters, used):
-                        found[spot] = True
-    return list(found)
+def spots(word, letters, used, rng, most=3):
+    """Up to `most` random places where the word could legally go."""
+    found = []
+    squares = [(cell, letter) for cell, letter in letters.items() if letter in word]
+    rng.shuffle(squares)
+    for (r, c), letter in squares:
+        for d, (dr, dc) in STEP.items():
+            if ((r, c), d) in used:
+                continue
+            for i, own in enumerate(word):
+                spot = (r - i * dr, c - i * dc, d)
+                if own == letter and spot not in found and fits(word, *spot, letters, used):
+                    found.append(spot)
+                    if len(found) == most:
+                        return found
+    return found
 
 
-def build(words, rng, budget=30):
+def build(words, rng, budget=30, weights=None):
     """Try once to build a layout of 8 words. Returns None if the budget runs out.
 
     The small budget is deliberate: with 40 words, restarting beats digging out of a dead end.
+    weights: {word: number}; heavier words tend to be tried first.
     """
     words = [w for w in dict.fromkeys(words) if 3 <= len(w) <= SIZE]
     if len(words) < WORDS:
         return None
-    rng.shuffle(words)
+    if weights:
+        order = lambda: sorted(words, key=lambda w: rng.random() ** (1 / weights[w]), reverse=True)
+    else:
+        order = lambda: rng.sample(words, len(words))
     steps = 0
 
     def extend(layout, letters, used):
         nonlocal steps
         if len(layout) == WORDS:
             return layout
-        for word in rng.sample(words, len(words)):
+        for word in order():
             if word in layout:
                 continue
-            options = spots(word, letters, used)
-            rng.shuffle(options)
-            for spot in options[:3]:
+            for spot in spots(word, letters, used, rng):
                 steps += 1
                 if steps > budget:
                     return None
@@ -80,16 +87,16 @@ def build(words, rng, budget=30):
                     return done
         return None  # dead end: step back and try something else
 
-    first, direction = words[0], rng.choice(list(STEP))
+    first, direction = order()[0], rng.choice(list(STEP))
     free, middle = rng.randint(0, SIZE - len(first)), rng.randint(2, 6)
     spot = (middle, free, direction) if direction == "across" else (free, middle, direction)
     path = cells(first, *spot)
     return extend({first: spot}, dict(zip(path, first)), {(cell, direction) for cell in path})
 
 
-def layouts(words, rng, count=100):
-    """Up to `count` layouts. An empty list means these words do not fit together."""
-    return [found for found in (build(words, rng) for _ in range(count)) if found]
+def layouts(words, rng, count=100, weigh=lambda: None):
+    """Up to `count` layouts. An empty list means these words do not fit together. weigh() gives each try its weights."""
+    return [found for found in (build(words, rng, weights=weigh()) for _ in range(count)) if found]
 
 
 def crossings(layout):
