@@ -3,7 +3,7 @@ import json, random, re, subprocess, tempfile, unittest
 from pathlib import Path
 from unittest import mock
 
-import check_puzzle, grid, llm, news
+import check_puzzle, creator, grid, llm, news
 
 HERE = Path(__file__).parent
 
@@ -125,6 +125,44 @@ class Grid(unittest.TestCase):
         made = grid.to_puzzle(sample["puzzle_id"], sample["news_date"], layout, {w["answer"]: w for w in sample["words"]})
         self.assertEqual(made, {**sample, "plays": []})
         self.assertEqual(grid.crossings(layout), 7)
+
+
+class Creator(unittest.TestCase):
+    STORIES = [{"title": "Actor wins award", "text": "The actor thanked Mumbai fans.", "topic": "entertainment",
+                "url": "http://x", "published_date": "2026-12-08"}]
+
+    def word(self, answer="MUMBAI", clue="City whose fans were thanked", story=1):
+        return {"story": story, "answer": answer, "direct": clue, "medium": clue, "oblique": clue}
+
+    def tidy(self, *words):
+        return creator.tidy(words, self.STORIES, "Actor wins award")
+
+    def test_bad_clues_are_rejected(self):
+        for clue, answer in [("", "ACTOR"), ("Person acting on stage", "ACTOR"), ("An actor by trade", "ACTOR"),
+                             ("Will sing errors away", "SINGER"), ("Indian side", "INDIA"), ("Championship winner", "CHAMPION")]:
+            self.assertFalse(creator.clue_ok(clue, answer), (clue, answer))
+        for clue, answer in [("Performer making a directing debut", "ACTOR"), ("City whose fans were thanked", "MUMBAI"),
+                             ("It fell on the last ball", "WICKET")]:
+            self.assertTrue(creator.clue_ok(clue, answer), (clue, answer))
+
+    def test_clue_may_not_give_away_another_answer(self):
+        trailer = {"answer": "TRAILER", "clue": "Preview that broke a record"}
+        self.assertFalse(creator.clash([trailer, {"answer": "ALBUM", "clue": "Midnight release"}]))
+        self.assertTrue(creator.clash([trailer, {"answer": "RECORD", "clue": "Best ever"}]))
+
+    def test_good_word_is_tagged(self):
+        got = self.tidy(self.word(), self.word("Actor", "Performer on a winning night"))
+        self.assertEqual([(c["answer"], c["where"]) for c in got.values()], [("MUMBAI", "body"), ("ACTOR", "headline")])
+        self.assertEqual(got["MUMBAI"]["source"]["published_date"], "2026-12-08")
+
+    def test_bad_words_are_rejected(self):
+        self.assertEqual(self.tidy(self.word("DELHI"), self.word("MUMB"), self.word("AB"), self.word("MUMBAI FANS"),
+                                   self.word(story=2), self.word(story=0), self.word("ACTOR", "An acting job")), {})
+
+    def test_only_explicitly_approved_clues_survive(self):
+        verdict = {"answer": "MUMBAI", "direct": "ok", "medium": "not in story", "oblique": "OK"}
+        self.assertEqual(list(creator.keep_approved(self.tidy(self.word()), [verdict])[0]["clues"]), ["direct", "oblique"])
+        self.assertEqual(creator.keep_approved(self.tidy(self.word()), []), [])
 
 
 if __name__ == "__main__":
