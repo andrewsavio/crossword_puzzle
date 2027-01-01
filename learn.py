@@ -1,22 +1,25 @@
 """How the creator learns. Its "brain" is a small JSON-friendly dict:
 
-    results  one row per word a persona tried: who, topic, headline or body, clue level, solved or not
+    results  one row per attempt: who, topic, headline or body, clue level, how much of the word was filled in, solved or not
+    cut      how much of a word has to be filled in before the letters really help, worked out from the results
     rules    a few clue-writing lessons the AI rewrites after every round, each tied to real plays
     words    every clue used so far and how it went, as evidence for the rules
 
 It learns only from puzzles and play records. Nobody tells it what each persona reads or when they give up.
 """
-import re
+import collections, math, re
 
-import llm
+import grid, llm
 
 PEOPLE = ("sports_fan", "entertainment_fan", "current_affairs_fan")
 TARGET = (5, 6)
 MAX_RULES = 6
+CUTS = (0.35, 0.15, 0.2, 0.25, 0.3, 0.4, 0.5)  # possible values of "cut"; the first is the guess before any evidence
 DOUBT = 3  # how many results it takes before a narrow group outweighs the broader one
 
 REFLECT = """You write news crosswords. Three readers play each one, and you want every reader to solve 5 or 6 of
-the 8 words. Here is how they did with each clue so far ("-" means they gave up before trying it):
+the 8 words. Here is how they did with each clue so far, and how many letters crossing words had already filled in
+when they last tried it ("-" means they gave up before trying it):
 
 {history}
 
@@ -37,46 +40,59 @@ RULES = {"type": "object", "required": ["rules", "why"], "properties": {"why": {
 
 
 def new_brain():
-    return {"results": [], "rules": [], "words": []}
+    return {"results": [], "cut": CUTS[0], "rules": [], "words": []}
 
 
-def outcomes(puzzle):
-    """{persona: {word id: solved?}}. Words never tried after giving up are left out: they are unknown, not missed."""
-    answers = {w["id"]: w["answer"] for w in puzzle["words"]}
-    out = {}
+def tries(puzzle):
+    """Replay the play records: (persona, word id, letters already filled in, solved?) for every attempt."""
+    words = {w["id"]: w for w in puzzle["words"]}
+    spots = {i: grid.cells(w["answer"], w["row"], w["col"], w["direction"]) for i, w in words.items()}
     for play in puzzle["plays"]:
-        mine = out[play["persona"]] = {}
+        known = set()
         for a in play["attempts"]:
-            mine[a["word"]] = mine.get(a["word"], False) or a["guess"] == answers[a["word"]]
-    return out
+            i, solved = a["word"], a["guess"] == words[a["word"]]["answer"]
+            yield play["persona"], i, sum(c in known for c in spots[i]), solved
+            if solved:
+                known.update(spots[i])
+
+
+def best_cut(results):
+    """Try each cut and keep the one that best separates solved from missed (highest likelihood)."""
+    def fit(cut):
+        n = collections.Counter(((r["person"], r["where"], r["topic"]), r["share"] >= cut, r["solved"]) for r in results)
+        return sum(k * math.log((k + 0.5) / (k + n[group, helped, not solved] + 1)) for (group, helped, solved), k in n.items())
+    return max(CUTS, key=fit)
 
 
 def observe(brain, puzzle, tags):
-    """Return a new brain that also remembers this puzzle. tags: {answer: {"where", "level"}}."""
-    seen = outcomes(puzzle)
-    results, words = list(brain["results"]), list(brain["words"])
-    for w in puzzle["words"]:
-        tag = tags[w["answer"]]
-        for person, tried in seen.items():
-            if w["id"] in tried:
-                results.append({"person": person, "topic": w["topic"], **tag, "solved": tried[w["id"]]})
-        words.append({"day": puzzle["news_date"], "answer": w["answer"], "clue": w["clue"], "topic": w["topic"], **tag,
-                      "solved": {person: tried.get(w["id"]) for person, tried in seen.items()}})
-    return {**brain, "results": results, "words": words}
+    """Return a new brain that also remembers this puzzle. tags: {answer: {"where", "level"}}.
+
+    Words never tried after giving up are left out of the results: they are unknown, not missed.
+    """
+    words = {w["id"]: {"day": puzzle["news_date"], "answer": w["answer"], "clue": w["clue"], "topic": w["topic"],
+                       **tags[w["answer"]], "solved": dict.fromkeys(PEOPLE), "letters": dict.fromkeys(PEOPLE)}
+             for w in puzzle["words"]}
+    results = list(brain["results"])
+    for person, i, letters, solved in tries(puzzle):
+        w = words[i]
+        w["solved"][person], w["letters"][person] = solved, letters  # the last try is the one that counts
+        results.append({"person": person, "topic": w["topic"], "where": w["where"], "level": w["level"],
+                        "share": round(letters / len(w["answer"]), 3), "solved": solved})
+    return {**brain, "results": results, "cut": best_cut(results), "words": brain["words"] + list(words.values())}
 
 
 def belief(brain, person, **group):
     """(successes, failures) the creator has in mind for this person and group of words.
 
-    Starts from a plain 50/50 and narrows step by step: person, headline or body, topic, clue level.
-    Each narrower group leans on the broader one until it has enough results of its own.
+    Starts from a plain 50/50 and narrows step by step: person, headline or body, enough letters filled in or not,
+    topic, clue level. Each narrower group leans on the broader one until it has enough results of its own.
     """
-    rows = [r for r in brain["results"] if r["person"] == person]
+    rows = [{**r, "helped": r["share"] >= brain["cut"]} for r in brain["results"] if r["person"] == person]
     good, bad = 1.0, 1.0
-    for narrow in (None, "where", "topic", "level"):
+    for narrow in (None, "where", "helped", "topic", "level"):
         if narrow:
             if narrow not in group:
-                break
+                continue
             rows = [r for r in rows if r[narrow] == group[narrow]]
             share = good / (good + bad)
             good, bad = DOUBT * share, DOUBT * (1 - share)
@@ -91,22 +107,37 @@ def chance(brain, person, **group):
 
 
 def beliefs(brain, groups, rng=None):
-    """{(person, topic, where, level): chance of solving}. With rng, draw from the doubt so training rounds explore."""
-    table = {}
-    for topic, where, level in groups:
-        for person in PEOPLE:
-            good, bad = belief(brain, person, where=where, topic=topic, level=level)
-            table[person, topic, where, level] = rng.betavariate(good, bad) if rng else good / (good + bad)
-    return table
+    """{(person, topic, where, level): (chance with few letters filled in, chance with enough)}.
+
+    With rng, draw from the doubt so training rounds explore.
+    """
+    def guess(good, bad):
+        return rng.betavariate(good, bad) if rng else good / (good + bad)
+    return {(p, topic, where, level): tuple(guess(*belief(brain, p, where=where, topic=topic, level=level, helped=h))
+                                            for h in (False, True))
+            for topic, where, level in groups for p in PEOPLE}
 
 
-def on_target(chances):
-    """Probability that the number of solved words lands on 5 or 6."""
-    spread = [1.0]
-    for p in chances:
-        spread = [(spread[n] if n < len(spread) else 0) * (1 - p) + (spread[n - 1] * p if n else 0)
-                  for n in range(len(spread) + 1)]
-    return sum(spread[n] for n in range(TARGET[0], TARGET[1] + 1) if n < len(spread))
+def on_target(chances, spots, cut, luck):
+    """Imagine someone working through a puzzle, each solved word filling in letters of others. How often do they solve 5 or 6?
+
+    chances: (with few letters, with enough) per word. spots: each word's squares as a bit mask.
+    luck: one list of random numbers per imagined play, one number per word.
+    """
+    need = [cut * spot.bit_count() for spot in spots]
+    hits = 0
+    for draw in luck:
+        filled, left, moved = 0, range(len(spots)), True
+        while moved:
+            stuck = []
+            for k in left:
+                if draw[k] < chances[k][(filled & spots[k]).bit_count() >= need[k]]:
+                    filled |= spots[k]
+                else:
+                    stuck.append(k)
+            moved, left = len(stuck) < len(left), stuck
+        hits += TARGET[0] <= len(spots) - len(left) <= TARGET[1]
+    return hits / len(luck)
 
 
 def scores(puzzle):
@@ -115,9 +146,12 @@ def scores(puzzle):
 
 def rewrite_rules(brain):
     """Ask the AI to rethink its clue rules. Rules without real evidence are dropped."""
-    mark = {True: "solved", False: "missed", None: "-"}
+    def mark(w, person):
+        if w["solved"][person] is None:
+            return f"{person} -"
+        return f"{person} {'solved' if w['solved'][person] else 'missed'} with {w['letters'][person]} of {len(w['answer'])} letters"
     history = "\n".join(f"{w['day']} {w['answer']} ({w['topic']}, {w['level']} clue, word from {w['where']}): \"{w['clue']}\" "
-                        + ", ".join(f"{p} {mark[s]}" for p, s in w["solved"].items()) for w in brain["words"])
+                        + ", ".join(mark(w, p) for p in PEOPLE) for w in brain["words"])
     old = "\n".join(f"- {r['rule']}" for r in brain["rules"]) or "(none yet)"
     said = llm.ask(REFLECT.format(history=history, rules=old, n=MAX_RULES), "You learn from evidence and change your mind.",
                    llm.CREATOR_MODEL, RULES, label="learn")
@@ -141,9 +175,10 @@ def table_rows(before, after):
     lines = ["| Words | " + " | ".join(p.replace("_", " ") for p in PEOPLE) + " |", "|---" * (len(PEOPLE) + 1) + "|"]
     for where in ("headline", "body"):
         for topic in ("sports", "entertainment", "current_affairs"):
-            cells = [f"{chance(before, p, where=where, topic=topic):.0%} -> {chance(after, p, where=where, topic=topic):.0%}"
-                     for p in PEOPLE]
-            lines.append(f"| {topic.replace('_', ' ')}, {where} | " + " | ".join(cells) + " |")
+            for helped in (False, True):
+                group = {"where": where, "topic": topic, "helped": helped}
+                cells = [f"{chance(before, p, **group):.0%} -> {chance(after, p, **group):.0%}" for p in PEOPLE]
+                lines.append(f"| {topic.replace('_', ' ')}, {where}, {'enough' if helped else 'few'} letters | " + " | ".join(cells) + " |")
     return "\n".join(lines)
 
 
@@ -165,4 +200,6 @@ def log_entry(number, puzzle, tags, before, after, why):
         f"**On target (5 or 6):** {hit} of {len(got)} personas.", "",
         "**Words used:** " + ", ".join(f"{n} {k}" for k, n in sorted(mix.items())) + ".", "",
         "**What the creator now believes** (chance of solving, before -> after this round):", "", table_rows(before, after), "",
+        f"\"Enough letters\" means at least {after['cut']:.0%} of the word is already filled in by crossing words "
+        f"(before this round: {before['cut']:.0%}). The creator works this out from the plays.", "",
         "**Changes to its clue rules:**", "", *(changes or ["- None"]), "", f"**Its reason:** {why}", ""])

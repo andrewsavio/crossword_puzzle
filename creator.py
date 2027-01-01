@@ -14,6 +14,7 @@ LEVELS = ("direct", "medium", "oblique")
 TOPICS = ("sports", "entertainment", "current_affairs")
 PER_TOPIC = 16      # words to ask for in each topic
 STORY_WORDS = 900   # how much of a long story the creator reads
+IMAGINED = 100      # plays to imagine per persona when judging a puzzle
 
 WRITER = ("You write crosswords about the day's news for a general Indian audience. "
           "Your clues are accurate, fair and fun to solve.")
@@ -160,29 +161,32 @@ def make_puzzle(puzzle_id, day, found, rng, brain=None, explore=False, count=400
     """
     by_answer = {c["answer"]: c for c in found}
     groups = {(c["topic"], c["where"], level) for c in found for level in c["clues"]}
-    table = learn.beliefs(brain or learn.new_brain(), sorted(groups), rng if explore else None)
+    brain = brain or learn.new_brain()
+    table = learn.beliefs(brain, sorted(groups), rng if explore else None)
+    luck = [[rng.random() for _ in range(8)] for _ in range(IMAGINED)]  # the same luck for every option, so they compare fairly
 
     def weigh():  # lean each try towards different kinds of word, so there are varied mixes to choose from
         lean = collections.defaultdict(lambda: rng.expovariate(1) + 0.05)
         return {a: lean[c["topic"], c["where"]] for a, c in by_answer.items()}
 
-    def score(levels):
-        odds = [learn.on_target([table[p, by_answer[a]["topic"], by_answer[a]["where"], level]
-                                 for a, level in levels.items()]) for p in learn.PEOPLE]
+    def score(layout, levels):
+        spots = [sum(1 << 9 * r + c for r, c in grid.cells(a, *layout[a])) for a in layout]
+        odds = [learn.on_target([table[p, by_answer[a]["topic"], by_answer[a]["where"], levels[a]] for a in layout],
+                                spots, brain["cut"], luck) for p in learn.PEOPLE]
         return sum(odds) / len(odds) + min(odds)  # good on average, and nobody left behind
 
     options = []
     for layout in grid.layouts(list(by_answer), rng, count, weigh):
         levels = {a: rng.choice(list(by_answer[a]["clues"])) for a in layout}
-        options.append((score(levels) + 0.1 * quality(layout, by_answer), layout, levels))
+        options.append((score(layout, levels) + 0.1 * quality(layout, by_answer), layout, levels))
     options.sort(key=lambda o: -o[0])
     polished = []
-    for _, layout, levels in options[:40]:
+    for _, layout, levels in options[:20]:
         for a in layout:  # try each clue level in turn and keep the best
             for level in by_answer[a]["clues"]:
-                if score({**levels, a: level}) > score(levels) + 1e-9:
+                if score(layout, {**levels, a: level}) > score(layout, levels) + 1e-9:
                     levels = {**levels, a: level}
-        polished.append((score(levels) + 0.1 * quality(layout, by_answer), layout, levels))
+        polished.append((score(layout, levels) + 0.1 * quality(layout, by_answer), layout, levels))
     for _, layout, levels in sorted(polished, key=lambda o: -o[0]):
         words = {a: {**by_answer[a], "clue": by_answer[a]["clues"][levels[a]]} for a in layout}
         if not clash(words.values()):

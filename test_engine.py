@@ -263,14 +263,38 @@ class Learning(unittest.TestCase):
         self.assertEqual(sum(r["person"] == "sports_fan" for r in after["results"]), 3)
         self.assertIsNone(next(w for w in after["words"] if w["answer"] == "ALBUM")["solved"]["sports_fan"])
 
-    def test_retried_word_counts_once_as_solved(self):
-        play = {"persona": "sports_fan", "attempts": [{"word": "1D", "guess": ""}, {"word": "1D", "guess": "TRAILER"}]}
-        self.assertEqual(learn.outcomes({**self.sample, "plays": [play]}), {"sports_fan": {"1D": True}})
+    def test_replay_counts_the_letters_already_filled_in(self):
+        sports = [(i, n, ok) for who, i, n, ok in learn.tries(self.sample) if who == "sports_fan"]
+        self.assertEqual(sports, [("2D", 0, True), ("5D", 0, True), ("1D", 0, True), ("3A", 2, True), ("7A", 2, True),
+                                  ("8A", 0, False), ("4D", 1, False), ("6D", 1, False)])
+        # missed cold, then solved once a crossing word helped: both tries teach something, the last one is the outcome
+        self.sample["plays"] = [{"persona": "sports_fan", "attempts": [
+            {"word": "3A", "guess": ""}, {"word": "1D", "guess": "TRAILER"}, {"word": "3A", "guess": "ALBUM"}]}]
+        after = learn.observe(learn.new_brain(), self.sample, self.tags)
+        self.assertEqual([(r["share"], r["solved"]) for r in after["results"]], [(0, False), (0, True), (0.2, True)])
+        album = next(w for w in after["words"] if w["answer"] == "ALBUM")
+        self.assertEqual((album["solved"]["sports_fan"], album["letters"]["sports_fan"]), (True, 1))
 
-    def test_on_target_odds(self):
-        self.assertAlmostEqual(learn.on_target([1] * 6 + [0] * 2), 1)
-        self.assertAlmostEqual(learn.on_target([1] * 8), 0)
-        self.assertAlmostEqual(learn.on_target([0.5] * 8), (56 + 28) / 256)
+    def test_learns_how_many_letters_help(self):
+        rows = [{"person": "sports_fan", "where": "body", "topic": "sports", "level": "direct", "share": n / 20, "solved": n >= 8}
+                for n in range(20)]
+        self.assertEqual(learn.best_cut(rows), 0.4)
+        self.assertEqual(learn.best_cut([]), learn.CUTS[0])
+        brain = {**learn.new_brain(), "results": rows, "cut": 0.4}
+        few, enough = learn.beliefs(brain, [("sports", "body", "direct")])["sports_fan", "sports", "body", "direct"]
+        self.assertLess(few, 0.2)
+        self.assertGreater(enough, 0.8)
+
+    def test_imagined_plays(self):
+        luck = [[random.Random(8 * n + k).random() for k in range(8)] for n in range(4000)]
+        apart = [0b11 << 2 * k for k in range(8)]  # no shared squares
+        same = lambda *chances: [(c, c) for c in chances]
+        self.assertEqual(learn.on_target(same(*[1] * 6 + [0] * 2), apart, 0.5, luck), 1)
+        self.assertEqual(learn.on_target(same(*[1] * 8), apart, 0.5, luck), 0)
+        self.assertAlmostEqual(learn.on_target(same(*[0.5] * 8), apart, 0.5, luck), (56 + 28) / 256, delta=0.03)
+        chain = [(0, 1)] * 7 + [(1, 1)]  # each word opens the next one: all 8 or nothing
+        self.assertEqual(learn.on_target(chain, [0b11 << k for k in range(8)], 0.5, luck), 0)
+        self.assertEqual(learn.on_target(chain[2:], [0b11 << k for k in range(6)], 0.5, luck), 1)
 
     def test_rules_need_real_evidence(self):
         said = {"why": "w", "rules": [{"rule": "good", "evidence": ["2026-12-30 album (solved by two)", "NOTUSED"]}, {"rule": "made up", "evidence": ["NOTUSED"]}]}
@@ -278,16 +302,16 @@ class Learning(unittest.TestCase):
             after, why = learn.learn(learn.new_brain(), self.sample, self.tags)
         self.assertEqual(after["rules"], [{"rule": "good", "evidence": ["ALBUM"]}])
         entry = learn.log_entry(1, self.sample, self.tags, learn.new_brain(), after, why)
-        for part in ("Round 1", "| sports fan | 5 of 8 | yes |", "Added: good (evidence: ALBUM)", "50% ->"):
+        for part in ("Round 1", "| sports fan | 5 of 8 | yes |", "Added: good (evidence: ALBUM)", "50% ->", "of the word is already filled in"):
             self.assertIn(part, entry)
 
     def test_trained_creator_avoids_puzzles_that_are_too_easy(self):
         """Everyone solves headline words and nobody solves body words: it should learn to mix 5 or 6 with the rest."""
         found = [{"answer": w, "clues": {"direct": "-"}, "topic": creator.TOPICS[n % 3], "where": ("headline", "body")[n % 2],
                   "source": {"title": "t", "url": f"u{n}", "published_date": "2026-12-08"}} for n, w in enumerate(Grid.WORDS[:60])]
-        rows = [{"person": p, "topic": t, "where": w, "level": "direct", "solved": w == "headline"}
+        rows = [{"person": p, "topic": t, "where": w, "level": "direct", "share": 0, "solved": w == "headline"}
                 for p in learn.PEOPLE for t in creator.TOPICS for w in ("headline", "body") for _ in range(20)]
-        _, tags = creator.make_puzzle("t", "2026-12-08", found, random.Random(1), {"results": rows}, count=150)
+        _, tags = creator.make_puzzle("t", "2026-12-08", found, random.Random(1), {**learn.new_brain(), "results": rows}, count=150)
         self.assertIn(sum(t["where"] == "headline" for t in tags.values()), (5, 6))
 
 
