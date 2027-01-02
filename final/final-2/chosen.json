@@ -1,0 +1,190 @@
+[
+ {
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-05",
+  "grid": [
+   "##P###Q#D",
+   "##U#A#U#A",
+   "BOLLYWOOD",
+   "I#S#U#T#R",
+   "R#E#R#A#A",
+   "L#S#V####",
+   "A##BENCH#",
+   "####D####",
+   "EETHA####"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 3,
+    "answer": "PULSES",
+    "clue": "Doctors check them at the wrist; BARC improves them in the field",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Government notifies seven BARC-developed varieties of pulses, cereals and oilseeds",
+     "url": "https://newsonair.gov.in/government-notifies-seven-barc-developed-varieties-of-pulses-cereals-and-oilseeds/",
+     "published_date": "2026-12-05"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "answer": "QUOTA",
+    "clue": "Allotted share; Niraj Kumar has secured this type of LA 2028 place",
+    "topic": "sports",
+    "source": {
+     "title": "Niraj Kumar to lead India’s challenge on Day 2 of ISSF World Cup Final",
+     "url": "https://newsonair.gov.in/niraj-kumar-to-lead-indias-challenge-on-day-2-of-issf-world-cup-final/",
+     "published_date": "2026-12-05"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 1,
+    "col": 9,
+    "answer": "DADRA",
+    "clue": "Nagar Haveli's old partner, sung by Mamta Sharma at Namo Ghat",
+    "topic": "current_affairs",
+    "source": {
+     "title": "Agriculture delegation visits temples as part of Kashi Tamil Sangamam 5.0",
+     "url": "https://newsonair.gov.in/agriculture-delegation-visits-temples-as-part-of-kashi-tamil-sangamam-5-0/",
+     "published_date": "2026-12-05"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 2,
+    "col": 5,
+    "answer": "AYURVEDA",
+    "clue": "Old prescription, new format: this \"science of life\" gets 79 manuscripts digitally",
+    "topic": "current_affairs",
+    "source": {
+     "title": "National Institute of Ayurveda receives digital copies of 79 rare manuscripts",
+     "url": "https://newsonair.gov.in/national-institute-of-ayurveda-receives-digital-copies-of-79-rare-manuscripts/",
+     "published_date": "2026-12-05"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "answer": "BOLLYWOOD",
+    "clue": "Tinseltown with a Mumbai accent, lending Utekar's folk artist film its shine",
+    "topic": "entertainment",
+    "source": {
+     "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+     "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+     "published_date": "2026-12-05"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 1,
+    "answer": "BIRLA",
+    "clue": "Presiding officer of MPs who linked world peace to transformed individual thoughts",
+    "topic": "current_affairs",
+    "source": {
+     "title": "LS Speaker Om Birla says lasting peace & stability in world require transformation in thoughts of individuals",
+     "url": "https://newsonair.gov.in/ls-speaker-om-birla-says-lasting-peace-stability-in-world-require-transformation-in-thoughts-of-individuals/",
+     "published_date": "2026-12-05"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 7,
+    "col": 4,
+    "answer": "BENCH",
+    "clue": "Justice Sundresh heads this five-member panel on the Election Commissioners' law",
+    "topic": "current_affairs",
+    "source": {
+     "title": "SC forms five-judge Bench to examine validity of Election Commissioners’ appointment law",
+     "url": "https://newsonair.gov.in/sc-forms-five-judge-bench-to-examine-validity-of-election-commissioners-appointment-law/",
+     "published_date": "2026-12-05"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "answer": "EETHA",
+    "clue": "Utekar's screen take on a legendary folk artist",
+    "topic": "entertainment",
+    "source": {
+     "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+     "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+     "published_date": "2026-12-05"
+    }
+   }
+  ],
+  "plays": []
+ },
+ {
+  "BOLLYWOOD": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "AYURVEDA": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "BENCH": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "PULSES": {
+   "where": "headline",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "EETHA": {
+   "where": "body",
+   "level": "medium",
+   "sections": [
+    "entertainment"
+   ]
+  },
+  "QUOTA": {
+   "where": "body",
+   "level": "direct",
+   "sections": [
+    "sports"
+   ]
+  },
+  "BIRLA": {
+   "where": "headline",
+   "level": "medium",
+   "sections": [
+    "current_affairs"
+   ]
+  },
+  "DADRA": {
+   "where": "body",
+   "level": "oblique",
+   "sections": [
+    "current_affairs"
+   ]
+  }
+ }
+]

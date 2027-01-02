@@ -1,0 +1,869 @@
+[
+ {
+  "answer": "HORNBILL",
+  "clues": {
+   "direct": "Large-beaked bird that gives Dimapur's gaming festival its name",
+   "medium": "Bird lending its name to a gaming festival in Nagaland",
+   "oblique": "Feathered namesake of a Dimapur event where players tap, not flap"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Hornbill eSports Festival opens in Dimapur; MoS Raksha Khadse highlights career prospects",
+   "url": "https://newsonair.gov.in/hornbill-esports-festival-opens-in-dimapur-mos-raksha-khadse-highlights-career-prospects/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "ESPORTS",
+  "clues": {
+   "direct": "Competitive video gaming, celebrated at a festival opened in Dimapur",
+   "medium": "Raksha Khadse told Nagaland's youth that this screen-based competition offers careers",
+   "oblique": "Dimapur's festival contests, where thumbs do all the running"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Hornbill eSports Festival opens in Dimapur; MoS Raksha Khadse highlights career prospects",
+   "url": "https://newsonair.gov.in/hornbill-esports-festival-opens-in-dimapur-mos-raksha-khadse-highlights-career-prospects/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "NAGALAND",
+  "clues": {
+   "direct": "North-eastern state whose youth Raksha Khadse urged to explore competitive gaming",
+   "medium": "State that Union Minister Raksha Khadse is visiting for three days",
+   "oblique": "Kohima's state, where young gamers just got a ministerial thumbs-up"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Hornbill eSports Festival opens in Dimapur; MoS Raksha Khadse highlights career prospects",
+   "url": "https://newsonair.gov.in/hornbill-esports-festival-opens-in-dimapur-mos-raksha-khadse-highlights-career-prospects/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "KOHIMA",
+  "clues": {
+   "direct": "Nagaland's capital, where Raksha Khadse will attend a Cultural Connect programme",
+   "medium": "Raksha Khadse's Cultural Connect programme takes her to this north-eastern capital",
+   "oblique": "After Dimapur's gamers, a minister's cultural date awaits in this hilly capital"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Hornbill eSports Festival opens in Dimapur; MoS Raksha Khadse highlights career prospects",
+   "url": "https://newsonair.gov.in/hornbill-esports-festival-opens-in-dimapur-mos-raksha-khadse-highlights-career-prospects/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "NARANG",
+  "clues": {
+   "direct": "Olympic medallist shooter elected president of the Indian Olympic Association",
+   "medium": "Former shooter who succeeds PT Usha in the IOA's top post",
+   "oblique": "Marksman who hit the IOA's top target after his rivals withdrew"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Olympic medallist shooter Gagan Narang formally elected as Indian Olympic Association President",
+   "url": "https://newsonair.gov.in/olympic-medallist-shooter-gagan-narang-formally-elected-as-indian-olympic-association-president/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "PRESIDENT",
+  "clues": {
+   "direct": "Top office-bearer at the Indian Olympic Association, now Gagan Narang",
+   "medium": "What Gagan Narang became when his IOA rivals withdrew",
+   "oblique": "PT Usha's old IOA title, now on a shooter's nameplate"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports",
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Olympic medallist shooter Gagan Narang formally elected as Indian Olympic Association President",
+   "url": "https://newsonair.gov.in/olympic-medallist-shooter-gagan-narang-formally-elected-as-indian-olympic-association-president/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "FENCING",
+  "clues": {
+   "direct": "Sword sport whose official Rajeev Mehta withdrew from the IOA's top contest",
+   "medium": "Rajeev Mehta, who quit the IOA race, helps run this bladed sport",
+   "oblique": "Rajeev Mehta's sport is all duels, yet he avoided one with Gagan Narang"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Olympic medallist shooter Gagan Narang formally elected as Indian Olympic Association President",
+   "url": "https://newsonair.gov.in/olympic-medallist-shooter-gagan-narang-formally-elected-as-indian-olympic-association-president/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "ARCHERY",
+  "clues": {
+   "direct": "Bow-and-arrow sport whose official Virendra Sachdeva became IOA vice-president",
+   "medium": "New IOA vice-president Virendra Sachdeva is an official in this target sport",
+   "oblique": "Virendra Sachdeva's sport needs a bow; his IOA win needed 59 votes"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Olympic medallist shooter Gagan Narang formally elected as Indian Olympic Association President",
+   "url": "https://newsonair.gov.in/olympic-medallist-shooter-gagan-narang-formally-elected-as-indian-olympic-association-president/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "BOXER",
+  "clues": {
+   "direct": "Ring fighter like Vijender Singh, who lost the IOA vice-president vote",
+   "medium": "Vijender Singh, beaten 59-5 in an IOA vote, is this kind of fighter",
+   "oblique": "Gloved Olympic medallist floored 59-5, not by punches but by IOA ballots"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Olympic medallist shooter Gagan Narang formally elected as Indian Olympic Association President",
+   "url": "https://newsonair.gov.in/olympic-medallist-shooter-gagan-narang-formally-elected-as-indian-olympic-association-president/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "RIFLE",
+  "clues": {
+   "direct": "Long-barrelled gun Niraj Kumar uses in Rome's 50m 3 positions event",
+   "medium": "Niraj Kumar's weapon for the men's 50m event in Rome",
+   "oblique": "Niraj Kumar takes aim with it in three positions in Rome"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Niraj Kumar to lead India’s challenge on Day 2 of ISSF World Cup Final",
+   "url": "https://newsonair.gov.in/niraj-kumar-to-lead-indias-challenge-on-day-2-of-issf-world-cup-final/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "QUOTA",
+  "clues": {
+   "direct": "Allotted share; Niraj Kumar has secured this type of LA 2028 place",
+   "medium": "Niraj Kumar's LA 2028 place comes from this fixed allocation"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Niraj Kumar to lead India’s challenge on Day 2 of ISSF World Cup Final",
+   "url": "https://newsonair.gov.in/niraj-kumar-to-lead-indias-challenge-on-day-2-of-issf-world-cup-final/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "ROME",
+  "clues": {
+   "direct": "Italian capital hosting the ISSF World Cup Final",
+   "medium": "European capital where Niraj Kumar leads India's shooting challenge on Day 2",
+   "oblique": "All roads lead India's shooters to this World Cup Final host"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Niraj Kumar to lead India’s challenge on Day 2 of ISSF World Cup Final",
+   "url": "https://newsonair.gov.in/niraj-kumar-to-lead-indias-challenge-on-day-2-of-issf-world-cup-final/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "BHAKER",
+  "clues": {
+   "direct": "Manu, the Olympic medal-winning Indian shooter still to compete in Rome",
+   "medium": "Manu, the pistol star in action later at Rome's World Cup Final",
+   "oblique": "Double medallist at Paris 2024 whose Rome turn comes after Niraj Kumar's"
+  },
+  "kind": "person",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Niraj Kumar to lead India’s challenge on Day 2 of ISSF World Cup Final",
+   "url": "https://newsonair.gov.in/niraj-kumar-to-lead-indias-challenge-on-day-2-of-issf-world-cup-final/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "BRONZE",
+  "clues": {
+   "direct": "Third-place medal Suruchi Inder Singh won at Rome's World Cup Final",
+   "medium": "Suruchi Inder Singh's reward for scoring 222.3 points in Rome",
+   "oblique": "Suruchi Inder Singh's Rome souvenir, by name a mix of copper and tin"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Suruchi Inder Singh clinches bronze in women’s 10m air pistol at ISSF World Cup Final",
+   "url": "https://newsonair.gov.in/suruchi-inder-singh-clinches-bronze-in-womens-10m-air-pistol-at-issf-world-cup-final/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "PISTOL",
+  "clues": {
+   "direct": "Handgun type used by Suruchi Inder Singh in her Rome medal event",
+   "medium": "Suruchi Inder Singh's 10-metre weapon at the World Cup Final",
+   "oblique": "Small arm that gave Veronika Major a golden grip on Rome"
+  },
+  "kind": "other",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Suruchi Inder Singh clinches bronze in women’s 10m air pistol at ISSF World Cup Final",
+   "url": "https://newsonair.gov.in/suruchi-inder-singh-clinches-bronze-in-womens-10m-air-pistol-at-issf-world-cup-final/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "HUNGARY",
+  "clues": {
+   "direct": "Central European country of Veronika Major, who won shooting gold in Rome",
+   "medium": "Veronika Major's gold in Rome went to this European nation",
+   "oblique": "Budapest's nation, whose Veronika Major had an appetite for gold in Rome"
+  },
+  "kind": "place",
+  "topic": "sports",
+  "sections": [
+   "sports"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Suruchi Inder Singh clinches bronze in women’s 10m air pistol at ISSF World Cup Final",
+   "url": "https://newsonair.gov.in/suruchi-inder-singh-clinches-bronze-in-womens-10m-air-pistol-at-issf-world-cup-final/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "TAMASHA",
+  "clues": {
+   "direct": "Maharashtra's folk theatre form, the backdrop to Ravi Jadhav's 2010 film",
+   "oblique": "Everyday word for a big fuss, and the art Guna fusses over"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "NATARANG",
+  "clues": {
+   "direct": "2010 Marathi hit film starring Atul Kulkarni as a female impersonator",
+   "medium": "Ravi Jadhav's first feature, now streaming on Zee5",
+   "oblique": "Guna sheds muscle and gains fame in this Ravi Jadhav hit"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "EETHA",
+  "clues": {
+   "direct": "Laxman Utekar's Hindi film loosely based on Vithabai Narayangaonkar's life",
+   "medium": "Utekar's screen take on a legendary folk artist",
+   "oblique": "Vithabai's life, loosely told, gets the Utekar treatment"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "TWIST",
+  "clues": {
+   "direct": "Unexpected turn, like the gender one Ravi Jadhav's film gives folk theatre",
+   "oblique": "Turn of the wrist or plot, as when a bodybuilder goes feminine"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "MARATHI",
+  "clues": {
+   "direct": "Language of Ravi Jadhav's 2010 hit about a folk theatre performer",
+   "medium": "Cinema that counts Jadhav's first feature among its most successful productions",
+   "oblique": "Guna speaks it on screen, while Utekar's film opts for Hindi"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "BOLLYWOOD",
+  "clues": {
+   "direct": "Hindi film industry whose style of glamour is seen in Utekar's new movie",
+   "medium": "Mumbai dream factory whose gloss rubs off on Utekar's film",
+   "oblique": "Tinseltown with a Mumbai accent, lending Utekar's folk artist film its shine"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "KULKARNI",
+  "clues": {
+   "direct": "Atul, the actor praised for his stellar lead performance as Guna",
+   "medium": "Actor who plays a muscular farmhand turned female impersonator",
+   "oblique": "Name shared by the actors playing Guna and his admirer Naina"
+  },
+  "kind": "person",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "TROUPE",
+  "clues": {
+   "direct": "Group of travelling performers, like the one Guna sets up with Pandoba",
+   "oblique": "Sounds like a soldiers' unit, but Guna and Pandoba's recruits perform"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "SATIRE",
+  "clues": {
+   "direct": "Humour that mocks society, delivered by the female impersonator in folk theatre",
+   "medium": "Biting wit that Guna's stage character can use for political commentary",
+   "oblique": "Laughter with teeth, slipped into the female impersonator's routines"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "DEBUT",
+  "clues": {
+   "direct": "First appearance, as Ravi Jadhav made in feature films in 2010",
+   "medium": "Career first for advertising filmmaker Jadhav in 2010",
+   "oblique": "Jadhav's opening innings in features, after a career selling things"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "NOVEL",
+  "clues": {
+   "direct": "Work of fiction by Anand Yadav that Ravi Jadhav adapted for cinema",
+   "medium": "Anand Yadav's book-length source for Jadhav's film",
+   "oblique": "New, yet Jadhav's film borrowed it from Anand Yadav"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "LABOURER",
+  "clues": {
+   "direct": "Manual worker, which Guna is on a farm before turning performer"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "CREDITS",
+  "clues": {
+   "direct": "Closing list of names in a film, where Jadhav honours folk theatre legends",
+   "medium": "End portion of Jadhav's film that salutes artists of the past",
+   "oblique": "Bank deposits, or where Jadhav's film finally pays its dues to legends"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "BRIDGE",
+  "clues": {
+   "direct": "Connecting structure, which Jadhav's film is between older folk dramas and Utekar's glamour",
+   "medium": "Link that Jadhav's film forms between unglamorous older works and Utekar's",
+   "oblique": "River crossing or card game; Jadhav's film is one between two styles"
+  },
+  "kind": "other",
+  "topic": "entertainment",
+  "sections": [
+   "entertainment"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Weekend Watch: Maharashtra’s tamasha tradition gets a gender twist in ‘Natarang’",
+   "url": "https://scroll.in/reel/1097489/weekend-watch-maharashtras-tamasha-tradition-gets-a-gender-twist-in-natarang",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "SINDOOR",
+  "clues": {
+   "direct": "Vermilion that names the military operation preceding Aero India's 2027 edition",
+   "medium": "Red powder in an operation's name, cited by Rajnath Singh for enhanced jointness",
+   "oblique": "Mark of marriage whose namesake operation Rajnath says showed the value of jointness"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Defence Minister invites global defence leaders to Aero India 2027",
+   "url": "https://newsonair.gov.in/defence-minister-invites-global-defence-leaders-to-aero-india-2027/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "ARAMCO",
+  "clues": {
+   "direct": "Saudi oil giant whose Riyadh headquarters the Houthis threatened to target",
+   "medium": "Energy company whose Riyadh employees were told by the Houthis to evacuate",
+   "oblique": "Crude is its business; a Houthi warning named its Riyadh offices"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Saudi-led coalition announces military response after Houthi attacks on Farasan Island",
+   "url": "https://newsonair.gov.in/saudi-led-coalition-announces-military-response-after-houthi-attacks-on-farasan-island/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "STALEMATE",
+  "clues": {
+   "direct": "Deadlock that Qatar's Prime Minister says US-Iran mediation sometimes reaches",
+   "medium": "Qatari Prime Minister's word for the point where US-Iran talks sometimes get stuck",
+   "oblique": "Chess draw with no legal moves, borrowed in Doha to describe US-Iran talks"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Saudi Arabia and Yemen’s Houthi rebels exchange strikes",
+   "url": "https://newsonair.gov.in/saudi-arabia-and-yemens-houthi-rebels-exchange-strikes/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "BIRLA",
+  "clues": {
+   "direct": "Lok Sabha Speaker who addressed an international peace conference in Rajasthan",
+   "medium": "Presiding officer of MPs who linked world peace to transformed individual thoughts",
+   "oblique": "He keeps order in the House; in Rajasthan, he urged inner change"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "LS Speaker Om Birla says lasting peace & stability in world require transformation in thoughts of individuals",
+   "url": "https://newsonair.gov.in/ls-speaker-om-birla-says-lasting-peace-stability-in-world-require-transformation-in-thoughts-of-individuals/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "AHIMSA",
+  "clues": {
+   "direct": "Sanskrit word for nonviolence, in the theme of Rajasthan's international peace conference",
+   "medium": "Lord Mahavira's principle, called a global imperative in a Rajasthan conference's theme",
+   "oblique": "Gandhi's \"weapon\" that hurts nobody, billed as a global imperative in Rajasthan"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "LS Speaker Om Birla says lasting peace & stability in world require transformation in thoughts of individuals",
+   "url": "https://newsonair.gov.in/ls-speaker-om-birla-says-lasting-peace-stability-in-world-require-transformation-in-thoughts-of-individuals/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "TEXTILE",
+  "clues": {
+   "direct": "Cloth industry that PM Modi urged to expand exports through trade pacts",
+   "medium": "Farm-to-foreign sector that Modi wants to take to the top globally",
+   "oblique": "Material sector with five Fs, yet the PM wants it top of class"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "PM urges textile sector to expand exports through FTAs; says govt aims to take India’s textile sector to global heights",
+   "url": "https://newsonair.gov.in/pm-urges-textile-sector-to-expand-exports-through-ftas-says-govt-aims-to-take-indias-textile-sector-to-global-heights/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "TIRUPATI",
+  "clues": {
+   "direct": "Andhra Pradesh temple city hosting the 61st police chiefs' conference with PM Modi",
+   "medium": "Andhra city where police chiefs gathered to discuss cybercrime and coastal security",
+   "oblique": "Famous for laddus and pilgrims, it has drawn the country's top police too"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security",
+   "url": "https://newsonair.gov.in/pm-modi-participates-in-all-india-conference-of-dgp-and-igp-in-tirupati-focus-on-internal-and-external-security/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "DOVAL",
+  "clues": {
+   "direct": "National Security Adviser attending the police chiefs' conference in Andhra Pradesh",
+   "medium": "Modi's security adviser, among those at the DGP and IGP conference",
+   "oblique": "Former spy chief in a hall full of police chiefs in Andhra Pradesh"
+  },
+  "kind": "person",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "PM Modi participates in All India Conference of DGP and IGP in Tirupati; Focus on internal and external security",
+   "url": "https://newsonair.gov.in/pm-modi-participates-in-all-india-conference-of-dgp-and-igp-in-tirupati-focus-on-internal-and-external-security/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "DADRA",
+  "clues": {
+   "direct": "Light classical song form that Mamta Sharma performed at Varanasi's Namo Ghat",
+   "medium": "Six-beat tala's name, also a song style heard at Kashi Tamil Sangamam",
+   "oblique": "Nagar Haveli's old partner, sung by Mamta Sharma at Namo Ghat"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Agriculture delegation visits temples as part of Kashi Tamil Sangamam 5.0",
+   "url": "https://newsonair.gov.in/agriculture-delegation-visits-temples-as-part-of-kashi-tamil-sangamam-5-0/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "BENCH",
+  "clues": {
+   "direct": "Group of five judges formed to examine the Election Commissioners' appointment law",
+   "medium": "Justice Sundresh heads this five-member panel on the Election Commissioners' law",
+   "oblique": "Park seat with room for five judges and one 2023 election law"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "SC forms five-judge Bench to examine validity of Election Commissioners’ appointment law",
+   "url": "https://newsonair.gov.in/sc-forms-five-judge-bench-to-examine-validity-of-election-commissioners-appointment-law/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "AYURVEDA",
+  "clues": {
+   "direct": "Traditional Indian medicine system whose Jaipur institute received 79 digitised rare manuscripts",
+   "medium": "Ancient healing system, subject of 79 rare manuscripts shared by a Kerala family",
+   "oblique": "Old prescription, new format: this \"science of life\" gets 79 manuscripts digitally"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "National Institute of Ayurveda receives digital copies of 79 rare manuscripts",
+   "url": "https://newsonair.gov.in/national-institute-of-ayurveda-receives-digital-copies-of-79-rare-manuscripts/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "PULSES",
+  "clues": {
+   "direct": "Dal crops among the seven new BARC varieties notified by the government",
+   "medium": "Mungbean's food group, in which new BARC varieties should aid self-reliance",
+   "oblique": "Doctors check them at the wrist; BARC improves them in the field"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "Government notifies seven BARC-developed varieties of pulses, cereals and oilseeds",
+   "url": "https://newsonair.gov.in/government-notifies-seven-barc-developed-varieties-of-pulses-cereals-and-oilseeds/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "JOWAR",
+  "clues": {
+   "direct": "Millet, also called sorghum, among crops with newly notified BARC varieties",
+   "medium": "Bhakri flour grain that gets a boost from India's nuclear scientists"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "Government notifies seven BARC-developed varieties of pulses, cereals and oilseeds",
+   "url": "https://newsonair.gov.in/government-notifies-seven-barc-developed-varieties-of-pulses-cereals-and-oilseeds/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "CANADA",
+  "clues": {
+   "direct": "Mark Carney's country, which PM Modi will visit on December 11 and 12",
+   "medium": "Country awaiting its first bilateral visit by an Indian PM since 2015",
+   "oblique": "Maple leaf land where Modi's December diary reads Toronto, then the capital"
+  },
+  "kind": "place",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "PM Modi to visit Canada on December 11–12 to boost bilateral ties",
+   "url": "https://newsonair.gov.in/pm-modi-to-visit-canada-on-december-11-12-to-boost-bilateral-ties/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "URANIUM",
+  "clues": {
+   "direct": "Nuclear fuel metal that Cameco will supply to India from 2027 to 2035",
+   "medium": "Radioactive element India will buy from the company Cameco until 2035",
+   "oblique": "Cameco's heavy metal export to India until 2035, with no guitars involved"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "body",
+  "source": {
+   "title": "PM Modi to visit Canada on December 11–12 to boost bilateral ties",
+   "url": "https://newsonair.gov.in/pm-modi-to-visit-canada-on-december-11-12-to-boost-bilateral-ties/",
+   "published_date": "2026-12-05"
+  }
+ },
+ {
+  "answer": "VISA",
+  "clues": {
+   "direct": "US entry permit whose premium processing timelines may be revised",
+   "medium": "H-1B, for example, whose paid fast-track service may get slower"
+  },
+  "kind": "other",
+  "topic": "current_affairs",
+  "sections": [
+   "current_affairs"
+  ],
+  "where": "headline",
+  "source": {
+   "title": "White House clears proposal to revise US visa processing timelines",
+   "url": "https://newsonair.gov.in/white-house-clears-proposal-to-revise-us-visa-processing-timelines/",
+   "published_date": "2026-12-05"
+  }
+ }
+]
