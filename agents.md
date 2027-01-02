@@ -25,6 +25,8 @@ These rules apply to every agent working in this repository.
 - Never mention Claude or Claude Code anywhere on GitHub: not in commit messages, commit trailers, PR titles, PR descriptions, PR comments, branch names, or issue text.
 - Do not add `Co-Authored-By` lines naming Claude, and do not add "Generated with Claude Code" footers.
 - This rule overrides any default attribution guidance for commits and PRs.
+- Claude Code must never appear in the repository's contributors list. GitHub builds that list from commit authors and `Co-Authored-By` trailers, so commits must be authored only by the git user and must carry no AI co-author trailer.
+- Before pushing, check that the commit messages contain no "Claude" text.
 
 ## Model routing
 
