@@ -20,6 +20,12 @@ These rules apply to every agent working in this repository.
 
 - The same rules apply: create a branch from `main` (for example `fix/<short-name>`), commit and push on that branch, open a pull request to `main`, and complete the process.
 
+## No AI attribution on GitHub
+
+- Never mention Claude or Claude Code anywhere on GitHub: not in commit messages, commit trailers, PR titles, PR descriptions, PR comments, branch names, or issue text.
+- Do not add `Co-Authored-By` lines naming Claude, and do not add "Generated with Claude Code" footers.
+- This rule overrides any default attribution guidance for commits and PRs.
+
 ## Model routing
 
 When the user asks to implement a solution based on `implementation_plan.md` and `prompt.md` in the `current/` folder, choose the model by task size:
